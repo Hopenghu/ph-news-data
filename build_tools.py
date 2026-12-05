@@ -1,0 +1,354 @@
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+"""澎湖旅遊資訊工具：抓天氣、海況（免金鑰），有 CWA_API_KEY 時再補潮汐。
+
+    .venv/bin/python build_tools.py        # 產出 data/tools.json
+
+資料來源：
+- 天氣／海況：Open-Meteo（馬公 23.57N, 119.58E，免費、免金鑰）
+- 潮汐：中央氣象署開放資料 F-A0021-001（需環境變數 CWA_API_KEY）
+- 航班／船班：官方即時查詢頁（本工具提供連結，不代抓，避免延誤資訊誤導）
+"""
+import json
+import os
+import time
+import urllib.parse
+from datetime import datetime, date
+
+try:
+    import requests
+except ImportError:
+    requests = None
+
+ENV_FILE = os.path.join(os.path.dirname(os.path.abspath(__file__)), ".env")
+
+
+def load_env(path=None):
+    """讀專案根目錄的 .env（KEY=VALUE）；已存在的環境變數優先，不會被覆蓋。"""
+    path = path or ENV_FILE
+    if not os.path.exists(path):
+        return
+    for line in open(path, encoding="utf-8"):
+        line = line.strip()
+        if not line or line.startswith("#") or "=" not in line:
+            continue
+        k, v = line.split("=", 1)
+        k, v = k.strip(), v.strip().strip('"').strip("'")
+        if k and v and not os.getenv(k):
+            os.environ[k] = v
+
+
+load_env()
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+OUT = os.path.join(HERE, "data", "tools.json")
+LAT, LON = 23.5667, 119.5833          # 馬公
+TZ = "Asia%2FTaipei"
+
+WX = {0: "晴", 1: "晴時多雲", 2: "多雲", 3: "陰", 45: "有霧", 48: "霧淞",
+      51: "毛毛雨", 53: "小雨", 55: "雨", 61: "小雨", 63: "雨", 65: "大雨",
+      66: "凍雨", 67: "凍雨", 71: "小雪", 73: "雪", 75: "大雪", 77: "雪粒",
+      80: "陣雨", 81: "陣雨", 82: "強陣雨", 85: "陣雪", 86: "陣雪",
+      95: "雷雨", 96: "雷雨冰雹", 99: "強雷雨"}
+
+WD = "一二三四五六日"
+
+LINKS = [
+    ("澎湖機場 即時航班", "https://www.mkport.gov.tw/"),
+    ("布袋／高雄—馬公船班（航港局）", "https://www.mkport.gov.tw/PassengerShip/Schedule?SiteId=1&NodeId=610"),
+    ("中央氣象署 澎湖潮汐預報", "https://www.cwa.gov.tw/V8/C/M/tide.html"),
+    ("澎湖縣政府 開放資料", "https://opendata.penghu.gov.tw/"),
+]
+
+
+UA = ("Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 "
+      "(KHTML, like Gecko) Chrome/131.0 Safari/537.36")
+
+
+def get(url, **kw):
+    if requests is None:
+        return None
+    try:
+        hdr = {"User-Agent": UA}
+        hdr.update(kw.pop("headers", {}) or {})
+        r = requests.get(url, timeout=20, headers=hdr, **kw)
+        return r.json()
+    except (requests.RequestException, ValueError):
+        return None
+
+
+def weather():
+    d = get("https://api.open-meteo.com/v1/forecast?latitude=%s&longitude=%s"
+            "&daily=temperature_2m_max,temperature_2m_min,precipitation_probability_max,"
+            "wind_speed_10m_max,wind_gusts_10m_max,weather_code&timezone=%s&forecast_days=7"
+            % (LAT, LON, TZ))
+    if not d or "daily" not in d:
+        return {}
+    out = {}
+    dl = d["daily"]
+    for i, day in enumerate(dl["time"]):
+        out[day] = {
+            "tmax": dl["temperature_2m_max"][i],
+            "tmin": dl["temperature_2m_min"][i],
+            "pop": dl["precipitation_probability_max"][i],
+            "wind": dl["wind_speed_10m_max"][i],
+            "gust": dl["wind_gusts_10m_max"][i],
+            "code": dl["weather_code"][i],
+            "text": WX.get(dl["weather_code"][i], "—"),
+        }
+    return out
+
+
+def marine():
+    d = get("https://marine-api.open-meteo.com/v1/marine?latitude=%s&longitude=%s"
+            "&daily=wave_height_max,wave_period_max&timezone=%s&forecast_days=7"
+            % (LAT, LON, TZ))
+    if not d or "daily" not in d:
+        return {}
+    out = {}
+    dl = d["daily"]
+    for i, day in enumerate(dl["time"]):
+        out[day] = {"wave": dl["wave_height_max"][i], "period": dl["wave_period_max"][i]}
+    return out
+
+
+def tide():
+    """中央氣象署 F-A0021-001：澎湖馬公滿潮／乾潮。需要 CWA_API_KEY。"""
+    key = os.getenv("CWA_API_KEY")
+    if not key:
+        return {"ok": False, "reason": "未設定 CWA_API_KEY（中央氣象署開放資料金鑰）", "items": [], "days": []}
+    q = urllib.parse.urlencode({"Authorization": key, "format": "JSON",
+                                "LocationName": "澎湖縣馬公市"})
+    d = get("https://opendata.cwa.gov.tw/api/v1/rest/datastore/F-A0021-001?" + q)
+    if not d or str(d.get("success")).lower() != "true":
+        return {"ok": False, "reason": "潮汐資料暫時取不到", "items": [], "days": []}
+
+    flat = {}
+    try:
+        for fc in d["records"]["TideForecasts"]:
+            loc = fc["Location"]
+            name = loc.get("LocationName", "")
+            if "馬公" not in name and "澎湖" not in name:
+                continue
+            for daily in loc.get("TimePeriods", {}).get("Daily", []):
+                day = daily["Date"]
+                for t in daily.get("Time", []):
+                    hhmm = str(t["DateTime"])[11:16]
+                    big = str(daily.get("TideRange", "")) == "大"
+                    flat.setdefault(day, {"date": day, "range": "大潮" if big else "小潮",
+                                          "times": []})["times"].append({
+                        "time": hhmm,
+                        "type": str(t.get("Tide", "")),
+                        "height": (t.get("TideHeights") or {}).get("AboveLocalMSL"),
+                    })
+    except (KeyError, IndexError, TypeError):
+        return {"ok": False, "reason": "潮汐資料格式不符", "items": [], "days": []}
+
+    days = []
+    for day in sorted(flat):
+        row = flat[day]
+        row["times"].sort(key=lambda x: x["time"])
+        days.append(row)
+    today = date.today().isoformat()
+    days = [d for d in days if d["date"] >= today][:3]
+    items = []
+    for row in days:
+        for t in row["times"]:
+            items.append({"date": row["date"], "time": t["time"], "type": t["type"],
+                          "height": t["height"]})
+    return {"ok": bool(days), "reason": "" if days else "查無澎湖測站資料",
+            "site": "澎湖縣馬公市", "days": days, "items": items}
+
+
+TDX_TOKEN = "https://tdx.transportdata.tw/auth/realms/TDXConnect/protocol/openid-connect/token"
+TDX_BOARD = "https://tdx.transportdata.tw/api/basic/v3/Ship/ShipLiveBoard"
+TDX_SCHED = "https://tdx.transportdata.tw/api/basic/v3/Ship/DailySchedule/%s"
+PIERS = ("布袋", "馬公", "澎湖")
+MAIN_ROUTES = ("BDMG-1", "BDMG-2", "KHMG")     # 布袋—馬公、布袋—馬公第三漁港、高雄—馬公
+
+
+def _tdx_token():
+    cid, sec = os.getenv("TDX_CLIENT_ID"), os.getenv("TDX_CLIENT_SECRET")
+    if not cid or not sec or requests is None:
+        return None
+    try:
+        r = requests.post(TDX_TOKEN, timeout=20, data={
+            "grant_type": "client_credentials", "client_id": cid, "client_secret": sec})
+        return r.json().get("access_token")
+    except (requests.RequestException, ValueError):
+        return None
+
+
+def _zh(node, *keys):
+    if isinstance(node, dict):
+        for k in keys or ("Zh_tw", "ZhTw"):
+            if node.get(k):
+                return str(node[k])
+        return ""
+    return str(node or "")
+
+
+def _is_main(port):
+    return "馬公" in port or "澎湖" in port
+
+
+def _tdx_get(url, tok, tries=3, wait=12):
+    """TDX 免費方案有限流，遇到 message 就退避重試"""
+    for i in range(tries):
+        d = get(url, headers={"Authorization": "Bearer " + tok})
+        if isinstance(d, dict) and not d.get("message"):
+            return d
+        if i < tries - 1:
+            time.sleep(wait * (i + 1))
+    return {}
+
+
+def _live_rows(tok):
+    """即時到離港：只留本島（布袋／高雄）與馬公之間的班次"""
+    d = _tdx_get(TDX_BOARD + "?$format=JSON", tok)
+    rows = d.get("ShipLiveBoardses") or d.get("ShipLiveBoards") or []
+    out = []
+    for port in rows if isinstance(rows, list) else []:
+        pname = _zh(port.get("PortName"), "ZhTw", "Zh_tw")
+        for kind, key in (("DepartureLiveBoards", "dep"), ("ArrivalLiveBoards", "arr")):
+            for b in port.get(key) or []:
+                other = (_zh(b.get("ArrivalPortName"), "ZhTw", "Zh_tw") if key == "dep"
+                         else _zh(b.get("DeparturePortName"), "ZhTw", "Zh_tw"))
+                origin, dest = (pname, other) if key == "dep" else (other, pname)
+                if "馬公" not in origin + dest:
+                    continue
+                if not any(k in origin + dest for k in ("布袋", "高雄")):
+                    continue
+                dep = str(b.get("ActualDepartureTime") or b.get("EstimateDepartureTime")
+                          or b.get("ScheduledDepartureTime") or "")[11:16]
+                arr = str(b.get("ActualArrivalTime") or b.get("EstimateArrivalTime")
+                          or b.get("ScheduledArrivalTime") or "")[11:16]
+                st = _zh(b.get("DepartureRemark") if key == "dep" else b.get("ArrivalRemark")) or "—"
+                cancel = _zh(b.get("CancelReason"))
+                out.append({
+                    "dir": "去程" if any(k in origin for k in ("布袋", "高雄")) else "回程",
+                    "route": f"{origin.replace('澎湖港', '')}→{dest.replace('澎湖港', '')}",
+                    "dep": dep, "arr": arr,
+                    "ship": _zh(b.get("VesselName")),
+                    "status": st + (f"（{cancel}）" if cancel else ""),
+                    "note": _zh(b.get("ChangeNotice")),
+                    "bad": any(k in st + cancel for k in ("取消", "停航", "延誤", "異動")),
+                })
+    seen, uniq = set(), []
+    for r in out:
+        k = (r["route"], r["dep"], r["ship"])
+        if k in seen:
+            continue
+        seen.add(k)
+        uniq.append(r)
+    uniq.sort(key=lambda r: (r["dep"] or "99:99"))
+    return uniq
+
+
+def _schedule(tok, span=6):
+    """定期班表：布袋／高雄—馬公（TDX DailySchedule；免費方案常被限流，取不到就略過）"""
+    today = date.today().isoformat()
+    limit = date.fromordinal(date.today().toordinal() + span).isoformat()
+    out = []
+    for rid in MAIN_ROUTES:
+        d = _tdx_get(TDX_SCHED % rid + "?$format=JSON", tok, tries=2, wait=20)
+        time.sleep(4)
+        for s in d.get("DailySchedules") or []:
+            day = str(s.get("Date") or "")[:10]
+            if not (today <= day <= limit):
+                continue
+            for tt in s.get("TimeTables") or []:
+                stops = tt.get("StopTimes") or []
+                if len(stops) < 2:
+                    continue
+                a, b = stops[0], stops[-1]
+                pa, pb = _zh(a.get("PortName")), _zh(b.get("PortName"))
+                if not any(k in pa + pb for k in ("布袋", "高雄")) or "馬公" not in pa + pb:
+                    continue
+                out.append({"date": day,
+                            "route": f"{pa.replace('澎湖港', '')}→{pb.replace('澎湖港', '')}",
+                            "dep": a.get("DepartureTime") or a.get("ArrivalTime") or "",
+                            "arr": b.get("ArrivalTime") or b.get("DepartureTime") or "",
+                            "ship": _zh(s.get("ShipName"))})
+    out.sort(key=lambda r: (r["date"], r["dep"]))
+    return out[:20]
+
+
+def ships():
+    """TDX 即時船班＋定期班表：布袋／高雄—馬公。需要 TDX_CLIENT_ID / TDX_CLIENT_SECRET。"""
+    tok = _tdx_token()
+    if not tok:
+        return {"ok": False, "reason": "未設定 TDX_CLIENT_ID／TDX_CLIENT_SECRET",
+                "items": [], "schedule": []}
+    live = _live_rows(tok)
+    sched = _schedule(tok)
+    if not live:                     # 限流時補抓一次即時看板
+        time.sleep(6)
+        live = _live_rows(tok)
+    return {"ok": bool(live or sched),
+            "reason": "" if (live or sched) else "TDX 查無澎湖航線資料",
+            "updated_at": datetime.now().strftime("%m-%d %H:%M"),
+            "items": live[:12], "schedule": sched,
+            "official": "https://www.motcmpb.gov.tw/ShipLane?SiteId=1&NodeId=611"}
+
+
+def risk(day_wx, day_sea):
+    """一句話的海象風險提示：澎湖的船班、浮潛、跳島都吃風浪"""
+    if not day_wx or not day_sea:
+        return ""
+    wave, gust = day_sea.get("wave") or 0, day_wx.get("gust") or 0
+    if wave >= 2.0 or gust >= 60:
+        return "風浪偏大，船班可能停航，跳島與浮潛建議改期或先問業者。"
+    if wave >= 1.5 or gust >= 45:
+        return "風浪稍強，搭船易暈、浮潛能見度受影響，行程留點緩衝。"
+    if (day_wx.get("pop") or 0) >= 60:
+        return "降雨機率高，戶外行程備雨具，室內景點可先排。"
+    return "海況平穩，適合跳島與水上活動。"
+
+
+def _prev():
+    try:
+        return json.load(open(OUT, encoding="utf-8"))
+    except (OSError, ValueError):
+        return {}
+
+
+def main():
+    wx, sea, td, sh = weather(), marine(), tide(), ships()
+    old = _prev()
+    # TDX 免費方案限流很緊：這次抓不到就沿用上一次成功的船班，不要讓頁面空掉
+    if not sh.get("ok"):
+        prev = old.get("ships") or {}
+        if prev.get("ok") and (prev.get("items") or prev.get("schedule")):
+            sh = dict(prev, stale=True, reason=sh.get("reason", ""))
+    if not td.get("ok"):
+        prev = old.get("tide") or {}
+        if prev.get("ok") and prev.get("days"):
+            td = dict(prev, stale=True)
+    days = []
+    for day in wx:
+        d = date.fromisoformat(day)
+        row = {"date": day, "weekday": "週" + WD[d.weekday()],
+               "month_day": f"{d.month}/{d.day}"}
+        row.update(wx[day])
+        row.update(sea.get(day, {}))
+        row["risk"] = risk(wx[day], sea.get(day, {}))
+        days.append(row)
+    snap = {
+        "updated_at": datetime.now().strftime("%Y-%m-%d %H:%M"),
+        "place": "澎湖・馬公",
+        "days": days,
+        "tide": td,
+        "ships": sh,
+        "links": [{"name": n, "url": u} for n, u in LINKS],
+    }
+    os.makedirs(os.path.dirname(OUT), exist_ok=True)
+    with open(OUT, "w", encoding="utf-8") as f:
+        json.dump(snap, f, ensure_ascii=False, indent=1)
+    n_live, n_sched = len(sh.get("items") or []), len(sh.get("schedule") or [])
+    print(f"已產出 {OUT}：{len(days)} 天預報、潮汐 {'有' if td['ok'] else '無'}"
+          f"、船班 {'即時 %d 筆／班表 %d 班' % (n_live, n_sched) if sh['ok'] else '無（' + str(sh.get('reason')) + '）'}")
+
+
+if __name__ == "__main__":
+    main()
