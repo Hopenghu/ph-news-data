@@ -11,6 +11,7 @@
 """
 import json
 import os
+import re
 import time
 import urllib.parse
 from datetime import datetime, date, timedelta, timezone
@@ -351,6 +352,125 @@ def air():
             "departures": dep, "arrivals": arr}
 
 
+PH_PDF_PAGE = "https://www.phpto.gov.tw/home.jsp?id=29"
+
+
+def _bus_pdfs():
+    """車船處「各線公車時刻表」頁的 PDF 連結，依路線號與方向分類。
+
+    回傳 {"21": {"0": url, "1": url, "total": url}}
+    """
+    out = {}
+    try:
+        r = requests.get(PH_PDF_PAGE, timeout=20, headers={"User-Agent": UA}, verify=False)
+        html = r.text
+    except requests.RequestException:
+        return out
+    try:
+        from bs4 import BeautifulSoup
+        soup = BeautifulSoup(html, "html.parser")
+    except ImportError:
+        return out
+    for a in soup.find_all("a", href=True):
+        href = a["href"]
+        if "/userfiles/" not in href or ".pdf" not in href.lower():
+            continue
+        url = href if href.startswith("http") else "https://www.phpto.gov.tw" + href
+        title = a.get_text(" ", strip=True)
+        name = urllib.parse.unquote(href.rsplit("/", 1)[-1])
+        if "總表" in name or "總表" in title:
+            out.setdefault("_all", {})["total"] = url
+            continue
+        m = re.search(r"線\s*(\d{2})", name)
+        if not m:
+            continue
+        key = m.group(1)
+        d = "0" if title.replace(" ", "").startswith("馬公→") else "1"
+        out.setdefault(key, {})[d] = url
+    return out
+
+
+TDX_BUS = "https://tdx.transportdata.tw/api/basic/v2/Bus"
+BUS_TRIP = re.compile(r"\[(\d{1,2}:\d{2})([^\]]*)\]")
+
+
+def _tdx_list(url, tok, tries=3, wait=10):
+    """TDX 清單型端點（Bus）；429 時退避重試，取不到回空 list"""
+    for i in range(tries):
+        d = get(url, headers={"Authorization": "Bearer " + tok})
+        if isinstance(d, list) and d:
+            return d
+        if i < tries - 1:
+            time.sleep(wait * (i + 1))
+    return []
+
+
+def bus():
+    """澎湖縣公車：TDX 路線班次（班次嵌在 Headsign 的 [HH:MM]）＋即時到站。
+
+    注意：澎湖沒有 TDX Schedule／StopOfRoute 的班表資料，但每一趟車都是一個
+    SubRoute，Headsign 內含發車時刻，例如「馬公→通梁[06:35]，返程[07:25]」。
+    """
+    tok = _tdx_token()
+    if not tok:
+        return {"ok": False, "reason": "未設定 TDX 金鑰", "routes": []}
+    routes = _tdx_list(TDX_BUS + "/Route/City/PenghuCounty?$format=JSON", tok)
+    if not routes:
+        return {"ok": False, "reason": "TDX 限流，取不到澎湖公車路線", "routes": []}
+    time.sleep(1.5)
+    eta = _tdx_list(TDX_BUS + "/EstimatedTimeOfArrival/City/PenghuCounty?$format=JSON",
+                    tok, tries=2, wait=8)
+
+    live = {}
+    for e in eta:
+        m, st = e.get("StopCountDown"), e.get("StopStatus")
+        if not isinstance(m, int) or m < 0 or st not in (0, None):
+            continue
+        nm = _zh(e.get("StopName"))
+        k = (e.get("RouteID"), e.get("Direction"))
+        if nm and (k not in live or m < live[k]["m"]):
+            live[k] = {"s": nm, "m": m}
+
+    pdfs = _bus_pdfs()
+    out = []
+    for r in routes:
+        rid, name = r.get("RouteID"), _zh(r.get("RouteName"))
+        dirs = {}
+        for sr in r.get("SubRoutes") or []:
+            hz = _zh(sr.get("Headsign"))
+            mt = BUS_TRIP.search(hz)
+            if not mt:
+                continue
+            d = sr.get("Direction")
+            cur = dirs.setdefault(d, {"d": d,
+                                      "from": _zh(sr.get("DepartureStopNameZh")),
+                                      "to": _zh(sr.get("DestinationStopNameZh")),
+                                      "trips": []})
+            note = mt.group(2).strip()
+            note = "假日停開" if "停開" in note else ""
+            trip = [mt.group(1), note]
+            if trip not in cur["trips"]:
+                cur["trips"].append(trip)
+        ds = []
+        for k in sorted(dirs):
+            v = dirs[k]
+            if not v["trips"]:
+                continue
+            v["trips"].sort(key=lambda x: x[0])
+            ds.append(v)
+        if not ds and not pdfs.get(name):
+            continue
+        out.append({"id": rid, "name": name, "dirs": ds,
+                    "pdfs": pdfs.get(name, {}),
+                    "live": [live[(rid, d["d"])] for d in ds if (rid, d["d"]) in live][:2]})
+    out.sort(key=lambda x: (len(x["name"]), x["name"]))
+    return {"ok": bool(out),
+            "reason": "" if out else "TDX 查無澎湖公車路線",
+            "updated_at": _now().strftime("%m-%d %H:%M"),
+            "routes": out,
+            "official": "https://www.phpto.gov.tw/home.jsp?id=29"}
+
+
 def risk(day_wx, day_sea):
     """一句話的海象風險提示：澎湖的船班、浮潛、跳島都吃風浪"""
     if not day_wx or not day_sea:
@@ -375,8 +495,13 @@ def _prev():
 def main():
     wx, sea, td, sh = weather(), marine(), tide(), ships()
     fl = air()
+    bs = bus()
     old = _prev()
     # TDX 免費方案限流很緊：這次抓不到就沿用上一次成功的船班，不要讓頁面空掉
+    if not bs.get("ok"):
+        prev = old.get("bus") or {}
+        if prev.get("ok") and prev.get("routes"):
+            bs = dict(prev, stale=True, reason=bs.get("reason", ""))
     if not sh.get("ok"):
         prev = old.get("ships") or {}
         if prev.get("ok") and (prev.get("items") or prev.get("schedule")):
@@ -401,6 +526,7 @@ def main():
         "tide": td,
         "ships": sh,
         "air": fl,
+        "bus": bs,
         "links": [{"name": n, "url": u} for n, u in LINKS],
     }
     os.makedirs(os.path.dirname(OUT), exist_ok=True)
