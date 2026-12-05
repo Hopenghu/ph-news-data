@@ -1,0 +1,518 @@
+{
+  "date": "2026-11-23",
+  "coverage": "backfill",
+  "generated_at": "2026-12-04T17:58:44+08:00",
+  "counts": {
+    "gov": 20,
+    "news": 9
+  },
+  "items": [
+    {
+      "id": "bce894d12934458e",
+      "source_type": "gov",
+      "source_name": "澎湖縣政府",
+      "title": "澎湖縣政府秋冬旅遊主打「一年無限暢飛遊澎湖」 首波5名幸運得主出爐！",
+      "url": "https://www.penghu.gov.tw/ch/home.jsp?id=10088&act=view&dataserno=11511230014",
+      "published_at": "2026-11-23T08:00:00+08:00",
+      "summary": "澎湖秋冬旅遊最大獎「一年無限暢飛遊澎湖」首波幸運得主正式揭曉！澎湖縣政府今（23）日上午11時於縣府第一會議室舉行首波公開抽獎，並透過官方Facebook粉絲專頁「澎湖Travel」同步直播，在副縣長林皆興公開見證下，抽出5名「一年無限暢飛遊澎湖」幸運得主，以及台澎來回機票、住宿禮券及澎湖限定幸福大禮包等共計92項好禮。 縣府表示，「一年無限暢飛遊澎湖」為今年「2026 Like澎湖・幸福慢旅」秋冬旅遊專案的重要行銷亮點，獲獎旅客可依活動規定，於一年內多次搭乘國內航班往返澎湖，藉此鼓勵旅客多次造訪，從不同季節感受澎湖多元的海島風情。本次首波抽獎除5名無限暢飛得主外，另抽出台澎來回機票3組、住宿禮券34張及澎湖限定幸福大禮包50份。縣府也感謝華信航空、立榮航空及澎湖福朋喜來登酒店、澎澄飯店、福容徠旅澎湖、和田大飯店等業者共同響應，透過公私協力提供多元旅遊獎項，吸引更多旅客秋冬來澎旅遊，並帶動",
+      "query": "rss",
+      "fetched_at": "2026-12-04T17:57:44+08:00",
+      "extra": {
+        "agency": "澎湖縣政府"
+      },
+      "topics": [
+        "政策補助",
+        "景點地景"
+      ],
+      "topics_ver": "2026-12-04.v2"
+    },
+    {
+      "id": "8dc27cff0a7285f1",
+      "source_type": "gov",
+      "source_name": "澎湖縣政府",
+      "title": "從在地農業到海洋永續 澎湖縣政府農漁局推動校園食農教育",
+      "url": "https://www.penghu.gov.tw/ch/home.jsp?id=10088&act=view&dataserno=11511230013",
+      "published_at": "2026-11-23T08:00:00+08:00",
+      "summary": "為深化校園食農教育，促進青年學子對在地農漁產業及海洋環境的認識，澎湖縣政府農漁局於115年11月23日假國立澎湖高級海事水產職業學校辦理「食趣農遊．漁人生活｜五感育樂實驗室」系列課程，透過專題分享、教具介紹及手作體驗，引導學生從生態環境、在地產業到飲食文化，深化對土地與海洋的關懷。 上午課程首先由海洋公民基金會王執行長曉嬋以海洋永續與環境保育為題，帶領學生了解生態與人類生活的密切關係，思考海洋保育及永續利用的重要性。接續由鴻安海洋管理顧問有限公司林負責人子揚介紹箱網養殖教具，講解澎湖箱網養殖基本概念、常見養殖魚種及養殖特色，讓學生認識在地養殖產業，最後透過海鱺魚飯糰手作體驗，從食材處理、料理製作到品嚐，將在地漁產融入日常飲食，實踐珍惜食材及永續食魚理念。 下午課程則邀請澎湖縣農嶼海青年創生協會王監事曉嬋，從在地農業特色出發，帶領學生透過「澎湖小小農」教具體驗，認識農業相關知識及在地農業發展",
+      "query": "rss",
+      "fetched_at": "2026-12-04T17:57:44+08:00",
+      "extra": {
+        "agency": "澎湖縣政府"
+      },
+      "topics": [
+        "政策補助"
+      ],
+      "topics_ver": "2026-12-04.v2"
+    },
+    {
+      "id": "3cbce6e085d6bfa0",
+      "source_type": "gov",
+      "source_name": "澎湖縣政府",
+      "title": "照顧手足的您，也需要喘口氣！澎湖縣『照顧路上・暖心香伴』手足照顧者工作坊開放報名",
+      "url": "https://www.penghu.gov.tw/ch/home.jsp?id=10088&act=view&dataserno=11511230012",
+      "published_at": "2026-11-23T08:00:00+08:00",
+      "summary": "您是否已經好久沒問問自己：「我最近過得好嗎？」澎湖縣家庭照顧者支持服務中心將於115年12月12日(星期六)上午9時至12時，於馬公心據點(龍行新城B棟活動中心)，辦理「照顧路上・暖心香伴─成人手足照顧者工作坊」，邀請洪惠君講師帶領大家認識自己的情緒，並透過芳香紓壓體驗，為忙碌的生活留一段放鬆的時光。 成人手足照顧者的照顧歷程各有不同，有人從小就協助照顧兄弟姐妹，父母年邁或離世後承接照顧工作；也有人到了中高齡，因家中未婚、獨居或缺乏其他支持的手足生病、失能，而開始投入照顧。隨著時間過去，除了擔心家人的健康與安全，也可能面臨自身體力逐漸下降，工作與生活安排也受到影響，還需要思考未來該如何安排照顧等挑戰，這些那些疲憊與擔憂，常常不知道能向誰說。本次工作坊以「看見自己」、「芳香紓壓體驗」、「暖心充電」為主軸，透過心理健康探索，陪伴大家覺察日常照顧中的情緒變化與真實需求，再搭配精油芳香紓壓小物製作",
+      "query": "rss",
+      "fetched_at": "2026-12-04T17:57:44+08:00",
+      "extra": {
+        "agency": "澎湖縣政府"
+      },
+      "topics": [
+        "節慶活動"
+      ],
+      "topics_ver": "2026-12-04.v2"
+    },
+    {
+      "id": "7608b0816436adbf",
+      "source_type": "gov",
+      "source_name": "澎湖縣政府",
+      "title": "115年11月23日至28日內政部提供線上查詢投票所地點，未攜帶投票通知單仍可投票",
+      "url": "https://www.penghu.gov.tw/ch/home.jsp?id=10088&act=view&dataserno=11511230011",
+      "published_at": "2026-11-23T08:00:00+08:00",
+      "summary": "內容： 115年地方公職人員選舉及全國性公民投票案第22案投票日期為115年11月28日(星期六)，投票通知單及選舉公報應於115年11月25日前分送選舉區內各戶。 縣府民政處提醒鄉親，有選舉(投票)權者如投票當天未攜帶投票通知單，仍可憑國民身分證行使投票；民眾如未接獲投票通知單，而不清楚投票所地點者，可向戶籍所在地鄉（市）公所查詢；同時為便利民眾查詢投票所及瞭解投票資訊，內政部戶政司全球資訊網(https://www.ris.gov.tw)在115年11月23日至11月28日期間，亦開放提供115年地方公職人員選舉及全國性公民投票案第22案線上查詢投票所地點服務，只要輸入國民身分證統一編號及出生日期2項基本資料，即可查詢個人的投票所地點、選務聯絡電話及相關注意事項等資訊，歡迎鄉親多加利用。 另投票當日，本縣各戶政事務所派員留守處理選務投票相關查詢事項，惟投票當日不受理補、換發國民身分證事",
+      "query": "rss",
+      "fetched_at": "2026-12-04T17:57:44+08:00",
+      "extra": {
+        "agency": "澎湖縣政府"
+      },
+      "topics": [
+        "地方治理"
+      ],
+      "topics_ver": "2026-12-04.v2"
+    },
+    {
+      "id": "22327f71679a8b75",
+      "source_type": "gov",
+      "source_name": "澎湖縣政府",
+      "title": "馬公市文德路(新營路至經國路)辦理污水下水道地質改良作業，預計自115年11月30日起至115年12月31日止道路封閉，請民眾即早改道通行。",
+      "url": "https://www.penghu.gov.tw/ch/home.jsp?id=10088&act=view&dataserno=11511230010",
+      "published_at": "2026-11-23T08:00:00+08:00",
+      "summary": "本府推動之「馬公地區污水下水道系統第二期主次幹管工程」，因工區內文德路地質較為軟弱，為確保推進機具具備足夠承載力，爰辦理該路段之地質改良作業，以利管線工程順利推進，預計自115年11月30日起至115年12月31日止，實施文德路封閉管制，期間約1個月。 縣府工務處提醒，施工期間，請用路人留意現場交通管制告示及改道指引，提前規劃行車路線，並配合現場人員指揮，以維護交通安全及行車順暢。 縣府呼籲，污水下水道建設是改善環境衛生及提升生活品質的重要基礎建設，施工期間雖造成交通不便，仍請民眾體諒與配合，縣府也將妥善辦理交通維持措施。",
+      "query": "rss",
+      "fetched_at": "2026-12-04T17:57:44+08:00",
+      "extra": {
+        "agency": "澎湖縣政府"
+      },
+      "topics": [
+        "交通運輸"
+      ],
+      "topics_ver": "2026-12-04.v2"
+    },
+    {
+      "id": "533605f0ff2ba068",
+      "source_type": "gov",
+      "source_name": "澎湖縣政府",
+      "title": "酒醉男路倒街頭難返家 文澳警暖心護送助平安",
+      "url": "https://www.penghu.gov.tw/ch/home.jsp?id=10088&act=view&dataserno=11511230009",
+      "published_at": "2026-11-23T08:00:00+08:00",
+      "summary": "馬公分局文澳派出所日前接獲通報，指石泉7-11超商附近有民眾疑似路倒，警員吳丞翰、呂振國獲報後立即趕赴現場，發現一名男子渾身酒氣、步履不穩，遂上前關懷。經了解，男子與友人聚會飲酒後搭乘計程車返家，下車後因酒意未退、頭暈無法順利步行，且頭部已有擦挫傷。員警隨即詢問其身體狀況及就醫意願，並考量男子仍有酒醉情形，若獨自行走恐再次跌倒發生危險，遂耐心安撫並確認住處，最後由員警駕駛巡邏車將其平安護送返家。 馬公分局呼籲，民眾聚餐飲酒應量力而為，切勿過量，並應事先安排親友接送或搭乘計程車返家，避免酒後獨自在外行走。若酒後出現頭暈、意識不清或跌倒受傷等情形，尤其頭部受傷，應儘速就醫，切勿輕忽；民眾如發現路倒或疑似需要協助者，也請立即撥打110或119通報，共同守護生命安全。",
+      "query": "rss",
+      "fetched_at": "2026-12-04T17:57:44+08:00",
+      "extra": {
+        "agency": "澎湖縣政府"
+      },
+      "topics": [],
+      "topics_ver": "2026-12-04.v2"
+    },
+    {
+      "id": "054bf100d6d17f21",
+      "source_type": "gov",
+      "source_name": "澎湖縣政府",
+      "title": "強化選舉消防安全，西嶼鄉計票中心實地災防演練",
+      "url": "https://www.penghu.gov.tw/ch/home.jsp?id=10088&act=view&dataserno=11511230008",
+      "published_at": "2026-11-23T08:00:00+08:00",
+      "summary": "為確保選舉期間投開票所及計票中心安全，並提升消防人員災害應變及緊急救援能力，消防局西嶼分隊於投票日前夕前往西嶼鄉公所辦理計票中心搶救演練，由分隊長蔡慶鴻率隊前往，藉由實地演練熟悉場所環境及周邊救災動線，強化消防人員應變能力，確保選務期間消防安全。 西嶼鄉公所為本次選舉計票中心，西嶼鄉轄內各投開票所的選票均將集中於公所進行計票及保管，為選舉期間的重要場所。本次演練模擬計票中心不明原因起火，公所人員立即通報消防局；消防局接獲報案後，隨即派遣轄區西嶼分隊出動人車前往搶救。消防人員抵達現場後，迅速部署水線深入火場，執行射水滅火及人命搜救等任務，並派遣水線人員進行周界防護、引導民眾避難及設置警戒區域；救護人員則備妥救護器材於現場待命，隨時提供傷者緊急救護。透過消防人車分工合作及相互支援，順利完成各項搶救任務，演練圓滿完成。 消防局提醒，選舉期間各選舉辦事處、投開票所及計票中心應落實消防安全管理，並加",
+      "query": "rss",
+      "fetched_at": "2026-12-04T17:57:44+08:00",
+      "extra": {
+        "agency": "澎湖縣政府"
+      },
+      "topics": [
+        "地方治理"
+      ],
+      "topics_ver": "2026-12-04.v2"
+    },
+    {
+      "id": "5771b31ca6faa54f",
+      "source_type": "gov",
+      "source_name": "澎湖縣政府",
+      "title": "消防實兵演練強化古蹟搶救能力，守護澎湖文化珍寶",
+      "url": "https://www.penghu.gov.tw/ch/home.jsp?id=10088&act=view&dataserno=11511230005",
+      "published_at": "2026-11-23T08:00:00+08:00",
+      "summary": "消防局第二救災救護大隊於11月22日下午15時，前往澎湖縣西嶼鄉「澎湖二崁陳宅」辦理高危險場所救災組合演練，由第二大隊及西嶼、白沙分隊共同參與，總計出動各式消防車5輛、消防人員10名，透過實兵操演，熟悉古蹟建築環境、救災動線及周邊地勢情形等，提升災害發生時之整體應變效能。 本次演練模擬二崁陳宅之神明廳發生火災，冒出陣陣濃煙，周邊民眾發現後立即撥打119報案，提供火場初期資訊。轄區消防分隊抵達後，立即進行現場勘查及火勢確認，由初期指揮官指揮消防人員佔據水源，同步部署長距離水線接近火點、執行滅火搶救，隨第二大隊及支援分隊陸續到場後，立即建立完整指揮系統，並由指揮官派員成立防護組，阻卻延燒，透過分工合作完成各項搶救任務。 澎湖二崁陳宅明列為縣定古蹟，集聚了世代歷史記憶，具有極重要的文化價值，其次，該處西臨大片草原，在澎湖冬日特有氣候東北季風的吹拂下，以阻卻延燒為目的進行的火勢控制及周界防護更顯重",
+      "query": "rss",
+      "fetched_at": "2026-12-04T17:57:44+08:00",
+      "extra": {
+        "agency": "澎湖縣政府"
+      },
+      "topics": [
+        "景點地景",
+        "地方治理"
+      ],
+      "topics_ver": "2026-12-04.v2"
+    },
+    {
+      "id": "8bed114062ea5550",
+      "source_type": "gov",
+      "source_name": "澎湖縣政府",
+      "title": "山水線公車12月1日起調整部分班次發車時間",
+      "url": "https://www.penghu.gov.tw/ch/home.jsp?id=10088&act=view&dataserno=11511230003",
+      "published_at": "2026-11-23T08:00:00+08:00",
+      "summary": "車船處表示為配合公車營運調度需求，自115年12月1日（星期二）起，山水線公車部分班次發車時間調整如下： 一、山水線（0773）：原上午7時10分發車，調整為上午7時15分。 二、山水線（0773D）：原下午5時55分發車，調整為下午6時整。 車船處提醒，請搭乘上述班次之民眾留意發車時間異動，提前妥善安排行程，以免影響乘車權益。",
+      "query": "rss",
+      "fetched_at": "2026-12-04T17:57:44+08:00",
+      "extra": {
+        "agency": "澎湖縣政府"
+      },
+      "topics": [
+        "交通運輸"
+      ],
+      "topics_ver": "2026-12-04.v2"
+    },
+    {
+      "id": "d71382748b1c8355",
+      "source_type": "gov",
+      "source_name": "澎湖縣政府",
+      "title": "【交通船公告】11/25-11/26 南海之星2號 延航高雄 時間異動",
+      "url": "https://www.penghu.gov.tw/ch/home.jsp?id=10088&act=view&dataserno=202611230004",
+      "published_at": "2026-11-23T08:00:00+08:00",
+      "summary": "南海之星2號原定11/25（三）-11/26（四）「延航高雄」航班，因11/25（三）海象不佳，考量乘客及航行安全，船班調整至11/26（四）-11/27（五）航行",
+      "query": "rss",
+      "fetched_at": "2026-12-04T17:57:44+08:00",
+      "extra": {
+        "agency": "澎湖縣政府"
+      },
+      "topics": [
+        "交通運輸",
+        "政策補助"
+      ],
+      "topics_ver": "2026-12-04.v2"
+    },
+    {
+      "id": "2592ad2760c1bbdb",
+      "source_type": "gov",
+      "source_name": "澎湖縣政府",
+      "title": "第29屆菊島文學獎頒獎典禮典雅登場，29位創作者以文字書寫菊島風情",
+      "url": "https://www.penghu.gov.tw/ch/home.jsp?id=10088&act=view&dataserno=11511230001",
+      "published_at": "2026-11-23T08:00:00+08:00",
+      "summary": "澎湖縣政府文化局於11月21日下午在澎湖生活博物館多媒體簡報室舉辦「第29屆菊島文學獎頒獎典禮暨澎湖縣作家作品集第31輯新書發表會」，現場邀集得獎者、評審委員、作家及各界貴賓共襄盛舉，透過頒獎、作品分享及新書發表，展現澎湖文學創作的豐沛能量，也為地方文學留下珍貴紀錄。 本屆菊島文學獎共收到全國260件作品，經評審委員專業評選，共有29位創作者獲獎，徵選類別涵蓋社會組現代詩、散文、短篇小說，以及高中組散文、高中職組短詩及國中組短詩等。作品從不同世代與生活經驗出發，描繪澎湖的自然地景、歷史人文、島嶼生活及家鄉情感，呈現創作者對土地細膩而深刻的觀察。 本屆邀請文學界專家擔任評審，透過專業評選，發掘優秀創作人才，其中何寄澎、甘耀明、吳鈞堯、白靈及盧美杏等5位委員更親臨頒獎典禮共襄盛舉。頒獎典禮中，除表揚各組得獎者，也安排評審委員致詞及首獎得主分享創作心得，讓現場與會者進一步了解作品背後的創作理念與",
+      "query": "rss",
+      "fetched_at": "2026-12-04T17:57:44+08:00",
+      "extra": {
+        "agency": "澎湖縣政府"
+      },
+      "topics": [],
+      "topics_ver": "2026-12-04.v2"
+    },
+    {
+      "id": "93d0c698078d833a",
+      "source_type": "gov",
+      "source_name": "澎湖縣政府",
+      "title": "【機關安全維護宣導】資訊安全維護宣導-如何保護在網路上的個人資料？",
+      "url": "https://www.penghu.gov.tw/ch/home.jsp?id=10088&act=view&dataserno=202611230014",
+      "published_at": "2026-11-23T08:00:00+08:00",
+      "summary": "個人資料是什麼？為何要保護個人資料 ？ 各位同學有聽過「個人資料保護法」嗎？你知道這一項法律和我們有什麼關係嗎？「個人資料保護法」主要是用來保護我們的「個人資料」安全，這裡提到的「個人資料」，包括我們的姓名、生日、身分證號碼、聯絡方式等等，只要是可以讓別人知道我們身分的資料，都算是「個人資料」。 為什麼我們的「個人資料」需要被保護呢？這是因為，如果我們的個人資料被別人知道了，可能就會接到很多廣告信或是廣告電話，如果是被歹徒知道就更糟糕了，歹徒可能會假冒我們的身分去做壞事，讓我們的親朋好友被騙，造成金錢上的損失，或是和我們一樣，個人資料也被歹徒騙走，這樣歹徒又可以拿他們的資料去詐騙更多人了。 如何保護在網路上的個人資料？ 既然個人資料很重要，我應該如何保護在網路上的個人資料，不要讓它被偷走呢？平常我們上網的時候，常常會需要在網路上留下個人資料，像是加入成為某一個網站的會員，或是在網路上買東西",
+      "query": "rss",
+      "fetched_at": "2026-12-04T17:57:44+08:00",
+      "extra": {
+        "agency": "澎湖縣政府"
+      },
+      "topics": [],
+      "topics_ver": "2026-12-04.v2"
+    },
+    {
+      "id": "aaf13214ba7a8b3e",
+      "source_type": "gov",
+      "source_name": "澎湖縣政府",
+      "title": "【機關安全維護宣導】資訊安全維護宣導-駭客藉由Google表單騙取個資",
+      "url": "https://www.penghu.gov.tw/ch/home.jsp?id=10088&act=view&dataserno=202611230013",
+      "published_at": "2026-11-23T08:00:00+08:00",
+      "summary": "依據美國電子郵件安全公司INKY之最新研究，與COVID相關之網路釣魚詐騙於7、8月曾短暫下降，僅約6,000次網絡釣魚郵件攻擊，惟9月快速增加高達近16,000次攻擊。最新報告發現駭客於釣魚郵件中濫用Google表單竊取企業個資，使用Google表單之原因除其受到消費者與企業信任外，Google網域亦被大眾信任並躲避防毒軟體檢測。 此釣魚郵件冒充美國小型企業管理局(Small Business Administration, SBA)，並使用Google表單為網絡釣魚頁面。電子郵件中聲稱SBA正進行COVID-19補助申請，只需點選連結填寫表格即可，惟大多數人不知道SBA近期已停止受理申請。駭客目的在於蒐集受駭者之個資，包括雇主識別碼、社會安全碼、駕照詳細資料及銀行帳戶資訊等，受駭者點選申請按鈕後，表單內容將傳送至製作表單之駭客，駭客隨即盜賣個資，或洗劫銀行帳戶。 INKY之研究員補充，",
+      "query": "rss",
+      "fetched_at": "2026-12-04T17:57:44+08:00",
+      "extra": {
+        "agency": "澎湖縣政府"
+      },
+      "topics": [],
+      "topics_ver": "2026-12-04.v2"
+    },
+    {
+      "id": "95cd95ec082b2322",
+      "source_type": "gov",
+      "source_name": "澎湖縣政府",
+      "title": "【機關安全維護宣導】運動手環APP洩漏你的行蹤",
+      "url": "https://www.penghu.gov.tw/ch/home.jsp?id=10088&act=view&dataserno=202611230011",
+      "published_at": "2026-11-23T08:00:00+08:00",
+      "summary": "資訊安全維護宣導運動手環APP洩漏你的行踪 一、股市科技日新月異，「雲端」、「WIFI」與「APP」等科技或軟體問世，人的生活已依賴科技；隨處可見的個人電腦以及智慧型手機，在無線現代網路的進步下，其資訊傳播速度更進一步的躍進，例如：智慧手機加上網路個人的GPS定位系統；當透過Google地圖或其他地圖系統，重視使用全球衛星之功能；加上網路個人的GPS定位系統；當透過客製化影片地圖或其他地圖系統，重視使用全球衛星之功能；加上新創的鏡頭然而在如此便利的環境下，也暗藏了許多個人隱私遭劫及國家機密慘遭窺視之危機。 二、網友近期熱切關註一款型智慧型手機應用程式（APP），是由美國GPS衛星定位追蹤公司Strava Labs所推出，號稱「運動員的社群網路應用程式」，可搭載佩戴此電子產品的全球用戶騎單車、跑步、游泳、滑雪時行經的路線的所有地圖熱點。光線越強的地方，代表這裡記錄跑步或騎單車的用戶越多，台灣",
+      "query": "rss",
+      "fetched_at": "2026-12-04T17:57:44+08:00",
+      "extra": {
+        "agency": "澎湖縣政府"
+      },
+      "topics": [],
+      "topics_ver": "2026-12-04.v2"
+    },
+    {
+      "id": "b5a0c84ceacc19e5",
+      "source_type": "gov",
+      "source_name": "澎湖縣政府",
+      "title": "【公務機密維護宣導小故事】",
+      "url": "https://www.penghu.gov.tw/ch/home.jsp?id=10088&act=view&dataserno=202611230009",
+      "published_at": "2026-11-23T08:00:00+08:00",
+      "summary": "話說我國歷史上春秋戰國時代，齊桓公與管仲秘密決定代莒，惟尚未行動消息卻已傳遍全國，桓公質疑令查，結果發現係役人東郭郵所洩漏，而役人回答柦公伐莒係其所猜測，而桓公再問役人，所據為何？役人回答，主公與管仲交談，口開而不闔，應是說莒國，舉手他指之方向亦當莒國，而當此時小國之中只有莒國尚未臣服；桓公聞言驚覺以一些細微之徵候即能判明伐國大事，自此管仲處理日常事務則更謹慎，並道出幾而不密殆、無翼而飛者聲也、凡道必周必密等名言，乃得襄助桓公完成霸業。 另說五代中吳國徐知誥與齊邱議事，總是選擇水心涼亭低聲商談，冬天兩人在大廳中問圍爐對坐，把周圍的屏風一律撤除，使旁人無法偷窺，他倆用鐵筋在爐炭上畫字筆談，寫完馬上壓平，像這樣慎重其事屏人密語的交談方式，或許有人認為故作姿態沒有必要，但唯有如此，秘密才能確保，不會輕易洩漏出去，有人說過：「當一個人覺得保守秘密比洩漏秘密更為快樂時，這人真正成熟了。」大哉斯言。 ",
+      "query": "rss",
+      "fetched_at": "2026-12-04T17:57:44+08:00",
+      "extra": {
+        "agency": "澎湖縣政府"
+      },
+      "topics": [],
+      "topics_ver": "2026-12-04.v2"
+    },
+    {
+      "id": "e2b7369db5646213",
+      "source_type": "gov",
+      "source_name": "澎湖縣政府",
+      "title": "【公務機密維護宣導】USB隨身碟暗藏木馬程式",
+      "url": "https://www.penghu.gov.tw/ch/home.jsp?id=10088&act=view&dataserno=202611230007",
+      "published_at": "2026-11-23T08:00:00+08:00",
+      "summary": "預防方法： 1.加強管制或禁止員工使用可攜式儲存媒體。 2.安裝防毒軟體，並且定期更新病毒碼。 3.關閉電腦的Autorun功能。〈按著Shift鍵不放〉 4.安裝個人防火牆，用以監控連網行為找出惡意程式。",
+      "query": "rss",
+      "fetched_at": "2026-12-04T17:57:44+08:00",
+      "extra": {
+        "agency": "澎湖縣政府"
+      },
+      "topics": [],
+      "topics_ver": "2026-12-04.v2"
+    },
+    {
+      "id": "3752113e667ef306",
+      "source_type": "gov",
+      "source_name": "澎湖縣政府",
+      "title": "【公務機密維護宣導】公務人員疑洩漏個人資料牟利，遭調查移送",
+      "url": "https://www.penghu.gov.tw/ch/home.jsp?id=10088&act=view&dataserno=202611230006",
+      "published_at": "2026-11-23T08:00:00+08:00",
+      "summary": "司法機關依檢舉，發現包括健局中部分局，以及台北保市、縣警員、移民署官員，涉嫌將政商名流、大牌藝人等包羅萬象的個人資料出售，給業者牟利，觸犯貪污及違反電腦處理個人資料保護法等罪名。是因某些政商名流慘遭媒體曝光，且無端得知詐騙集團電話指名道姓，甚至把個人住處、家庭狀況、健保卡等個資詳實說出後，才警到個人資料已遭外洩，向調查單位提出檢舉後，案情才爆發出來。 據了解，委託及調查單位查扣到的戶口資料，至少有千筆以上的個人資料，包括上市公司負責人、也有高層政府官員，甚至連大牌藝人也有填寫。由於被害人的身分大都特殊，委託及調查單位始終堅持封口，不肯透露。至於洩漏的資料，包括入境、戶住所所電話、身分證字號、電話、車人及婚姻狀況等。 探究本案，最終偵辦結果如何，僅就相關公務人員說詞觀之，執係因人情請託或自身不察遭假冒上級或其他單位長官人員 文件應依規定使用查詢資訊系統，並注意民眾個人資料之保護，遵照開展自或",
+      "query": "rss",
+      "fetched_at": "2026-12-04T17:57:44+08:00",
+      "extra": {
+        "agency": "澎湖縣政府"
+      },
+      "topics": [],
+      "topics_ver": "2026-12-04.v2"
+    },
+    {
+      "id": "f4473f291ee5d532",
+      "source_type": "gov",
+      "source_name": "澎湖縣政府",
+      "title": "【公務機密維護宣導】遠距辦公資安小錦囊-遠距會議篇",
+      "url": "https://www.penghu.gov.tw/ch/home.jsp?id=10088&act=view&dataserno=202611230005",
+      "published_at": "2026-11-23T08:00:00+08:00",
+      "summary": "越來越多的企業單位員工讓遠方辦公，來因應企業可能遭遇的各種緊急事件。終端視訊會議相關係統的使用量劇增，進而引發相關資訊安全警報。身為終端視訊會議的用戶，我們做好資安防護了嗎？ 以下八點資安防護提醒： 1.選用無資通安全疑慮的視訊會議軟體 2、選擇可信賴的下載軟體管道 在可信賴的官方網站或應用程式商店下載軟體，巴勒斯坦安裝到含有惡意程式的偽冒軟體或APP。 3、 細細確認會議邀請與鏈接 來路不明的會議邀請或鏈接，極有可能是惡意鏈接，不要點選避免受到警告。 4、限制會議參與者 所有的會議設定建議密碼限制，並由會議發起人在會議開始前確認參與成員的身分。 5、避免在公開社群分享會議鏈接 請直接提供給參與者鏈接，這樣可以最大程度地不相關的人員獲知會議並混入會議中竊取商業機密。 6、 細粒度使用螢幕共享的功能 限制會議中若需使用螢幕共享的功能，需特殊指定權限才可使用並共享。 7.更新至最新的軟體版本 ",
+      "query": "rss",
+      "fetched_at": "2026-12-04T17:57:44+08:00",
+      "extra": {
+        "agency": "澎湖縣政府"
+      },
+      "topics": [],
+      "topics_ver": "2026-12-04.v2"
+    },
+    {
+      "id": "8cdcababcdea81f0",
+      "source_type": "gov",
+      "source_name": "澎湖縣政府",
+      "title": "【反賄選宣導】最高檢察署「選舉特別企劃」系列宣導影片－共同維護公平選舉",
+      "url": "https://www.penghu.gov.tw/ch/home.jsp?id=10088&act=view&dataserno=202611230003",
+      "published_at": "2026-11-23T08:00:00+08:00",
+      "summary": "最高檢察署「選舉特別企劃」系列宣導影片－共同維護公平選舉 因應115年地方公職人員選舉，為維護選舉公平、公正，並提升民眾對賄選、暴力、選舉賭盤、假訊息及境外勢力介選等妨害選舉不法行為之防範意識，最高檢察署推出「選舉特別企劃」系列宣導影片，透過淺顯易懂的方式，提醒民眾辨識選舉期間可能出現的各類風險。 本次系列影片包含「EP.1 辨識虛假訊息」、「EP.2 嚴防境外勢力」及「EP.3 拒絕賭盤影響」，歡迎民眾踴躍觀看及分享，共同防範不法介選行為，守護公平、乾淨的選舉環境。",
+      "query": "rss",
+      "fetched_at": "2026-12-04T17:57:44+08:00",
+      "extra": {
+        "agency": "澎湖縣政府"
+      },
+      "topics": [
+        "地方治理"
+      ],
+      "topics_ver": "2026-12-04.v2"
+    },
+    {
+      "id": "42b981fa28e6c27c",
+      "source_type": "gov",
+      "source_name": "澎湖縣政府",
+      "title": "澎湖縣政府文化局115年文化創意教育推廣課程-樸植作工作室《冬季限定｜島嶼草木 × 漢方溫潤聖誕》手作課程 歡迎報名",
+      "url": "https://www.penghu.gov.tw/ch/home.jsp?id=10088&act=view&dataserno=11511230002",
+      "published_at": "2026-11-23T08:00:00+08:00",
+      "summary": "為推廣文化創意產業與美學教育，澎湖縣政府文化局邀請樸植作工作室，於115年12月17日(四)下午2時30分至4時30分，在洪根深美術館開設「冬季限定｜島嶼草木 × 漢方溫潤聖誕」手作課程，邀請民眾在海風吹拂的十二月午後，放慢腳步，體驗一場結合傳統漢方智慧與澎湖在地風土的冬季五感小旅行。 課程現場烹煮「印度香料奶茶（Masala Chai）」，傳說香料茶最初由古代印度或泰國宮廷的國王所創，用於提神醒腦與治病；當時配方並未加入茶葉，純粹基於阿育吠陀（Ayurveda）醫學理論熬煮的「辛香料藥草湯」，演變至今雖融入茶葉，仍蘊含豐富的養生智慧。「澎湖風土 × 漢方聖誕花圈」有別於市售塑膠飾品，課程特別採集澎湖在地濱海植物作為基底，點綴色澤紅潤的紅棗、木質香氣的肉桂棒，以及八角、路路通、辛夷花等十餘種天然中藥材。學員親手將島嶼的自然野趣與溫潤藥香編織成環，成品作為別具特色的聖誕掛飾，也散發淡淡草本清",
+      "query": "rss",
+      "fetched_at": "2026-12-04T17:57:44+08:00",
+      "extra": {
+        "agency": "澎湖縣政府"
+      },
+      "topics": [
+        "節慶活動",
+        "政策補助",
+        "地方治理"
+      ],
+      "topics_ver": "2026-12-04.v2"
+    },
+    {
+      "id": "71a49889d9628c48",
+      "source_type": "news",
+      "source_name": "澎湖日報",
+      "title": "副議長藍凱元推動「健康生活圈・馬公平安路-跑走參拜」",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8xQXQ2ZXdJRC0wMmtYQUloT1lGLWF0SFhmdjF1VW1LaXBucVluWWRweldOTV9ZYXZMLXh3U1BmNXVtT1BuR0ctMFlraDZvQmhlVzJpRlFRZzUtVlF4dEh1SmUtLUduMm9sbGo4?oc=5",
+      "published_at": "2026-11-23T07:21:17+08:00",
+      "summary": "副議長藍凱元推動「健康生活圈・馬公平安路-跑走參拜」 澎湖日報",
+      "query": "馬公",
+      "fetched_at": "2026-12-04T17:56:20+08:00",
+      "extra": {
+        "domain": "penghudaily.blogspot.com"
+      },
+      "topics": [
+        "地方治理"
+      ],
+      "topics_ver": "2026-12-04.v2"
+    },
+    {
+      "id": "4f965980dfb34fdf",
+      "source_type": "news",
+      "source_name": "台灣新聞雲",
+      "title": "馬公流淌在他血液裡 洪棟霖走過31年公職歲月 始終放不下這片深愛的土地",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE8yYjVGYmIxRkJQOTRRVENxZ1liTm5TSWlndE9rVmRDMktCcms1UE9GTy1FV1QtUWtVYkNEc0hPVkRLY3Z2dWx3?oc=5",
+      "published_at": "2026-11-23T10:15:54+08:00",
+      "summary": "馬公流淌在他血液裡 洪棟霖走過31年公職歲月 始終放不下這片深愛的土地 台灣新聞雲",
+      "query": "馬公",
+      "fetched_at": "2026-12-04T17:56:20+08:00",
+      "extra": {
+        "domain": "886.news"
+      },
+      "topics": [],
+      "topics_ver": "2026-12-04.v2"
+    },
+    {
+      "id": "942e2a750483e7df",
+      "source_type": "news",
+      "source_name": "工商時報",
+      "title": "馬公市家用廚餘機補助12月上路限量1千台、最高補助5千元- 生活",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1SWU1xZkdxRFF0UFFxSFozeFZPYng0WTFLX0lWR1NYdGtVZG0yTW9RZGMyZHdvWlIybmhKbHIzSTUzb2k3el83emozOXVfZ3pxd0RwRFNOaDhRTXNhc29n?oc=5",
+      "published_at": "2026-11-23T16:00:00+08:00",
+      "summary": "馬公市家用廚餘機補助12月上路限量1千台、最高補助5千元- 生活 工商時報",
+      "query": "馬公",
+      "fetched_at": "2026-12-04T17:56:20+08:00",
+      "extra": {
+        "domain": "ctee.com.tw"
+      },
+      "topics": [
+        "政策補助"
+      ],
+      "topics_ver": "2026-12-04.v2"
+    },
+    {
+      "id": "2e1d3781457c5aa1",
+      "source_type": "news",
+      "source_name": "鏡新聞",
+      "title": "澎湖望安七美兩離島 員警荷槍實彈護送選票畫面曝",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBMbU9fTHRnTnlpOU9uWEZTN0w4dndXWjJQZHRzOUttVXpaMUpqYVJFLW9TZnVLcllmakF1Q3FOZEQ0M0ZCQnRsX1Z2TE1WRWtkS3RYUkNfdW3SAV5BVV95cUxQWkxJMFlEdlhRTHlqVjVZc3o0UDRXZWNCR2J3MXFjaXZUOGRrdGh4SHRzTlN4TndRU255YXk5REtUYmxuVXMwblNETF9WWmtvX1dqT1VYU1dQMkdFZmpn?oc=5",
+      "published_at": "2026-11-23T16:00:00+08:00",
+      "summary": "澎湖望安七美兩離島 員警荷槍實彈護送選票畫面曝 鏡新聞",
+      "query": "七美",
+      "fetched_at": "2026-12-04T17:56:31+08:00",
+      "extra": {
+        "domain": "mnews.tw"
+      },
+      "topics": [],
+      "topics_ver": "2026-12-04.v2"
+    },
+    {
+      "id": "75f1ef5c3f22f420",
+      "source_type": "news",
+      "source_name": "自由電子報",
+      "title": "馬公市長第二場政見會 藍綠正面交鋒",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE4yZ0hJR2hwRVFkNEdFVThub0Z2ZUFyUHFUVGZMRGxOXzFudjlPOV8zMDIteEJFazFyeUhPMmhjWXU2bVZaSGxHM3NYXzViT0FwOVFJbTdOMHVCVGdRTEV0VDJwbTVmV0k4SHNVMWZ4bV9UOHFYc0NzSTEwVmE?oc=5",
+      "published_at": "2026-11-23T16:00:00+08:00",
+      "summary": "馬公市長第二場政見會 藍綠正面交鋒 | 自由電子報 LINE TODAY",
+      "query": "馬公",
+      "fetched_at": "2026-12-04T17:56:20+08:00",
+      "extra": {
+        "domain": "today.line.me",
+        "aggregator": "LINE TODAY",
+        "outlet": "自由電子報"
+      },
+      "topics": [
+        "地方治理"
+      ],
+      "topics_ver": "2026-12-04.v2"
+    },
+    {
+      "id": "ab8f4c6ba302c54c",
+      "source_type": "news",
+      "source_name": "Yahoo新聞",
+      "title": "跨海守護澎湖囝仔 澎湖縣政府攜手馬偕醫療體系照護離島兒童健康",
+      "url": "https://news.google.com/rss/articles/CBMisANBVV95cUxOeTByd2ZzVjVpT3IyN2RwUTh0a0pfRmZIVVdGaVp6dzFMb3N5WDJ0OTdMNGhOQVl0bEhJYVpocGxJWFF1YS1sOGVMbWdFd1BidXBvbG9EaEhYR2FvQlhSaTdSNlNodXV2azhrM0N5cjM3WkxKeFpIZUxiUnZUT1hVQU5sdGpPdVJ1eGVyRTZ3MGUzbFlDOUJfQ1h0a2JFTVZQX01CY09MSTExU2QwRHZiQzdEc3lhMjBfYU1qMUhNZ3N0TDRXZmh1LXBucGF6c0NmUGhxM0pGVWhpbFhuWG1VRkVwREstQ05QRmx3NW8yOHVtbmI3OWxiWV9FdVZFQ3ljdlB2TTBfV3NyRHNXR2RzaER4T25BV01hZ1NSWkdBc29mMlhVelRCVWN5a21xeGRmblh2TG5VX3d4aFRjMHFRUTQ2RHJmSmtxRDdPR3o3RlFuUGl0MU12X0NTSjJUUU9KN2NNZUQ3M1ZuWVNRUlJvU1dOTDRSNDIyQnE3WWtRcnV2YVdtcjlscXRoVGlOc0NaM09XZmI5T2FfX1RPb043YjloSVJqQmtieDVldmwyMjg?oc=5",
+      "published_at": "2026-11-23T16:00:00+08:00",
+      "summary": "跨海守護澎湖囝仔 澎湖縣政府攜手馬偕醫療體系照護離島兒童健康 Yahoo新聞",
+      "query": "澎湖縣政府",
+      "fetched_at": "2026-12-04T17:56:22+08:00",
+      "extra": {
+        "domain": "tw.news.yahoo.com"
+      },
+      "topics": [
+        "政策補助"
+      ],
+      "topics_ver": "2026-12-04.v2"
+    },
+    {
+      "id": "3fd1bd8619436c1f",
+      "source_type": "news",
+      "source_name": "自由電子報",
+      "title": "公務人員成為兵家必爭之地 吳淑瑾發致澎湖縣政府員工公開信",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE12QUJnRnFxek1oU0xxLWtUWnJIQVkxRzhjRkVlVzkyTmRBODBDQmQzcFV4eGRsbmVtWE9QWHRtZXZJVmRRWl9FZTBENWlyNmNxT21sM1ln?oc=5",
+      "published_at": "2026-11-23T16:00:00+08:00",
+      "summary": "公務人員成為兵家必爭之地 吳淑瑾發致澎湖縣政府員工公開信 | 自由電子報 LINE TODAY",
+      "query": "澎湖縣政府",
+      "fetched_at": "2026-12-04T17:56:22+08:00",
+      "extra": {
+        "domain": "today.line.me",
+        "aggregator": "LINE TODAY",
+        "outlet": "自由電子報"
+      },
+      "topics": [
+        "政策補助"
+      ],
+      "topics_ver": "2026-12-04.v2"
+    },
+    {
+      "id": "8b5eb147c20068de",
+      "source_type": "news",
+      "source_name": "蕃新聞",
+      "title": "澎湖縣舉辦家長數位學習政策宣講活動 促進數位陪伴觀念",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFAzdy1BMjdMTnJ1NFpCV1RmaHRlSnl5cTltOFpNdWJTUTdDV2xFOUE3ZF9UeWJ2N0JyeHR2SGZoSHpuRTNENTVYWlozNjRDRDY3SXc?oc=5",
+      "published_at": "2026-11-23T16:00:00+08:00",
+      "summary": "澎湖縣舉辦家長數位學習政策宣講活動 促進數位陪伴觀念 蕃新聞",
+      "query": "澎湖縣政府",
+      "fetched_at": "2026-12-04T17:56:22+08:00",
+      "extra": {
+        "domain": "n.yam.com"
+      },
+      "topics": [],
+      "topics_ver": "2026-12-04.v2"
+    },
+    {
+      "id": "cdadfa4e31f05bad",
+      "source_type": "news",
+      "source_name": "蕃新聞",
+      "title": "澎湖啟動北環道路開闢工程 以改善交通壅塞問題",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5weEM3UEtlTjhtS3Z4Y3Qzdmd2NzZNVHVmZXZ1ZS1hYTFaOUhCSFJWbDk5TmdFbVoyb3Z0cUVBV21XZUU3MWRPNFdFbjBucXp1VWc?oc=5",
+      "published_at": "2026-11-23T18:28:16+08:00",
+      "summary": "澎湖啟動北環道路開闢工程 以改善交通壅塞問題 蕃新聞",
+      "query": "澎湖 交通",
+      "fetched_at": "2026-12-04T17:56:26+08:00",
+      "extra": {
+        "domain": "n.yam.com"
+      },
+      "topics": [
+        "交通運輸"
+      ],
+      "topics_ver": "2026-12-04.v2"
+    }
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "date": "2026-11-22",
+  "coverage": "backfill",
+  "generated_at": "2026-12-04T17:58:44+08:00",
+  "counts": {
+    "news": 1,
+    "social": 1,
+    "video": 2
+  },
+  "items": [
+    {
+      "id": "0a6c78b8b8eb6f4e",
+      "source_type": "news",
+      "source_name": "台灣新聞雲",
+      "title": "一個人的政見發表會！洪棟霖深情告白馬公 31年公職歲月不忘初心 要用一生所學完善馬公",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE0tZXFSLXFoaUVxREZwb2xPNzQ0cFpmMG9ZcW5uTnpnT2hDZGhock5zT0pld3piM3AzTlhsaGxIa2EwaXdPYVUw?oc=5",
+      "published_at": "2026-11-22T16:00:00+08:00",
+      "summary": "一個人的政見發表會！洪棟霖深情告白馬公 31年公職歲月不忘初心 要用一生所學完善馬公 台灣新聞雲",
+      "query": "馬公",
+      "fetched_at": "2026-12-04T17:56:20+08:00",
+      "extra": {
+        "domain": "886.news"
+      },
+      "topics": [],
+      "topics_ver": "2026-12-04.v2"
+    },
+    {
+      "id": "db45dcd5c5b249fb",
+      "source_type": "social",
+      "source_name": "PTT/PH-sea",
+      "title": "[遊記] 吉貝碼頭/菊島之星/洪根深美術館/花火節",
+      "url": "https://www.ptt.cc/bbs/PH-sea/M.1795281510.A.AAF.html",
+      "published_at": "2026-11-22T00:00:00+08:00",
+      "summary": "",
+      "query": "看板",
+      "fetched_at": "2026-12-04T17:58:38+08:00",
+      "extra": {
+        "platform": "ptt",
+        "board": "PH-sea",
+        "author": "LoveFood",
+        "date_precision": "day"
+      },
+      "topics": [
+        "交通運輸",
+        "節慶活動"
+      ],
+      "topics_ver": "2026-12-04.v2"
+    },
+    {
+      "id": "87992dae26c3324b",
+      "source_type": "video",
+      "source_name": "海底台灣",
+      "title": "把澎湖外海抽乾｜古人「十去六死」的黑水溝，其實根本不深？",
+      "url": "https://www.youtube.com/watch?v=VOriWR_CPGg",
+      "published_at": "2026-11-22T16:49:24+08:00",
+      "summary": "",
+      "query": "澎湖",
+      "fetched_at": "2026-12-04T16:49:25+08:00",
+      "extra": {
+        "video_id": "VOriWR_CPGg",
+        "views_text": "觀看次數：314,423次",
+        "published_text": "12 天前"
+      },
+      "topics": [],
+      "topics_ver": "2026-12-04.v2"
+    },
+    {
+      "id": "879690489b8f1377",
+      "source_type": "video",
+      "source_name": "在逃新地 | cindyrunaway",
+      "title": "澎湖竟然這麼好玩！三天兩夜玩遍馬公、北環、南環，海景美食人文一次收集！",
+      "url": "https://www.youtube.com/watch?v=Ayz1dLzCFI8",
+      "published_at": "2026-11-22T17:55:54+08:00",
+      "summary": "",
+      "query": "澎湖",
+      "fetched_at": "2026-12-04T17:55:55+08:00",
+      "extra": {
+        "video_id": "Ayz1dLzCFI8",
+        "views_text": "觀看次數：1,453次",
+        "published_text": "12 天前",
+        "views": 1453
+      },
+      "topics": [
+        "餐飲美食"
+      ],
+      "topics_ver": "2026-12-04.v2"
+    }
+  ]
+}

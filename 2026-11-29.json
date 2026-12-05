@@ -1,0 +1,211 @@
+{
+  "date": "2026-11-29",
+  "coverage": "backfill",
+  "generated_at": "2026-12-04T17:58:44+08:00",
+  "counts": {
+    "news": 8,
+    "video": 3
+  },
+  "items": [
+    {
+      "id": "39b6d27787ffb1aa",
+      "source_type": "news",
+      "source_name": "Yahoo新聞",
+      "title": "唯一綠地變藍天 陳振中拿下澎湖縣長寶座",
+      "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxOWmFFTlZHV25QNXg3cmtmSGtDVU1ORDYzRmxHR0Q0eWVzZTEzWHhlTC1zWGlMTS1KNVpLeTBzbXpXN1Z1ZTJ6MGNWQ1FLLXlFOUNlZjZFeTdITUtMMXlESmpyZTdlMXdPbmdWMlA2dTBYXzFabUJSOF81TXpreXJnYWwzTEhpMjZQejNPTEtYWDRkRkZGVjVMc0xxMk1PWWFkLU16b3NxemIyMndza1R1Sm5EdC0zaTJ6Wk1CSEtWOHJTaDVqZThwYUNDRUdwOFY5dTZ0NURkemY2eUE4X0JZWlVMdnpueGE4azNtUS1ETmVnaXdWR3ozcXFkMDlreEotdTlyY1hGTU53UjU3SnpyNnhEZEZEZ0ZJN3BLSUhPdlpzUQ?oc=5",
+      "published_at": "2026-11-29T04:10:00+08:00",
+      "summary": "唯一綠地變藍天 陳振中拿下澎湖縣長寶座 Yahoo新聞",
+      "query": "澎湖",
+      "fetched_at": "2026-12-04T16:48:01+08:00",
+      "extra": {
+        "domain": "tw.news.yahoo.com"
+      },
+      "topics": [
+        "地方治理"
+      ],
+      "topics_ver": "2026-12-04.v2"
+    },
+    {
+      "id": "711d62a5708d7ab7",
+      "source_type": "news",
+      "source_name": "自由時報",
+      "title": "2026澎湖縣議員當選名單",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5kcm52TVg4MjBMZzduNXZKRnNWcEd2N3NyeUo0V1ExRGpWZjVuQlNUeW16cnkyMUFqek9OTEdFNVRjTk5OZ29jaDU2aTRMYmEtVDFLVk13TW9pWG1sSl9JVlJVNjloYjZoQWfSAW9BVV95cUxQcU53NFM0V01jUlltamVtQmZjWmczQ1FKYUdMZU9GYkhFa2p0YzBTTDMwYzdxYWRUY09fTnlGeE1MT3Q5UUQ1Y0hRTWd0ZVVFMzV4V2ppVHVnNXd5bG5aOEVDRWxRbHJ6OVZsYjVnYWs?oc=5",
+      "published_at": "2026-11-29T08:59:40+08:00",
+      "summary": "2026澎湖縣議員當選名單 自由時報",
+      "query": "澎湖",
+      "fetched_at": "2026-12-04T17:56:19+08:00",
+      "extra": {
+        "domain": "news.ltn.com.tw"
+      },
+      "topics": [
+        "地方治理"
+      ],
+      "topics_ver": "2026-12-04.v2"
+    },
+    {
+      "id": "fdeaf22326ec8c76",
+      "source_type": "news",
+      "source_name": "中時新聞網",
+      "title": "選舉開票夜馬公嵵裡轎車衝入民宅 撞斷路燈翻覆四輪朝天",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1CbVVDTHdnQzgxRjZVQ29QNVlMMXhnQ2FBQ0d6dVdXbXFmMlpLVFYzXzV3QVdzMVg0Tkp0cGlmdkU0cnhFSDlHX0NWZl81bnVjTFFwamZnRjBkcVU2LVBOZUdyX2RvdDFnSmR5OFVB?oc=5",
+      "published_at": "2026-11-29T10:14:04+08:00",
+      "summary": "選舉開票夜馬公嵵裡轎車衝入民宅 撞斷路燈翻覆四輪朝天 中時新聞網",
+      "query": "馬公",
+      "fetched_at": "2026-12-04T17:56:20+08:00",
+      "extra": {
+        "domain": "chinatimes.com"
+      },
+      "topics": [
+        "地方治理"
+      ],
+      "topics_ver": "2026-12-04.v2"
+    },
+    {
+      "id": "b4726cb10001574e",
+      "source_type": "news",
+      "source_name": "UDN",
+      "title": "澎湖縣長藍天再現馬公仍綠 民進黨市長黃健忠險勝連任",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE4wWW1FUDJxU1FkSHVVbDVPYnZVNG8zVUNIaEVOVUM3OXp1TVhvaXprU0xkTFFLUGhRaDltUVBYYTdvNXozTUtTczhqY1Jmajc2Q0040gFYQVVfeXFMTXFCMngwUE1QdUFXeWVlZjFGOU5JOWV1ajJpcWJjX1RSLXVLaXNrcEl6NFhReURXaDBWdDZrUXUyT2x2SGtMNk9yZFItNUZFZUxMTTk2VVJXSw?oc=5",
+      "published_at": "2026-11-29T11:19:38+08:00",
+      "summary": "澎湖縣長藍天再現馬公仍綠 民進黨市長黃健忠險勝連任 UDN",
+      "query": "澎湖",
+      "fetched_at": "2026-12-04T17:56:19+08:00",
+      "extra": {
+        "domain": "udn.com"
+      },
+      "topics": [
+        "地方治理"
+      ],
+      "topics_ver": "2026-12-04.v2"
+    },
+    {
+      "id": "542ee256532c2220",
+      "source_type": "news",
+      "source_name": "自由時報",
+      "title": "澎湖縣五鄉一市鄉市長當選名單 民進黨囊括2席",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE55b0haQXVseXl4Wmc1ZWNCNG9WR0JmOUUxenZLMDRwUDBXSWxLMUp4c21pb0tIdDcxVnJqRy1jcVhaeEpJcDZSRks0YXRfNGxKREFLY19tcHVBeWRWcktTSnhHRVI0OWdXVkHSAW9BVV95cUxOM2xDS3E4QlVnVC1uYjRZRmtlMmV0VHdDZkhodng4cDVfUFNzRFVXR3J0Z084TE9ZQm9tUUpGNVQxUFpSNjJzX3FiWkstc1VTaHF3VGNXZjNyYkVGcEpoVGFfV08xTmRqXy0tSjA4bms?oc=5",
+      "published_at": "2026-11-29T12:26:51+08:00",
+      "summary": "澎湖縣五鄉一市鄉市長當選名單 民進黨囊括2席 自由時報",
+      "query": "澎湖",
+      "fetched_at": "2026-12-04T17:56:19+08:00",
+      "extra": {
+        "domain": "news.ltn.com.tw"
+      },
+      "topics": [
+        "地方治理"
+      ],
+      "topics_ver": "2026-12-04.v2"
+    },
+    {
+      "id": "dc8434ca74e8642f",
+      "source_type": "news",
+      "source_name": "中央社 CNA",
+      "title": "陳振中展開謝票行程優先改善澎湖就醫交通| 政治",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBBamdrTmM2Z2tqUnhJc3lRdUJSdUU5MUJZMHFHbUZHS0lwdDVhVnlRTEJjR1E4VmVLdWtCaGZ5QzZRU0EwVDBsNGdpYWVISV9tM0F1YjFPUmVLbG5iVFlv?oc=5",
+      "published_at": "2026-11-29T12:33:00+08:00",
+      "summary": "陳振中展開謝票行程優先改善澎湖就醫交通| 政治 中央社 CNA",
+      "query": "澎湖",
+      "fetched_at": "2026-12-04T17:56:19+08:00",
+      "extra": {
+        "domain": "cna.com.tw"
+      },
+      "topics": [],
+      "topics_ver": "2026-12-04.v2"
+    },
+    {
+      "id": "87a3a104c2319a99",
+      "source_type": "news",
+      "source_name": "澎湖日報",
+      "title": "馬公市長黃健忠連任成功 洪棟霖提出政見做為未來施政參考",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFAtUmlycGtjblNrcWtleDdzWWRxTzlCZGJHYWQwNW11QndzS3h5Y0h4LXJKMGlmbkZ0bWZpTjJURWFuN0NoN0tXUk5fMFpnelkyNks2TTZ2LVJIWGkxVHV0SUZzYld4eHVSX1VR?oc=5",
+      "published_at": "2026-11-29T14:40:21+08:00",
+      "summary": "馬公市長黃健忠連任成功 洪棟霖提出政見做為未來施政參考 澎湖日報",
+      "query": "馬公",
+      "fetched_at": "2026-12-04T17:56:20+08:00",
+      "extra": {
+        "domain": "penghudaily.blogspot.com"
+      },
+      "topics": [
+        "地方治理"
+      ],
+      "topics_ver": "2026-12-04.v2"
+    },
+    {
+      "id": "d516abadb4332ccb",
+      "source_type": "news",
+      "source_name": "UDN",
+      "title": "澎湖縣議員綠4席全壘打、藍剩2席 議長選情受關注",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE80X2p4YWptb1RleGJRZEF5akFUVGh1bEpfZTlGeVU1VExCODFKaXB3czVXQXNoMW1GZW00UVl2dXpJOFdZWEZvSFdUQTRoYzd3TzNJ0gFYQVVfeXFMTVdPdklJRmd4Z2Znai1SaHFFX2JNWFdiYS0ydGY5cmdvSTdsWlFBdjR6UWdFU2FwZ2tTN0JYeWhYd1FGRjFDOVBfTDY4Q0FXdUJMd1Y1R3hwSg?oc=5",
+      "published_at": "2026-11-29T17:00:55+08:00",
+      "summary": "澎湖縣議員綠4席全壘打、藍剩2席 議長選情受關注 UDN",
+      "query": "澎湖",
+      "fetched_at": "2026-12-04T17:56:19+08:00",
+      "extra": {
+        "domain": "udn.com"
+      },
+      "topics": [
+        "地方治理"
+      ],
+      "topics_ver": "2026-12-04.v2"
+    },
+    {
+      "id": "be4ba0a74775c3cf",
+      "source_type": "video",
+      "source_name": "凌宇手記",
+      "title": "虎井沉城：澎湖海底4米有一道墙，传说一万二千年前，声呐照出来是什么？",
+      "url": "https://www.youtube.com/watch?v=RgUNWYUHd_c",
+      "published_at": "2026-11-29T16:49:24+08:00",
+      "summary": "",
+      "query": "澎湖",
+      "fetched_at": "2026-12-04T16:49:25+08:00",
+      "extra": {
+        "video_id": "RgUNWYUHd_c",
+        "views_text": "觀看次數：57,889次",
+        "published_text": "5 天前"
+      },
+      "topics": [],
+      "topics_ver": "2026-12-04.v2"
+    },
+    {
+      "id": "cbdec07e04d0b1b7",
+      "source_type": "video",
+      "source_name": "台視新聞 TTV NEWS",
+      "title": "翻轉澎湖、金門！ 國民黨離島3縣大獲全勝",
+      "url": "https://www.youtube.com/watch?v=8kNlmxC84zA",
+      "published_at": "2026-11-29T17:55:54+08:00",
+      "summary": "",
+      "query": "澎湖",
+      "fetched_at": "2026-12-04T17:55:55+08:00",
+      "extra": {
+        "video_id": "8kNlmxC84zA",
+        "views_text": "觀看次數：16,578次",
+        "published_text": "5 天前",
+        "views": 16578
+      },
+      "topics": [],
+      "topics_ver": "2026-12-04.v2"
+    },
+    {
+      "id": "ddaa032ab96bef60",
+      "source_type": "video",
+      "source_name": "到處趴趴走",
+      "title": "澎湖旅遊紀錄 南海之星2號 馬公 望安 20260819",
+      "url": "https://www.youtube.com/watch?v=49OrhxN0_fc",
+      "published_at": "2026-11-29T17:55:54+08:00",
+      "summary": "",
+      "query": "望安",
+      "fetched_at": "2026-12-04T17:56:12+08:00",
+      "extra": {
+        "video_id": "49OrhxN0_fc",
+        "views_text": "觀看次數：93次",
+        "published_text": "5 天前",
+        "views": 93
+      },
+      "topics": [
+        "景點地景"
+      ],
+      "topics_ver": "2026-12-04.v2"
+    }
+  ]
+}

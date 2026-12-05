@@ -1,0 +1,320 @@
+{
+  "date": "2026-12-02",
+  "coverage": "backfill",
+  "generated_at": "2026-12-04T17:58:44+08:00",
+  "counts": {
+    "gov": 4,
+    "news": 14
+  },
+  "items": [
+    {
+      "id": "b46ca1530303e69e",
+      "source_type": "gov",
+      "source_name": "澎湖縣政府",
+      "title": "「Like澎湖・幸福慢旅」走進南寮社區 親手捏雞母狗、走讀澎湖冬日農村",
+      "url": "https://www.penghu.gov.tw/ch/home.jsp?id=10088&act=view&dataserno=11512020004",
+      "published_at": "2026-12-02T08:00:00+08:00",
+      "summary": "「Like澎湖・幸福慢旅」12月走進湖西鄉南寮社區，推出「雞母狗捏捏樂」冬季農村文化體驗。首梯次於12月1日上午登場，獲得參與民眾熱烈回響，結合社區導覽、石磨米漿及雞母狗手作，帶領旅客從冬至米食、聚落景觀與傳統農耕，認識澎湖的冬日生活。遊程共規劃10梯次，目前已有6場全數額滿，其餘場次尚有名額，歡迎民眾把握機會報名參加。 縣府說明，澎湖民間過冬至，除了用「米粹」搓湯圓、包菜繭，也會捏製雞、狗等家禽家畜造型的「雞母狗」，用來祭拜祖先與神明，祈求家中平安、六畜興旺、五穀豐收。這項流傳已久的節慶習俗，承載著早期居民對家庭與農耕生活的祈願。南寮社區將冬至習俗融入遊程，讓旅客透過親手磨米漿、捏米糰，認識雞母狗的由來與製作方式。 首梯次旅客一早在南寮社區活動中心集合，由在地解說員帶領走訪漁灶、雞母狗公園及許返古宅小法文物館，認識聚落裡的生活設施與民俗文化。接著，旅客動手操作石磨、體驗磨米漿，再跟著示範",
+      "query": "rss",
+      "fetched_at": "2026-12-04T17:57:44+08:00",
+      "extra": {
+        "agency": "澎湖縣政府"
+      },
+      "topics": [],
+      "topics_ver": "2026-12-04.v2"
+    },
+    {
+      "id": "dae3ac307903e8ef",
+      "source_type": "gov",
+      "source_name": "澎湖縣政府",
+      "title": "縣府預計於115年12月7日起至12月20日止辦理202縣道(東衛7-11至雅倫文石陳列館)路基改善工程，每日8：00~17：00內側車道將封閉施作，請用路人提前改道通行",
+      "url": "https://www.penghu.gov.tw/ch/home.jsp?id=10088&act=view&dataserno=11512020003",
+      "published_at": "2026-12-02T08:00:00+08:00",
+      "summary": "202縣道為本縣通行之重要道路，但近年因路面老舊、管線開挖修補不良及路基強度不足等因素，造成舒適度下降且影響行車安全。縣府預定於115年12月7日起至12月20日止進行202縣道(東衛7-11至雅倫文石陳列館)路段之路基改善作業，改善期間為每日上午8時起至下午5時止，施工期間將進行道路管制作業，請用路人行經工區時減速慢行；施工期間道路兩側請勿停車，造成不便，尚請鄉親見諒。",
+      "query": "rss",
+      "fetched_at": "2026-12-04T17:57:44+08:00",
+      "extra": {
+        "agency": "澎湖縣政府"
+      },
+      "topics": [
+        "交通運輸",
+        "政策補助"
+      ],
+      "topics_ver": "2026-12-04.v2"
+    },
+    {
+      "id": "a1536c091419e149",
+      "source_type": "gov",
+      "source_name": "澎湖縣政府",
+      "title": "本府所管地下停車場將分別於115年12月4日、7日及8日辦理電力設備停電保養檢驗",
+      "url": "https://www.penghu.gov.tw/ch/home.jsp?id=10088&act=view&dataserno=11512020002",
+      "published_at": "2026-12-02T08:00:00+08:00",
+      "summary": "依用電場所及專任電氣技術人員管理規則規定，用電場所之電力設備每年應至少停電檢驗一次，以維護設備安全運作。為確保用電場所設備運作無虞，本府所管地下停車場將依序辦理電力設備之定期停電檢驗保養作業，停電時間如下： (1)中正國小地下停車場：115年12月4日上午9時至11時 (2)文光國中地下停車場：115年12月4日下午2時至4時 (3)府前廣場地下停車場：115年12月7日上午9時至10時 (4)中興國小地下停車場：115年12月7日下午2時至4時 (5)馬公國小地下停車場：115年12月8日下午2時至4時 檢驗期間停車場出入口柵欄機將正常運作，車輛可照常進出，而停電期間恐影響電梯運行，避免發生安全疑慮，請民眾改由樓梯出入，若造成不便，敬請見諒。",
+      "query": "rss",
+      "fetched_at": "2026-12-04T17:57:44+08:00",
+      "extra": {
+        "agency": "澎湖縣政府"
+      },
+      "topics": [
+        "交通運輸",
+        "地方治理"
+      ],
+      "topics_ver": "2026-12-04.v2"
+    },
+    {
+      "id": "0f873b501c930bb7",
+      "source_type": "gov",
+      "source_name": "澎湖縣政府",
+      "title": "池東國小師生參訪西嶼分駐所 體驗警用裝備寓教於樂",
+      "url": "https://www.penghu.gov.tw/ch/home.jsp?id=10088&act=view&dataserno=11512020001",
+      "published_at": "2026-12-02T08:00:00+08:00",
+      "summary": "池東國小師生日前前往白沙分局西嶼分駐所參訪，由警員曾育翔、許興德熱情接待，透過警用裝備展示與生動解說，帶領學童近距離認識警察的日常勤務與守護治安的辛勞。 活動過程中，曾、許兩位警員以淺顯易懂、活潑互動的方式，向學童介紹警察執勤內容與各項應勤裝備，並安排現場實物展示，讓孩子們一窺平時難得近距離接觸的執勤器材。學童們對各項裝備充滿好奇，紛紛舉手踴躍提問，現場氣氛熱絡、笑聲不斷。警方也藉此機會融入法治與安全教育，向學童宣導交通安全規則、婦幼人身安全，以及遭遇危險時的自我保護與求援管道，讓孩子們在輕鬆愉快的氛圍中建立正確的安全意識，拉近警民之間的距離。 白沙分局表示，警察除肩負維護治安與交通順暢的重任外，也持續深耕社區服務與校園安全宣導，期盼透過寓教於樂的參訪體驗，展現警察親民愛民的形象，並讓安全觀念從小扎根，攜手營造友善安心的成長環境。",
+      "query": "rss",
+      "fetched_at": "2026-12-04T17:57:44+08:00",
+      "extra": {
+        "agency": "澎湖縣政府"
+      },
+      "topics": [],
+      "topics_ver": "2026-12-04.v2"
+    },
+    {
+      "id": "b609b725f910d4e8",
+      "source_type": "news",
+      "source_name": "UDN",
+      "title": "利用AI冒領澎湖千萬發票 6人起訴",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5KX2ZOMHVWNFVxRFVpMjNmMEJoaFE2Qlo3QzVHczJjcE84N2xXbzZQeC1KZUxGY040cWNET0ZZRFhHQmZoRVF4akZINm1mOXN30gFWQVVfeXFMUGJyNzdUd2tnbzlpbDV6QzdaWTdhQmtLbTkxME9zVDByOGQwbHNnWUFJX3lEUnc4eVJ2VWZReWNVWDFfMFNaS1ZwNmZMVlRmcWJlb2xpNFE?oc=5",
+      "published_at": "2026-12-02T00:14:02+08:00",
+      "summary": "利用AI冒領澎湖千萬發票 6人起訴 UDN",
+      "query": "澎湖",
+      "fetched_at": "2026-12-04T17:56:19+08:00",
+      "extra": {
+        "domain": "udn.com"
+      },
+      "topics": [
+        "地方治理"
+      ],
+      "topics_ver": "2026-12-04.v2"
+    },
+    {
+      "id": "2a3f42c59bd31d31",
+      "source_type": "news",
+      "source_name": "澎湖e傳媒",
+      "title": "澎湖縣政府法律扶助免費服務 請鄉親善加利用",
+      "url": "https://news.google.com/rss/articles/CBMirwJBVV95cUxNSkdoRDZmVmROWmZQa1lhTG9RQmw2RTFjU01FelluZU9CTUs1anZDbXlPdExaOVRiYTY1WlI4dW5YV0xmaGxHck8ySFZIXzdhc3NXQ0Raek1CZVVyNnh2REd3a3U0aElIZlZROTdlemI4SGRUU0ZkTmtDODNKankyM0lpZkdyNGZLODZtSV9YWmdvcVlfN0lmMko4ZmxTZE1NNVlwRE5GOE9EWU8yUzY2MHNZVnpWV3lLZHhTMFhlcGtMWER3a29fUmJzaXhqMnlwSFM2amtpUFEzdjdJTndlSUg1bnNlQ1RHS2ZwUXhicWJEZU1rMVBHcmItM0lyMm0tcFpfV19rTFdIYXE0YnFhOGMyZ0ZYcHdPOUlQVUptc2NtV1plUkRuWmhKeGl1d1U?oc=5",
+      "published_at": "2026-12-02T00:15:01+08:00",
+      "summary": "澎湖縣政府法律扶助免費服務 請鄉親善加利用 澎湖e傳媒",
+      "query": "澎湖縣政府",
+      "fetched_at": "2026-12-04T17:56:22+08:00",
+      "extra": {
+        "domain": "phnes.net"
+      },
+      "topics": [
+        "政策補助"
+      ],
+      "topics_ver": "2026-12-04.v2"
+    },
+    {
+      "id": "677c4f943c261d6f",
+      "source_type": "news",
+      "source_name": "澎湖日報",
+      "title": "澎防部77週年部慶 林皆興感謝國軍守護澎湖、協助地方救災",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1hc2lZVDBUZFRJS0xKbEtiZGVQZGphNTdUb1FlR3pRZ2stSFRPaGdYcW5Hd1ZuaVhwNkhhdDdYOV9ETWpiLXlONFYyN2htWVl6dGRaMDhoSWFGOXQt?oc=5",
+      "published_at": "2026-12-02T07:16:39+08:00",
+      "summary": "澎防部77週年部慶 林皆興感謝國軍守護澎湖、協助地方救災 澎湖日報",
+      "query": "澎湖縣政府",
+      "fetched_at": "2026-12-04T17:56:22+08:00",
+      "extra": {
+        "domain": "penghudaily.blogspot.com"
+      },
+      "topics": [],
+      "topics_ver": "2026-12-04.v2"
+    },
+    {
+      "id": "8fd2c4140f4a7b9f",
+      "source_type": "news",
+      "source_name": "澎湖日報",
+      "title": "健康幣上路 澎湖醫院同步啟用折抵服務",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8zV0xxMTgxeGlpUHhVUnUtZTFKWVFneWYxcFFjZjZTejlMZWFiak9WcmJydFYzamNRa0pDbGY4NnFtUUNlWFFNX3NReEt5QmhKM1phQXVMc1VoVnpLal94SDVsWVRyNGJPTHY4?oc=5",
+      "published_at": "2026-12-02T07:25:51+08:00",
+      "summary": "健康幣上路 澎湖醫院同步啟用折抵服務 澎湖日報",
+      "query": "澎湖",
+      "fetched_at": "2026-12-04T17:56:19+08:00",
+      "extra": {
+        "domain": "penghudaily.blogspot.com"
+      },
+      "topics": [],
+      "topics_ver": "2026-12-04.v2"
+    },
+    {
+      "id": "27c43a762c81f6fa",
+      "source_type": "news",
+      "source_name": "澎湖日報",
+      "title": "世界愛滋日「終結愛滋，始於可及」!",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE56MVNJVUpKblluczNBdnpVcEZ3OUhTRHVVVDVCMzVnd1JLRHBJN2o3SjhKZzZxT0NMSlZJR2dsWmZqVUJQUV9Ka1QtbU1hbGhlbGZJZnZDSDVLcGE3eXBqVUJVWDBlZnBieEhz?oc=5",
+      "published_at": "2026-12-02T07:25:51+08:00",
+      "summary": "世界愛滋日「終結愛滋，始於可及」! 澎湖日報",
+      "query": "澎湖縣政府",
+      "fetched_at": "2026-12-04T17:56:22+08:00",
+      "extra": {
+        "domain": "penghudaily.blogspot.com"
+      },
+      "topics": [],
+      "topics_ver": "2026-12-04.v2"
+    },
+    {
+      "id": "be2fe94bc6bd142d",
+      "source_type": "news",
+      "source_name": "LIFE 生活網",
+      "title": "澎湖衛生局推動愛滋防治服務 2026年目標終結愛滋",
+      "url": "https://news.google.com/rss/articles/CBMivgJBVV95cUxOZ0RqekdSU1kwcVhtOTh5Ml9JUnpjcTBjNHZHbE5SZmFOdXdmcm9EZVZaS3FvTmxTdTBsbThKT0VhMG5jeHVCNnM1dldOOVBPQ1FmNjBVYzdzV2NtR0R0LVNkakh2LWZYcEQwMTFRdzFmODNCSHhhNGpEOC1Nc2d5YzZPREhiTVNKclM4MUpUaGxYSDFyWnJtYUhUNE9UQU9NWUxvbXZCQmU0bVo4aUlCOVU4YWc2NjUxN1ZEQXdoaGcyRi1Gc3dDWXRsX2tBcVA4ZFFIb2hGZ0p2MllxamIycW83RjFLNDQyRVpIckc5dVhROEg5NXFhVEdLRU1RTERiWURZZ0lDNjdLR01XaGRhWnRiYlF1Z2EtdFM3OHJHT1JRcTBqS3JHaGJGN0MzRGNiU19tS2E2bWNvblFRaHc?oc=5",
+      "published_at": "2026-12-02T08:09:45+08:00",
+      "summary": "澎湖衛生局推動愛滋防治服務 2026年目標終結愛滋 LIFE 生活網",
+      "query": "澎湖縣政府",
+      "fetched_at": "2026-12-04T16:48:03+08:00",
+      "extra": {
+        "domain": "life.tw"
+      },
+      "topics": [
+        "地方治理"
+      ],
+      "topics_ver": "2026-12-04.v2"
+    },
+    {
+      "id": "1673b31b84a30382",
+      "source_type": "news",
+      "source_name": "蕃新聞",
+      "title": "澎湖縣府舉辦無障礙設施設計講習會",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1Uemg0Q2dYNnFra2k4R0huLW9peXdSdE95WGJCMkRfRUZxeG8xank0anphOXgxTHNHOV9DbnJNN1JpWXE4NksyaUdsUUxDTm1ObWc?oc=5",
+      "published_at": "2026-12-02T08:15:27+08:00",
+      "summary": "澎湖縣府舉辦無障礙設施設計講習會 蕃新聞",
+      "query": "澎湖",
+      "fetched_at": "2026-12-04T17:56:19+08:00",
+      "extra": {
+        "domain": "n.yam.com"
+      },
+      "topics": [
+        "政策補助"
+      ],
+      "topics_ver": "2026-12-04.v2"
+    },
+    {
+      "id": "51ec9d296189fc47",
+      "source_type": "news",
+      "source_name": "澎湖e傳媒",
+      "title": "池東國小師生參訪西嶼分駐所 體驗警用裝備寓教於樂",
+      "url": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxOTzFPQWdjclZTR2t6NE11Q2gwLVhDRnRwZjVrZzJQNUZrcTA5UHBWTDRHRWhHZ1VZS2ZRWDVzZ0pxNUFVQXVIR2JlYlg5ZVMwMGgwMkxRRzZ3d0NoaXk4NmZJeUxpNWJISmFhcXdxSzAyOFpvVHN5OVd3TTZzem05UVBwNVhPbXMydjM5UGdyUXBBd2RkTnFiSzJfY2NHT0RoazQycU92RHhkUDVVSUFnMzExcHhsQklQVUN4MGM0WVZVeGVpSnpDbGs5d1pwWUZQTl91WWdtcXluQ0tnb3dEbHEtM3FaWE54NlMzUGo3NUNnUFZ1WHhMenA2UTltM19GbVFiOXFVT3plbDdsSHJnVlQwUkU1RW5ZNFVscDc3ZGVyNjQtUjY1MGdjbG8wOVh2c1U0b25YTGRWS1ZtZlhEQXNGWQ?oc=5",
+      "published_at": "2026-12-02T09:16:39+08:00",
+      "summary": "池東國小師生參訪西嶼分駐所 體驗警用裝備寓教於樂 澎湖e傳媒",
+      "query": "西嶼",
+      "fetched_at": "2026-12-04T17:56:34+08:00",
+      "extra": {
+        "domain": "phnes.net"
+      },
+      "topics": [],
+      "topics_ver": "2026-12-04.v2"
+    },
+    {
+      "id": "5c3ac612d60c6e0a",
+      "source_type": "news",
+      "source_name": "自由時報",
+      "title": "澎湖千萬發票冒領案 4位未歸戶得主接獲警方通知喜納意外之財",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1QQ3RKZ0pQVFQtSlZXdWF4ZXhzNEp2TE9QUGlJSGdEckJVMHRucGV0UGZTbUtvWDdOZUl4RE81Y1JScUwwcmVVMVo4ZnBOZURMNW5OWUNUZFMwQmYtVnhDdE9rSEhBdkhK0gFuQVVfeXFMTlp2TFlwRXV6UFU2NU9DWV9kZnlTTGc3dWwzTWNyeFFYUWdlVEpsQnhCb25tU05CalBuNDZiM2gxZDIwaE9RcU9kWDF3d3F3NVZfdjhKWE56NV9kTXhaYTZpSzlnckxSZnI5WkdQMWc?oc=5",
+      "published_at": "2026-12-02T10:54:01+08:00",
+      "summary": "澎湖千萬發票冒領案 4位未歸戶得主接獲警方通知喜納意外之財 自由時報",
+      "query": "澎湖",
+      "fetched_at": "2026-12-04T17:56:19+08:00",
+      "extra": {
+        "domain": "news.ltn.com.tw"
+      },
+      "topics": [],
+      "topics_ver": "2026-12-04.v2"
+    },
+    {
+      "id": "f55b5fa27b3ba554",
+      "source_type": "news",
+      "source_name": "自由健康網",
+      "title": "澎湖醫院深入校園 吳佳玲醫師破解菸酒檳榔成癮迷思",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5BV1UxZFBRR0JTLTd6b0cxMWVudzZhbG1rRHBfc0pJQ2tvOTQxeXZ1NklpQXVWdEFEdWtIQVVrRVp1d1RLTUtfdGN0eWlkUkd0dmN5TGVNNHNIM1g4LV9KMm5TT0I?oc=5",
+      "published_at": "2026-12-02T11:31:00+08:00",
+      "summary": "澎湖醫院深入校園 吳佳玲醫師破解菸酒檳榔成癮迷思 自由健康網",
+      "query": "澎湖",
+      "fetched_at": "2026-12-04T17:56:19+08:00",
+      "extra": {
+        "domain": "health.ltn.com.tw"
+      },
+      "topics": [],
+      "topics_ver": "2026-12-04.v2"
+    },
+    {
+      "id": "39f9a39b963cb553",
+      "source_type": "news",
+      "source_name": "moonvoke.com",
+      "title": "2026 澎湖七美老人文康中心常設展免費參觀農漁產業與民俗節慶｜喚月部落格",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBUbnZzeHlDczV0LUhKWWFkOEJYbmNRMEZfUmhHdUIzcXpGMFBYN0ZKZmp2N2dIU1hhT2dZSlBBOE9MRk91bElWcktBLWRmdnhXUk8xcjc3S04wd3NsR0RlXzdxXzRQNk16T09JWXBjOEsxdw?oc=5",
+      "published_at": "2026-12-02T13:27:33+08:00",
+      "summary": "2026 澎湖七美老人文康中心常設展免費參觀農漁產業與民俗節慶｜喚月部落格 moonvoke.com",
+      "query": "七美",
+      "fetched_at": "2026-12-04T17:56:31+08:00",
+      "extra": {
+        "domain": "moonvoke.com"
+      },
+      "topics": [
+        "節慶活動"
+      ],
+      "topics_ver": "2026-12-04.v2"
+    },
+    {
+      "id": "0cae63a04e13683b",
+      "source_type": "news",
+      "source_name": "工商時報",
+      "title": "離島預算分配不公？立委批金門常住人口僅五成澎湖人均預算慘輸- 要聞",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5jMlMzZk40aUF4REJGQjBqMlVoU0xKYlp0UDM0LWZ1VTV4SVVCbTduY09Bb2VnVGVacXJoQ1BvMHhHeWJ6SUQ5UjB5R1NQWVJTbE00dDFjOXNwWkp3dlZZ?oc=5",
+      "published_at": "2026-12-02T19:13:00+08:00",
+      "summary": "離島預算分配不公？立委批金門常住人口僅五成澎湖人均預算慘輸- 要聞 工商時報",
+      "query": "澎湖",
+      "fetched_at": "2026-12-04T17:56:19+08:00",
+      "extra": {
+        "domain": "ctee.com.tw"
+      },
+      "topics": [
+        "政策補助",
+        "地方治理"
+      ],
+      "topics_ver": "2026-12-04.v2"
+    },
+    {
+      "id": "178cf4ec584da166",
+      "source_type": "news",
+      "source_name": "自由時報",
+      "title": "終結離島1票難求！澎湖第3家航空 「菊島航空」傳2028升空",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBqRjRabVVIQXc0MTJ2VjRCVnRUbnZ0dzNOel91WGVoUXhpQ1k4RzNvajNEbE4xVEFvN1FhSGx2RXczNzN4NnBlN3JLV3g5UzlXYl9EZ0N5Y1VBaXRERWs1QkxhQzPSAWpBVV95cUxQWU4yaWMybzFUQS1BQkRYMl9vdFhNY2t0a1FSUDBVbDlSTm12bmFWT3ZCNDBrM0hhbm9QYzlZVGFhQVJ3ZzFxY3I4c00zeWZVdFp2YlBFcWs3bThoTDFBeUVtbFR5VHRGTUln?oc=5",
+      "published_at": "2026-12-02T19:19:52+08:00",
+      "summary": "終結離島1票難求！澎湖第3家航空 「菊島航空」傳2028升空 自由時報",
+      "query": "澎湖",
+      "fetched_at": "2026-12-04T17:56:19+08:00",
+      "extra": {
+        "domain": "news.ltn.com.tw"
+      },
+      "topics": [
+        "交通運輸"
+      ],
+      "topics_ver": "2026-12-04.v2"
+    },
+    {
+      "id": "7a84809f596896c3",
+      "source_type": "news",
+      "source_name": "蕃新聞",
+      "title": "離島建設基金怎麼分 鍾佳濱要國發會多照顧澎湖",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE14NzhNREgyc0ZmRC1EQm9mVXlZUWVSeXlyQUVmZFRSM29fMV9tLWpFRHh2aENDdnE4NG5Hdm53dVh4VGlvMXEwVkt0WEYwQ0FPVUE?oc=5",
+      "published_at": "2026-12-02T22:54:18+08:00",
+      "summary": "離島建設基金怎麼分 鍾佳濱要國發會多照顧澎湖 蕃新聞",
+      "query": "澎湖",
+      "fetched_at": "2026-12-04T17:56:19+08:00",
+      "extra": {
+        "domain": "n.yam.com"
+      },
+      "topics": [],
+      "topics_ver": "2026-12-04.v2"
+    }
+  ]
+}

@@ -1,0 +1,318 @@
+{
+  "date": "2026-11-25",
+  "coverage": "backfill",
+  "generated_at": "2026-12-04T17:58:44+08:00",
+  "counts": {
+    "gov": 12,
+    "news": 4,
+    "video": 1
+  },
+  "items": [
+    {
+      "id": "4ea272d3dcfa83c1",
+      "source_type": "gov",
+      "source_name": "澎湖縣政府",
+      "title": "冬日澎湖好趣味！文化局推出臺灣台語系列活動 從雞母狗手作、漁村走讀到古厝巡禮及職人分享，邀請民眾用台語感受澎湖在地文化",
+      "url": "https://www.penghu.gov.tw/ch/home.jsp?id=10088&act=view&dataserno=11511250008",
+      "published_at": "2026-11-25T08:00:00+08:00",
+      "summary": "為推廣臺灣台語，營造自然友善的國家語言使用環境，澎湖縣政府文化局持續規劃多元化臺灣台語推廣活動，讓語言不只是溝通工具，更成為認識地方文化、傳承生活記憶的重要媒介。12月將接續推出「雞母狗」創意黏土手作、外垵漁村台語走讀、赤馬村古厝文化巡禮，以及跨界職人臺灣台語分享等系列活動，結合傳統民俗、聚落文化、藝術創作與在地生活，邀請大小朋友一起用台語探索澎湖的文化魅力。 澎湖冬至除了吃湯圓，還有一項富含地方特色的傳統習俗「雞母狗」。早期先民會以糯米糰捏塑成雞、狗、豬、牛等家禽牲畜造型，作為祭祖的替代供品，承載著對祖先的敬意與祈求平安的心意。12月活動特別邀請夢境左岸羅鈺勳（Shyun）老師，帶領民眾將傳統文化轉化為兼具實用與趣味的黏土手作作品，讓可愛的雞母狗以不同形式延續傳統記憶，也為生活增添祝福。 走讀活動則規劃「外垵四界攏是寶｜漁村台語走讀」，邀請外垵在地攝影師曾佛賜帶領民眾從溫王宮出發，走訪聚",
+      "query": "rss",
+      "fetched_at": "2026-12-04T17:57:44+08:00",
+      "extra": {
+        "agency": "澎湖縣政府"
+      },
+      "topics": [
+        "景點地景",
+        "地方治理"
+      ],
+      "topics_ver": "2026-12-04.v2"
+    },
+    {
+      "id": "f5987087b2e064a7",
+      "source_type": "gov",
+      "source_name": "澎湖縣政府",
+      "title": "湖西鄉公所實施投開票所搶救演練",
+      "url": "https://www.penghu.gov.tw/ch/home.jsp?id=10088&act=view&dataserno=11511250007",
+      "published_at": "2026-11-25T08:00:00+08:00",
+      "summary": "115年地方公職人員選舉及全國性公民投票將於11月28日舉行，為確保當日投開票所、計票中心作業順利，澎湖縣消防局湖西分隊特於本（11）月18日09時，前往湖西鄉公所實施投開票所搶救演練，並與公所人員進行防火宣導，以求災害發生能迅速應對，確保選務工作運作順遂。 消防人員到場，除了現地勘察鄉公所周遭環境，也詢問公所同仁當日作業區域、行經路線及作業時間等，後續由分隊規劃好救災路線並實際操練，操練項目包含「人員疏散」、「周界防護」、「入室搜索」及「傷患後送」。此外，鄉公所室內相關消防安全設備，如室內消防栓、滅火器等，檢查性能、壓力是否正常，及瓶身有效日期是否超過期限等，並同時向公所同仁宣導如何正確使用，才能在災害發生第一時間做好應變，不讓損失擴大。 由於投開票所為人潮集中的場所，民眾遇到突發狀況極易恐慌，致使錯失逃生良機，甚至互相踩踏等災情，世界各國均有前車之鑑。因此，消防人員對於各投開票所做好事",
+      "query": "rss",
+      "fetched_at": "2026-12-04T17:57:44+08:00",
+      "extra": {
+        "agency": "澎湖縣政府"
+      },
+      "topics": [
+        "地方治理"
+      ],
+      "topics_ver": "2026-12-04.v2"
+    },
+    {
+      "id": "6758c74fa94090fd",
+      "source_type": "gov",
+      "source_name": "澎湖縣政府",
+      "title": "氣候保衛戰登陸澎湖！從桌遊體驗學習氣候風險決策",
+      "url": "https://www.penghu.gov.tw/ch/home.jsp?id=10088&act=view&dataserno=11511250006",
+      "published_at": "2026-11-25T08:00:00+08:00",
+      "summary": "面對極端氣候挑戰，人人都能成為守護澎湖的氣候保衛隊！為深化民眾對氣候變遷及氣候風險之認識，澎湖縣政府環境保護局辦理「2026氣候保衛戰－澎湖版」氣候變遷教育增能活動，結合氣候專家講授、情境式桌遊及團隊策略競賽，將氣候變遷議題轉化為貼近日常生活的互動學習體驗，引導民眾從認識氣候風險，進一步學習資源配置、風險判斷與調適決策，提升面對極端氣候之應變意識與環境韌性。 澎湖四面環海，居民生活與自然環境及氣候條件密切相關，無論是強風、豪雨、乾旱或高溫等氣候事件，均可能影響水資源供應、農漁產業、能源使用、觀光發展及日常生活。隨著全球氣候變遷加劇，如何讓民眾理解氣候風險，並具備因應不確定環境變化之能力，已成為地方推動永續發展及氣候調適教育的重要課題。 本次活動參考環境教育教材「氣候保衛戰(Climate Defense)」之概念，進一步融入澎湖海島環境、在地生活及產業特色，規劃「氣候保衛戰－澎湖版」，以「",
+      "query": "rss",
+      "fetched_at": "2026-12-04T17:57:44+08:00",
+      "extra": {
+        "agency": "澎湖縣政府"
+      },
+      "topics": [],
+      "topics_ver": "2026-12-04.v2"
+    },
+    {
+      "id": "b45f18962b606c77",
+      "source_type": "gov",
+      "source_name": "澎湖縣政府",
+      "title": "澎湖縣政府文化局115年文化創意教育推廣課程-樸植作工作室《銀合歡木刻筆》手作課程 歡迎報名",
+      "url": "https://www.penghu.gov.tw/ch/home.jsp?id=10088&act=view&dataserno=11511250005",
+      "published_at": "2026-11-25T08:00:00+08:00",
+      "summary": "為推廣文化創意產業與美學教育，澎湖縣政府文化局邀請樸植作工作室，於115年12月19日(六)下午2時30分至4時30分，在洪根深美術館開設「銀合歡木刻筆」手作課程，帶領民眾透過木作工藝體驗海島永續美學。 銀合歡是澎湖常見的外來樹種，木質堅硬且紋理細緻，本課程將這份取自土地的「再生資材」化為溫潤實用的書寫工具。在削切、打磨與雕刻的過程中，不僅能透過雙手與大自然連結，親身感受銀合歡獨特的木紋肌理與樹木在澎湖成長的歲月痕跡，更能親手打造出一支專屬於自己、兼具環境永續意義與手作溫度的木刻筆。 本場次材料費為新臺幣300元，開課人數至多15人。本活動採「匯款與報名同步」機制，以匯款成功順序為錄取依據（因材料需事先準備，敬請見諒），請於表單下方填具匯款帳號後五碼、日期及金額，方完成報名流程；未完成轉帳或未提供正確對帳資訊者，視同未完成報名，恕不另行通知，請斟酌報名參加。即日起至額滿為止，報名及費用資訊",
+      "query": "rss",
+      "fetched_at": "2026-12-04T17:57:44+08:00",
+      "extra": {
+        "agency": "澎湖縣政府"
+      },
+      "topics": [
+        "節慶活動",
+        "政策補助",
+        "地方治理"
+      ],
+      "topics_ver": "2026-12-04.v2"
+    },
+    {
+      "id": "5a6d6151ebf821ea",
+      "source_type": "gov",
+      "source_name": "澎湖縣政府",
+      "title": "氣象大師賈新興澎湖開講！帶領鄉親從認識風雨到掌握氣候韌性",
+      "url": "https://www.penghu.gov.tw/ch/home.jsp?id=10088&act=view&dataserno=11511250004",
+      "published_at": "2026-11-25T08:00:00+08:00",
+      "summary": "為提升民眾對氣候變遷、極端天氣及環境防災之認識，澎湖縣政府環境保護局辦理「大師講座－預見風雨:從氣象預警到環境防災」，特別邀請知名氣象專家賈新興博士親臨澎湖，以「從生活中的風雨，看懂氣候變遷與環境風險」為主軸，透過深入淺出的專業解析與生活化案例，帶領鄉親重新認識天氣預報與氣象預警的重要性，並從澎湖在地環境特色出發，探討極端氣候可能帶來的環境衝擊及防災應變課題，讓氣象科學不再只是專業知識，而是每個人都能理解與運用的生活智慧。 本次講座特別邀請賈新興博士，以民眾熟悉的天氣預報為切入點，帶領大家認識氣象資訊背後的科學意義，從降雨機率、風雨變化及極端天氣預警等生活常見議題，進一步理解氣候變遷與環境風險之間的關聯，協助民眾建立正確判讀氣象資訊及風險辨識的觀念。 透過專業知識與在地生活經驗相互結合，讓鄉親不僅知道「明天會不會下雨」，更能進一步思考「風雨來臨時，可能帶來哪些影響，以及應該如何提前準備」，",
+      "query": "rss",
+      "fetched_at": "2026-12-04T17:57:44+08:00",
+      "extra": {
+        "agency": "澎湖縣政府"
+      },
+      "topics": [
+        "氣候季節"
+      ],
+      "topics_ver": "2026-12-04.v2"
+    },
+    {
+      "id": "369084a5b9e3fbce",
+      "source_type": "gov",
+      "source_name": "澎湖縣政府",
+      "title": "選戰在即 白沙警呼籲全民理性以對、投下神聖一票",
+      "url": "https://www.penghu.gov.tw/ch/home.jsp?id=10088&act=view&dataserno=11511250003",
+      "published_at": "2026-11-25T08:00:00+08:00",
+      "summary": "隨著115年地方公職人員選舉與全國性公民投票進入最後倒數階段，白沙分局為確保選前及投開票日治安平穩，已全面強化轄區安全維護與巡邏勤務，並配合警政署「選舉治安維護工作聯合指揮所」運作，全力防制暴力、賄選及不實訊息干擾選舉公正。 白沙分局表示，選舉是民主法治的重要展現，候選人與支持者在最後衝刺階段難免情緒高昂，警方除持續加強查察賄選與地下賭盤外，也針對各競選總部、造勢活動及投開票所周邊規劃嚴密維安部署，確保整體選舉過程平和順利。 分局長李幸芳於會中提醒，各單位主管務必轉達所屬堅守行政中立之立場，並將乾淨選舉、公正投票精神推展親友；同時呼籲，請全體鄉親與支持者保持理性與冷靜，尊重不同政治立場，切勿因一時情緒激動而發生口角、肢體衝突，或散布未經查證的假訊息，以免觸法。投票當日也請遵守選罷法相關規定，勿在投開票所周邊從事競助選活動或攜帶手機及攝影器材進入投票所。警方將秉持「依法行政、行政中立」原則，",
+      "query": "rss",
+      "fetched_at": "2026-12-04T17:57:44+08:00",
+      "extra": {
+        "agency": "澎湖縣政府"
+      },
+      "topics": [],
+      "topics_ver": "2026-12-04.v2"
+    },
+    {
+      "id": "c494625314fd97d5",
+      "source_type": "gov",
+      "source_name": "澎湖縣政府",
+      "title": "無人機資訊查詢更便利 澎湖縣政府提醒合法操作、安全飛行",
+      "url": "https://www.penghu.gov.tw/ch/home.jsp?id=10088&act=view&dataserno=11511250002",
+      "published_at": "2026-11-25T08:00:00+08:00",
+      "summary": "為提升民眾查詢遙控無人機相關資訊之便利性，交通部民用航空局已完成遙控無人機專區改版，澎湖縣政府歡迎有無人機操作及活動需求之民眾多加利用，並落實飛航安全相關規定。 新版專區依使用者需求，整合「新手村須知」、「法規重點」、「測驗報名」、「法人活動」及「政令宣導／其他」等五大導覽分類，透過簡明易懂的資訊呈現方式，協助民眾快速掌握無人機操作規範、相關法規及申請程序。 澎湖縣政府表示，本縣具有豐富的自然景觀及觀光資源，近年無人機廣泛應用於觀光攝影及各類活動，惟考量本縣機場、軍事設施及相關飛航管制區域，提醒民眾於操作無人機前，務必確認活動區域及相關飛航限制，並依規定辦理相關申請作業，以維護飛航及公共安全。 縣府將持續配合交通部民用航空局推動無人機飛航安全及相關法規宣導，提醒民眾合法操作、安全飛行，共同營造安全、友善的無人機使用環境。相關資訊請至交通部民用航空局「無人機專區」（https://www.c",
+      "query": "rss",
+      "fetched_at": "2026-12-04T17:57:44+08:00",
+      "extra": {
+        "agency": "澎湖縣政府"
+      },
+      "topics": [
+        "政策補助"
+      ],
+      "topics_ver": "2026-12-04.v2"
+    },
+    {
+      "id": "81edcd0d21aae28c",
+      "source_type": "gov",
+      "source_name": "澎湖縣政府",
+      "title": "本縣馬公市光榮(公五、公六)地區，即日起受理第十次土地標售，預計本（115）年12月22日（星期二）辦理開標作業，歡迎大家踴躍投標。",
+      "url": "https://www.penghu.gov.tw/ch/home.jsp?id=10088&act=view&dataserno=11511240006",
+      "published_at": "2026-11-25T08:00:00+08:00",
+      "summary": "縣府財政處表示，本次標售之土地為馬公都市計畫之公五、公六地區區段徵收區段徵收範圍內可建築之住宅區用地，坐落民族路、三多路及四維路之交會處，多數面積約45坪至70坪，買賣、建屋皆無需農變建資格，基地多數面臨8米道路、毗鄰2公頃大公園且近市區，周邊還有文光國小、文光國中，商場林立，附近交通網絡、生活機能良好，不管是置產或自住都是很不錯的選擇。 另外，縣府這次標售仍保留貸款機制，以滿足有意入主本開發區的鄉親，歡迎有興趣的鄉親自即日起可至縣府財政處(第三棟一樓)索取投標須知、投標單等相關表件，亦可至縣府區段徵收專區網站（https://www.asia-survey.com.tw/penghu/home.php）下載使用。 縣府財政處提醒，請投標人將投標文件於115年12月22日上午9時前寄達「澎湖郵政第45號信箱」，親送本府恕不受理。 如有投標相關問題，可撥打(06)9274400轉395向縣府",
+      "query": "rss",
+      "fetched_at": "2026-12-04T17:57:44+08:00",
+      "extra": {
+        "agency": "澎湖縣政府"
+      },
+      "topics": [],
+      "topics_ver": "2026-12-04.v2"
+    },
+    {
+      "id": "67730447351e25aa",
+      "source_type": "gov",
+      "source_name": "澎湖縣政府",
+      "title": "澎湖縣少年多元適性發展計畫成果展—菊島少年DAY命待11月22日澎湖演藝廳圓滿成功",
+      "url": "https://www.penghu.gov.tw/ch/home.jsp?id=10088&act=view&dataserno=11511250001",
+      "published_at": "2026-11-25T08:00:00+08:00",
+      "summary": "為提供特殊境遇及一般兒少更多元適性的學習與展現自我機會，澎湖縣政府社會處承接衛生福利部社會及家庭署補助辦理之培植少年多元適性發展方案，並融合在地特色，以「菊島少年DAY命待」為主題，辦理各類藝術、體能、益智等動態或靜態正向休閒活動，提供少年多元適性學習，以協助少年自我探索、生活適應、學習成長，並以特殊境遇兒少為優先參與對象，提供融合及平等的學習機會。 於115年11月22日下午2時於澎湖縣演藝廳舉辦「115年澎湖縣培植少年多元適性發展方案」成果展，活動由澎湖縣社會福利關懷協會、澎湖縣街頭藝術文化發展協會、澎湖縣表演藝術推廣協會、澎湖縣生命線協會、外垵社區發展協會及澎湖縣健康樂活運動協會聯合承辦，邀請參與各項活動的青少年共同登台演出，展現他們在過去一年中的學習成果與成長故事。 青少年時期是人生的重要黃金階段，不僅是知識汲取與人際關係建立的關鍵期，也是培養正確人生觀的最佳時機。針對青少年多元適",
+      "query": "rss",
+      "fetched_at": "2026-12-04T17:57:44+08:00",
+      "extra": {
+        "agency": "澎湖縣政府"
+      },
+      "topics": [
+        "節慶活動"
+      ],
+      "topics_ver": "2026-12-04.v2"
+    },
+    {
+      "id": "08ff50462d2f9281",
+      "source_type": "gov",
+      "source_name": "澎湖縣政府",
+      "title": "115年12月12日(星期六)再生傢俱拍賣活動",
+      "url": "https://www.penghu.gov.tw/ch/home.jsp?id=10146&act=view&dataserno=202611250003",
+      "published_at": "2026-11-25T08:00:00+08:00",
+      "summary": "",
+      "query": "rss",
+      "fetched_at": "2026-12-04T17:57:45+08:00",
+      "extra": {
+        "agency": "澎湖縣政府"
+      },
+      "topics": [],
+      "topics_ver": "2026-12-04.v2"
+    },
+    {
+      "id": "cc73e9e7853ea447",
+      "source_type": "gov",
+      "source_name": "澎湖縣政府",
+      "title": "海上來的祝福-來自臺東的駐村手繪藝術家--黃朱平（朱朱）",
+      "url": "https://www.penghu.gov.tw/ch/home.jsp?id=10146&act=view&dataserno=202611250002",
+      "published_at": "2026-11-25T08:00:00+08:00",
+      "summary": "",
+      "query": "rss",
+      "fetched_at": "2026-12-04T17:57:45+08:00",
+      "extra": {
+        "agency": "澎湖縣政府"
+      },
+      "topics": [
+        "海上活動"
+      ],
+      "topics_ver": "2026-12-04.v2"
+    },
+    {
+      "id": "1666648a318685f5",
+      "source_type": "gov",
+      "source_name": "澎湖縣政府",
+      "title": "��古厝、海風、糕餅芳｜緝馬灣的生活氣味��",
+      "url": "https://www.penghu.gov.tw/ch/home.jsp?id=10146&act=view&dataserno=202611250001",
+      "published_at": "2026-11-25T08:00:00+08:00",
+      "summary": "",
+      "query": "rss",
+      "fetched_at": "2026-12-04T17:57:45+08:00",
+      "extra": {
+        "agency": "澎湖縣政府"
+      },
+      "topics": [
+        "景點地景"
+      ],
+      "topics_ver": "2026-12-04.v2"
+    },
+    {
+      "id": "d4d9ee38205e4b8f",
+      "source_type": "news",
+      "source_name": "Yahoo新聞",
+      "title": "吳淑瑾、楊曜合體 馬公北辰市場拜票",
+      "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOcnE2bXItM0FxeXhrVmltb3E0M2NyRVhkcnBlSmZxRWpKdk5UTDd5MWczT0xUeTdmM0dFZGFFSmpZb05BeXdQTzN1QURsbU9qTXo5aDJDeXhnQWhBVkRqNk1ncktpcjFDZlE0OE9telhCRk9waTFjejZlTHVFV1AwT3BjQ0NoVTNZLWJhdkVGdktDY0lNdDJrTEFhTUJMMU1QRmNKMmpHSEVUaTFkekJxdTJWbE84RnNvQ3duQ3U0T1FZbmNtSEJLSzgtcGdjMkZuMVpvUnZKdElubnVxSnBITUZLR0ZvaGg1Ym1ady1jRWRHcGR0TTJDcW9aZGNuRkpVOXdOcHpwblFvZw?oc=5",
+      "published_at": "2026-11-25T05:30:00+08:00",
+      "summary": "吳淑瑾、楊曜合體 馬公北辰市場拜票 Yahoo新聞",
+      "query": "馬公",
+      "fetched_at": "2026-12-04T17:56:20+08:00",
+      "extra": {
+        "domain": "tw.news.yahoo.com"
+      },
+      "topics": [],
+      "topics_ver": "2026-12-04.v2"
+    },
+    {
+      "id": "c334a2ed499eab3a",
+      "source_type": "news",
+      "source_name": "澎湖日報",
+      "title": "116年澎湖縣政府文化局國樂研習班第二次報名公告",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE54ZWxPOGZLXzc2TnhmT2hjdWVhejljME53ZVN1RE9Oci0tQmtTZzdXdWp4R0c3RUNVUDR4eEViMjdsZnY4ZHhoU21qdWs0N0dQdDZQYXNpbm1CaDA3Y3l2R0IydDdmRVh2djhyNm53?oc=5",
+      "published_at": "2026-11-25T07:03:04+08:00",
+      "summary": "116年澎湖縣政府文化局國樂研習班第二次報名公告 澎湖日報",
+      "query": "澎湖縣政府",
+      "fetched_at": "2026-12-04T17:56:22+08:00",
+      "extra": {
+        "domain": "penghudaily.blogspot.com"
+      },
+      "topics": [
+        "節慶活動",
+        "政策補助",
+        "地方治理"
+      ],
+      "topics_ver": "2026-12-04.v2"
+    },
+    {
+      "id": "522479e7bfd7e251",
+      "source_type": "news",
+      "source_name": "澎湖e傳媒",
+      "title": "澎湖地檢署選前強力查賄偵辦馬公市某縣議員候選人涉嫌禮品賄選案",
+      "url": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxQRkxqRnotSUVKT2NXS1VVTURxZ0hReDhjT01uSnphZVppYjBudl9QbkRLNkw2VE1najVmTVJzR0dEc1ZTbnF4V2UyQU93TXpIX0tVSUpUZ0ZPV2ZBUlhPbGJsaDRyX3NieXBvQm1SR0NCV2FLekdMbzU5QWFVbldZcTVKRDRicGVfbjBWUEt4U1ZGYzh0UjVwdkF4aUV5M0tBeENLeGcxUjh6eUU0MUluRXo3QXMwOGhoRzZzYmQxNDFrdW1sZlJVUmQwcE9BWUtRd1lzRWZxdHZmd3NTRWZVX3BHeElOeFJEWWVEb2JZRGNoRUVwbHpmOElZTWJySnBCNmRVamFNN3B5V0taS2sySHFSbXlNTUpQSTZwWWhWSXRIUGVLSm94TGRKTno5S1hJTVAwVFc2bG92WXNaejBaQlRR?oc=5",
+      "published_at": "2026-11-25T09:32:16+08:00",
+      "summary": "澎湖地檢署選前強力查賄偵辦馬公市某縣議員候選人涉嫌禮品賄選案 澎湖e傳媒",
+      "query": "馬公",
+      "fetched_at": "2026-12-04T17:56:20+08:00",
+      "extra": {
+        "domain": "phnes.net"
+      },
+      "topics": [
+        "地方治理"
+      ],
+      "topics_ver": "2026-12-04.v2"
+    },
+    {
+      "id": "223a7029a0d551f3",
+      "source_type": "news",
+      "source_name": "澎湖e傳媒",
+      "title": "澎湖縣政府文化局115年文化創意教育推廣課程-樸植作工作室《銀合歡木刻筆》手作課程歡迎報名",
+      "url": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxQbDhEXzZ0Q211U0VHTmRkVXZhZTZFeXBfRDR1NENCcVV0alotWFZTTWZaVUJMa1ZIUTFyc1g5RU9Zb2pNVGdhNnQ3Nnd3ZnJVRlJEWXFzVEdpOHZmb19uNmNzNlpaM3B3QkNUeVJyVWtBLXlHWEFYc0wzT3QxMTNZaDdGdVl4LTNZSFE0Q1M4aG9yUC16THlFX3lfVWFnUFJuSTBxRTg0RzNWUEFLY3RfbTlVeU1hbFA3ejZBNUpXaUVxNXlZczNrZGFnWU5oQUtGRi00SW1ORkI1VXQzZi01dy1zNGNOTWRFRzVDOE1EclpvNG5uSkFjQTAwZ2NLYkZzd2doZlJqZFp0c3JoLVJNTngxSEhyRGYxdlVuQ3FEMzNZckVaSkZweWhjc1lFZGVVRmtNa0xGdnhqTDA?oc=5",
+      "published_at": "2026-11-25T17:50:24+08:00",
+      "summary": "澎湖縣政府文化局115年文化創意教育推廣課程-樸植作工作室《銀合歡木刻筆》手作課程歡迎報名 澎湖e傳媒",
+      "query": "澎湖縣政府",
+      "fetched_at": "2026-12-04T17:56:22+08:00",
+      "extra": {
+        "domain": "phnes.net"
+      },
+      "topics": [
+        "節慶活動",
+        "政策補助",
+        "地方治理"
+      ],
+      "topics_ver": "2026-12-04.v2"
+    },
+    {
+      "id": "da0ba21c08eb83a9",
+      "source_type": "video",
+      "source_name": "澎湖縣選舉委員會",
+      "title": "澎湖縣馬公市第13屆市長選舉公辦政見發表會(第2場)",
+      "url": "https://www.youtube.com/watch?v=QC6heLA7ERA",
+      "published_at": "2026-11-25T17:55:54+08:00",
+      "summary": "",
+      "query": "馬公",
+      "fetched_at": "2026-12-04T17:56:08+08:00",
+      "extra": {
+        "video_id": "QC6heLA7ERA",
+        "views_text": "觀看次數：87次",
+        "published_text": "9 天前",
+        "views": 87
+      },
+      "topics": [
+        "地方治理"
+      ],
+      "topics_ver": "2026-12-04.v2"
+    }
+  ]
+}

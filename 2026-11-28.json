@@ -1,0 +1,263 @@
+{
+  "date": "2026-11-28",
+  "coverage": "backfill",
+  "generated_at": "2026-12-04T17:58:44+08:00",
+  "counts": {
+    "news": 12,
+    "social": 2
+  },
+  "items": [
+    {
+      "id": "4192b0fcdaf20b80",
+      "source_type": "news",
+      "source_name": "NOWnews今日新聞",
+      "title": "澎湖縣議員當選名單出爐！蘇育德最高票 民進黨奪4席、國民黨2席",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9wXzBncXdWaXdqaVNGYmd5ZnBXVFRNcjZ3a1BJQ0hjTFVaWTlMcFZqWGdwTlVUcTA1SG43OFR5UHNIM0ZiRVNKMnNnczPSAVJBVV95cUxPalpwak5BeDl3bkg3SEIwN3FQcmQxQVJoQnJ1MFRHQVpIa0RuTllmandoMDJ4VDBTazlFYVROWFdaRUw0WFZfOS1ZRDdpZ20tM2JR?oc=5",
+      "published_at": "2026-11-28T16:02:45+08:00",
+      "summary": "澎湖縣議員當選名單出爐！蘇育德最高票 民進黨奪4席、國民黨2席 NOWnews今日新聞",
+      "query": "澎湖",
+      "fetched_at": "2026-12-04T17:56:19+08:00",
+      "extra": {
+        "domain": "nownews.com"
+      },
+      "topics": [
+        "地方治理"
+      ],
+      "topics_ver": "2026-12-04.v2"
+    },
+    {
+      "id": "4010903bf3492cb8",
+      "source_type": "news",
+      "source_name": "Yahoo新聞",
+      "title": "不斷更新／澎湖陳振中破1.1萬票 暫時領先代夫出征吳淑瑾3149票",
+      "url": "https://news.google.com/rss/articles/CBMi_wJBVV95cUxQOVpPMGdOanRTTjNqUV9GbENWVnFCWmZNWGhsMVF2c3hDV0VsU3FuUE93X25fbTRCdkhmM0VEcGt4d0ZyUXJwa1U3Q1FldU1YNHpKWUJqVzFSbTA0MWU2bFVLQXlRaWVYUi03UnVZOUtJc2x0NC1vSlhGTm1rNGYxSmJZbVB2eDBQZHc1SDRjT08zZUM1aVdOMkpQNFpyTE5kbzhndTYzbWdjSDlYVWJSUURLQWlOV1FnWlQ2eDFNbTRwU0hETzYwdEM3T1BBRGtBWURBZHNUdWFMRlZlaGdjZzE4NWd4UnJnYktVQi1xWmRQVjdMU0xZdFJFcUpISWpJUGpjNHlnSVRNa0dwbEpLeWlsejhFeUxsaExOOWFna2hVVmpqN0d5dm5TdzRraHlWY2Q0TE9pS1JDaUNHTl8zem1LMzNOLXBIa3pqdzB4U0h5RVJodmtBYlJLcnp4Q2dNMFh2eGVXUFlIX1NhbHg0T2tHdmNsdi1rcmlPMEhqSQ?oc=5",
+      "published_at": "2026-11-28T17:59:00+08:00",
+      "summary": "不斷更新／澎湖陳振中破1.1萬票 暫時領先代夫出征吳淑瑾3149票 Yahoo新聞",
+      "query": "澎湖",
+      "fetched_at": "2026-12-04T17:56:19+08:00",
+      "extra": {
+        "domain": "tw.news.yahoo.com"
+      },
+      "topics": [],
+      "topics_ver": "2026-12-04.v2"
+    },
+    {
+      "id": "c49fafcd09092f0e",
+      "source_type": "news",
+      "source_name": "風傳媒",
+      "title": "幕後》賴清德為什麼丟澎湖？民進黨早有敗象 | 鍾秉哲 | VIP",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5Tb1JFd0NmUFNMaFctNjY1ZzdXRTNPUEhnZTZha1E3WXhfeDBlNTZSNm9lVHZxbXFpOVlMMVNUWkFVYkxrSlFFcWdyZzZmdw?oc=5",
+      "published_at": "2026-11-28T19:24:00+08:00",
+      "summary": "幕後》賴清德為什麼丟澎湖？民進黨早有敗象 | 鍾秉哲 | VIP 風傳媒",
+      "query": "澎湖",
+      "fetched_at": "2026-12-04T16:48:01+08:00",
+      "extra": {
+        "domain": "storm.mg"
+      },
+      "topics": [],
+      "topics_ver": "2026-12-04.v2"
+    },
+    {
+      "id": "21115f9e9fb0b3b5",
+      "source_type": "news",
+      "source_name": "中央社 CNA",
+      "title": "澎湖縣長選舉陳振中自行宣布當選| 政治",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9JeWlIeC1NREItWWt1SEhadUNwa0kwbFlRQ1Y3eUFPTEVURV91aFBLQ3Z5ZzBxa0NmSXdQZVVKUGNPWS02aVd3VmRSNmlOTkNBbEM2X0ZqTjhZbTM0SnI0?oc=5",
+      "published_at": "2026-11-28T19:31:00+08:00",
+      "summary": "澎湖縣長選舉陳振中自行宣布當選| 政治 中央社 CNA",
+      "query": "澎湖",
+      "fetched_at": "2026-12-04T17:56:19+08:00",
+      "extra": {
+        "domain": "cna.com.tw"
+      },
+      "topics": [
+        "地方治理"
+      ],
+      "topics_ver": "2026-12-04.v2"
+    },
+    {
+      "id": "05fb372da3c88ca2",
+      "source_type": "news",
+      "source_name": "自由時報",
+      "title": "陳振中自行宣布當選澎湖縣長",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5pU2M5ay16Q0NPdUNYejYxMVlBWWZYMVo0OWhseHY4MmJLSXBRdlRKejJST2tHUHN2RTZoSlE0b1V0TENTekwxWEhvOVJrMmNYUVVfV0FkcjVEdHE1S0lSUGw1SW9vUDDSAWxBVV95cUxNR0lwZGVLTUs3T2cwX21keEJCVGxVcDFMbnU2XzNmVmFSSHp4UlZITG1GdmR2Q3U4ck92eUw3MHhYNlJmSDdldlo0N1FjQUh3djk3dzdiNE5pZUY4U2k3akE2N1NqLXhGYjZKVTM?oc=5",
+      "published_at": "2026-11-28T19:39:01+08:00",
+      "summary": "陳振中自行宣布當選澎湖縣長 自由時報",
+      "query": "馬公",
+      "fetched_at": "2026-12-04T16:48:02+08:00",
+      "extra": {
+        "domain": "news.ltn.com.tw"
+      },
+      "topics": [
+        "地方治理"
+      ],
+      "topics_ver": "2026-12-04.v2"
+    },
+    {
+      "id": "8936ac99baf48b45",
+      "source_type": "news",
+      "source_name": "UDN",
+      "title": "馬公市長選舉民進黨守住江山黃健忠自行宣布當選連任| 2026九合一選舉",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1hY29Id3I2bDlWby1WSDN6LVhnXzZpMngxaWpLSUUwOW1yMVNqaWV4Mm9XRjRuUjFLTkVja09vTVBnMDJCWG5MQ2ljOS1KeDVzRlRxeHF3?oc=5",
+      "published_at": "2026-11-28T20:06:00+08:00",
+      "summary": "馬公市長選舉民進黨守住江山黃健忠自行宣布當選連任| 2026九合一選舉 UDN",
+      "query": "馬公",
+      "fetched_at": "2026-12-04T17:56:20+08:00",
+      "extra": {
+        "domain": "udn.com"
+      },
+      "topics": [
+        "地方治理"
+      ],
+      "topics_ver": "2026-12-04.v2"
+    },
+    {
+      "id": "dcc8d4208a75bc7f",
+      "source_type": "news",
+      "source_name": "udn",
+      "title": "馬公市長選舉民進黨守住江山 黃健忠自行宣布當選連任",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE05NlRvV0ZuRTBZeFBpVlpueDlMX040YTE4SllBRGhqd1ZwN0hzV1FFVmFDZFQ3WW9EeDBva0ZEVk1udk1nb1RnZUFLNGJ6V1Ji0gFWQVVfeXFMUDBYa1hKa0NjV1J6c2daTEhHRXJ1MFBuRlc5ampQbllYdGdOYzV3QzZGd2tlWlpFT2hPTkVtOEh6NFYtc1UwcDF6X0Q1ZW5LY2FDR1FmNWc?oc=5",
+      "published_at": "2026-11-28T20:06:19+08:00",
+      "summary": "馬公市長選舉民進黨守住江山 黃健忠自行宣布當選連任 udn",
+      "query": "馬公",
+      "fetched_at": "2026-12-04T16:48:02+08:00",
+      "extra": {
+        "domain": "udn.com"
+      },
+      "topics": [
+        "地方治理"
+      ],
+      "topics_ver": "2026-12-04.v2"
+    },
+    {
+      "id": "a9502a96bd4c296c",
+      "source_type": "news",
+      "source_name": "中央社 CNA",
+      "title": "澎湖縣綠地變藍天陳振中贏得縣長選舉| 政治",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE51Z2M0cXprS0tVSUttek9fQWNYR0F4QWI2aTBXd3Btd0FpYWs0d3g1NjBQTUtPNngyQ045YVU4YW5CMUZUY2t6Y01zaHBueVlsWWhUOFFBbmNwV1lobjZV?oc=5",
+      "published_at": "2026-11-28T20:18:00+08:00",
+      "summary": "澎湖縣綠地變藍天陳振中贏得縣長選舉| 政治 中央社 CNA",
+      "query": "澎湖",
+      "fetched_at": "2026-12-04T17:56:19+08:00",
+      "extra": {
+        "domain": "cna.com.tw"
+      },
+      "topics": [
+        "地方治理"
+      ],
+      "topics_ver": "2026-12-04.v2"
+    },
+    {
+      "id": "b39e51f425794f4d",
+      "source_type": "news",
+      "source_name": "蕃新聞",
+      "title": "天冷吃火鍋防諾羅病毒 澎湖縣府籲酒精消毒無效須肥皂洗手",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1GREVsQ3U1cWpfczJJUmM0S2VQVEg5MEZCLUVHUGs0X19oRnNGMkpqX29hTkdON2Y3amRycFY3bGlyZGdzbjdMZ2tsMVB4TnlUSWc?oc=5",
+      "published_at": "2026-11-28T20:34:10+08:00",
+      "summary": "天冷吃火鍋防諾羅病毒 澎湖縣府籲酒精消毒無效須肥皂洗手 蕃新聞",
+      "query": "澎湖縣政府",
+      "fetched_at": "2026-12-04T17:56:22+08:00",
+      "extra": {
+        "domain": "n.yam.com"
+      },
+      "topics": [
+        "餐飲美食",
+        "政策補助"
+      ],
+      "topics_ver": "2026-12-04.v2"
+    },
+    {
+      "id": "a1b5a59e0dbc4f58",
+      "source_type": "news",
+      "source_name": "Yahoo新聞",
+      "title": "選舉開票夜 馬公嵵裡傳出車輛衝入民宅車禍",
+      "url": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxNemxCaThGMnVkRG90bk9oZjBzeTJOZFNQYnc4aWhrOUM2bi1DUFJVcHdkeEpCdk5VbWlzenJxRmJDSGl5Y05nNzFyR084Y1RHZjhwMWZnQ2FoYUFkODlldHl1QUxQaUp5dTlUNnV2UFM1MF96V1liZEJzMHozTUVkaTlOeWU4RFIxVzkzS0l0V0ktZGkxeXdPU2d0Ni1vQnpKRDVLUTJ4QTYxa1pVVlBwbHVBWE96WnAwd3Fpd29MTURwek1ONWVsS1VSRnFzMl9sR09GaF9RR2ZGSWU1bFA0UTFhVmpJbnE5MVUycXhKMjF3X1VMVVAwbTRaNmtrM1B0al83VVRKRnpqdzZMbm1WZ0VCYlBhTGJzdDZvYXlZVlFyVG1FVDVQa2paOG4yNFhSOThzcHRXYVg?oc=5",
+      "published_at": "2026-11-28T22:22:42+08:00",
+      "summary": "選舉開票夜 馬公嵵裡傳出車輛衝入民宅車禍 Yahoo新聞",
+      "query": "馬公",
+      "fetched_at": "2026-12-04T17:56:20+08:00",
+      "extra": {
+        "domain": "tw.news.yahoo.com"
+      },
+      "topics": [
+        "交通運輸",
+        "地方治理"
+      ],
+      "topics_ver": "2026-12-04.v2"
+    },
+    {
+      "id": "1bfbec02e38c20cc",
+      "source_type": "news",
+      "source_name": "自由時報",
+      "title": "澎湖縣今年地方公職人員選舉 縣長、議員、鄉市長結果出爐",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9xSXFSeFozOG9JUFMyTG1Pd2RYMmtKTlFrRDFLSjlvUGxVcU5PaWZoYnp2QVV1bDFTMkxLMDZ1Ym85TnZaRW9qOGNSTGhYc2NkUmNZTUJNaEZLdExHSmE0NU5ueXBvaDUxc0HSAW9BVV95cUxNVk5VY2x3YWs1OHk4RjFoMzM1T0UxTmlPdnFSSkRZSlpKYTZHNXB4RVZNbnYyM0JmTUMxM0EzR2NHZ2g3djcwaHpnUHo1WWo2UC1jdFBCTnhESnhIa1hqN2poZHVjQkhHN0lfU3pBUTg?oc=5",
+      "published_at": "2026-11-28T22:42:08+08:00",
+      "summary": "澎湖縣今年地方公職人員選舉 縣長、議員、鄉市長結果出爐 自由時報",
+      "query": "澎湖",
+      "fetched_at": "2026-12-04T17:56:19+08:00",
+      "extra": {
+        "domain": "news.ltn.com.tw"
+      },
+      "topics": [
+        "地方治理"
+      ],
+      "topics_ver": "2026-12-04.v2"
+    },
+    {
+      "id": "07c3fb08098a8e36",
+      "source_type": "news",
+      "source_name": "Yahoo新聞",
+      "title": "投票日照樣抓賄選！望安主席涉賄案再逮樁腳 西嶼鄉代候選人交保",
+      "url": "https://news.google.com/rss/articles/CBMipgNBVV95cUxQOFNSTUNzQmJ1aHhhRjVuMjYwTGEtZjBVRUhhUmltOGJGbUItX3dyS2N0UGhHeUl3ckhfOVVNTDc4MGhsM0t5cU5zZUxtZHBVYmoxUkIyUDdFQWY4MVVLeHV4ZHhILU8zcGNOM0J1QWFZb3FDa2hzQ0NITjVUY0g0RkRJRzF3X3RaWEN0WlZubkI3dkJ5NURPS1hHQS1NNHR0OTZvN1VNdURFTWNWUWhtLVZsZXhRcmJ1TnFlSVBRUFM2dzRVc1pqbXdpTEtfZC14ZXU3UnJxNDJQc2haZG5Ba0ZpeDNMa3g5a2l3R0FtTGdxQld0b05CSEh1SkNTUE01dUhYSWp3Uk1DcklfbUFIRWEtNUdjSUJoZ1NOMzlkb281aV9oZEEzbjNoeGJxR3V0dXFKVDU1WENKazYtQTdUV081c1ZyLUVGSi1aSXJvUUpGc0hNQjFxS3hoR25MT0tPd2o3czdELUlDclh1X3R2ekJBLXJvUkU3OHNLZ2p6RTJjSXQ5V0lQUm8xM3kxdVRZUGFEUHFBVzY5RU9lenhUWk0tWGR4Zw?oc=5",
+      "published_at": "2026-11-28T23:26:43+08:00",
+      "summary": "投票日照樣抓賄選！望安主席涉賄案再逮樁腳 西嶼鄉代候選人交保 Yahoo新聞",
+      "query": "西嶼",
+      "fetched_at": "2026-12-04T17:56:34+08:00",
+      "extra": {
+        "domain": "tw.news.yahoo.com"
+      },
+      "topics": [
+        "地方治理"
+      ],
+      "topics_ver": "2026-12-04.v2"
+    },
+    {
+      "id": "c5765337fc167f29",
+      "source_type": "social",
+      "source_name": "PTT/WomenTalk",
+      "title": "Re: [討論] 2022年屏東 澎湖 台南是不是可惜了呢？",
+      "url": "https://www.ptt.cc/bbs/WomenTalk/M.1669610913.A.35E.html",
+      "published_at": "2026-11-28T00:00:00+08:00",
+      "summary": "",
+      "query": "搜尋",
+      "fetched_at": "2026-12-04T17:58:44+08:00",
+      "extra": {
+        "platform": "ptt",
+        "board": "WomenTalk",
+        "author": "jeanvanjohn",
+        "date_precision": "day"
+      },
+      "topics": [],
+      "topics_ver": "2026-12-04.v2"
+    },
+    {
+      "id": "04f4ae4f8b0ddea6",
+      "source_type": "social",
+      "source_name": "PTT/WomenTalk",
+      "title": "[討論] 2022年屏東 澎湖 台南是不是可惜了呢？",
+      "url": "https://www.ptt.cc/bbs/WomenTalk/M.1669605956.A.CC7.html",
+      "published_at": "2026-11-28T00:00:00+08:00",
+      "summary": "",
+      "query": "搜尋",
+      "fetched_at": "2026-12-04T17:58:44+08:00",
+      "extra": {
+        "platform": "ptt",
+        "board": "WomenTalk",
+        "author": "magicbook123",
+        "date_precision": "day"
+      },
+      "topics": [],
+      "topics_ver": "2026-12-04.v2"
+    }
+  ]
+}

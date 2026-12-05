@@ -1,0 +1,167 @@
+{
+  "generated_at": "2026-12-05T09:59:05+08:00",
+  "last_run_window": {
+    "start": "2026-12-04",
+    "end": "2026-12-05",
+    "days": 2
+  },
+  "range": {
+    "first": "2026-11-21",
+    "last": "2026-12-05"
+  },
+  "total": 328,
+  "by_type": {
+    "gov": 89,
+    "news": 220,
+    "video": 14,
+    "social": 4,
+    "blog": 1
+  },
+  "by_day": {
+    "2026-11-21": {
+      "count": 4,
+      "counts": {
+        "gov": 2,
+        "news": 1,
+        "video": 1
+      },
+      "coverage": "backfill"
+    },
+    "2026-11-22": {
+      "count": 4,
+      "counts": {
+        "news": 1,
+        "social": 1,
+        "video": 2
+      },
+      "coverage": "backfill"
+    },
+    "2026-11-23": {
+      "count": 29,
+      "counts": {
+        "gov": 20,
+        "news": 9
+      },
+      "coverage": "backfill"
+    },
+    "2026-11-24": {
+      "count": 12,
+      "counts": {
+        "gov": 9,
+        "news": 3
+      },
+      "coverage": "backfill"
+    },
+    "2026-11-25": {
+      "count": 17,
+      "counts": {
+        "gov": 12,
+        "news": 4,
+        "video": 1
+      },
+      "coverage": "backfill"
+    },
+    "2026-11-26": {
+      "count": 15,
+      "counts": {
+        "gov": 5,
+        "news": 10
+      },
+      "coverage": "backfill"
+    },
+    "2026-11-27": {
+      "count": 17,
+      "counts": {
+        "gov": 6,
+        "news": 11
+      },
+      "coverage": "backfill"
+    },
+    "2026-11-28": {
+      "count": 14,
+      "counts": {
+        "news": 12,
+        "social": 2
+      },
+      "coverage": "backfill"
+    },
+    "2026-11-29": {
+      "count": 11,
+      "counts": {
+        "news": 8,
+        "video": 3
+      },
+      "coverage": "backfill"
+    },
+    "2026-11-30": {
+      "count": 18,
+      "counts": {
+        "gov": 8,
+        "news": 10
+      },
+      "coverage": "backfill"
+    },
+    "2026-12-01": {
+      "count": 41,
+      "counts": {
+        "gov": 8,
+        "news": 31,
+        "video": 2
+      },
+      "coverage": "backfill"
+    },
+    "2026-12-02": {
+      "count": 18,
+      "counts": {
+        "gov": 4,
+        "news": 14
+      },
+      "coverage": "backfill"
+    },
+    "2026-12-03": {
+      "count": 58,
+      "counts": {
+        "blog": 1,
+        "gov": 8,
+        "news": 48,
+        "video": 1
+      },
+      "coverage": "live"
+    },
+    "2026-12-04": {
+      "count": 55,
+      "counts": {
+        "gov": 7,
+        "news": 44,
+        "social": 1,
+        "video": 3
+      },
+      "coverage": "live"
+    },
+    "2026-12-05": {
+      "count": 15,
+      "counts": {
+        "news": 14,
+        "video": 1
+      },
+      "coverage": "live"
+    }
+  },
+  "files": [
+    "2026-11-21.json",
+    "2026-11-22.json",
+    "2026-11-23.json",
+    "2026-11-24.json",
+    "2026-11-25.json",
+    "2026-11-26.json",
+    "2026-11-27.json",
+    "2026-11-28.json",
+    "2026-11-29.json",
+    "2026-11-30.json",
+    "2026-12-01.json",
+    "2026-12-02.json",
+    "2026-12-03.json",
+    "2026-12-04.json",
+    "2026-12-05.json"
+  ]
+}

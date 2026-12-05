@@ -1,0 +1,225 @@
+{
+  "date": "2026-11-24",
+  "coverage": "backfill",
+  "generated_at": "2026-12-04T17:58:44+08:00",
+  "counts": {
+    "gov": 9,
+    "news": 3
+  },
+  "items": [
+    {
+      "id": "b49ebc2a2781ee9c",
+      "source_type": "gov",
+      "source_name": "澎管處",
+      "title": "澎管處「116年度赤崁及吉貝碼頭船席位出租案」公告出租！",
+      "url": "https://www.penghu-nsa.gov.tw/ActivitiesDetailC001210.aspx?Cond=091bb50b-05e7-4ebc-94b1-f18c5a2e73ff",
+      "published_at": "2026-11-24T00:00:00+08:00",
+      "summary": "",
+      "query": "最新消息",
+      "fetched_at": "2026-12-04T17:57:11+08:00",
+      "extra": {
+        "agency": "澎湖國家風景區管理處"
+      },
+      "topics": [
+        "交通運輸",
+        "政策補助",
+        "景點地景"
+      ],
+      "topics_ver": "2026-12-04.v2"
+    },
+    {
+      "id": "975a120c8703a5b0",
+      "source_type": "gov",
+      "source_name": "澎湖縣政府",
+      "title": "冬至來澎湖捏雞母狗！南寮社區小旅行假日場次全數額滿 平日場次加碼送好禮",
+      "url": "https://www.penghu.gov.tw/ch/home.jsp?id=10088&act=view&dataserno=11511240012",
+      "published_at": "2026-11-24T08:00:00+08:00",
+      "summary": "澎湖縣政府推出「2026 Like澎湖・幸福慢旅」秋冬旅遊專案，結合在地社區特色，每月推出不同主題的小旅行。12月將由湖西鄉南寮社區接棒，推出「雞母狗捏捏樂」冬季農村小旅行，邀請旅客親手製作澎湖傳統冬至米食，跟著在地居民走進聚落，認識澎湖人在東北季風下的農村生活與文化特色。本次遊程共規劃10場次，目前已有4場全數額滿，其餘場次尚有名額。 縣府表示，「雞母狗」是澎湖特有的傳統冬至米食，也是許多澎湖人從小到大的節慶記憶。此次遊程由南寮社區居民帶領旅客揉米糰、捏雞母狗，透過親手製作不同造型的米食，認識澎湖的冬至習俗。除了手作體驗，旅客也將走訪硓𥑮石古厝、傳統菜宅、雞母狗公園及許返古宅小法文物館，了解澎湖居民如何運用在地石材砌築石牆，抵擋冬季強勁的東北季風，讓農作物得以生長，從聚落建築及農村生活中認識澎湖人的生活智慧。 南寮社區近年透過居民共同參與社區營造，將回收的漁業浮球重新布置，打造色彩繽紛的",
+      "query": "rss",
+      "fetched_at": "2026-12-04T17:57:44+08:00",
+      "extra": {
+        "agency": "澎湖縣政府"
+      },
+      "topics": [],
+      "topics_ver": "2026-12-04.v2"
+    },
+    {
+      "id": "8ad43fb55d863133",
+      "source_type": "gov",
+      "source_name": "澎湖縣政府",
+      "title": "澎湖縣「第四屆金牌農村競賽」縣內初賽評選結果出爐",
+      "url": "https://www.penghu.gov.tw/ch/home.jsp?id=10088&act=view&dataserno=11511240011",
+      "published_at": "2026-11-24T08:00:00+08:00",
+      "summary": "澎湖縣「第四屆金牌農村競賽」縣內初賽評選結果出爐！經評審委員審查書面資料，選出菓葉及山水社區進行實地評選，最後由湖西鄉菓葉社區發展協會獲得金牌，將代表澎湖縣參加全國決賽。 獲獎名單如下： •金牌：湖西鄉菓葉社區發展協會 •銀牌：馬公市山水社區發展協會 •佳作：湖西鄉南寮社區發展協會 •佳作：湖西鄉鼎灣社區發展協會 •佳作：湖西鄉青螺社區發展協會 恭喜所有獲獎社區，感謝各社區長期投入農村再生工作，凝聚居民力量，展現澎湖農村的特色與活力。 澎湖縣政府將持續支持社區推動農村再生，攜手營造具地方特色與永續發展潛力的農村環境。",
+      "query": "rss",
+      "fetched_at": "2026-12-04T17:57:44+08:00",
+      "extra": {
+        "agency": "澎湖縣政府"
+      },
+      "topics": [
+        "節慶活動"
+      ],
+      "topics_ver": "2026-12-04.v2"
+    },
+    {
+      "id": "9b9c17adb8a17e1c",
+      "source_type": "gov",
+      "source_name": "澎湖縣政府",
+      "title": "澎湖動力小船測驗訂於116年1月23日至24日辦理，即日起至115年12月15日旅遊處受理報名。",
+      "url": "https://www.penghu.gov.tw/ch/home.jsp?id=10088&act=view&dataserno=11511240010",
+      "published_at": "2026-11-24T08:00:00+08:00",
+      "summary": "澎湖縣政府為服務鄉親，115年9月至10月由旅遊處協助港口總工會擔任動力小船考照上課紙本報名窗口，鄉親報名踴躍，至115年10月23日報名截止，總計161人報名上課（其中營業用92人、自用59人、自用不識字10人），相關學、術科訓練課程已於115年11月19日完成，交通部航港局並訂於116年1月23日至24日辦理澎湖區動力小船測驗。 交通部航港局日前公告辦理115年澎湖區動力小船測驗訂於116年1月23日至24日於文光國中電腦教室及馬公第三漁港碼頭水域辦理（營業用、自用、二等遊艇及自用不識字同時辦理），主辦單位港口總工會已公告動力小船報名測驗辦法，旅遊處為服務在地鄉親協助受理報名。針對1年內需要補考者（查詢是否符合名單可致電港口總工會詢問），以及透過資格認定可直接考試者（如動力小船結訓證書、相關科系畢業證書、漁船服務經歷證明書(詳洽漁會及農漁局辦理)漁船三等船長執業證書等），即日起至115",
+      "query": "rss",
+      "fetched_at": "2026-12-04T17:57:44+08:00",
+      "extra": {
+        "agency": "澎湖縣政府"
+      },
+      "topics": [
+        "節慶活動",
+        "景點地景"
+      ],
+      "topics_ver": "2026-12-04.v2"
+    },
+    {
+      "id": "0670ba69cb488eee",
+      "source_type": "gov",
+      "source_name": "澎湖縣政府",
+      "title": "確保選舉期間供電穩定 消防局辦理七美發電廠救災演練",
+      "url": "https://www.penghu.gov.tw/ch/home.jsp?id=10088&act=view&dataserno=11511240005",
+      "published_at": "2026-11-24T08:00:00+08:00",
+      "summary": "九合一地方選舉將屆，為強化離島重要民生基礎設施的災害應變能力，消防局七美分隊於24日結合台灣電力公司七美發電廠，共同舉辦消防搶救演練，以確保選舉期間供電穩定。由於七美鄉地處偏遠離島，一旦發電廠發生火災，不僅影響全島民生用電，更考驗第一線救災能量。本次演練模擬廠區機組因故起火並伴隨濃煙竄出，台電人員立即啟動自衛消防編組，進行初期滅火、人員疏散及關鍵電力設備緊急斷電，展現良好的自主防災機制。 消防人員獲報抵達現場後，隨即與廠方保安監督人進行情資交接，確認現場已確實斷電及危險物品（如重油槽區）相關位置，避免救災人員發生感電或油料復燃風險。迅速部署水線後，運用泡沫滅火設備針對油類火災進行壓制，並派遣搜救小組著全套防護裝備進入火場執行人命搜救與排煙作業，同時架設移動式幫浦進行長距離水源中繼，確保偏遠地區救災水源無虞，整體搶救過程緊湊逼真。 消防局表示，透過此次跨單位實兵演練，不僅有效驗證七美發電廠自",
+      "query": "rss",
+      "fetched_at": "2026-12-04T17:57:44+08:00",
+      "extra": {
+        "agency": "澎湖縣政府"
+      },
+      "topics": [
+        "地方治理"
+      ],
+      "topics_ver": "2026-12-04.v2"
+    },
+    {
+      "id": "3e38766e6586455e",
+      "source_type": "gov",
+      "source_name": "澎湖縣政府",
+      "title": "選戰倒數！白沙警嚴陣以待周延部署、嚴查賄選守護民主",
+      "url": "https://www.penghu.gov.tw/ch/home.jsp?id=10088&act=view&dataserno=11511240004",
+      "published_at": "2026-11-24T08:00:00+08:00",
+      "summary": "隨著115年地方公職人員選舉投票日逐漸接近，選務工作進入最後關鍵階段，為確保選舉期間治安平穩、交通順暢及投開票作業安全，白沙分局已全面啟動選舉安全維護整備工作，全體員警嚴陣以待，針對各項選舉勤務及反賄選工作進行周延規劃與縝密部署，以堅定執法立場，維護公平、公正、公開的選舉環境。 白沙分局表示，選舉期間勤務規劃以維護選舉秩序及確保民眾安全為核心，針對選前治安維護、候選人競選活動安全、集會遊行秩序、重要處所巡守，以及投開票所安全維護等工作，均已妥善規劃勤務編排，並強化各派出所橫向聯繫與機動應變能力，確保各項勤務無縫接軌。在反賄選方面，分局持續透過社區宣導、警民互動及各項勤務場合，向民眾宣導賄選相關法令，鼓勵民眾勇於檢舉不法，並提醒切勿因一時利益觸法，共同抵制賄選，守護民主選舉價值。 分局長李幸芳表示，選舉勤務責任重大，全體同仁務必提高警覺、恪遵勤務紀律，秉持行政中立及公正執法精神，落實各項勤務",
+      "query": "rss",
+      "fetched_at": "2026-12-04T17:57:44+08:00",
+      "extra": {
+        "agency": "澎湖縣政府"
+      },
+      "topics": [],
+      "topics_ver": "2026-12-04.v2"
+    },
+    {
+      "id": "628e906eff352c8a",
+      "source_type": "gov",
+      "source_name": "澎湖縣政府",
+      "title": "中華路地下油管工程施工 零路東、西線公車將配合改道行駛",
+      "url": "https://www.penghu.gov.tw/ch/home.jsp?id=10088&act=view&dataserno=11511240001",
+      "published_at": "2026-11-24T08:00:00+08:00",
+      "summary": "車船處表示，因應中華路地下油管汰舊換新工程，預定自115年11月30日起施工，工期約1個月。施工單位將視工程進度實施中華路與林森路口交通管制，零路東、西線公車屆時將配合調整行駛路線。 車船處指出，中華路與林森路口封閉期間，零路東線改行北辰街、水源路、新村路、光復路、三多路及林森路，暫不停靠「陽明站」及「林森路南站」；零路西線則由林森路北站改行三多路、六合路及中華路，至陽明站恢復原路線，暫不停靠「林森路南站」。 暫不停靠站點及建議替代候車站如下： 陽明站：搭乘零路東線的民眾，請改至「北辰市場站」候車；零路西線仍維持停靠陽明站。 林森路南站：搭乘零路東、西線的民眾，請改至「三多路站」候車。 車船處提醒，本次改道將依施工進度及現場道路封閉情形實施，並非自11月30日起全面改道。實際改道日期及停靠站點調整，將提前透過智慧站牌、本處官方網站及Facebook粉絲專頁公告，請民眾留意最新資訊，提前規劃",
+      "query": "rss",
+      "fetched_at": "2026-12-04T17:57:44+08:00",
+      "extra": {
+        "agency": "澎湖縣政府"
+      },
+      "topics": [
+        "交通運輸"
+      ],
+      "topics_ver": "2026-12-04.v2"
+    },
+    {
+      "id": "76680f9ef6ca2f02",
+      "source_type": "gov",
+      "source_name": "澎湖縣政府",
+      "title": "【交通船公告】11/24 南海之星 固定航班 提早返航",
+      "url": "https://www.penghu.gov.tw/ch/home.jsp?id=10088&act=view&dataserno=202611240001",
+      "published_at": "2026-11-24T08:00:00+08:00",
+      "summary": "今（24）日 南海之星 因受東北季風影響，中午過後風浪逐漸增強，為確保航行安全，提早返航 七美→馬公 回程時間提早至12:30 望安→馬公 回程時間提早至13:30",
+      "query": "rss",
+      "fetched_at": "2026-12-04T17:57:44+08:00",
+      "extra": {
+        "agency": "澎湖縣政府"
+      },
+      "topics": [
+        "交通運輸",
+        "政策補助"
+      ],
+      "topics_ver": "2026-12-04.v2"
+    },
+    {
+      "id": "eaebd880f286e0bd",
+      "source_type": "gov",
+      "source_name": "澎湖縣政府",
+      "title": "轉知-財團法人感恩社會福利基金會協力各縣市政府教育局深化學生輔導工作，辦理116年度【青少年情緒輔導諮商專案】，請參照。",
+      "url": "https://www.penghu.gov.tw/ch/home.jsp?id=10088&act=view&dataserno=202611240017",
+      "published_at": "2026-11-24T08:00:00+08:00",
+      "summary": "1.本會欲結合貴局、處學生輔導諮商中心，共同補助國內公私立國小、國中、高中職校學生輔導資源，協助學生穩定就學，特定本辦法，如附件 2.本辦法輔助學生輔導諮商中心專管費用、學校辦理團體輔導工作坊、個別心理諮商所需經費，每校以不超過新臺幣壹拾伍萬元為限。 3.另訂於115年12月09日(三)13:30時，辦理專案線上說明會，敬邀貴局、學生輔導諮商中心、學校輔導室派員參與，說明會議程及報名入口請至本會管網查閱。",
+      "query": "rss",
+      "fetched_at": "2026-12-04T17:57:44+08:00",
+      "extra": {
+        "agency": "澎湖縣政府"
+      },
+      "topics": [],
+      "topics_ver": "2026-12-04.v2"
+    },
+    {
+      "id": "9691ece499fd6297",
+      "source_type": "news",
+      "source_name": "澎湖e傳媒",
+      "title": "強化選舉消防安全 西嶼鄉計票中心實地災防演練",
+      "url": "https://news.google.com/rss/articles/CBMitwJBVV95cUxQUXctV2Q1bzd4TjFabjI4Z3BIRm5qUXpoVTFEZjd4VkZ3Z2IzSklYTkVSSVRuM0E4dUpINHUtRjZWTkRfMzBTYU5BcU5qTkJ3WUdMbnhhZ3RfQlZEV1A2TmhIaGlIbkE4dTlrWjNTS3h5bmZkd3F4V0lZWnJlVEhvdXNKWU1WYjE3TzduY1VlXzNBYjRXZlJONmhLUTQtS3JfcXFGeEppZV8zanh1X1RreHhrYTl1RU1wU0NvVlBoa210Nk1Zek9PSFpiWmhNalVmbThKT0JZbEtFbkY0bFJqbU96dzlvVlRNZjZQNTMxYmZaVS0ybzQ1cTRrRlFjS3pvYkRUM0pVcVNmZ3ZCVXJhQUhja3Q1cFFaYzk1TGxXZXYtMHBMcUxzdnYya2lsYjNnZC1KSllJZw?oc=5",
+      "published_at": "2026-11-24T00:07:06+08:00",
+      "summary": "強化選舉消防安全 西嶼鄉計票中心實地災防演練 澎湖e傳媒",
+      "query": "西嶼",
+      "fetched_at": "2026-12-04T17:56:34+08:00",
+      "extra": {
+        "domain": "phnes.net"
+      },
+      "topics": [
+        "地方治理"
+      ],
+      "topics_ver": "2026-12-04.v2"
+    },
+    {
+      "id": "9b7b95993c2830c6",
+      "source_type": "news",
+      "source_name": "澎湖日報",
+      "title": "洪棟霖馬公市長政見發表 為自己家鄉做事是我最大的榮幸",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5TcnNiV191c21XY19DeW1WMkRRcjZCWkRSOE1RMWdPeEUyQ0JoelJHNE5xUEJSRndMQnp4SkRIamc4a1R4Q1ZaYmZRWmF2YWtHbkZBYXgtYllkTC1SRjFhRzVhYnFuRU95b2hn?oc=5",
+      "published_at": "2026-11-24T07:22:09+08:00",
+      "summary": "洪棟霖馬公市長政見發表 為自己家鄉做事是我最大的榮幸 澎湖日報",
+      "query": "馬公",
+      "fetched_at": "2026-12-04T17:56:20+08:00",
+      "extra": {
+        "domain": "penghudaily.blogspot.com"
+      },
+      "topics": [
+        "地方治理"
+      ],
+      "topics_ver": "2026-12-04.v2"
+    },
+    {
+      "id": "81eae33db7b55b23",
+      "source_type": "news",
+      "source_name": "自由健康網",
+      "title": "跨海守護澎湖囝仔 澎湖縣政府攜手馬偕醫療體系照護離島兒童健康",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1QN05nQ3FWLWxfRWFKM2R6a1lxLVA1WS1YWExKbkRmcExuZF9ZQU1pbVgySnFQc2pwMUdJaTF5NGNRLU5ieTROV0ZEMngzYnpkb2laQVJiVGR4dV9hU0F5WmowdHA?oc=5",
+      "published_at": "2026-11-24T13:35:00+08:00",
+      "summary": "跨海守護澎湖囝仔 澎湖縣政府攜手馬偕醫療體系照護離島兒童健康 自由健康網",
+      "query": "澎湖縣政府",
+      "fetched_at": "2026-12-04T17:56:22+08:00",
+      "extra": {
+        "domain": "health.ltn.com.tw"
+      },
+      "topics": [
+        "政策補助"
+      ],
+      "topics_ver": "2026-12-04.v2"
+    }
+  ]
+}
