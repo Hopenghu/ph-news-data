@@ -1,110 +1,110 @@
 {
- "updated_at": "2026-12-05 14:30",
+ "updated_at": "2026-12-06 07:58",
  "place": "澎湖・馬公",
  "days": [
-  {
-   "date": "2026-12-05",
-   "weekday": "週六",
-   "month_day": "12/5",
-   "tmax": 25.7,
-   "tmin": 23.4,
-   "pop": 0,
-   "wind": 20.1,
-   "gust": 27.0,
-   "code": 3,
-   "text": "陰",
-   "wave": 1.6,
-   "period": 5.65,
-   "risk": "風浪稍強，搭船易暈、浮潛能見度受影響，行程留點緩衝。"
-  },
   {
    "date": "2026-12-06",
    "weekday": "週日",
    "month_day": "12/6",
-   "tmax": 26.6,
-   "tmin": 25.3,
-   "pop": 14,
-   "wind": 39.8,
-   "gust": 49.0,
-   "code": 3,
-   "text": "陰",
-   "wave": 1.46,
-   "period": 5.15,
+   "tmax": 26.5,
+   "tmin": 25.9,
+   "pop": 24,
+   "wind": 40.9,
+   "gust": 50.8,
+   "code": 51,
+   "text": "毛毛雨",
+   "wave": 1.58,
+   "period": 5.1,
    "risk": "風浪稍強，搭船易暈、浮潛能見度受影響，行程留點緩衝。"
   },
   {
    "date": "2026-12-07",
    "weekday": "週一",
    "month_day": "12/7",
-   "tmax": 26.6,
+   "tmax": 26.4,
    "tmin": 25.9,
-   "pop": 2,
-   "wind": 35.3,
-   "gust": 43.9,
+   "pop": 8,
+   "wind": 33.6,
+   "gust": 41.4,
    "code": 3,
    "text": "陰",
-   "wave": 1.12,
-   "period": 4.5,
+   "wave": 1.2,
+   "period": 4.55,
    "risk": "海況平穩，適合跳島與水上活動。"
   },
   {
    "date": "2026-12-08",
    "weekday": "週二",
    "month_day": "12/8",
-   "tmax": 26.3,
+   "tmax": 26.2,
    "tmin": 25.7,
-   "pop": 8,
-   "wind": 27.6,
-   "gust": 34.9,
+   "pop": 2,
+   "wind": 30.8,
+   "gust": 38.2,
    "code": 3,
    "text": "陰",
-   "wave": 0.92,
-   "period": 4.3,
+   "wave": 1.02,
+   "period": 4.35,
    "risk": "海況平穩，適合跳島與水上活動。"
   },
   {
    "date": "2026-12-09",
    "weekday": "週三",
    "month_day": "12/9",
-   "tmax": 25.8,
-   "tmin": 24.4,
-   "pop": 32,
-   "wind": 46.4,
-   "gust": 60.1,
+   "tmax": 25.9,
+   "tmin": 24.0,
+   "pop": 25,
+   "wind": 41.7,
+   "gust": 54.7,
    "code": 51,
    "text": "毛毛雨",
-   "wave": 1.6,
-   "period": 5.55,
-   "risk": "風浪偏大，船班可能停航，跳島與浮潛建議改期或先問業者。"
+   "wave": 1.46,
+   "period": 5.3,
+   "risk": "風浪稍強，搭船易暈、浮潛能見度受影響，行程留點緩衝。"
   },
   {
    "date": "2026-12-10",
    "weekday": "週四",
    "month_day": "12/10",
-   "tmax": 24.7,
+   "tmax": 24.5,
    "tmin": 23.1,
-   "pop": 26,
-   "wind": 50.4,
-   "gust": 67.7,
+   "pop": 44,
+   "wind": 48.9,
+   "gust": 64.1,
    "code": 3,
    "text": "陰",
-   "wave": 2.02,
-   "period": 6.0,
+   "wave": 2.14,
+   "period": 6.15,
    "risk": "風浪偏大，船班可能停航，跳島與浮潛建議改期或先問業者。"
   },
   {
    "date": "2026-12-11",
    "weekday": "週五",
    "month_day": "12/11",
-   "tmax": 24.1,
-   "tmin": 23.2,
-   "pop": 22,
-   "wind": 49.4,
-   "gust": 64.1,
+   "tmax": 23.9,
+   "tmin": 22.8,
+   "pop": 27,
+   "wind": 54.9,
+   "gust": 71.3,
    "code": 3,
    "text": "陰",
-   "wave": 2.08,
-   "period": 6.05,
+   "wave": 2.18,
+   "period": 6.25,
+   "risk": "風浪偏大，船班可能停航，跳島與浮潛建議改期或先問業者。"
+  },
+  {
+   "date": "2026-12-12",
+   "weekday": "週六",
+   "month_day": "12/12",
+   "tmax": 24.4,
+   "tmin": 23.3,
+   "pop": 18,
+   "wind": 52.8,
+   "gust": 70.9,
+   "code": 2,
+   "text": "多雲",
+   "wave": 2.16,
+   "period": 6.1,
    "risk": "風浪偏大，船班可能停航，跳島與浮潛建議改期或先問業者。"
   }
  ],
@@ -113,32 +113,6 @@
   "reason": "",
   "site": "澎湖縣馬公市",
   "days": [
-   {
-    "date": "2026-12-05",
-    "range": "小潮",
-    "times": [
-     {
-      "time": "02:21",
-      "type": "乾潮",
-      "height": -102
-     },
-     {
-      "time": "08:36",
-      "type": "滿潮",
-      "height": 88
-     },
-     {
-      "time": "14:27",
-      "type": "乾潮",
-      "height": -63
-     },
-     {
-      "time": "20:36",
-      "type": "滿潮",
-      "height": 104
-     }
-    ]
-   },
    {
     "date": "2026-12-06",
     "range": "小潮",
@@ -190,33 +164,35 @@
       "height": 106
      }
     ]
+   },
+   {
+    "date": "2026-12-08",
+    "range": "小潮",
+    "times": [
+     {
+      "time": "04:44",
+      "type": "乾潮",
+      "height": -137
+     },
+     {
+      "time": "11:12",
+      "type": "滿潮",
+      "height": 103
+     },
+     {
+      "time": "16:45",
+      "type": "乾潮",
+      "height": -51
+     },
+     {
+      "time": "22:39",
+      "type": "滿潮",
+      "height": 106
+     }
+    ]
    }
   ],
   "items": [
-   {
-    "date": "2026-12-05",
-    "time": "02:21",
-    "type": "乾潮",
-    "height": -102
-   },
-   {
-    "date": "2026-12-05",
-    "time": "08:36",
-    "type": "滿潮",
-    "height": 88
-   },
-   {
-    "date": "2026-12-05",
-    "time": "14:27",
-    "type": "乾潮",
-    "height": -63
-   },
-   {
-    "date": "2026-12-05",
-    "time": "20:36",
-    "type": "滿潮",
-    "height": 104
-   },
    {
     "date": "2026-12-06",
     "time": "03:16",
@@ -264,13 +240,37 @@
     "time": "22:03",
     "type": "滿潮",
     "height": 106
+   },
+   {
+    "date": "2026-12-08",
+    "time": "04:44",
+    "type": "乾潮",
+    "height": -137
+   },
+   {
+    "date": "2026-12-08",
+    "time": "11:12",
+    "type": "滿潮",
+    "height": 103
+   },
+   {
+    "date": "2026-12-08",
+    "time": "16:45",
+    "type": "乾潮",
+    "height": -51
+   },
+   {
+    "date": "2026-12-08",
+    "time": "22:39",
+    "type": "滿潮",
+    "height": 106
    }
   ]
  },
  "ships": {
   "ok": true,
   "reason": "",
-  "updated_at": "12-05 14:29",
+  "updated_at": "12-06 07:57",
   "items": [],
   "schedule": [
    {
@@ -321,14 +321,14 @@
  "air": {
   "ok": false,
   "reason": "TDX 限流或查無航班資料",
-  "updated_at": "12-05 14:29",
+  "updated_at": "12-06 07:58",
   "departures": [],
   "arrivals": []
  },
  "bus": {
   "ok": true,
   "reason": "",
-  "updated_at": "12-05 14:30",
+  "updated_at": "12-06 07:58",
   "routes": [
    {
     "id": "0806",
@@ -425,7 +425,12 @@
      }
     ],
     "pdfs": {},
-    "live": []
+    "live": [
+     {
+      "s": "馬公分局站",
+      "m": 1
+     }
+    ]
    },
    {
     "id": "0762",
@@ -507,7 +512,12 @@
      }
     ],
     "pdfs": {},
-    "live": []
+    "live": [
+     {
+      "s": "中屯國小",
+      "m": 1
+     }
+    ]
    },
    {
     "id": "0766",
@@ -572,7 +582,7 @@
     "live": [
      {
       "s": "北辰小郵局",
-      "m": 18
+      "m": 16
      }
     ]
    },
@@ -674,7 +684,12 @@
      }
     ],
     "pdfs": {},
-    "live": []
+    "live": [
+     {
+      "s": "縣政府站",
+      "m": 1
+     }
+    ]
    },
    {
     "id": "0768",
@@ -894,7 +909,11 @@
     "pdfs": {},
     "live": [
      {
-      "s": "山水東站",
+      "s": "五德營區站",
+      "m": 1
+     },
+     {
+      "s": "菜園營區站",
       "m": 1
      }
     ]
@@ -955,10 +974,22 @@
      }
     ],
     "pdfs": {},
-    "live": []
+    "live": [
+     {
+      "s": "文澳祖師廟",
+      "m": 1
+     }
+    ]
    }
   ],
-  "official": "https://www.phpto.gov.tw/home.jsp?id=29"
+  "official": "https://www.phpto.gov.tw/home.jsp?id=29",
+  "trip": {
+   "ok": false,
+   "reason": "台灣好行時刻表取不到",
+   "updated_at": "12-06 07:58",
+   "routes": [],
+   "official": "https://www.taiwantrip.com.tw/Frontend/Route/Select_p?RouteID=R0031"
+  }
  },
  "links": [
   {
