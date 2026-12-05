@@ -1,0 +1,64 @@
+name: 澎湖資料每日更新
+
+on:
+  schedule:
+    # 22:40 UTC = 06:40 台灣時間
+    - cron: "40 22 * * *"
+  workflow_dispatch:
+  push:
+    paths:
+      - ".github/workflows/daily.yml"
+
+permissions:
+  contents: write
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: 安裝依賴
+        run: pip install --quiet requests feedparser beautifulsoup4 lxml
+
+      - name: 抓取最近 2 天
+        env:
+          CWA_API_KEY: ${{ secrets.CWA_API_KEY }}
+          TDX_CLIENT_ID: ${{ secrets.TDX_CLIENT_ID }}
+          TDX_CLIENT_SECRET: ${{ secrets.TDX_CLIENT_SECRET }}
+        run: |
+          python penghu_daily.py --days 2 2>&1 | tail -40
+          echo "::notice::抓取完成"
+
+      - name: 更新人氣池
+        run: python build_pool.py 2>&1 | tail -20 || echo "人氣池失敗，沿用舊檔"
+
+      - name: 更新旅遊工具（天氣／潮汐／船班）
+        env:
+          CWA_API_KEY: ${{ secrets.CWA_API_KEY }}
+          TDX_CLIENT_ID: ${{ secrets.TDX_CLIENT_ID }}
+          TDX_CLIENT_SECRET: ${{ secrets.TDX_CLIENT_SECRET }}
+        run: |
+          if [ -z "${CWA_API_KEY}" ]; then
+            echo "::warning::未設定 CWA_API_KEY，跳過旅遊工具，保留現有 tools.json"
+            exit 0
+          fi
+          python build_tools.py 2>&1 | tail -20 || echo "旅遊工具失敗，沿用舊檔"
+
+      - name: 提交並推送
+        run: |
+          git config user.name "penghu-bot"
+          git config user.email "penghu-bot@users.noreply.github.com"
+          git add data/
+          if git diff --cached --quiet; then
+            echo "::notice::資料無變化，不提交"
+            exit 0
+          fi
+          git commit -m "data: $(date -u '+%F') 每日更新"
+          git push
