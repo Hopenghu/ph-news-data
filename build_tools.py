@@ -471,6 +471,72 @@ def bus():
             "official": "https://www.phpto.gov.tw/home.jsp?id=29"}
 
 
+TT_BASE = "https://www.taiwantrip.com.tw/Frontend/Bustime/TimeTable/"
+TT_ROUTES = [("R0031", "媽宮北環線"), ("R0060", "媽宮湖西線"),
+             ("R0106", "媽宮澎南線"), ("R0112", "澎湖空港快線")]
+TT_TIME = re.compile(r"^\d{1,2}:\d{2}$")
+
+
+def twtrip():
+    """台灣好行澎湖 4 線時刻表：直接解析官方時刻頁（不用點進『時刻與票價』）。
+
+    時刻頁是伺服器端渲染：每個 tab-pane（平日 weekdays／假日 holiday）內有
+    去程／回程各一張 table.t_schedule，欄位為 班次｜備註｜逐站時間。
+    這裡只留發車時刻、到終點時刻與備註，足以判斷搭哪一班。
+    """
+    if requests is None:
+        return {"ok": False, "reason": "缺 requests", "routes": []}
+    out = []
+    for rid, name in TT_ROUTES:
+        url = TT_BASE + rid
+        try:
+            from bs4 import BeautifulSoup
+            r = requests.get(url, timeout=25, headers={"User-Agent": UA}, verify=False)
+            soup = BeautifulSoup(r.text, "html.parser")
+        except Exception:
+            continue
+        dirs = []
+        for pane in soup.select("div.tab-pane"):
+            day = {"weekdays": "平日", "holiday": "假日"}.get(pane.get("id"))
+            if not day:
+                continue
+            for t in pane.select("table.t_schedule"):
+                head = t.find_previous(class_="schedule_head")
+                ht = head.get_text(" ", strip=True) if head else ""
+                to = ht.split("往", 1)[1].strip() if "往" in ht else ""
+                trips = []
+                for tr in t.select("tbody tr"):
+                    tds = tr.find_all("td")
+                    if len(tds) < 4:
+                        continue
+                    times = [td.get_text(strip=True) for td in tds[2:]]
+                    times = [x for x in times if TT_TIME.match(x)]
+                    if not times:
+                        continue
+                    note = "、".join(dict.fromkeys(
+                        b["title"] for b in tr.select("[title]") if b.get("title")))
+                    trips.append([times[0], times[-1], note])
+                if not trips:
+                    continue
+                dirs.append({"d": 1 if "回程" in ht else 0, "day": day, "to": to,
+                             "stops": len(t.select("thead th")) - 2,
+                             "trips": trips})
+        if not dirs:
+            continue
+        if {d["day"] for d in dirs} == {"平日"}:          # 只登平日＝每天同一張表
+            for d in dirs:
+                d["day"] = "每日"
+        dirs.sort(key=lambda x: (x["day"], x["d"]))
+        out.append({"id": rid, "name": name, "dirs": dirs,
+                    "url": url,
+                    "fare": "https://www.taiwantrip.com.tw/Frontend/Route/Select_p?RouteID=" + rid})
+    return {"ok": bool(out),
+            "reason": "" if out else "台灣好行時刻表取不到",
+            "updated_at": _now().strftime("%m-%d %H:%M"),
+            "routes": out,
+            "official": "https://www.taiwantrip.com.tw/Frontend/Route/Select_p?RouteID=R0031"}
+
+
 def risk(day_wx, day_sea):
     """一句話的海象風險提示：澎湖的船班、浮潛、跳島都吃風浪"""
     if not day_wx or not day_sea:
@@ -496,6 +562,7 @@ def main():
     wx, sea, td, sh = weather(), marine(), tide(), ships()
     fl = air()
     bs = bus()
+    tt = twtrip()
     old = _prev()
     # TDX 免費方案限流很緊：這次抓不到就沿用上一次成功的船班，不要讓頁面空掉
     if not bs.get("ok"):
@@ -510,6 +577,7 @@ def main():
         prev = old.get("tide") or {}
         if prev.get("ok") and prev.get("days"):
             td = dict(prev, stale=True)
+    bs["trip"] = tt
     days = []
     for day in wx:
         d = date.fromisoformat(day)
