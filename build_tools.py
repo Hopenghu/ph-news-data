@@ -486,13 +486,28 @@ def twtrip():
     """
     if requests is None:
         return {"ok": False, "reason": "缺 requests", "routes": []}
-    out = []
+    out, errs = [], []
     for rid, name in TT_ROUTES:
         url = TT_BASE + rid
+        html = ""
+        for _ in range(2):
+            try:
+                r = requests.get(url, timeout=25, verify=False, headers={
+                    "User-Agent": UA,
+                    "Accept": "text/html,application/xhtml+xml",
+                    "Accept-Language": "zh-TW,zh;q=0.9"})
+                if r.status_code == 200 and "t_schedule" in r.text:
+                    html = r.text
+                    break
+                errs.append("%s HTTP %s" % (rid, r.status_code))
+            except Exception as e:
+                errs.append("%s %s" % (rid, type(e).__name__))
+            time.sleep(2)
+        if not html:
+            continue
         try:
             from bs4 import BeautifulSoup
-            r = requests.get(url, timeout=25, headers={"User-Agent": UA}, verify=False)
-            soup = BeautifulSoup(r.text, "html.parser")
+            soup = BeautifulSoup(html, "html.parser")
         except Exception:
             continue
         dirs = []
@@ -531,7 +546,8 @@ def twtrip():
                     "url": url,
                     "fare": "https://www.taiwantrip.com.tw/Frontend/Route/Select_p?RouteID=" + rid})
     return {"ok": bool(out),
-            "reason": "" if out else "台灣好行時刻表取不到",
+            "reason": "" if out else ("台灣好行時刻表取不到" + (
+                "（%s）" % "、".join(dict.fromkeys(errs)) if errs else "")),
             "updated_at": _now().strftime("%m-%d %H:%M"),
             "routes": out,
             "official": "https://www.taiwantrip.com.tw/Frontend/Route/Select_p?RouteID=R0031"}
@@ -577,6 +593,10 @@ def main():
         prev = old.get("tide") or {}
         if prev.get("ok") and prev.get("days"):
             td = dict(prev, stale=True)
+    if not tt.get("ok"):
+        pre = ((old.get("bus") or {}).get("trip") or {})
+        if pre.get("routes"):
+            tt = dict(pre, stale=True, note=tt.get("reason", ""))
     bs["trip"] = tt
     days = []
     for day in wx:
