@@ -1,0 +1,63 @@
+name: 旅遊工具資料更新
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - ".github/workflows/tools-only.yml"
+
+permissions:
+  contents: write
+
+jobs:
+  tools:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: 安裝依賴
+        run: pip install --quiet requests
+
+      - name: 產生 tools.json（天氣／潮汐／船班）
+        env:
+          CWA_API_KEY: ${{ secrets.CWA_API_KEY }}
+          TDX_CLIENT_ID: ${{ secrets.TDX_CLIENT_ID }}
+          TDX_CLIENT_SECRET: ${{ secrets.TDX_CLIENT_SECRET }}
+        run: |
+          if [ -z "${CWA_API_KEY}" ]; then
+            echo "::error::讀不到 CWA_API_KEY，Secrets 名稱或設定有誤"
+            exit 1
+          fi
+          python build_tools.py 2>&1 | tail -20
+
+      - name: 檢查結果
+        run: |
+          python - <<'PY'
+          import json
+          t = json.load(open("data/tools.json"))
+          print("updated_at:", t.get("updated_at"))
+          print("天氣:", len(t.get("days", [])), "天")
+          tide = t.get("tide", {})
+          print("潮汐:", tide.get("ok"), tide.get("site"), "天數", len(tide.get("days", [])))
+          s = t.get("ships", {})
+          print("船班即時:", len(s.get("items", [])), "班表:", len(s.get("schedule", [])))
+          assert tide.get("ok"), "潮汐沒有抓到"
+          PY
+
+      - name: 提交並推送
+        run: |
+          git config user.name "penghu-bot"
+          git config user.email "penghu-bot@users.noreply.github.com"
+          git add data/tools.json
+          if git diff --cached --quiet; then
+            echo "::notice::tools.json 無變化"
+            exit 0
+          fi
+          git commit -m "data: $(date -u '+%F') 旅遊工具更新"
+          git push
