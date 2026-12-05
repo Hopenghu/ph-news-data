@@ -13,12 +13,20 @@ import json
 import os
 import time
 import urllib.parse
-from datetime import datetime, date
+from datetime import datetime, date, timedelta, timezone
 
 try:
     import requests
 except ImportError:
     requests = None
+
+TW_TZ = timezone(timedelta(hours=8))
+
+
+def _now():
+    """統一用台灣時間，避免在 UTC 機器（如 GitHub Actions）產出錯誤時戳。"""
+    return datetime.now(TW_TZ)
+
 
 ENV_FILE = os.path.join(os.path.dirname(os.path.abspath(__file__)), ".env")
 
@@ -287,7 +295,7 @@ def ships():
         live = _live_rows(tok)
     return {"ok": bool(live or sched),
             "reason": "" if (live or sched) else "TDX 查無澎湖航線資料",
-            "updated_at": datetime.now().strftime("%m-%d %H:%M"),
+            "updated_at": _now().strftime("%m-%d %H:%M"),
             "items": live[:12], "schedule": sched,
             "official": "https://www.motcmpb.gov.tw/ShipLane?SiteId=1&NodeId=611"}
 
@@ -335,7 +343,7 @@ def main():
         row["risk"] = risk(wx[day], sea.get(day, {}))
         days.append(row)
     snap = {
-        "updated_at": datetime.now().strftime("%Y-%m-%d %H:%M"),
+        "updated_at": _now().strftime("%Y-%m-%d %H:%M"),
         "place": "澎湖・馬公",
         "days": days,
         "tide": td,

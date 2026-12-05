@@ -5,6 +5,7 @@ on:
   push:
     paths:
       - ".github/workflows/tools-only.yml"
+      - "build_tools.py"
 
 permissions:
   contents: write
