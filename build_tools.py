@@ -278,8 +278,15 @@ def _schedule(tok, span=6):
                             "dep": a.get("DepartureTime") or a.get("ArrivalTime") or "",
                             "arr": b.get("ArrivalTime") or b.get("DepartureTime") or "",
                             "ship": _zh(s.get("ShipName"))})
-    out.sort(key=lambda r: (r["date"], r["dep"]))
-    return out[:20]
+    seen, uniq = set(), []
+    for r in out:
+        key = (r["date"], r["route"], r["dep"], r["arr"], r["ship"])
+        if key in seen:
+            continue
+        seen.add(key)
+        uniq.append(r)
+    uniq.sort(key=lambda r: (r["date"], r["dep"]))
+    return uniq[:20]
 
 
 def ships():
@@ -298,6 +305,50 @@ def ships():
             "updated_at": _now().strftime("%m-%d %H:%M"),
             "items": live[:12], "schedule": sched,
             "official": "https://www.motcmpb.gov.tw/ShipLane?SiteId=1&NodeId=611"}
+
+
+TDX_AIR_DEP = ("https://tdx.transportdata.tw/api/basic/v2/Air/FIDS/Airport/"
+               "Departure?AirportID=MZG&$format=JSON")
+TDX_AIR_ARR = ("https://tdx.transportdata.tw/api/basic/v2/Air/FIDS/Airport/"
+               "Arrival?AirportID=MZG&$format=JSON")
+
+
+def _air_rows(tok, url, direction):
+    """馬公機場即時航班（TDX FIDS）。免費方案常被限流，抓不到就回空 list。"""
+    d = _tdx_get(url, tok, tries=2, wait=15)
+    rows = []
+    for k in ("Departures", "Arrivals", "FIDS"):
+        if isinstance(d.get(k), list):
+            rows = d[k]
+            break
+    out = []
+    for r in rows[:10]:
+        sched = str(r.get("ScheduleDepartureTime") or r.get("ScheduledTime")
+                    or r.get("DepartureTime") or "")[:5]
+        actual = str(r.get("ActualDepartureTime") or r.get("ActualTime")
+                     or r.get("EstimatedTime") or "")[:5]
+        other = (r.get("ArrivalAirportID") if direction == "dep"
+                 else r.get("DepartureAirportID")) or ""
+        out.append({"no": str(r.get("FlightNumber") or ""),
+                    "to": other if isinstance(other, str) else "",
+                    "sched": sched, "actual": actual,
+                    "status": str(r.get("DepartureRemark") or r.get("ArrivalRemark")
+                                  or r.get("Status") or "")})
+    return [r for r in out if r["sched"] or r["no"]]
+
+
+def air():
+    """澎湖（馬公）機場即時航班；取不到時 ok=False，頁面改用官網連結。"""
+    tok = _tdx_token()
+    if not tok:
+        return {"ok": False, "reason": "未設定 TDX 金鑰", "departures": [], "arrivals": []}
+    dep = _air_rows(tok, TDX_AIR_DEP, "dep")
+    time.sleep(3)
+    arr = _air_rows(tok, TDX_AIR_ARR, "arr")
+    return {"ok": bool(dep or arr),
+            "reason": "" if (dep or arr) else "TDX 限流或查無航班資料",
+            "updated_at": _now().strftime("%m-%d %H:%M"),
+            "departures": dep, "arrivals": arr}
 
 
 def risk(day_wx, day_sea):
@@ -323,6 +374,7 @@ def _prev():
 
 def main():
     wx, sea, td, sh = weather(), marine(), tide(), ships()
+    fl = air()
     old = _prev()
     # TDX 免費方案限流很緊：這次抓不到就沿用上一次成功的船班，不要讓頁面空掉
     if not sh.get("ok"):
@@ -348,6 +400,7 @@ def main():
         "days": days,
         "tide": td,
         "ships": sh,
+        "air": fl,
         "links": [{"name": n, "url": u} for n, u in LINKS],
     }
     os.makedirs(os.path.dirname(OUT), exist_ok=True)
