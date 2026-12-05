@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-05 10:04",
+ "updated_at": "2026-12-05 04:42",
  "place": "澎湖・馬公",
  "days": [
   {
@@ -38,7 +38,7 @@
    "month_day": "12/7",
    "tmax": 26.6,
    "tmin": 25.9,
-   "pop": 4,
+   "pop": 2,
    "wind": 35.3,
    "gust": 43.9,
    "code": 3,
@@ -53,7 +53,7 @@
    "month_day": "12/8",
    "tmax": 26.3,
    "tmin": 25.7,
-   "pop": 2,
+   "pop": 8,
    "wind": 27.6,
    "gust": 34.9,
    "code": 3,
@@ -68,7 +68,7 @@
    "month_day": "12/9",
    "tmax": 25.8,
    "tmin": 24.4,
-   "pop": 26,
+   "pop": 32,
    "wind": 46.4,
    "gust": 60.1,
    "code": 51,
@@ -83,7 +83,7 @@
    "month_day": "12/10",
    "tmax": 24.7,
    "tmin": 23.1,
-   "pop": 24,
+   "pop": 26,
    "wind": 50.4,
    "gust": 67.7,
    "code": 3,
@@ -98,7 +98,7 @@
    "month_day": "12/11",
    "tmax": 24.1,
    "tmin": 23.2,
-   "pop": 19,
+   "pop": 22,
    "wind": 49.4,
    "gust": 64.1,
    "code": 3,
@@ -270,7 +270,7 @@
  "ships": {
   "ok": true,
   "reason": "",
-  "updated_at": "12-05 10:04",
+  "updated_at": "12-05 04:42",
   "items": [],
   "schedule": [
    {
