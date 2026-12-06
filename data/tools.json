@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-06 07:58",
+ "updated_at": "2026-12-06 08:01",
  "place": "澎湖・馬公",
  "days": [
   {
@@ -270,7 +270,7 @@
  "ships": {
   "ok": true,
   "reason": "",
-  "updated_at": "12-06 07:57",
+  "updated_at": "12-06 08:00",
   "items": [],
   "schedule": [
    {
@@ -321,14 +321,14 @@
  "air": {
   "ok": false,
   "reason": "TDX 限流或查無航班資料",
-  "updated_at": "12-06 07:58",
+  "updated_at": "12-06 08:01",
   "departures": [],
   "arrivals": []
  },
  "bus": {
   "ok": true,
   "reason": "",
-  "updated_at": "12-06 07:58",
+  "updated_at": "12-06 08:01",
   "routes": [
    {
     "id": "0806",
@@ -427,7 +427,7 @@
     "pdfs": {},
     "live": [
      {
-      "s": "馬公分局站",
+      "s": "縣政府站",
       "m": 1
      }
     ]
@@ -514,7 +514,11 @@
     "pdfs": {},
     "live": [
      {
-      "s": "中屯國小",
+      "s": "惠民醫院",
+      "m": 1
+     },
+     {
+      "s": "潭邊外站",
       "m": 1
      }
     ]
@@ -582,7 +586,7 @@
     "live": [
      {
       "s": "北辰小郵局",
-      "m": 16
+      "m": 10
      }
     ]
    },
@@ -686,7 +690,7 @@
     "pdfs": {},
     "live": [
      {
-      "s": "縣政府站",
+      "s": "中正路站",
       "m": 1
      }
     ]
@@ -909,11 +913,11 @@
     "pdfs": {},
     "live": [
      {
-      "s": "五德營區站",
+      "s": "普德寺站",
       "m": 1
      },
      {
-      "s": "菜園營區站",
+      "s": "石泉內站",
       "m": 1
      }
     ]
@@ -976,7 +980,7 @@
     "pdfs": {},
     "live": [
      {
-      "s": "文澳祖師廟",
+      "s": "中正新城站",
       "m": 1
      }
     ]
@@ -1289,7 +1293,9 @@
      "fare": "https://www.taiwantrip.com.tw/Frontend/Route/Select_p?RouteID=R0112"
     }
    ],
-   "official": "https://www.taiwantrip.com.tw/Frontend/Route/Select_p?RouteID=R0031"
+   "official": "https://www.taiwantrip.com.tw/Frontend/Route/Select_p?RouteID=R0031",
+   "stale": true,
+   "note": "台灣好行時刻表取不到"
   }
  },
  "links": [
