@@ -18,6 +18,7 @@ penghu_daily.py — 每日蒐集「澎湖」相關資訊，輸出成 JSON（每�
 """
 import argparse
 import hashlib
+import html
 import json
 import logging
 import os
@@ -580,6 +581,69 @@ def collect_popular_video(days=None):
     return _dedup_by_id([it for it in items if has_keyword(it)])
 
 
+YT_RSS = "https://www.youtube.com/feeds/videos.xml?channel_id="
+
+
+def yt_channel_rss(cid):
+    """頻道 RSS（免金鑰、免配額）：回傳最近 15 支影片的基本資料"""
+    r = http_get(YT_RSS + cid)
+    out = []
+    for m in re.finditer(r"<entry>(.*?)</entry>", r.text, re.S):
+        e = m.group(1)
+        vid = re.search(r"<yt:videoId>([^<]+)</yt:videoId>", e)
+        title = re.search(r"<title>(.*?)</title>", e, re.S)
+        pub = re.search(r"<published>([^<]+)</published>", e)
+        name = re.search(r"<author>\s*<name>([^<]+)</name>", e, re.S)
+        if not (vid and title and pub):
+            continue
+        try:
+            when = datetime.fromisoformat(pub.group(1).replace("Z", "+00:00")).astimezone(TZ)
+        except ValueError:
+            continue
+        out.append({"video_id": vid.group(1), "title": html.unescape(title.group(1).strip()),
+                    "channel": html.unescape((name.group(1) if name else "").strip()),
+                    "pub": when})
+    return out
+
+
+def collect_channel_video(max_fetch=40):
+    """地方媒體／公部門的 YouTube 頻道（白名單）。
+
+    這些頻道 99% 的影片跟澎湖無關（國海院全台都跑），所以逐支過 has_keyword；
+    過關的才補片長與觀看數，其餘丟掉。抓的是「在地視角」那一類。
+    """
+    chans = _seeds().get("youtube_channels") or []
+    items, fetched = [], 0
+    for c in chans:
+        cid = c.get("id") if isinstance(c, dict) else c
+        if not cid:
+            continue
+        for v in safe(yt_channel_rss, cid) or []:
+            it = make_item("video", v["channel"] or "YouTube", v["title"],
+                           f"https://www.youtube.com/watch?v={v['video_id']}", v["pub"],
+                           "", "channel:" + cid,
+                           {"video_id": v["video_id"], "pool": "popular", "channel_id": cid})
+            if not has_keyword(it):
+                continue
+            if fetched < max_fetch:
+                fetched += 1
+                meta = safe(yt_watch_meta, v["video_id"]) or {}
+                if meta.get("duration"):
+                    it["extra"]["duration"] = meta["duration"]
+                if meta.get("views"):
+                    it["extra"]["views"] = meta["views"]
+            if (it["extra"].get("duration") or 0) < 120:  # 2 分鐘以下的活動 CF／預告不收
+                continue
+            items.append(it)
+    best = {}
+    for it in _dedup_by_id(items):        # 同頻道同標題重複上傳（長短版）留最長那支
+        k = (it.get("source_name"), it.get("title"))
+        cur = best.get(k)
+        if not cur or (it["extra"].get("duration") or 0) > (cur["extra"].get("duration") or 0):
+            best[k] = it
+    return list(best.values())
+
+
 def collect_video(start, end):
     key = os.getenv("YOUTUBE_API_KEY")
     items = []
@@ -885,6 +949,22 @@ def write_pool(path, items, cap=None):
         if old:                     # 保留既有的人氣數（觀看數可能後來才抓到）
             it["extra"] = {**old.get("extra", {}), **it["extra"]}
         pool[it["id"]] = it
+    # 頻道白名單的影片：同頻道同標題（長短版）只留最長那支
+    seen = {}
+    for i in [x for x in pool.values() if x["source_type"] == "video"]:
+        if not (i.get("extra") or {}).get("channel_id"):
+            continue
+        if (i["extra"].get("duration") or 0) < 120:   # 活動 CF／預告不入池
+            pool.pop(i["id"], None)
+            continue
+        k = (i.get("source_name"), i.get("title"))
+        cur = seen.get(k)
+        if cur and (cur["extra"].get("duration") or 0) >= (i["extra"].get("duration") or 0):
+            pool.pop(i["id"], None)
+        else:
+            if cur:
+                pool.pop(cur["id"], None)
+            seen[k] = i
     vids = sorted((i for i in pool.values() if i["source_type"] == "video"),
                   key=lambda i: i["extra"].get("views") or 0, reverse=True)[:cap]
     blogs = sorted((i for i in pool.values() if i["source_type"] == "blog"),
@@ -1169,6 +1249,7 @@ def main():
                     pop += safe(youtube_popular, os.getenv("YOUTUBE_API_KEY")) or []
                 else:
                     pop += safe(collect_popular_video) or []
+                pop += safe(collect_channel_video) or []
             if "blog" in names:
                 pop += collect_popular_blog()
             rk = build_rankings(a.out, pop, CFG["rankings_top"])

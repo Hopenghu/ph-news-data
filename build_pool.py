@@ -64,7 +64,9 @@ def main():
         print(f"種子影片 {len(seed)} 支", flush=True)
         pop = p.collect_popular_video(a.days)
         print(f"熱門搜尋影片 {len(pop)} 支", flush=True)
-        items += seed + pop
+        ch = p.collect_channel_video()
+        print(f"頻道白名單影片 {len(ch)} 支", flush=True)
+        items += seed + pop + ch
     if a.only in (None, "blog"):
         blogs = p.collect_popular_blog()
         print(f"部落格 {len(blogs)} 篇", flush=True)

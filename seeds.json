@@ -1,5 +1,5 @@
 {
-  "_note": "人工精選種子：澎湖旅遊內容資料來源清單.md 的 YouTube 與部落格。抓取時會補上標題、頻道、發佈日、觀看數或文章日期。",
+  "_note": "人工精選種子：澎湖旅遊內容資料來源清單.md 的 YouTube 與部落格。抓取時會補上標題、頻道、發佈日、觀看數或文章日期。｜youtube_channels 為地方媒體／公部門頻道白名單，走 RSS 抓取。",
   "youtube": [
     "zgamWnLV-aM",
     "BjqeRdBKUkk",
@@ -23,5 +23,27 @@
     "https://mimigo.tw/penghu-north-travel/",
     "https://maggieblog.tw/penghu-travel/",
     "https://www.klook.com/zh-TW/blog/magong-penghu/"
+  ],
+  "youtube_channels": [
+    {
+      "id": "UCl12RBgalApPIpA9K1xwOZA",
+      "name": "澎湖有線電視"
+    },
+    {
+      "id": "UCjA6wZJElRCSsGIvg1V-ouA",
+      "name": "國家海洋研究院"
+    },
+    {
+      "id": "UCKMfEkU6Wcd6Lag2vkSe42Q",
+      "name": "澎湖縣政府"
+    },
+    {
+      "id": "UC3P1yQmXxqJU2tkwS0mdymg",
+      "name": "澎湖國家風景區管理處"
+    },
+    {
+      "id": "UCjTSD0GZK3IqWfy69kCi-ug",
+      "name": "澎湖縣政府文化局"
+    }
   ]
 }
