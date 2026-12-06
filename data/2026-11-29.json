@@ -1,7 +1,7 @@
 {
   "date": "2026-11-29",
   "coverage": "backfill",
-  "generated_at": "2026-12-04T17:58:44+08:00",
+  "generated_at": "2026-12-06T11:22:10+08:00",
   "counts": {
     "news": 8,
     "video": 3
@@ -23,7 +23,8 @@
       "topics": [
         "地方治理"
       ],
-      "topics_ver": "2026-12-04.v2"
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
     },
     {
       "id": "711d62a5708d7ab7",
@@ -41,7 +42,8 @@
       "topics": [
         "地方治理"
       ],
-      "topics_ver": "2026-12-04.v2"
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
     },
     {
       "id": "fdeaf22326ec8c76",
@@ -59,7 +61,8 @@
       "topics": [
         "地方治理"
       ],
-      "topics_ver": "2026-12-04.v2"
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
     },
     {
       "id": "b4726cb10001574e",
@@ -77,7 +80,8 @@
       "topics": [
         "地方治理"
       ],
-      "topics_ver": "2026-12-04.v2"
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
     },
     {
       "id": "542ee256532c2220",
@@ -95,7 +99,8 @@
       "topics": [
         "地方治理"
       ],
-      "topics_ver": "2026-12-04.v2"
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
     },
     {
       "id": "dc8434ca74e8642f",
@@ -111,7 +116,8 @@
         "domain": "cna.com.tw"
       },
       "topics": [],
-      "topics_ver": "2026-12-04.v2"
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
     },
     {
       "id": "87a3a104c2319a99",
@@ -129,7 +135,8 @@
       "topics": [
         "地方治理"
       ],
-      "topics_ver": "2026-12-04.v2"
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
     },
     {
       "id": "d516abadb4332ccb",
@@ -147,7 +154,8 @@
       "topics": [
         "地方治理"
       ],
-      "topics_ver": "2026-12-04.v2"
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
     },
     {
       "id": "be4ba0a74775c3cf",
@@ -165,7 +173,8 @@
         "published_text": "5 天前"
       },
       "topics": [],
-      "topics_ver": "2026-12-04.v2"
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": true
     },
     {
       "id": "cbdec07e04d0b1b7",
@@ -184,7 +193,8 @@
         "views": 16578
       },
       "topics": [],
-      "topics_ver": "2026-12-04.v2"
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": true
     },
     {
       "id": "ddaa032ab96bef60",
@@ -205,7 +215,8 @@
       "topics": [
         "景點地景"
       ],
-      "topics_ver": "2026-12-04.v2"
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": true
     }
   ]
 }

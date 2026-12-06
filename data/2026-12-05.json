@@ -1,7 +1,7 @@
 {
   "date": "2026-12-05",
   "coverage": "live",
-  "generated_at": "2026-12-05T12:15:18+08:00",
+  "generated_at": "2026-12-06T11:22:10+08:00",
   "counts": {
     "news": 15,
     "video": 1
@@ -23,7 +23,8 @@
       "topics": [
         "地方治理"
       ],
-      "topics_ver": "2026-12-04.v2"
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
     },
     {
       "id": "c7954d4e5d6805c0",
@@ -41,7 +42,8 @@
       "topics": [
         "地方治理"
       ],
-      "topics_ver": "2026-12-04.v2"
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
     },
     {
       "id": "2a4436df82a73b98",
@@ -57,7 +59,8 @@
         "domain": "penghudaily.blogspot.com"
       },
       "topics": [],
-      "topics_ver": "2026-12-04.v2"
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
     },
     {
       "id": "faeb56fde7536e79",
@@ -73,7 +76,8 @@
         "domain": "penghudaily.blogspot.com"
       },
       "topics": [],
-      "topics_ver": "2026-12-04.v2"
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
     },
     {
       "id": "a6164205fd3144aa",
@@ -91,7 +95,8 @@
       "topics": [
         "景點地景"
       ],
-      "topics_ver": "2026-12-04.v2"
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
     },
     {
       "id": "77ccdfb42de5d718",
@@ -109,7 +114,8 @@
       "topics": [
         "地方治理"
       ],
-      "topics_ver": "2026-12-04.v2"
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
     },
     {
       "id": "f9e7a40618d831f3",
@@ -125,7 +131,8 @@
         "domain": "penghudaily.blogspot.com"
       },
       "topics": [],
-      "topics_ver": "2026-12-04.v2"
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
     },
     {
       "id": "cec48fc69b1ccd78",
@@ -144,7 +151,8 @@
         "景點地景",
         "地方治理"
       ],
-      "topics_ver": "2026-12-04.v2"
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
     },
     {
       "id": "df31bf6e2e2ff17c",
@@ -160,7 +168,8 @@
         "domain": "penghudaily.blogspot.com"
       },
       "topics": [],
-      "topics_ver": "2026-12-04.v2"
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
     },
     {
       "id": "5ef218823d6eb7c5",
@@ -176,7 +185,8 @@
         "domain": "penghudaily.blogspot.com"
       },
       "topics": [],
-      "topics_ver": "2026-12-04.v2"
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
     },
     {
       "id": "f73bbd0efcb712d2",
@@ -192,7 +202,8 @@
         "domain": "penghudaily.blogspot.com"
       },
       "topics": [],
-      "topics_ver": "2026-12-04.v2"
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
     },
     {
       "id": "74659f0cda4bc557",
@@ -210,7 +221,8 @@
       "topics": [
         "地方治理"
       ],
-      "topics_ver": "2026-12-04.v2"
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
     },
     {
       "id": "1c9728282896df8b",
@@ -229,7 +241,8 @@
         "景點地景",
         "海上活動"
       ],
-      "topics_ver": "2026-12-04.v2"
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
     },
     {
       "id": "ecec3bd5e4d705b3",
@@ -247,7 +260,8 @@
       "topics": [
         "住宿"
       ],
-      "topics_ver": "2026-12-04.v2"
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
     },
     {
       "id": "09048da91ba0f63d",
@@ -263,7 +277,8 @@
         "domain": "phnes.net"
       },
       "topics": [],
-      "topics_ver": "2026-12-04.v2"
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
     },
     {
       "id": "5580f5473d94cd3d",
@@ -282,7 +297,8 @@
         "views": 17
       },
       "topics": [],
-      "topics_ver": "2026-12-04.v2"
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": true
     }
   ]
 }

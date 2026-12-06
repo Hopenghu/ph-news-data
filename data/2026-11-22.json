@@ -1,7 +1,7 @@
 {
   "date": "2026-11-22",
   "coverage": "backfill",
-  "generated_at": "2026-12-04T17:58:44+08:00",
+  "generated_at": "2026-12-06T11:22:10+08:00",
   "counts": {
     "news": 1,
     "social": 1,
@@ -22,7 +22,8 @@
         "domain": "886.news"
       },
       "topics": [],
-      "topics_ver": "2026-12-04.v2"
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
     },
     {
       "id": "db45dcd5c5b249fb",
@@ -44,7 +45,8 @@
         "交通運輸",
         "節慶活動"
       ],
-      "topics_ver": "2026-12-04.v2"
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
     },
     {
       "id": "87992dae26c3324b",
@@ -62,7 +64,8 @@
         "published_text": "12 天前"
       },
       "topics": [],
-      "topics_ver": "2026-12-04.v2"
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": true
     },
     {
       "id": "879690489b8f1377",
@@ -83,7 +86,8 @@
       "topics": [
         "餐飲美食"
       ],
-      "topics_ver": "2026-12-04.v2"
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": true
     }
   ]
 }

@@ -1,16 +1,25 @@
 {
-  "generated_at": "2026-12-05T12:15:18+08:00",
+  "generated_at": "2026-12-06T11:22:10+08:00",
   "last_run_window": {
-    "start": "2026-12-04",
-    "end": "2026-12-05",
+    "start": "2026-12-05",
+    "end": "2026-12-06",
     "days": 2
   },
   "range": {
     "first": "2026-11-21",
     "last": "2026-12-05"
   },
-  "total": 333,
+  "total": 156,
+  "total_all": 333,
+  "archived": 177,
   "by_type": {
+    "gov": 73,
+    "video": 14,
+    "news": 67,
+    "blog": 1,
+    "social": 1
+  },
+  "by_type_all": {
     "gov": 89,
     "news": 225,
     "video": 14,

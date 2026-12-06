@@ -1,7 +1,7 @@
 {
   "date": "2026-11-24",
   "coverage": "backfill",
-  "generated_at": "2026-12-04T17:58:44+08:00",
+  "generated_at": "2026-12-06T11:22:10+08:00",
   "counts": {
     "gov": 9,
     "news": 3
@@ -25,7 +25,8 @@
         "政策補助",
         "景點地景"
       ],
-      "topics_ver": "2026-12-04.v2"
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
     },
     {
       "id": "975a120c8703a5b0",
@@ -41,7 +42,8 @@
         "agency": "澎湖縣政府"
       },
       "topics": [],
-      "topics_ver": "2026-12-04.v2"
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": true
     },
     {
       "id": "8ad43fb55d863133",
@@ -59,7 +61,8 @@
       "topics": [
         "節慶活動"
       ],
-      "topics_ver": "2026-12-04.v2"
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": true
     },
     {
       "id": "9b9c17adb8a17e1c",
@@ -78,7 +81,8 @@
         "節慶活動",
         "景點地景"
       ],
-      "topics_ver": "2026-12-04.v2"
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
     },
     {
       "id": "0670ba69cb488eee",
@@ -96,7 +100,8 @@
       "topics": [
         "地方治理"
       ],
-      "topics_ver": "2026-12-04.v2"
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": true
     },
     {
       "id": "3e38766e6586455e",
@@ -112,7 +117,8 @@
         "agency": "澎湖縣政府"
       },
       "topics": [],
-      "topics_ver": "2026-12-04.v2"
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": true
     },
     {
       "id": "628e906eff352c8a",
@@ -130,7 +136,8 @@
       "topics": [
         "交通運輸"
       ],
-      "topics_ver": "2026-12-04.v2"
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": true
     },
     {
       "id": "76680f9ef6ca2f02",
@@ -149,7 +156,8 @@
         "交通運輸",
         "政策補助"
       ],
-      "topics_ver": "2026-12-04.v2"
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
     },
     {
       "id": "eaebd880f286e0bd",
@@ -165,7 +173,8 @@
         "agency": "澎湖縣政府"
       },
       "topics": [],
-      "topics_ver": "2026-12-04.v2"
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": true
     },
     {
       "id": "9691ece499fd6297",
@@ -183,7 +192,8 @@
       "topics": [
         "地方治理"
       ],
-      "topics_ver": "2026-12-04.v2"
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
     },
     {
       "id": "9b7b95993c2830c6",
@@ -201,7 +211,8 @@
       "topics": [
         "地方治理"
       ],
-      "topics_ver": "2026-12-04.v2"
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
     },
     {
       "id": "81eae33db7b55b23",
@@ -219,7 +230,8 @@
       "topics": [
         "政策補助"
       ],
-      "topics_ver": "2026-12-04.v2"
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
     }
   ]
 }

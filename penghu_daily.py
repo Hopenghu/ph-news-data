@@ -227,6 +227,89 @@ def make_item(source_type, source_name, title, url, published, summary="", query
     }
 
 
+# ── 內容生命週期：新聞有時效、玩法沒有 ─────────────────────────────
+GOV_TIMED_KW = ("公告", "管制", "補助", "報名", "活動", "停航", "停駛", "延期",
+                "徵件", "招標", "說明會", "封閉", "停水", "停電", "抽籤",
+                "申請", "受理", "截止", "開幕", "施放", "交通疏導")
+
+EXPIRY_PATS = [
+    r"至\s*(\d{1,3})\s*[/月]\s*(\d{1,2})\s*日?(?:止|前)?",
+    r"(?:截止|截止日|受理至|報名至)[:：]?\s*(\d{1,3})\s*[/月]\s*(\d{1,2})",
+    r"(\d{1,3})\s*[/月]\s*(\d{1,2})\s*日?\s*(?:前|截止|止)",
+    r"活動(?:期間|日期)[:：]?\s*(\d{1,3})\s*[/月]\s*(\d{1,2})",
+]
+
+
+def extract_expiry(title, summary, base_day):
+    """從標題／摘要抓「至 12/20」「12月20日截止」這種結束日；抓不到回 None。
+    只認帶「至／截止／前／止／期間」的日期，避免把新聞裡的事件日誤當期限。"""
+    text = "%s %s" % (title or "", (summary or "")[:600])
+    for pat in EXPIRY_PATS:
+        m = re.search(pat, text)
+        if not m:
+            continue
+        mon, day = int(m.group(1)), int(m.group(2))
+        if mon > 12 or day > 31:      # 可能是 115/12/20 的民國年格式，交給下面處理
+            continue
+        try:
+            y = date.fromisoformat(base_day).year if base_day else datetime.now(TZ).year
+            d = date(y, mon, day)
+        except ValueError:
+            continue
+        # 月份比發文月小很多 → 應是隔年（例如 12 月發文寫「至 2/28」）
+        base = date.fromisoformat(base_day) if base_day else datetime.now(TZ).date()
+        if (base - d).days > 60:
+            d = date(y + 1, mon, day)
+        return d
+    m = re.search(r"(\d{3})/(\d{1,2})/(\d{1,2})", text)   # 民國 115/12/20
+    if m:
+        y = int(m.group(1))
+        if 100 <= y <= 200:
+            try:
+                return date(y + 1911, int(m.group(2)), int(m.group(3)))
+            except ValueError:
+                return None
+    return None
+
+
+def annotate_lifecycle(it):
+    """標記 evergreen（常青）與 expires_at（失效日），首頁靠這兩個欄位分層"""
+    t = it.get("source_type")
+    title = it.get("title") or ""
+    if t in ("blog", "video"):
+        ever = True
+    elif t in ("news", "social"):
+        ever = False
+    else:                                  # gov：公告類有時效，其餘視為常設資訊
+        ever = not any(k in title for k in GOV_TIMED_KW)
+    it["evergreen"] = ever
+    if ever:
+        it.pop("expires_at", None)
+        return it
+    d = extract_expiry(title, it.get("summary") or "", (it.get("published_at") or "")[:10])
+    if d:
+        it["expires_at"] = d.isoformat()
+    return it
+
+
+def is_active(it, today=None, fresh_days=2):
+    """還在首頁有效期內：常青永遠有效；有時效的看 expires_at，沒有就用最近幾天"""
+    today = today or datetime.now(TZ).date()
+    if it.get("evergreen"):
+        return True
+    exp = it.get("expires_at")
+    if exp:
+        try:
+            return date.fromisoformat(exp) >= today
+        except ValueError:
+            pass
+    pub = (it.get("published_at") or "")[:10]
+    try:
+        return (today - date.fromisoformat(pub)).days <= fresh_days
+    except ValueError:
+        return False
+
+
 def has_keyword(item):
     text = item["title"] + " " + item["summary"]
     return any(k in text for k in KEYWORDS_STRONG) or bool(KEYWORDS_WEAK.search(text))
@@ -971,6 +1054,8 @@ def write_pool(path, items, cap=None):
                    key=lambda i: i.get("published_at") or "", reverse=True)[:cap]
     for it in vids:
         annotate_video(it, recheck=True)
+    for it in pool.values():
+        annotate_lifecycle(it)
     stat = {"video": {}, "duration": 0, "date_rel": 0, "channels": {}}
     buckets = {}
     for it in vids:
@@ -1118,6 +1203,7 @@ def write_days(items, outdir, start, end):
         for it in lst:
             it["topics"] = topics.classify(it.get("title", ""))
             it["topics_ver"] = topics.RULES_VERSION
+            annotate_lifecycle(it)
         # coverage：當天或隔天就抓到的是 live，事後回補的是 backfill（新聞經 Google News 回補會偏少，
         # 做日趨勢時請只用 live）。一旦標成 live 就不降級。
         is_live = (datetime.now(TZ).date() - date.fromisoformat(day)).days <= 1
@@ -1136,6 +1222,8 @@ def write_days(items, outdir, start, end):
 
     # 索引檔：掃整個資料夾重建（每日排程只寫幾天，不能只用本次寫入的天數）
     per_day, per_type = {}, Counter()
+    today = datetime.now(TZ).date()
+    active_total, archived_total, active_type = 0, 0, Counter()
     files = sorted(f for f in os.listdir(outdir) if re.fullmatch(r"\d{4}-\d{2}-\d{2}\.json", f))
     for fn in files:
         try:
@@ -1145,12 +1233,20 @@ def write_days(items, outdir, start, end):
         c = doc.get("counts", {})
         per_day[fn[:-5]] = {"count": sum(c.values()), "counts": c, "coverage": doc.get("coverage", "unknown")}
         per_type.update(c)
+        act = [it for it in doc.get("items", []) if is_active(it, today)]
+        active_total += len(act)
+        archived_total += sum(c.values()) - len(act)
+        active_type.update(it["source_type"] for it in act)
     index = {"generated_at": datetime.now(TZ).isoformat(timespec="seconds"),
              "last_run_window": {"start": start.isoformat(), "end": end.isoformat(),
                                  "days": (end - start).days + 1},
              "range": {"first": files[0][:-5], "last": files[-1][:-5]} if files else None,
-             "total": sum(v["count"] for v in per_day.values()),
-             "by_type": dict(per_type), "by_day": per_day, "files": files}
+             "total": active_total,
+             "total_all": sum(v["count"] for v in per_day.values()),
+             "archived": archived_total,
+             "by_type": dict(active_type),
+             "by_type_all": dict(per_type),
+             "by_day": per_day, "files": files}
     with open(os.path.join(outdir, "index.json"), "w", encoding="utf-8") as f:
         json.dump(index, f, ensure_ascii=False, indent=2)
     return index, written

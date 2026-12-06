@@ -1,7 +1,7 @@
 {
   "date": "2026-11-23",
   "coverage": "backfill",
-  "generated_at": "2026-12-04T17:58:44+08:00",
+  "generated_at": "2026-12-06T11:22:10+08:00",
   "counts": {
     "gov": 20,
     "news": 9
@@ -24,7 +24,8 @@
         "政策補助",
         "景點地景"
       ],
-      "topics_ver": "2026-12-04.v2"
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": true
     },
     {
       "id": "8dc27cff0a7285f1",
@@ -42,7 +43,8 @@
       "topics": [
         "政策補助"
       ],
-      "topics_ver": "2026-12-04.v2"
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": true
     },
     {
       "id": "3cbce6e085d6bfa0",
@@ -60,7 +62,8 @@
       "topics": [
         "節慶活動"
       ],
-      "topics_ver": "2026-12-04.v2"
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
     },
     {
       "id": "7608b0816436adbf",
@@ -78,7 +81,8 @@
       "topics": [
         "地方治理"
       ],
-      "topics_ver": "2026-12-04.v2"
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": true
     },
     {
       "id": "22327f71679a8b75",
@@ -96,7 +100,9 @@
       "topics": [
         "交通運輸"
       ],
-      "topics_ver": "2026-12-04.v2"
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false,
+      "expires_at": "2026-12-31"
     },
     {
       "id": "533605f0ff2ba068",
@@ -112,7 +118,8 @@
         "agency": "澎湖縣政府"
       },
       "topics": [],
-      "topics_ver": "2026-12-04.v2"
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": true
     },
     {
       "id": "054bf100d6d17f21",
@@ -130,7 +137,8 @@
       "topics": [
         "地方治理"
       ],
-      "topics_ver": "2026-12-04.v2"
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": true
     },
     {
       "id": "5771b31ca6faa54f",
@@ -149,7 +157,8 @@
         "景點地景",
         "地方治理"
       ],
-      "topics_ver": "2026-12-04.v2"
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": true
     },
     {
       "id": "8bed114062ea5550",
@@ -167,7 +176,8 @@
       "topics": [
         "交通運輸"
       ],
-      "topics_ver": "2026-12-04.v2"
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": true
     },
     {
       "id": "d71382748b1c8355",
@@ -186,7 +196,9 @@
         "交通運輸",
         "政策補助"
       ],
-      "topics_ver": "2026-12-04.v2"
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false,
+      "expires_at": "2026-11-26"
     },
     {
       "id": "2592ad2760c1bbdb",
@@ -202,7 +214,8 @@
         "agency": "澎湖縣政府"
       },
       "topics": [],
-      "topics_ver": "2026-12-04.v2"
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": true
     },
     {
       "id": "93d0c698078d833a",
@@ -218,7 +231,8 @@
         "agency": "澎湖縣政府"
       },
       "topics": [],
-      "topics_ver": "2026-12-04.v2"
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": true
     },
     {
       "id": "aaf13214ba7a8b3e",
@@ -234,7 +248,8 @@
         "agency": "澎湖縣政府"
       },
       "topics": [],
-      "topics_ver": "2026-12-04.v2"
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": true
     },
     {
       "id": "95cd95ec082b2322",
@@ -250,7 +265,8 @@
         "agency": "澎湖縣政府"
       },
       "topics": [],
-      "topics_ver": "2026-12-04.v2"
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": true
     },
     {
       "id": "b5a0c84ceacc19e5",
@@ -266,7 +282,8 @@
         "agency": "澎湖縣政府"
       },
       "topics": [],
-      "topics_ver": "2026-12-04.v2"
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": true
     },
     {
       "id": "e2b7369db5646213",
@@ -282,7 +299,8 @@
         "agency": "澎湖縣政府"
       },
       "topics": [],
-      "topics_ver": "2026-12-04.v2"
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": true
     },
     {
       "id": "3752113e667ef306",
@@ -298,7 +316,8 @@
         "agency": "澎湖縣政府"
       },
       "topics": [],
-      "topics_ver": "2026-12-04.v2"
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": true
     },
     {
       "id": "f4473f291ee5d532",
@@ -314,7 +333,8 @@
         "agency": "澎湖縣政府"
       },
       "topics": [],
-      "topics_ver": "2026-12-04.v2"
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": true
     },
     {
       "id": "8cdcababcdea81f0",
@@ -332,7 +352,8 @@
       "topics": [
         "地方治理"
       ],
-      "topics_ver": "2026-12-04.v2"
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": true
     },
     {
       "id": "42b981fa28e6c27c",
@@ -352,7 +373,8 @@
         "政策補助",
         "地方治理"
       ],
-      "topics_ver": "2026-12-04.v2"
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
     },
     {
       "id": "71a49889d9628c48",
@@ -370,7 +392,8 @@
       "topics": [
         "地方治理"
       ],
-      "topics_ver": "2026-12-04.v2"
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
     },
     {
       "id": "4f965980dfb34fdf",
@@ -386,7 +409,8 @@
         "domain": "886.news"
       },
       "topics": [],
-      "topics_ver": "2026-12-04.v2"
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
     },
     {
       "id": "942e2a750483e7df",
@@ -404,7 +428,8 @@
       "topics": [
         "政策補助"
       ],
-      "topics_ver": "2026-12-04.v2"
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
     },
     {
       "id": "2e1d3781457c5aa1",
@@ -420,7 +445,8 @@
         "domain": "mnews.tw"
       },
       "topics": [],
-      "topics_ver": "2026-12-04.v2"
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
     },
     {
       "id": "75f1ef5c3f22f420",
@@ -440,7 +466,8 @@
       "topics": [
         "地方治理"
       ],
-      "topics_ver": "2026-12-04.v2"
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
     },
     {
       "id": "ab8f4c6ba302c54c",
@@ -458,7 +485,8 @@
       "topics": [
         "政策補助"
       ],
-      "topics_ver": "2026-12-04.v2"
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
     },
     {
       "id": "3fd1bd8619436c1f",
@@ -478,7 +506,8 @@
       "topics": [
         "政策補助"
       ],
-      "topics_ver": "2026-12-04.v2"
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
     },
     {
       "id": "8b5eb147c20068de",
@@ -494,7 +523,8 @@
         "domain": "n.yam.com"
       },
       "topics": [],
-      "topics_ver": "2026-12-04.v2"
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
     },
     {
       "id": "cdadfa4e31f05bad",
@@ -512,7 +542,8 @@
       "topics": [
         "交通運輸"
       ],
-      "topics_ver": "2026-12-04.v2"
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "date": "2026-11-27",
   "coverage": "backfill",
-  "generated_at": "2026-12-04T17:58:44+08:00",
+  "generated_at": "2026-12-06T11:22:10+08:00",
   "counts": {
     "gov": 6,
     "news": 11
@@ -23,7 +23,8 @@
       "topics": [
         "地方治理"
       ],
-      "topics_ver": "2026-12-04.v2"
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": true
     },
     {
       "id": "b4e2c9b08950d787",
@@ -39,7 +40,8 @@
         "agency": "澎湖縣政府"
       },
       "topics": [],
-      "topics_ver": "2026-12-04.v2"
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": true
     },
     {
       "id": "47f3aa70ffc42301",
@@ -58,7 +60,8 @@
         "交通運輸",
         "政策補助"
       ],
-      "topics_ver": "2026-12-04.v2"
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": true
     },
     {
       "id": "fd9330ebc2aa513f",
@@ -74,7 +77,8 @@
         "agency": "澎湖縣政府"
       },
       "topics": [],
-      "topics_ver": "2026-12-04.v2"
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": true
     },
     {
       "id": "3ab06567da9d4bdc",
@@ -92,7 +96,8 @@
       "topics": [
         "政策補助"
       ],
-      "topics_ver": "2026-12-04.v2"
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
     },
     {
       "id": "f9d1b5d8f4b07ab5",
@@ -108,7 +113,8 @@
         "agency": "澎湖縣政府"
       },
       "topics": [],
-      "topics_ver": "2026-12-04.v2"
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": true
     },
     {
       "id": "ce26fbe68b55ec36",
@@ -126,7 +132,8 @@
       "topics": [
         "景點地景"
       ],
-      "topics_ver": "2026-12-04.v2"
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
     },
     {
       "id": "a64fdbc4ce88b2c5",
@@ -142,7 +149,8 @@
         "domain": "penghudaily.blogspot.com"
       },
       "topics": [],
-      "topics_ver": "2026-12-04.v2"
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
     },
     {
       "id": "f9abda5348e57706",
@@ -160,7 +168,8 @@
       "topics": [
         "地方治理"
       ],
-      "topics_ver": "2026-12-04.v2"
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
     },
     {
       "id": "38ac713c206a95dc",
@@ -179,7 +188,8 @@
         "交通運輸",
         "地方治理"
       ],
-      "topics_ver": "2026-12-04.v2"
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
     },
     {
       "id": "0d5fb92de851af52",
@@ -197,7 +207,8 @@
       "topics": [
         "地方治理"
       ],
-      "topics_ver": "2026-12-04.v2"
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
     },
     {
       "id": "3cfb7c3368546287",
@@ -215,7 +226,8 @@
       "topics": [
         "政策補助"
       ],
-      "topics_ver": "2026-12-04.v2"
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
     },
     {
       "id": "d2d3d4e95ec89d46",
@@ -233,7 +245,8 @@
       "topics": [
         "地方治理"
       ],
-      "topics_ver": "2026-12-04.v2"
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
     },
     {
       "id": "e29d03f9fa215d47",
@@ -251,7 +264,8 @@
       "topics": [
         "地方治理"
       ],
-      "topics_ver": "2026-12-04.v2"
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
     },
     {
       "id": "37a6b450acb0d9ed",
@@ -267,7 +281,8 @@
         "domain": "tw.news.yahoo.com"
       },
       "topics": [],
-      "topics_ver": "2026-12-04.v2"
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
     },
     {
       "id": "07372e29a8451492",
@@ -283,7 +298,8 @@
         "domain": "chinatimes.com"
       },
       "topics": [],
-      "topics_ver": "2026-12-04.v2"
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
     },
     {
       "id": "fb1eaa528c9a992e",
@@ -301,7 +317,8 @@
       "topics": [
         "地方治理"
       ],
-      "topics_ver": "2026-12-04.v2"
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
     }
   ]
 }

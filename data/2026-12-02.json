@@ -1,7 +1,7 @@
 {
   "date": "2026-12-02",
   "coverage": "backfill",
-  "generated_at": "2026-12-04T17:58:44+08:00",
+  "generated_at": "2026-12-06T11:22:10+08:00",
   "counts": {
     "gov": 4,
     "news": 14
@@ -21,7 +21,8 @@
         "agency": "澎湖縣政府"
       },
       "topics": [],
-      "topics_ver": "2026-12-04.v2"
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": true
     },
     {
       "id": "dae3ac307903e8ef",
@@ -40,7 +41,9 @@
         "交通運輸",
         "政策補助"
       ],
-      "topics_ver": "2026-12-04.v2"
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false,
+      "expires_at": "2026-12-20"
     },
     {
       "id": "a1536c091419e149",
@@ -59,7 +62,8 @@
         "交通運輸",
         "地方治理"
       ],
-      "topics_ver": "2026-12-04.v2"
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
     },
     {
       "id": "0f873b501c930bb7",
@@ -75,7 +79,8 @@
         "agency": "澎湖縣政府"
       },
       "topics": [],
-      "topics_ver": "2026-12-04.v2"
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": true
     },
     {
       "id": "b609b725f910d4e8",
@@ -93,7 +98,8 @@
       "topics": [
         "地方治理"
       ],
-      "topics_ver": "2026-12-04.v2"
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
     },
     {
       "id": "2a3f42c59bd31d31",
@@ -111,7 +117,8 @@
       "topics": [
         "政策補助"
       ],
-      "topics_ver": "2026-12-04.v2"
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
     },
     {
       "id": "677c4f943c261d6f",
@@ -127,7 +134,8 @@
         "domain": "penghudaily.blogspot.com"
       },
       "topics": [],
-      "topics_ver": "2026-12-04.v2"
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
     },
     {
       "id": "8fd2c4140f4a7b9f",
@@ -143,7 +151,8 @@
         "domain": "penghudaily.blogspot.com"
       },
       "topics": [],
-      "topics_ver": "2026-12-04.v2"
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
     },
     {
       "id": "27c43a762c81f6fa",
@@ -159,7 +168,8 @@
         "domain": "penghudaily.blogspot.com"
       },
       "topics": [],
-      "topics_ver": "2026-12-04.v2"
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
     },
     {
       "id": "be2fe94bc6bd142d",
@@ -177,7 +187,8 @@
       "topics": [
         "地方治理"
       ],
-      "topics_ver": "2026-12-04.v2"
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
     },
     {
       "id": "1673b31b84a30382",
@@ -195,7 +206,8 @@
       "topics": [
         "政策補助"
       ],
-      "topics_ver": "2026-12-04.v2"
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
     },
     {
       "id": "51ec9d296189fc47",
@@ -211,7 +223,8 @@
         "domain": "phnes.net"
       },
       "topics": [],
-      "topics_ver": "2026-12-04.v2"
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
     },
     {
       "id": "5c3ac612d60c6e0a",
@@ -227,7 +240,8 @@
         "domain": "news.ltn.com.tw"
       },
       "topics": [],
-      "topics_ver": "2026-12-04.v2"
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
     },
     {
       "id": "f55b5fa27b3ba554",
@@ -243,7 +257,8 @@
         "domain": "health.ltn.com.tw"
       },
       "topics": [],
-      "topics_ver": "2026-12-04.v2"
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
     },
     {
       "id": "39f9a39b963cb553",
@@ -261,7 +276,8 @@
       "topics": [
         "節慶活動"
       ],
-      "topics_ver": "2026-12-04.v2"
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
     },
     {
       "id": "0cae63a04e13683b",
@@ -280,7 +296,8 @@
         "政策補助",
         "地方治理"
       ],
-      "topics_ver": "2026-12-04.v2"
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
     },
     {
       "id": "178cf4ec584da166",
@@ -298,7 +315,8 @@
       "topics": [
         "交通運輸"
       ],
-      "topics_ver": "2026-12-04.v2"
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
     },
     {
       "id": "7a84809f596896c3",
@@ -314,7 +332,8 @@
         "domain": "n.yam.com"
       },
       "topics": [],
-      "topics_ver": "2026-12-04.v2"
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
     }
   ]
 }

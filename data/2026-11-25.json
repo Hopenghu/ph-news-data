@@ -1,7 +1,7 @@
 {
   "date": "2026-11-25",
   "coverage": "backfill",
-  "generated_at": "2026-12-04T17:58:44+08:00",
+  "generated_at": "2026-12-06T11:22:10+08:00",
   "counts": {
     "gov": 12,
     "news": 4,
@@ -25,7 +25,8 @@
         "景點地景",
         "地方治理"
       ],
-      "topics_ver": "2026-12-04.v2"
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
     },
     {
       "id": "f5987087b2e064a7",
@@ -43,7 +44,8 @@
       "topics": [
         "地方治理"
       ],
-      "topics_ver": "2026-12-04.v2"
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": true
     },
     {
       "id": "6758c74fa94090fd",
@@ -59,7 +61,8 @@
         "agency": "澎湖縣政府"
       },
       "topics": [],
-      "topics_ver": "2026-12-04.v2"
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": true
     },
     {
       "id": "b45f18962b606c77",
@@ -79,7 +82,8 @@
         "政策補助",
         "地方治理"
       ],
-      "topics_ver": "2026-12-04.v2"
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
     },
     {
       "id": "5a6d6151ebf821ea",
@@ -97,7 +101,8 @@
       "topics": [
         "氣候季節"
       ],
-      "topics_ver": "2026-12-04.v2"
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": true
     },
     {
       "id": "369084a5b9e3fbce",
@@ -113,7 +118,8 @@
         "agency": "澎湖縣政府"
       },
       "topics": [],
-      "topics_ver": "2026-12-04.v2"
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": true
     },
     {
       "id": "c494625314fd97d5",
@@ -131,7 +137,8 @@
       "topics": [
         "政策補助"
       ],
-      "topics_ver": "2026-12-04.v2"
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": true
     },
     {
       "id": "81edcd0d21aae28c",
@@ -147,7 +154,8 @@
         "agency": "澎湖縣政府"
       },
       "topics": [],
-      "topics_ver": "2026-12-04.v2"
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
     },
     {
       "id": "67730447351e25aa",
@@ -165,7 +173,8 @@
       "topics": [
         "節慶活動"
       ],
-      "topics_ver": "2026-12-04.v2"
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": true
     },
     {
       "id": "08ff50462d2f9281",
@@ -181,7 +190,8 @@
         "agency": "澎湖縣政府"
       },
       "topics": [],
-      "topics_ver": "2026-12-04.v2"
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
     },
     {
       "id": "cc73e9e7853ea447",
@@ -199,7 +209,8 @@
       "topics": [
         "海上活動"
       ],
-      "topics_ver": "2026-12-04.v2"
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": true
     },
     {
       "id": "1666648a318685f5",
@@ -217,7 +228,8 @@
       "topics": [
         "景點地景"
       ],
-      "topics_ver": "2026-12-04.v2"
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": true
     },
     {
       "id": "d4d9ee38205e4b8f",
@@ -233,7 +245,8 @@
         "domain": "tw.news.yahoo.com"
       },
       "topics": [],
-      "topics_ver": "2026-12-04.v2"
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
     },
     {
       "id": "c334a2ed499eab3a",
@@ -253,7 +266,8 @@
         "政策補助",
         "地方治理"
       ],
-      "topics_ver": "2026-12-04.v2"
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
     },
     {
       "id": "522479e7bfd7e251",
@@ -271,7 +285,8 @@
       "topics": [
         "地方治理"
       ],
-      "topics_ver": "2026-12-04.v2"
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
     },
     {
       "id": "223a7029a0d551f3",
@@ -291,7 +306,8 @@
         "政策補助",
         "地方治理"
       ],
-      "topics_ver": "2026-12-04.v2"
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
     },
     {
       "id": "da0ba21c08eb83a9",
@@ -312,7 +328,8 @@
       "topics": [
         "地方治理"
       ],
-      "topics_ver": "2026-12-04.v2"
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": true
     }
   ]
 }

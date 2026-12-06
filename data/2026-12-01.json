@@ -1,7 +1,7 @@
 {
   "date": "2026-12-01",
   "coverage": "backfill",
-  "generated_at": "2026-12-04T17:58:44+08:00",
+  "generated_at": "2026-12-06T11:22:10+08:00",
   "counts": {
     "gov": 8,
     "news": 31,
@@ -24,7 +24,8 @@
       "topics": [
         "地方治理"
       ],
-      "topics_ver": "2026-12-04.v2"
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": true
     },
     {
       "id": "cdcc53b08377f705",
@@ -42,7 +43,8 @@
       "topics": [
         "政策補助"
       ],
-      "topics_ver": "2026-12-04.v2"
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": true
     },
     {
       "id": "c5a66ab6b192d90c",
@@ -60,7 +62,8 @@
       "topics": [
         "氣候季節"
       ],
-      "topics_ver": "2026-12-04.v2"
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": true
     },
     {
       "id": "09e2758e1c276335",
@@ -78,7 +81,8 @@
       "topics": [
         "地方治理"
       ],
-      "topics_ver": "2026-12-04.v2"
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
     },
     {
       "id": "f76b1ee5e2a802af",
@@ -96,7 +100,8 @@
       "topics": [
         "政策補助"
       ],
-      "topics_ver": "2026-12-04.v2"
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": true
     },
     {
       "id": "f4f39a2ce46ef5bf",
@@ -112,7 +117,8 @@
         "agency": "澎湖縣政府"
       },
       "topics": [],
-      "topics_ver": "2026-12-04.v2"
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": true
     },
     {
       "id": "22fc61a4561d91e2",
@@ -128,7 +134,8 @@
         "agency": "澎湖縣政府"
       },
       "topics": [],
-      "topics_ver": "2026-12-04.v2"
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": true
     },
     {
       "id": "2b1bb1040eb7840e",
@@ -144,7 +151,8 @@
         "agency": "澎湖縣政府"
       },
       "topics": [],
-      "topics_ver": "2026-12-04.v2"
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": true
     },
     {
       "id": "ad2429ed280bfa6e",
@@ -160,7 +168,8 @@
         "domain": "penghudaily.blogspot.com"
       },
       "topics": [],
-      "topics_ver": "2026-12-04.v2"
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
     },
     {
       "id": "644c2801bd2a0776",
@@ -178,7 +187,8 @@
       "topics": [
         "地方治理"
       ],
-      "topics_ver": "2026-12-04.v2"
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
     },
     {
       "id": "1e55de0754eb92e7",
@@ -194,7 +204,8 @@
         "domain": "health.ltn.com.tw"
       },
       "topics": [],
-      "topics_ver": "2026-12-04.v2"
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
     },
     {
       "id": "d572a35b62f9c405",
@@ -210,7 +221,8 @@
         "domain": "cna.com.tw"
       },
       "topics": [],
-      "topics_ver": "2026-12-04.v2"
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
     },
     {
       "id": "b00e7d8bf163a9ca",
@@ -226,7 +238,8 @@
         "domain": "news.cts.com.tw"
       },
       "topics": [],
-      "topics_ver": "2026-12-04.v2"
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
     },
     {
       "id": "caf6ab8bd7e302c3",
@@ -242,7 +255,8 @@
         "domain": "finance.ettoday.net"
       },
       "topics": [],
-      "topics_ver": "2026-12-04.v2"
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
     },
     {
       "id": "f6d6b94e8d796164",
@@ -258,7 +272,8 @@
         "domain": "chinatimes.com"
       },
       "topics": [],
-      "topics_ver": "2026-12-04.v2"
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
     },
     {
       "id": "5d6354a7824c2b61",
@@ -274,7 +289,8 @@
         "domain": "tw.stock.yahoo.com"
       },
       "topics": [],
-      "topics_ver": "2026-12-04.v2"
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
     },
     {
       "id": "f2c2016a37950bd1",
@@ -292,7 +308,8 @@
       "topics": [
         "地方治理"
       ],
-      "topics_ver": "2026-12-04.v2"
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
     },
     {
       "id": "cf5e70517478684e",
@@ -308,7 +325,8 @@
         "domain": "ec.ltn.com.tw"
       },
       "topics": [],
-      "topics_ver": "2026-12-04.v2"
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
     },
     {
       "id": "5f635379b20df182",
@@ -326,7 +344,8 @@
       "topics": [
         "地方治理"
       ],
-      "topics_ver": "2026-12-04.v2"
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
     },
     {
       "id": "2d6e720f4689033c",
@@ -342,7 +361,8 @@
         "domain": "tw.stock.yahoo.com"
       },
       "topics": [],
-      "topics_ver": "2026-12-04.v2"
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
     },
     {
       "id": "cd39b7bb9d1662c2",
@@ -358,7 +378,8 @@
         "domain": "tw.news.yahoo.com"
       },
       "topics": [],
-      "topics_ver": "2026-12-04.v2"
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
     },
     {
       "id": "9992ace671ebbdb1",
@@ -374,7 +395,8 @@
         "domain": "tw.news.yahoo.com"
       },
       "topics": [],
-      "topics_ver": "2026-12-04.v2"
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
     },
     {
       "id": "b81706c637804702",
@@ -392,7 +414,8 @@
       "topics": [
         "政策補助"
       ],
-      "topics_ver": "2026-12-04.v2"
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
     },
     {
       "id": "926f71c5abe5a848",
@@ -410,7 +433,8 @@
       "topics": [
         "地方治理"
       ],
-      "topics_ver": "2026-12-04.v2"
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
     },
     {
       "id": "a44e094b877820b2",
@@ -426,7 +450,8 @@
         "domain": "cna.com.tw"
       },
       "topics": [],
-      "topics_ver": "2026-12-04.v2"
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
     },
     {
       "id": "43219c9f007a9bd7",
@@ -444,7 +469,8 @@
       "topics": [
         "地方治理"
       ],
-      "topics_ver": "2026-12-04.v2"
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
     },
     {
       "id": "07fef5d046a024ff",
@@ -460,7 +486,8 @@
         "domain": "setn.com"
       },
       "topics": [],
-      "topics_ver": "2026-12-04.v2"
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
     },
     {
       "id": "d83284d663983956",
@@ -476,7 +503,8 @@
         "domain": "news.ltn.com.tw"
       },
       "topics": [],
-      "topics_ver": "2026-12-04.v2"
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
     },
     {
       "id": "955a6ea282e1b55b",
@@ -492,7 +520,8 @@
         "domain": "tw.news.yahoo.com"
       },
       "topics": [],
-      "topics_ver": "2026-12-04.v2"
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
     },
     {
       "id": "346452c603578aae",
@@ -508,7 +537,8 @@
         "domain": "news.ltn.com.tw"
       },
       "topics": [],
-      "topics_ver": "2026-12-04.v2"
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
     },
     {
       "id": "6407af02e986ff1f",
@@ -524,7 +554,8 @@
         "domain": "thenewslens.com"
       },
       "topics": [],
-      "topics_ver": "2026-12-04.v2"
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
     },
     {
       "id": "615795dfdd67c942",
@@ -540,7 +571,8 @@
         "domain": "peoplenews.tw"
       },
       "topics": [],
-      "topics_ver": "2026-12-04.v2"
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
     },
     {
       "id": "af97ee9d22c252a4",
@@ -558,7 +590,8 @@
       "topics": [
         "海上活動"
       ],
-      "topics_ver": "2026-12-04.v2"
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
     },
     {
       "id": "310f10138fe0f5ce",
@@ -574,7 +607,8 @@
         "domain": "tw.news.yahoo.com"
       },
       "topics": [],
-      "topics_ver": "2026-12-04.v2"
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
     },
     {
       "id": "7970f15468354aa6",
@@ -592,7 +626,8 @@
       "topics": [
         "政策補助"
       ],
-      "topics_ver": "2026-12-04.v2"
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
     },
     {
       "id": "1f14c33220b36c23",
@@ -608,7 +643,8 @@
         "domain": "news.cts.com.tw"
       },
       "topics": [],
-      "topics_ver": "2026-12-04.v2"
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
     },
     {
       "id": "05dfa96ed5735dc4",
@@ -624,7 +660,8 @@
         "domain": "news.ltn.com.tw"
       },
       "topics": [],
-      "topics_ver": "2026-12-04.v2"
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
     },
     {
       "id": "bc1d307d3fdc06d5",
@@ -642,7 +679,8 @@
       "topics": [
         "地方治理"
       ],
-      "topics_ver": "2026-12-04.v2"
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
     },
     {
       "id": "4a7c7d2b7564e059",
@@ -658,7 +696,8 @@
         "domain": "storm.mg"
       },
       "topics": [],
-      "topics_ver": "2026-12-04.v2"
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
     },
     {
       "id": "4f9b8ab12c717387",
@@ -676,7 +715,8 @@
         "published_text": "3 天前"
       },
       "topics": [],
-      "topics_ver": "2026-12-04.v2"
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": true
     },
     {
       "id": "905d03a43da9e4b1",
@@ -697,7 +737,8 @@
       "topics": [
         "交通運輸"
       ],
-      "topics_ver": "2026-12-04.v2"
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": true
     }
   ]
 }

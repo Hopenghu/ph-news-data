@@ -1,7 +1,7 @@
 {
   "date": "2026-12-03",
   "coverage": "live",
-  "generated_at": "2026-12-04T17:58:44+08:00",
+  "generated_at": "2026-12-06T11:22:10+08:00",
   "counts": {
     "blog": 1,
     "gov": 8,
@@ -27,7 +27,8 @@
       "topics": [
         "景點地景"
       ],
-      "topics_ver": "2026-12-04.v2"
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": true
     },
     {
       "id": "4fe763d6adbe5ff8",
@@ -45,7 +46,8 @@
       "topics": [
         "地方治理"
       ],
-      "topics_ver": "2026-12-04.v2"
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": true
     },
     {
       "id": "8c648580b3a9bda7",
@@ -63,7 +65,8 @@
       "topics": [
         "地方治理"
       ],
-      "topics_ver": "2026-12-04.v2"
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": true
     },
     {
       "id": "d2b6564a45586f7a",
@@ -81,7 +84,8 @@
       "topics": [
         "海上活動"
       ],
-      "topics_ver": "2026-12-04.v2"
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": true
     },
     {
       "id": "2f4623ffb9231f40",
@@ -99,7 +103,8 @@
       "topics": [
         "景點地景"
       ],
-      "topics_ver": "2026-12-04.v2"
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": true
     },
     {
       "id": "9e23b28703aa012e",
@@ -119,7 +124,8 @@
         "政策補助",
         "地方治理"
       ],
-      "topics_ver": "2026-12-04.v2"
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": true
     },
     {
       "id": "a2e352b8d6578c8b",
@@ -137,7 +143,8 @@
       "topics": [
         "交通運輸"
       ],
-      "topics_ver": "2026-12-04.v2"
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": true
     },
     {
       "id": "59d1123275fba58d",
@@ -155,7 +162,8 @@
       "topics": [
         "政策補助"
       ],
-      "topics_ver": "2026-12-04.v2"
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
     },
     {
       "id": "2ecf87c83fc3056a",
@@ -171,7 +179,8 @@
         "agency": "澎湖縣政府"
       },
       "topics": [],
-      "topics_ver": "2026-12-04.v2"
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": true
     },
     {
       "id": "83fed7162eb7d3af",
@@ -187,7 +196,8 @@
         "domain": "phnes.net"
       },
       "topics": [],
-      "topics_ver": "2026-12-04.v2"
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
     },
     {
       "id": "57899722d22fbce8",
@@ -205,7 +215,9 @@
       "topics": [
         "政策補助"
       ],
-      "topics_ver": "2026-12-04.v2"
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false,
+      "expires_at": "2026-12-20"
     },
     {
       "id": "72c8c5776d7dfac2",
@@ -225,7 +237,8 @@
         "政策補助",
         "地方治理"
       ],
-      "topics_ver": "2026-12-04.v2"
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
     },
     {
       "id": "067980aebefeb514",
@@ -241,7 +254,8 @@
         "domain": "news.pchome.com.tw"
       },
       "topics": [],
-      "topics_ver": "2026-12-04.v2"
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
     },
     {
       "id": "d6ae1b12ea4b1465",
@@ -257,7 +271,8 @@
         "domain": "penghudaily.blogspot.com"
       },
       "topics": [],
-      "topics_ver": "2026-12-04.v2"
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
     },
     {
       "id": "56c3f6df382c62c6",
@@ -273,7 +288,8 @@
         "domain": "penghudaily.blogspot.com"
       },
       "topics": [],
-      "topics_ver": "2026-12-04.v2"
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
     },
     {
       "id": "edb529d08c58218a",
@@ -289,7 +305,8 @@
         "domain": "penghudaily.blogspot.com"
       },
       "topics": [],
-      "topics_ver": "2026-12-04.v2"
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
     },
     {
       "id": "d95cbe42ca97f144",
@@ -305,7 +322,8 @@
         "domain": "penghudaily.blogspot.com"
       },
       "topics": [],
-      "topics_ver": "2026-12-04.v2"
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
     },
     {
       "id": "ed22745a558e6519",
@@ -324,7 +342,8 @@
         "景點地景",
         "地方治理"
       ],
-      "topics_ver": "2026-12-04.v2"
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
     },
     {
       "id": "e5de12ef0bab227a",
@@ -340,7 +359,8 @@
         "domain": "penghudaily.blogspot.com"
       },
       "topics": [],
-      "topics_ver": "2026-12-04.v2"
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
     },
     {
       "id": "d13abdb8cd33d7db",
@@ -358,7 +378,8 @@
       "topics": [
         "交通運輸"
       ],
-      "topics_ver": "2026-12-04.v2"
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
     },
     {
       "id": "ab5f7480cfe80c10",
@@ -374,7 +395,8 @@
         "domain": "penghudaily.blogspot.com"
       },
       "topics": [],
-      "topics_ver": "2026-12-04.v2"
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
     },
     {
       "id": "f42166acf8ec1d3b",
@@ -390,7 +412,8 @@
         "domain": "ettoday.net"
       },
       "topics": [],
-      "topics_ver": "2026-12-04.v2"
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
     },
     {
       "id": "5ddb7290deb4a3a2",
@@ -406,7 +429,8 @@
         "domain": "penghudaily.blogspot.com"
       },
       "topics": [],
-      "topics_ver": "2026-12-04.v2"
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
     },
     {
       "id": "972bbbd1bf9d31a6",
@@ -424,7 +448,8 @@
       "topics": [
         "交通運輸"
       ],
-      "topics_ver": "2026-12-04.v2"
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
     },
     {
       "id": "631b400d9903bbfa",
@@ -440,7 +465,8 @@
         "domain": "n.yam.com"
       },
       "topics": [],
-      "topics_ver": "2026-12-04.v2"
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
     },
     {
       "id": "37b60b04b1cb854e",
@@ -456,7 +482,8 @@
         "domain": "phnes.net"
       },
       "topics": [],
-      "topics_ver": "2026-12-04.v2"
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
     },
     {
       "id": "bf4160df4b99948c",
@@ -474,7 +501,9 @@
       "topics": [
         "政策補助"
       ],
-      "topics_ver": "2026-12-04.v2"
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false,
+      "expires_at": "2026-12-31"
     },
     {
       "id": "59b854d601958191",
@@ -490,7 +519,8 @@
         "domain": "ftnn.com.tw"
       },
       "topics": [],
-      "topics_ver": "2026-12-04.v2"
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
     },
     {
       "id": "09f68616df6ab725",
@@ -508,7 +538,8 @@
       "topics": [
         "政策補助"
       ],
-      "topics_ver": "2026-12-04.v2"
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
     },
     {
       "id": "29a895269b8ea610",
@@ -527,7 +558,8 @@
         "交通運輸",
         "地方治理"
       ],
-      "topics_ver": "2026-12-04.v2"
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
     },
     {
       "id": "f3f3d7689c1ab6b7",
@@ -543,7 +575,8 @@
         "domain": "n.yam.com"
       },
       "topics": [],
-      "topics_ver": "2026-12-04.v2"
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
     },
     {
       "id": "c347d7817e4051fd",
@@ -561,7 +594,9 @@
       "topics": [
         "政策補助"
       ],
-      "topics_ver": "2026-12-04.v2"
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false,
+      "expires_at": "2026-12-31"
     },
     {
       "id": "33ad322de97003a6",
@@ -580,7 +615,8 @@
         "政策補助",
         "景點地景"
       ],
-      "topics_ver": "2026-12-04.v2"
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
     },
     {
       "id": "761c5e80ed77b469",
@@ -598,7 +634,8 @@
       "topics": [
         "海上活動"
       ],
-      "topics_ver": "2026-12-04.v2"
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
     },
     {
       "id": "ef1b2f7522a42506",
@@ -617,7 +654,8 @@
         "交通運輸",
         "政策補助"
       ],
-      "topics_ver": "2026-12-04.v2"
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
     },
     {
       "id": "b8dff9b1a8c41eec",
@@ -636,7 +674,8 @@
         "政策補助",
         "景點地景"
       ],
-      "topics_ver": "2026-12-04.v2"
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
     },
     {
       "id": "d6a38163ff5eba32",
@@ -654,7 +693,8 @@
       "topics": [
         "景點地景"
       ],
-      "topics_ver": "2026-12-04.v2"
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
     },
     {
       "id": "262df243f8c2f503",
@@ -672,7 +712,8 @@
       "topics": [
         "交通運輸"
       ],
-      "topics_ver": "2026-12-04.v2"
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
     },
     {
       "id": "cd4786246e453e78",
@@ -688,7 +729,8 @@
         "domain": "cna.com.tw"
       },
       "topics": [],
-      "topics_ver": "2026-12-04.v2"
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
     },
     {
       "id": "3d59d7606c563b7e",
@@ -704,7 +746,8 @@
         "domain": "news.cts.com.tw"
       },
       "topics": [],
-      "topics_ver": "2026-12-04.v2"
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
     },
     {
       "id": "0faed6189a91da99",
@@ -722,7 +765,8 @@
       "topics": [
         "地方治理"
       ],
-      "topics_ver": "2026-12-04.v2"
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
     },
     {
       "id": "15174e7f2a41d98d",
@@ -738,7 +782,8 @@
         "domain": "hakkanews.tw"
       },
       "topics": [],
-      "topics_ver": "2026-12-04.v2"
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
     },
     {
       "id": "6085321080b0f4e9",
@@ -754,7 +799,8 @@
         "domain": "phnes.net"
       },
       "topics": [],
-      "topics_ver": "2026-12-04.v2"
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
     },
     {
       "id": "725be36e3aef3c71",
@@ -770,7 +816,8 @@
         "domain": "tw.news.yahoo.com"
       },
       "topics": [],
-      "topics_ver": "2026-12-04.v2"
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
     },
     {
       "id": "6a319010c9d69d6f",
@@ -786,7 +833,8 @@
         "domain": "ftvnews.com.tw"
       },
       "topics": [],
-      "topics_ver": "2026-12-04.v2"
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
     },
     {
       "id": "94b4f7e7bcaaebb5",
@@ -802,7 +850,8 @@
         "domain": "n.yam.com"
       },
       "topics": [],
-      "topics_ver": "2026-12-04.v2"
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
     },
     {
       "id": "e110205f0b58e369",
@@ -818,7 +867,8 @@
         "domain": "news.ltn.com.tw"
       },
       "topics": [],
-      "topics_ver": "2026-12-04.v2"
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
     },
     {
       "id": "8d32f508ae1a92e9",
@@ -834,7 +884,8 @@
         "domain": "news.ipcf.org.tw"
       },
       "topics": [],
-      "topics_ver": "2026-12-04.v2"
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
     },
     {
       "id": "c2eb8e605de88bbc",
@@ -850,7 +901,8 @@
         "domain": "news.pchome.com.tw"
       },
       "topics": [],
-      "topics_ver": "2026-12-04.v2"
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
     },
     {
       "id": "da313df5ed53a991",
@@ -866,7 +918,8 @@
         "domain": "tw.news.yahoo.com"
       },
       "topics": [],
-      "topics_ver": "2026-12-04.v2"
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
     },
     {
       "id": "182d367a6c56b92a",
@@ -882,7 +935,8 @@
         "domain": "cmoney.tw"
       },
       "topics": [],
-      "topics_ver": "2026-12-04.v2"
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
     },
     {
       "id": "61941c64dc462772",
@@ -900,7 +954,8 @@
       "topics": [
         "地方治理"
       ],
-      "topics_ver": "2026-12-04.v2"
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
     },
     {
       "id": "04e2be949b304691",
@@ -918,7 +973,8 @@
       "topics": [
         "地方治理"
       ],
-      "topics_ver": "2026-12-04.v2"
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
     },
     {
       "id": "0f0592bd99854b96",
@@ -936,7 +992,8 @@
       "topics": [
         "地方治理"
       ],
-      "topics_ver": "2026-12-04.v2"
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
     },
     {
       "id": "69040fda5bd77805",
@@ -954,7 +1011,8 @@
       "topics": [
         "地方治理"
       ],
-      "topics_ver": "2026-12-04.v2"
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
     },
     {
       "id": "ade6abe2d7a5b2c6",
@@ -972,7 +1030,8 @@
       "topics": [
         "地方治理"
       ],
-      "topics_ver": "2026-12-04.v2"
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
     },
     {
       "id": "ed7a9292d2e77308",
@@ -988,7 +1047,8 @@
         "domain": "n.yam.com"
       },
       "topics": [],
-      "topics_ver": "2026-12-04.v2"
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
     },
     {
       "id": "ea6e313dbf8ea045",
@@ -1007,7 +1067,8 @@
         "views": 792
       },
       "topics": [],
-      "topics_ver": "2026-12-04.v2"
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": true
     }
   ]
 }
