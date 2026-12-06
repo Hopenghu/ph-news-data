@@ -375,6 +375,69 @@ def _yt_walk(node, key, out):
             _yt_walk(v, key, out)
 
 
+def parse_duration(text):
+    """'37:06' / '1:02:33' → 秒數；'LIVE' 或空白回 None"""
+    if not text:
+        return None
+    parts = text.strip().split(":")
+    if not parts or not all(p.isdigit() for p in parts):
+        return None
+    sec = 0
+    for p in parts:
+        sec = sec * 60 + int(p)
+    return sec or None
+
+
+# 影音分類：查的是「這支片對讀者有什麼用」，不是流量大小
+VID_LOCAL_CH = ("澎湖有線", "國家海洋研究院", "澎湖縣政府", "澎湖國家風景區",
+                "交通部觀光署", "澎湖科技大學", "澎湖縣文化", "澎湖生活博物館",
+                "澎湖縣議會", "行政院南部", "海洋委員會")
+VID_LOCAL_KW = ("紀錄片", "文史", "耆老", "口述歷史", "地方誌", "信仰",
+                "宮廟", "文化資產", "褒歌", "聚落保存", "石滬工法")
+VID_NEWS_CH = ("新聞", "NEWS", "新聞網")
+VID_GUIDE_KW = ("攻略", "必訪", "必吃", "行程", "自由行", "懶人包", "景點", "怎麼玩",
+                "交通", "機票", "住宿", "民宿", "花費", "費用", "幾天幾夜", "一日遊",
+                "環島", "跳島", "安排", "帶你玩", "玩遍", "開箱", "這樣玩", "深度旅遊",
+                "玩什麼", "必去")
+VID_TOPIC_KW = ("實況", "遊戲", "剪輯", "精華", "對戰", "積分", "爬分")
+
+
+def classify_video(title, channel, duration=None):
+    """回 cat：local 在地紀錄／news 新聞影音／guide 攻略長片／topic 話題短片"""
+    t, ch = (title or ""), (channel or "")
+    if any(k in ch for k in VID_LOCAL_CH) or any(k in t for k in VID_LOCAL_KW):
+        return "local"
+    if any(k in ch.upper() for k in VID_NEWS_CH):
+        return "news"
+    if any(k in t for k in VID_GUIDE_KW):
+        return "guide"
+    if any(k in t for k in VID_TOPIC_KW) or (duration or 0) < 480:
+        return "topic"
+    return "vlog"
+
+
+VID_CAT_LABEL = {"guide": "攻略長片", "vlog": "旅人日誌", "local": "在地紀錄",
+                 "topic": "話題短片", "news": "新聞影音"}
+
+
+def annotate_video(it, recheck=False):
+    """把人氣池的影片補上分類、時長、日期精度（可重複執行，之後才能做分析）"""
+    if it.get("source_type") != "video":
+        return it
+    ex = it.setdefault("extra", {})
+    dur = ex.get("duration")
+    if dur is None:
+        dur = parse_duration(ex.get("length") or "")
+        if dur:
+            ex["duration"] = dur
+    cat = ex.get("cat")
+    if recheck or cat not in VID_CAT_LABEL:
+        ex["cat"] = classify_video(it.get("title"), it.get("source_name"), dur)
+    rel = ex.get("published_text") or ""
+    ex.setdefault("date_prec", "rel" if re.search(r"前|ago", rel) else "exact")
+    return it
+
+
 def yt_search_html(query):
     url = ("https://www.youtube.com/results?search_query=" + quote(query) + "&sp=CAI%3D")
     r = http_get(url)
@@ -397,7 +460,9 @@ def yt_search_html(query):
               or v.get("longBylineText", {}).get("runs", [{}])[0].get("text", ""))
         rel = v.get("publishedTimeText", {}).get("simpleText", "")
         views = v.get("viewCountText", {}).get("simpleText", "")
-        out.append({"video_id": vid, "title": title, "channel": ch, "rel": rel, "views": views})
+        length = v.get("lengthText", {}).get("simpleText", "")
+        out.append({"video_id": vid, "title": title, "channel": ch, "rel": rel,
+                    "views": views, "length": length, "dur": parse_duration(length)})
     return out
 
 
@@ -490,8 +555,10 @@ def yt_search_popular(query, days=365):
         if not vid or not pub or (now - pub).days > days:
             continue
         ch = (v.get("ownerText", {}).get("runs", [{}])[0].get("text", "") or "")
+        length = v.get("lengthText", {}).get("simpleText", "")
         out.append({"video_id": vid, "title": title, "channel": ch, "rel": rel,
-                    "views": v.get("viewCountText", {}).get("simpleText", ""), "pub": pub})
+                    "views": v.get("viewCountText", {}).get("simpleText", ""), "pub": pub,
+                    "length": length, "dur": parse_duration(length)})
     return out
 
 
@@ -502,7 +569,8 @@ def collect_popular_video(days=None):
     for q in CFG["youtube_popular_queries"]:
         for v in safe(yt_search_popular, q, days) or []:
             extra = {"video_id": v["video_id"], "views_text": v["views"],
-                     "published_text": v["rel"], "pool": "popular"}
+                     "published_text": v["rel"], "pool": "popular",
+                     "length": v.get("length") or "", "duration": v.get("dur")}
             n = parse_count(v["views"])
             if n is not None:
                 extra["views"] = n
@@ -526,7 +594,9 @@ def collect_video(start, end):
             pub = rel_time_to_dt(v["rel"], now)
             if not pub:
                 continue
-            extra = {"video_id": v["video_id"], "views_text": v["views"], "published_text": v["rel"]}
+            extra = {"video_id": v["video_id"], "views_text": v["views"],
+                     "published_text": v["rel"],
+                     "length": v.get("length") or "", "duration": v.get("dur")}
             n = parse_count(v["views"])
             if n is not None:
                 extra["views"] = n
@@ -617,6 +687,7 @@ def yt_watch_meta(video_id):
     ch = grab(r'"ownerChannelName":"([^"]+)"')
     up = grab(r'"uploadDate":"([^"]+)"') or grab(r'"publishDate":"([^"]+)"')
     vc = grab(r'"viewCount":"(\d+)"')
+    ln = grab(r'"lengthSeconds":"(\d+)"')
     pub = None
     if up:
         try:
@@ -624,7 +695,8 @@ def yt_watch_meta(video_id):
         except ValueError:
             pass
     return {"title": title, "channel": ch, "pub": pub,
-            "views": int(vc) if vc else None}
+            "views": int(vc) if vc else None,
+            "duration": int(ln) if ln else None}
 
 
 def collect_seed_video():
@@ -635,6 +707,8 @@ def collect_seed_video():
         if not m or not m.get("title"):
             continue
         extra = {"video_id": vid, "pool": "popular"}
+        if m.get("duration"):
+            extra["duration"] = m["duration"]
         if m.get("views") is not None:
             extra["views"] = m["views"]
             extra["views_text"] = f"{m['views']:,} 次觀看"
@@ -815,7 +889,29 @@ def write_pool(path, items, cap=None):
                   key=lambda i: i["extra"].get("views") or 0, reverse=True)[:cap]
     blogs = sorted((i for i in pool.values() if i["source_type"] == "blog"),
                    key=lambda i: i.get("published_at") or "", reverse=True)[:cap]
-    out = {"updated_at": datetime.now(TZ).isoformat(timespec="seconds"), "items": vids + blogs}
+    for it in vids:
+        annotate_video(it, recheck=True)
+    stat = {"video": {}, "duration": 0, "date_rel": 0, "channels": {}}
+    buckets = {}
+    for it in vids:
+        ex = it.get("extra") or {}
+        cat = ex.get("cat", "topic")
+        stat["video"][cat] = stat["video"].get(cat, 0) + 1
+        buckets.setdefault(cat, []).append((ex.get("views") or 0, ex.get("duration") or 0))
+        if ex.get("duration"):
+            stat["duration"] += 1
+        if ex.get("date_prec") == "rel":
+            stat["date_rel"] += 1
+        stat["channels"][it.get("source_name", "")] = stat["channels"].get(it.get("source_name", ""), 0) + 1
+    def _med(xs):
+        xs = sorted(xs)
+        return xs[len(xs) // 2] if xs else 0
+    stat["cat_profile"] = {k: {"n": len(v), "views_median": _med([x[0] for x in v]),
+                               "mins_median": round(_med([x[1] for x in v]) / 60)}
+                           for k, v in buckets.items()}
+    stat["channels"] = dict(sorted(stat["channels"].items(), key=lambda x: -x[1])[:8])
+    out = {"updated_at": datetime.now(TZ).isoformat(timespec="seconds"),
+           "stats": stat, "items": vids + blogs}
     with open(path + ".tmp", "w", encoding="utf-8") as f:
         json.dump(out, f, ensure_ascii=False, indent=2)
     os.replace(path + ".tmp", path)

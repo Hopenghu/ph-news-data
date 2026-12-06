@@ -19,8 +19,44 @@ DATA = os.path.join(os.path.dirname(os.path.abspath(__file__)), "data")
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--only", choices=["video", "blog"])
+    ap.add_argument("--enrich", action="store_true",
+                    help="補抓影片時長與精確發佈日（只抓缺資料的，較慢）")
+    ap.add_argument("--classify-only", action="store_true",
+                    help="不重抓，只把現有 pool.json 的影片補上分類／時長")
     ap.add_argument("--days", type=int, default=None, help="影片回溯天數（預設 CFG）")
     a = ap.parse_args()
+
+    if a.enrich:
+        path = os.path.join(DATA, "pool.json")
+        doc = json.load(open(path, encoding="utf-8"))
+        todo = [i for i in doc.get("items", []) if i["source_type"] == "video"
+                and (i.get("extra") or {}).get("duration") is None]
+        print(f"待補 {len(todo)} 支", flush=True)
+        for n, it in enumerate(todo, 1):
+            vid = (it.get("extra") or {}).get("video_id")
+            if not vid:
+                continue
+            m = p.safe(p.yt_watch_meta, vid)
+            if m:
+                ex = it.setdefault("extra", {})
+                if m.get("duration"):
+                    ex["duration"] = m["duration"]
+                if m.get("pub"):
+                    it["published_at"] = m["pub"].isoformat(timespec="seconds")
+                    ex["date_prec"] = "exact"
+                if m.get("views"):
+                    ex["views"] = m["views"]
+            if n % 10 == 0:
+                print(f"  {n}/{len(todo)}", flush=True)
+            p.time.sleep(0.4)
+        p.write_pool(path, doc.get("items", []))
+        print("補完，接著分類", flush=True)
+
+    if a.classify_only:
+        doc = json.load(open(os.path.join(DATA, "pool.json"), encoding="utf-8"))
+        pool = p.write_pool(os.path.join(DATA, "pool.json"), doc.get("items", []))
+        print("分類完成：", pool["stats"]["video"], flush=True)
+        return
 
     items = []
     if a.only in (None, "video"):
