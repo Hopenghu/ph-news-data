@@ -1,0 +1,46 @@
+{
+  "date": "2026-12-08",
+  "coverage": "live",
+  "generated_at": "2026-12-08T01:43:38+08:00",
+  "counts": {
+    "news": 2
+  },
+  "items": [
+    {
+      "id": "c5be4a79d4a9588a",
+      "source_type": "news",
+      "source_name": "澎湖e傳媒",
+      "title": "西嶼警赴池東國小宣導防空避難、婦幼安全及反詐騙",
+      "url": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxOOFdtaG9TSWNSNzNvNUtOWWNOTFJobllOLWRRWlFsRHFSUlo5aHQ4U2hoYlp6Qm5ld2ZjclNMc1Izem45UzV1QnZ2ZnBNLWl1R2xOeEdUOG5Gdmtkek91Mk1KeEw3TldyV2hjcEtSSHdKX1JwenhzbUlIYXotYlljbG0zQ1FQY1Vodzd2NEFubk1KcWd2aDBQMTN5cVJWS3VGdUQtb25LNzVhZVRXaTk0NjNUNzRpWngyU0Y5SEt3LW9GQ2NnN3o2R19kWDFGWkMtaXpxMmMtYnNGaWtlUWdDbEtvWjJCaFB0ZnNtTEVfZHhuSHRsNERaaFBYYjJBcHBpU0U5aWFfdnVQVjNRMGFsUFRaVC16Yk9Za2VMQ1Jwd3RyMVowdXJHOWJUNy1CazZHMl9PUERKOEd4Z01DMEcwaWNn?oc=5",
+      "published_at": "2026-12-08T00:04:01+08:00",
+      "summary": "西嶼警赴池東國小宣導防空避難、婦幼安全及反詐騙 澎湖e傳媒",
+      "query": "澎湖",
+      "fetched_at": "2026-12-08T01:26:34+08:00",
+      "extra": {
+        "domain": "phnes.net"
+      },
+      "topics": [
+        "地方治理"
+      ],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "d175b66076ccc3ff",
+      "source_type": "news",
+      "source_name": "澎湖e傳媒",
+      "title": "從展場走進宮廟 兩場活動探索黃友謙的彩繪藝術",
+      "url": "https://news.google.com/rss/articles/CBMitwJBVV95cUxNLXhxZW9pd040T3hfSUJxQTFLRHlBUm1ERVBmamRJWWFITHdmMUd1VS1QeHg0dWNVVHFKOHJhVW9uYlZxUVlQTVVMVlBsOEJKY3lkWUYyMnBWc0ZYVXBHM1NmdUh2LWVtZEdOZ2R1eVRPcjhDcW14dEZIaXh4ZlRWbUo1OW5FMGN6VG5BWEtVU3J0QmNITFpkV3B6bk5CRGhQaGdDa09rRUpYRTZHcDRJbXNmakxVUkloNTJlUkEwT0xWZkhJWEwyVXBkWnFIUTZYNTVwZjhlcWNhZmZIZEZtUWpWNnd0ZndvLXk0SDl6cTZSSTVLZzRCUDloREYwaTNaR3NJS2RTckpGakhhVzZ4NDlaa2lQQUtEZVlaOHBUM01NOGFibi1NdWxoTWpmUmM5SlZMM0NiTQ?oc=5",
+      "published_at": "2026-12-08T00:08:18+08:00",
+      "summary": "從展場走進宮廟 兩場活動探索黃友謙的彩繪藝術 澎湖e傳媒",
+      "query": "澎湖",
+      "fetched_at": "2026-12-08T01:26:34+08:00",
+      "extra": {
+        "domain": "phnes.net"
+      },
+      "topics": [],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    }
+  ]
+}
