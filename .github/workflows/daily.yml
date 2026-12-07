@@ -2,8 +2,10 @@ name: 澎湖資料每日更新
 
 on:
   schedule:
-    # 22:40 UTC = 06:40 台灣時間
+    # 22:40 UTC = 06:40 台灣時間（GitHub 排程常延遲 1–5 小時，這是第一班）
     - cron: "40 22 * * *"
+    # 00:20 UTC = 08:20 台灣時間（備援班：前一班延遲或失敗時補上）
+    - cron: "20 0 * * *"
   workflow_dispatch:
   push:
     paths:
@@ -11,6 +13,11 @@ on:
 
 permissions:
   contents: write
+
+# 兩班排程可能重疊，同一時間只跑一個，避免同時 push 打架
+concurrency:
+  group: penghu-daily
+  cancel-in-progress: false
 
 jobs:
   fetch:
@@ -27,17 +34,22 @@ jobs:
       - name: 安裝依賴
         run: pip install --quiet requests feedparser beautifulsoup4 lxml
 
+      # 注意：管線（| tail）會吃掉 python 的離開碼，必須開 pipefail，
+      # 否則抓取爆掉這步仍會顯示成功，結果變成「成功但沒資料」。
       - name: 抓取最近 2 天
         env:
           CWA_API_KEY: ${{ secrets.CWA_API_KEY }}
           TDX_CLIENT_ID: ${{ secrets.TDX_CLIENT_ID }}
           TDX_CLIENT_SECRET: ${{ secrets.TDX_CLIENT_SECRET }}
         run: |
+          set -euo pipefail
           python penghu_daily.py --days 2 2>&1 | tail -40
           echo "::notice::抓取完成"
 
       - name: 更新人氣池
-        run: python build_pool.py 2>&1 | tail -20 || echo "人氣池失敗，沿用舊檔"
+        run: |
+          set -euo pipefail
+          python build_pool.py 2>&1 | tail -20 || echo "人氣池失敗，沿用舊檔"
 
       - name: 更新旅遊工具（天氣／潮汐／船班）
         env:
@@ -45,14 +57,38 @@ jobs:
           TDX_CLIENT_ID: ${{ secrets.TDX_CLIENT_ID }}
           TDX_CLIENT_SECRET: ${{ secrets.TDX_CLIENT_SECRET }}
         run: |
+          set -euo pipefail
           if [ -z "${CWA_API_KEY}" ]; then
             echo "::warning::未設定 CWA_API_KEY，跳過旅遊工具，保留現有 tools.json"
             exit 0
           fi
           python build_tools.py 2>&1 | tail -20 || echo "旅遊工具失敗，沿用舊檔"
 
+      # 抓取「成功」但其實沒東西，是最難發現的故障：這裡硬性檢查今天有沒有資料檔
+      - name: 驗證今天有資料
+        run: |
+          set -euo pipefail
+          TODAY=$(TZ=Asia/Taipei date '+%F')
+          if [ ! -s "data/${TODAY}.json" ]; then
+            echo "::error::沒有產出 data/${TODAY}.json，抓取可能被來源限流或解析失敗"
+            ls -lt data/*.json | head -5
+            exit 1
+          fi
+          python - "$TODAY" <<'PY'
+          import json, sys
+          day = sys.argv[1]
+          n = len(json.load(open("data/%s.json" % day)).get("items", []))
+          idx = json.load(open("data/index.json"))
+          print("今天 %s：%d 筆｜index: total %s / all %s / to %s"
+                % (day, n, idx.get("total"), idx.get("total_all"), idx.get("range", {}).get("last")))
+          if n == 0:
+              print("::error::今天的資料檔是 0 筆", file=sys.stderr)
+              sys.exit(1)
+          PY
+
       - name: 提交並推送
         run: |
+          set -euo pipefail
           git config user.name "penghu-bot"
           git config user.email "penghu-bot@users.noreply.github.com"
           git add data/
@@ -61,4 +97,14 @@ jobs:
             exit 0
           fi
           git commit -m "data: $(date -u '+%F') 每日更新"
-          git push
+          for i in 1 2 3; do
+            git pull --rebase --autostash origin main || true
+            if git push; then
+              echo "::notice::已推送"
+              exit 0
+            fi
+            echo "::warning::第 $i 次 push 失敗，10 秒後重試"
+            sleep 10
+          done
+          echo "::error::push 連續失敗"
+          exit 1
