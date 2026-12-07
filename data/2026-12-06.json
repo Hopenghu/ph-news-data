@@ -1,0 +1,397 @@
+{
+  "date": "2026-12-06",
+  "coverage": "live",
+  "generated_at": "2026-12-07T12:03:13+08:00",
+  "counts": {
+    "news": 20,
+    "video": 1
+  },
+  "items": [
+    {
+      "id": "803e047cff312e5f",
+      "source_type": "news",
+      "source_name": "澎湖e傳媒",
+      "title": "提醒本縣菸酒製造業及進口業者 請於115年12月31日前繳納116年許可年費 以免影響自身權益",
+      "url": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxOWVJ4emIySXphNUw0VlA0ZEhya3ZITnpzeDdXSUNIN01xclFjRFhDMnY2Q0dBc2JxcG5hYzZXWGZsdktUbGJ2NXpybXBtNXRZN0NlS25uLXJ6NWV1RTlnakoyV3BoT3o0SnhCSEZ6dTZtRThRXzNqSWNtMF9wcHlNZG1uMUtsWkIwVG83ZjR2WGJUSVUwNkx4Y1FTbkMtQTVSNUp0SGRSN2JRVEVrWEdZNmVlb3UxUXJhaVQycUNVYU51dDlvSUpCV2VUZTJfVXR5Z0RTcUdBRmp4U3dpM2diMEI4b290ZVI5LXRsbTNNanFZbU9OYUZhc3dKbEdDcm94SVhJRlRBMzllSExYMnlBT1dyNFVjeEFlQWpPYktONUpsR2l1NmxjRFN5d21sU3V6LXBndTBoVFQ2R1FtS3hlMw?oc=5",
+      "published_at": "2026-12-06T00:02:17+08:00",
+      "summary": "提醒本縣菸酒製造業及進口業者 請於115年12月31日前繳納116年許可年費 以免影響自身權益 澎湖e傳媒",
+      "query": "澎湖",
+      "fetched_at": "2026-12-07T11:45:49+08:00",
+      "extra": {
+        "domain": "phnes.net"
+      },
+      "topics": [],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false,
+      "expires_at": "2026-12-31"
+    },
+    {
+      "id": "1f4c8c8ac26e3206",
+      "source_type": "news",
+      "source_name": "澎湖e傳媒",
+      "title": "配合中屯村辦理喪事普渡 12月8日部分公車班次調整行駛路線",
+      "url": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxNLXZ0Q21neGVnbDBFZEdWUmZsTHRsTWhqbkxUVmpIaEV4VFQ4UHdNalJvUmwtYTUwZFJFMk1PWlFvLVlFNmtmbU9HVWJibllVSmZERlRYYnQ3TWt3MXQ1dlEzZ2FiQWpFRzVDTUhCd29VSV9xcmJNa3EwVk1rNGpMUHJEQ3lRSGlIVXVYRHlLS0hZMHk3aDBMZGJ5WHVicHJ0c2g0OGoxM3hrTkRZVEV3N1ZveUJ2d1hHV0xuckFmZ09PaEpLUzdzRmUzQk1rNUhrZk9GSktoT0phVkVITmx0bWF4Y3BiWnJ2TDRaRS1BXzFxMjV0X183RnplWHlveTU5cV9ZZXBjYmFlSE41amM2REdjelNGT29SeW0tN19jSEh4dG9wTG9qYTA4R19UMUZmcXRLdGZmUzd4YUk?oc=5",
+      "published_at": "2026-12-06T00:02:17+08:00",
+      "summary": "配合中屯村辦理喪事普渡 12月8日部分公車班次調整行駛路線 澎湖e傳媒",
+      "query": "澎湖",
+      "fetched_at": "2026-12-07T11:45:49+08:00",
+      "extra": {
+        "domain": "phnes.net"
+      },
+      "topics": [
+        "交通運輸",
+        "節慶活動"
+      ],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "a9a72446a6e77b49",
+      "source_type": "news",
+      "source_name": "澎湖日報",
+      "title": "澎湖縣攝影學會百幅精彩作品 帶領民眾以不同視角看見澎湖之美",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA0U01zRVlzNHZVc0FCWG1PMGFQNlZua09jQm1nOGNPYjZuZ2JmdDNLRzd0NUlsTGpEX1JSYUhjdmNnSUxXWTJFNkxQZW94SU9nSUZDalZ3RHpNZ2htSmZiWE16NkhQcmRIRVE?oc=5",
+      "published_at": "2026-12-06T07:04:51+08:00",
+      "summary": "澎湖縣攝影學會百幅精彩作品 帶領民眾以不同視角看見澎湖之美 澎湖日報",
+      "query": "澎湖",
+      "fetched_at": "2026-12-07T11:45:49+08:00",
+      "extra": {
+        "domain": "penghudaily.blogspot.com"
+      },
+      "topics": [],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "55737afca51a223d",
+      "source_type": "news",
+      "source_name": "澎湖日報",
+      "title": "澎湖適應體育成果發表暨足球融合運動嘉年華 跨越差異共享運動樂趣(內有影片)",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1TSVhaRnZ4WWVxT2JGMDc0NGE1TXhpeW5Ga0p1bHJqVTdKaDU3M3k2WUlBTmg0Ykd0NTRrV004a0MwSlJVMmN6clZPQ3RkM2JYdkFKQnJGZ3hBbXVfSDdQUTktSXdIRTJiam5z?oc=5",
+      "published_at": "2026-12-06T07:04:51+08:00",
+      "summary": "澎湖適應體育成果發表暨足球融合運動嘉年華 跨越差異共享運動樂趣(內有影片) 澎湖日報",
+      "query": "澎湖",
+      "fetched_at": "2026-12-07T11:45:49+08:00",
+      "extra": {
+        "domain": "penghudaily.blogspot.com"
+      },
+      "topics": [
+        "節慶活動"
+      ],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "0c1d38123fae14f3",
+      "source_type": "news",
+      "source_name": "澎湖日報",
+      "title": "澎湖社大逾300名學員秀成果 學員精彩綻放",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9mYS11MXJsMzNaWVJHMHRmM3RVaW1oa2UxN2dtM3N6LWQwcUNXb01OUGZJMnQ1VF80NGhGRmhtb09mZC1IUmJ1UGZfRlVBMUpFS1FaWXRBSlFvQXVSYnc?oc=5",
+      "published_at": "2026-12-06T07:04:51+08:00",
+      "summary": "澎湖社大逾300名學員秀成果 學員精彩綻放 澎湖日報",
+      "query": "澎湖",
+      "fetched_at": "2026-12-07T11:45:49+08:00",
+      "extra": {
+        "domain": "penghudaily.blogspot.com"
+      },
+      "topics": [],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "b5da523a8816b9a6",
+      "source_type": "news",
+      "source_name": "澎湖日報",
+      "title": "115年地方特考登場 首日到考率68.75%",
+      "url": "https://penghudaily.blogspot.com/2026/12/115-6875.html",
+      "published_at": "2026-12-06T07:07:00+08:00",
+      "summary": "【記者楊宜樺報導】115年特種考試地方政府公務人員考試於12月5日至6日，在全國14個考區同步舉行，澎湖考區假國立澎湖高級海事水產職業學校舉行。本次澎湖考區報考人數計208人，首日計有143人到考、65人缺考，到考率為68.75％，整體試務運作順利，考場秩序良好，未有違規情形。 地方特考秉持分區錄取、就地取才之精神，為地方政府甄補及培育優秀公務人才的重要管道。今年本縣共提報14類科、36名基層公務人力需求，期透過公開、公平之國家考試制度，延攬優秀人才投入地方公共服務，充實本縣各機關學校人力，提升行政效能及為民服務品質。本項考試預定於明（116）年3月放榜。 縣府人事處提醒，地方特考採集中報名、分區錄取、分區分發方式辦理，考試及格人員自取得考試及格資格之日起，限制轉調6年，其中實際任職3年內不得轉調原分發占缺任用以外之機關，並須於原錄取分發區所屬機關再服務3年，始得轉調原錄取分發區以外之機關",
+      "query": "rss",
+      "fetched_at": "2026-12-07T11:46:05+08:00",
+      "extra": {
+        "domain": "penghudaily.blogspot.com"
+      },
+      "topics": [],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "7db5b3ce9dfd9bb6",
+      "source_type": "news",
+      "source_name": "澎湖日報",
+      "title": "一日3起空中後送 男子疑腦中風、長者骨折 空中轉診爭取醫療時效",
+      "url": "https://penghudaily.blogspot.com/2026/12/3.html",
+      "published_at": "2026-12-06T07:08:00+08:00",
+      "summary": "【記者莊惠惠報導】澎湖5日接連發生兩起空中醫療後送任務，協助兩名有緊急醫療需求的男性患者轉診，經醫療團隊評估及妥善處置後，分別送至高雄長庚、澎湖醫院及中國醫藥大學附設醫院，3起任務均安全完成，展現離島緊急醫療後送機制的重要性。 第一起後送個案為一名50多歲男性，疑似腦梗塞，經衛生福利部澎湖醫院醫療團隊初步評估及妥善處置後，透過衛生福利部空轉後送遠距醫療會診平台進行醫療評估，啟動空中後送機制，轉診至高雄長庚紀念醫院接受進一步檢查與治療，以爭取後續醫療時效。 第二起個案則為一名80多歲男性，疑似右側股骨粗隆間移位閉鎖性骨折，經七美鄉衛生所醫療團隊妥善處置後，同樣透過空轉後送遠距醫療會診平台啟動後送機制，轉診至衛生福利部澎湖醫院，接受後續醫療照護。 第三個案1名20多歲男性，疑似Guillain-Barre 氏症候群，經三軍總醫院澎湖分院團隊妥適處置後，透過衛生福利部空轉後送遠距醫療會診平台，啟",
+      "query": "rss",
+      "fetched_at": "2026-12-07T11:46:05+08:00",
+      "extra": {
+        "domain": "penghudaily.blogspot.com"
+      },
+      "topics": [],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "b3bcdc61e05ac3d5",
+      "source_type": "news",
+      "source_name": "澎湖日報",
+      "title": "澎湖伯跨足餐飲市場 首家餐飲店於美國亞利桑那州開幕",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1CcWxaeVg5cHpfSlhtV09XUnRUR01neU1aeHlfWXBLdFpyUHQ0SVY5d1FyRG4yZy04aUlGZlBBQ3NWRnd4UEVVRkNrSE54Z1QzRkJSVE9YV09uRXRyaFV2bDRCcFhqZw?oc=5",
+      "published_at": "2026-12-06T07:09:30+08:00",
+      "summary": "澎湖伯跨足餐飲市場 首家餐飲店於美國亞利桑那州開幕 澎湖日報",
+      "query": "澎湖",
+      "fetched_at": "2026-12-07T11:45:49+08:00",
+      "extra": {
+        "domain": "penghudaily.blogspot.com"
+      },
+      "topics": [
+        "節慶活動"
+      ],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "1d63daeb1ba72067",
+      "source_type": "news",
+      "source_name": "澎湖日報",
+      "title": "冬季如夏! 澎湖蚵苗缺貨、講美紫菜產量銳減",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1XcmNxSVFCaGdyMXF2eVBpUGFrODN5V0Npa2NkamdESHRwOWVNRmZEXzdLbGoxYXU2UkhYV01sUEl3ZzNCSVFGZVZubVQwbWNHa042TDJNZl9DeVpJR0ZBMUdITWRPUllBYVhR?oc=5",
+      "published_at": "2026-12-06T07:09:30+08:00",
+      "summary": "冬季如夏! 澎湖蚵苗缺貨、講美紫菜產量銳減 澎湖日報",
+      "query": "澎湖",
+      "fetched_at": "2026-12-07T11:45:49+08:00",
+      "extra": {
+        "domain": "penghudaily.blogspot.com"
+      },
+      "topics": [],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "45173a09d237f4b7",
+      "source_type": "news",
+      "source_name": "澎湖日報",
+      "title": "澎湖海事三位教師柯秝貽、蔡秀金及許筱儀全國教案競賽勇奪特優",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5jV1JOQW5DbVpaZm1KNHhSdUg0S1M5bFlmVDc3eEQtSUNJYnZhUG1IY3dNeV93aHVOd2d2ZlR4dGpkcmlkZzJwM2xsQURQWUtaMW1DdDRLQjNJSEtvNmU5YnpSSUpkamJiOWc?oc=5",
+      "published_at": "2026-12-06T07:09:30+08:00",
+      "summary": "澎湖海事三位教師柯秝貽、蔡秀金及許筱儀全國教案競賽勇奪特優 澎湖日報",
+      "query": "澎湖",
+      "fetched_at": "2026-12-07T11:45:49+08:00",
+      "extra": {
+        "domain": "penghudaily.blogspot.com"
+      },
+      "topics": [
+        "節慶活動"
+      ],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "2b13568fb49f1e04",
+      "source_type": "news",
+      "source_name": "澎湖日報",
+      "title": "全國民俗運動 內垵國小勇奪雙特優",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5zZW5vcFNKRng0VFNmbENNeENVT2haZGJGSUw5TkFObnQxUGFIbXJmQkYxUHdySWNBc2poTVV1SldvRFBtc0sxOFkxZEtMM2loZmRNMTNTSk5OVmlXWEdISHlCT3hRVWx5LVV3?oc=5",
+      "published_at": "2026-12-06T07:19:51+08:00",
+      "summary": "全國民俗運動 內垵國小勇奪雙特優 澎湖日報",
+      "query": "澎湖",
+      "fetched_at": "2026-12-07T11:45:49+08:00",
+      "extra": {
+        "domain": "penghudaily.blogspot.com"
+      },
+      "topics": [],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "e1a14cdca9e03207",
+      "source_type": "news",
+      "source_name": "中央社 CNA",
+      "title": "澎湖家扶歲末送暖陪伴弱勢抗貧過冬| 地方",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5uRkFSdWgtRXZWOWNPR3ctM084QnBTY0xNT3NkQTFPVmhmbl9xWUQ0UV9IVzNMYlhyMWFkUTJwd1hHMUNwemhFR2Zua2FOM0RLTEFnZUJyZDFtQWE5NnJ3?oc=5",
+      "published_at": "2026-12-06T11:59:00+08:00",
+      "summary": "澎湖家扶歲末送暖陪伴弱勢抗貧過冬| 地方 中央社 CNA",
+      "query": "澎湖",
+      "fetched_at": "2026-12-07T11:45:49+08:00",
+      "extra": {
+        "domain": "cna.com.tw"
+      },
+      "topics": [],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "f156535723a68b68",
+      "source_type": "news",
+      "source_name": "華視新聞網",
+      "title": "澎湖家扶歲末送暖陪伴弱勢抗貧過冬- 地方",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA0RS14bmczOFlDRkZxdnJQYzdiTFF1MDZnNEZtRkNhY3BMSmVKdlRQWjhaZUNOMDhpVmRCRmt2VGZnMGdZVHVpSnJKYi15WlBtem9OQXZSXzVJYVFndUVPOG9XYjdHcTRZVk9OOE9n?oc=5",
+      "published_at": "2026-12-06T11:59:20+08:00",
+      "summary": "澎湖家扶歲末送暖陪伴弱勢抗貧過冬- 地方 華視新聞網",
+      "query": "澎湖",
+      "fetched_at": "2026-12-07T11:45:49+08:00",
+      "extra": {
+        "domain": "news.cts.com.tw"
+      },
+      "topics": [],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "5081ef2d0f9dc41e",
+      "source_type": "news",
+      "source_name": "Yahoo新聞",
+      "title": "澎湖縣議會龍頭之爭 民進黨4席成為關鍵",
+      "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxPaEhBNUhoLTFWQ1Q0R0ZmcS0tbnBrOWlpUjVjUXIyTGkyNzJWWVVubEp1b0VWdTE4d3lLeXUwcHFSdjdOaTVhTHZkTEdTbmkyVGZmV2VUbFpSTTc0bC05dTF2ZWZDNHBGZ3lZSFJETGFkczBOMnRfdGFweWw0Z25TV1dRX3M4MDBsTUU3akRLZ21pNGhTXy1kRVIzYTlMdkFXSzZ6TGU2cmhTM0gxbTc3czI0WHVHR2k0djNwZ3NxSi1kd2ZCUUJQenY5cDQ2WDZhS3JyMnhKUFZtUWdxUnAyRmxGTHVDTjItcHpFdHp5VXN2LXprUEdWaDhTazRERXJXMlRHc0k4T2xNQl9BVU5iMEFoVzY2UmpfR1lnWEpwSGNxdw?oc=5",
+      "published_at": "2026-12-06T13:39:22+08:00",
+      "summary": "澎湖縣議會龍頭之爭 民進黨4席成為關鍵 Yahoo新聞",
+      "query": "澎湖",
+      "fetched_at": "2026-12-07T11:45:49+08:00",
+      "extra": {
+        "domain": "tw.news.yahoo.com"
+      },
+      "topics": [
+        "地方治理"
+      ],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "0f46bdb908e2cf29",
+      "source_type": "news",
+      "source_name": "Yahoo新聞",
+      "title": "澎湖家扶歲末園遊會 天公作美千人湧入貢獻愛心",
+      "url": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxOWXZKR2xiUVVFN0tnYlVLTjFyS1VTOVpiTTJkNEliQVEwM2N2b0Q2cWxiNEROY1RHSVhkMEx6RUlmc2pEbWxIbkE2MmpGaDZVVWhEZnExUU0wa1pfakFTUzllX2swdElyamR5U3hxN25aR3Y2R3N0RVhXVEFaLXp5WkNiUmxDZzhSREUxODZ6OVd5dmgtMUIweXBzMElhYXhnSHpZbXg5WEhpdW8xRm9yUWFkYnBoaHhpNDBJYkc5bzlPb09sVFlaaHVrN1FXOGtrem1aajhHLVVwTzd2TUlXZUpCZEZYM2Vkc1ZSN2xqQldjSWw5cmpYeHl4eXFuYk1wR1NXY05EZnUyNU1CQlpIVWFfc082YVg5NkMyOXJqWXlUd1NrUHkwVndnSjNMZzBoMnRXRm1QVDR5WmxVemtlemRNSlQxbDJKaWtBMjRvX3o?oc=5",
+      "published_at": "2026-12-06T15:18:50+08:00",
+      "summary": "澎湖家扶歲末園遊會 天公作美千人湧入貢獻愛心 Yahoo新聞",
+      "query": "澎湖",
+      "fetched_at": "2026-12-07T11:45:49+08:00",
+      "extra": {
+        "domain": "tw.news.yahoo.com"
+      },
+      "topics": [
+        "節慶活動"
+      ],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "70ba85c69e1d2245",
+      "source_type": "news",
+      "source_name": "觀傳媒",
+      "title": "澎湖家扶歲末園遊會千人湧入! 逾110攤愛心力挺 陪伴300戶受助家庭溫暖過冬!",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9mbXhNeFNfUXNlUk42VDlvbC1FbFU5LXhHYnZtUGlTYUoySi14RDItU2NiR0JfenZjbTRwNWhkU3ZGb0dMVFkyLWE1TlYzYnZreHBjUlJn?oc=5",
+      "published_at": "2026-12-06T17:08:07+08:00",
+      "summary": "澎湖家扶歲末園遊會千人湧入! 逾110攤愛心力挺 陪伴300戶受助家庭溫暖過冬! | 觀傳媒 LINE TODAY",
+      "query": "澎湖",
+      "fetched_at": "2026-12-07T11:45:49+08:00",
+      "extra": {
+        "domain": "today.line.me",
+        "aggregator": "LINE TODAY",
+        "outlet": "觀傳媒"
+      },
+      "topics": [
+        "節慶活動"
+      ],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "b0797f3333b1fc7c",
+      "source_type": "news",
+      "source_name": "民視新聞網",
+      "title": "快新聞／澎湖貨船突擱淺！疑電線起火釀引擎失效 現場畫面曝光",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1zcGxOWG9OZTEtWUtkTTNZTUE3SnJZUUhCNVhVbl9HTE9QT1lLYmo4Rk9lalg3SjgxUWhwQUh4UGZoWTQxY0ljaktEQWJTdUt3cjhNS1RZX3Z3YkluRktDbw?oc=5",
+      "published_at": "2026-12-06T17:13:50+08:00",
+      "summary": "快新聞／澎湖貨船突擱淺！疑電線起火釀引擎失效 現場畫面曝光 民視新聞網",
+      "query": "澎湖",
+      "fetched_at": "2026-12-07T11:45:49+08:00",
+      "extra": {
+        "domain": "ftvnews.com.tw"
+      },
+      "topics": [],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "638879ca4b176dbc",
+      "source_type": "news",
+      "source_name": "Yahoo新聞",
+      "title": "澎湖貨船突擱淺！疑電線起火釀引擎失效 現場畫面曝光",
+      "url": "https://news.google.com/rss/articles/CBMi6gJBVV95cUxNdzl5VEVjc2JuSEUydjVPOHlISm9YWEZYRndhV1NVU3NtWWxMb0VBMldDaGxzMFJDaFhDcEJGaEhPZUlpZGhzLUlDMTl3NmFnQjg4R3JLOGx4ejlPdi10T29pekNkTDJiam55QlcyVUZEN0gwSzNrN2FiWDlRRFpSdDNrR1BjczM2S1F4RHZ6c2Y4RXg4SU1salJsX0JPMDlvYjFzam5tUlpfYlpYQjljR2lPdkJMOXhVQXlURWFnVGVpWFFRVFotV3J5LV9rc20zTzRTajVCXzFVM19oVzhrM0JrdmZlX3puaW5Zd2w5RHB3OEdIT3R1R3EyT1dwVHJRWmJjdnp0RFoxUVNobEc3YnBJTVk3aVI2WFNuZXNEUDdBbHN0N1ZXTzBPMHJENVRkdk5nalRuaHBnWXBla2xCUjFfRXo4ekJOdmNZT0NZRl95emhlMTIyZDF5MnpXMGZEY01kaDdLZmtkZw?oc=5",
+      "published_at": "2026-12-06T17:21:56+08:00",
+      "summary": "澎湖貨船突擱淺！疑電線起火釀引擎失效 現場畫面曝光 Yahoo新聞",
+      "query": "澎湖",
+      "fetched_at": "2026-12-07T11:45:49+08:00",
+      "extra": {
+        "domain": "tw.news.yahoo.com"
+      },
+      "topics": [],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "bd63e212a1d43c8c",
+      "source_type": "news",
+      "source_name": "自由時報",
+      "title": "異國美食、走秀！澎湖慶移民節 350新住民同歡",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1PbXRxNEhKVGhGcTNQTWUtdGM5MXRUazgwV2lVZUNHTE1DdVpkWDhUN21RUFlfTndlSnotVklEcFpVX0gwXzJXbVBFaEgtWXZ1RzJ2UlVKbFphZDRrWWpKQXJPTWnSAWpBVV95cUxOWkRWY0I5RjNic0JGRGt5OEVEMXNpZDFCeHBmWmxCOFp4QlZwdXRBdm44d09yaFp0UlA4VlFpN2NJWm9DUHpCYTdybGV1VVVCTEJiTG4tSGlpTmtoMVF5UUN0WVY2Nkg3MHJ3?oc=5",
+      "published_at": "2026-12-06T18:56:00+08:00",
+      "summary": "異國美食、走秀！澎湖慶移民節 350新住民同歡 自由時報",
+      "query": "澎湖",
+      "fetched_at": "2026-12-07T11:45:49+08:00",
+      "extra": {
+        "domain": "news.ltn.com.tw"
+      },
+      "topics": [
+        "餐飲美食"
+      ],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "29c59391a24ef8c1",
+      "source_type": "news",
+      "source_name": "CMoney",
+      "title": "異國美食、走秀！澎湖慶移民節350新住民同歡- 股市爆料同學會",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9zTlk4alFoUEpzX3hqTFcyWnFybFZDaTZGR3I0cC1zN0twaVFRT0pSRmpZTDFlNW1hWUhGcDNnd19ON2NiY0lES3c1ZVBabnk5eFlOcmhoY1c?oc=5",
+      "published_at": "2026-12-06T19:28:19+08:00",
+      "summary": "異國美食、走秀！澎湖慶移民節350新住民同歡- 股市爆料同學會 CMoney",
+      "query": "澎湖",
+      "fetched_at": "2026-12-07T11:45:49+08:00",
+      "extra": {
+        "domain": "cmoney.tw"
+      },
+      "topics": [
+        "餐飲美食"
+      ],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "5a27aa2bdc6b212d",
+      "source_type": "video",
+      "source_name": "Fiona Ho & 何爸",
+      "title": "大馬公屋探秘 走進吉隆坡60年代舊組屋 $16萬買400呎單位？古早味魚蛋檔$500租金60年無加租 走入新重建組屋 100%零反對「舊屋變新樓」成重建教科書範例！尋找香港已消失的人情味",
+      "url": "https://www.youtube.com/watch?v=cgNmD4Rp8yE",
+      "published_at": "2026-12-06T11:45:26+08:00",
+      "summary": "",
+      "query": "馬公",
+      "fetched_at": "2026-12-07T11:45:39+08:00",
+      "extra": {
+        "video_id": "cgNmD4Rp8yE",
+        "views_text": "觀看次數：135,858次",
+        "published_text": "1 天前",
+        "length": "20:14",
+        "duration": 1214,
+        "views": 135858
+      },
+      "topics": [
+        "政策補助"
+      ],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": true
+    }
+  ]
+}
