@@ -1,9 +1,9 @@
 {
   "date": "2026-12-08",
   "coverage": "live",
-  "generated_at": "2026-12-08T19:19:51+08:00",
+  "generated_at": "2026-12-09T15:22:02+08:00",
   "counts": {
-    "news": 42,
+    "news": 53,
     "video": 4
   },
   "items": [
@@ -16,7 +16,7 @@
       "published_at": "2026-12-08T00:12:40+08:00",
       "summary": "西嶼警赴池東國小宣導防空避難、婦幼安全及反詐騙 澎湖e傳媒",
       "query": "西嶼",
-      "fetched_at": "2026-12-08T19:02:22+08:00",
+      "fetched_at": "2026-12-09T15:04:41+08:00",
       "extra": {
         "domain": "phnes.net"
       },
@@ -52,7 +52,7 @@
       "published_at": "2026-12-08T03:57:24+08:00",
       "summary": "台版《我們的藍調時光》把濟州島搬到澎湖！從 20 集濃縮成15 集，台韓卡司、角色關係線與5 大在地化改編全對照 電影神搜",
       "query": "澎湖",
-      "fetched_at": "2026-12-08T19:02:02+08:00",
+      "fetched_at": "2026-12-09T15:04:22+08:00",
       "extra": {
         "domain": "news.agentm.tw"
       },
@@ -140,11 +140,49 @@
       "published_at": "2026-12-08T07:05:09+08:00",
       "summary": "健康臺灣深耕計畫 澎湖醫院受邀國際研討會分享離島醫療新典範 澎湖日報",
       "query": "澎湖",
-      "fetched_at": "2026-12-08T19:02:02+08:00",
+      "fetched_at": "2026-12-09T15:04:22+08:00",
       "extra": {
         "domain": "penghudaily.blogspot.com"
       },
       "topics": [],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "89229b0cce33f095",
+      "source_type": "news",
+      "source_name": "澎湖日報",
+      "title": "音樂饗宴 高雄市澎水校友會與馬高校友攜手聆賞古箏趣",
+      "url": "https://penghudaily.blogspot.com/2026/12/blog-post_587.html",
+      "published_at": "2026-12-08T07:09:00+08:00",
+      "summary": "【記者嚴光澎報導】12月6日（星期日）下午在高雄市公教退休人員協會於大東藝術中心演講廳舉辦2026歲未感恩音樂會，高雄市國立澎湖高級海事水產職業學校校友會協辦，陳克勤理事長賢伉儷及理監事、校友40餘人前往聆聽，在優美樂聲與溫馨交流中，度過一個既充實又充滿藝文氣息的午後時光。 高雄市公教退休人員協會舉辦「2026歲末感恩音樂會」，演出內容：由鄭溪和進行音樂導聆與文學賞析，結合古箏（林宥岑）、鋼琴演奏（許峯瑞）及資深歌仔戲演員陳春治唱腔，以說書、演奏與吟唱交織呈現岳飛《滿江紅》等歷史故事與傳統藝術，歷時近三小時。 主辦與協辦由高雄市公教退休人員協會（理事長許清連）主辦，並由國際獅子會300-5區高雄市鎮海獅子會及高雄市國立澎湖高級海事水產職業學校校友會協辦支持，參與情況，採免費索票入場，演講廳 200多個座位迅速額滿，高雄市國立馬公高中校友會榮譽理事長洪條根、葉彩娟等嘉賓也到場參與。 古箏演奏",
+      "query": "rss",
+      "fetched_at": "2026-12-09T15:04:44+08:00",
+      "extra": {
+        "domain": "penghudaily.blogspot.com"
+      },
+      "topics": [],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "9fe669ca16ac9c64",
+      "source_type": "news",
+      "source_name": "澎湖日報",
+      "title": "縣府攜手鄉市公所改善村里道路 全面強化道路品質保障用路人安全",
+      "url": "https://penghudaily.blogspot.com/2026/12/blog-post_220.html",
+      "published_at": "2026-12-08T07:10:00+08:00",
+      "summary": "【記者楊宜樺報導】為提供鄉親更安全、便利的道路通行環境，針對澎湖縣各鄉市村里道路路面破損、排水設施不佳及雨後積水等情形，縣府在接獲議員及地方反映後，積極與各鄉市公所溝通協調，透過縣府與公所通力合作，辦理村里道路路面修繕及排水改善工程，回應地方需求、提升道路品質，目前均已順利完工，讓鄉親日常通行更加安全、順暢。 本次工程由縣府與各鄉市公所分工合作辦理，排水設施改善部分，包括馬公市東衛里天后宮前廣場水溝整建，以及安宅1號排水路旁村里道路排水改善；道路路面修繕部分，則包括湖西鄉潭邊村2-11號至東明宮路口及至2-10號宅前路段、成功村1-43號至226號宅前路段、青螺村19號至47-1號宅路口路段、湖西村43-26號至43-18號前路段，以及白沙鄉夏日澄藍民宿前道路（203縣道至中屯漁港）。 縣府表示，村里道路是鄉親日常生活中不可或缺的一環，道路平整與排水順暢更是維護通行安全的重要基礎，本次透過",
+      "query": "rss",
+      "fetched_at": "2026-12-09T15:04:44+08:00",
+      "extra": {
+        "domain": "penghudaily.blogspot.com"
+      },
+      "topics": [
+        "交通運輸",
+        "政策補助",
+        "地方治理"
+      ],
       "topics_ver": "2026-12-04.v2",
       "evergreen": false
     },
@@ -166,6 +204,95 @@
       "evergreen": false
     },
     {
+      "id": "a74764a00a49226b",
+      "source_type": "news",
+      "source_name": "澎湖日報",
+      "title": "第28屆台灣國際木球公開賽澎湖父女檔抱回團體金牌女雙銀牌",
+      "url": "https://penghudaily.blogspot.com/2026/12/28.html",
+      "published_at": "2026-12-08T07:11:00+08:00",
+      "summary": "【記者楊石明報導】一天連戰4場高強度賽事，體力與專注力的極限考驗，第28屆台灣國際木球公開賽，首先傳出代表台灣隊呂馥容（115年澎湖主委盃木球雙金選手）、吳亞芸（115年全大運個人雙金選手），兩人跨海組合，頂住壓力、默契十足，順利拿下一面閃亮的 「國際公開賽女雙銀牌」！ 女單呂馥容在與眾多現役與國際好手競技中，獲得第10名！氣勢之強，頗有氣吞山河的偉大遠圖！讓現任木球教練老爹呂清文，感到十足汗顏的壓力。尤其是與隊友吳亞芸，在場上默契十足、一起拼到最後一球，終於上頒獎台掛上銀牌的那一刻！ 團體賽的澎湖選手呂清文，中華台北的銘群工業，以總桿數347桿，力奪團體金牌！另外，又在男子組雙人桿數賽，中華台北的蕭家宏、呂清文獲雙打第4名！ 代表台灣（中華台北）點將錄，女將領隊紀淑旻、彭筠叡、吳亞芸、呂馥容、張可妮、顏凡軒；男將李國良、林汶峰、蔡忱志、蕭家宏、楊博鈞、楊承諺、呂清文，為台灣爭光！ 父女檔",
+      "query": "rss",
+      "fetched_at": "2026-12-09T15:04:44+08:00",
+      "extra": {
+        "domain": "penghudaily.blogspot.com"
+      },
+      "topics": [],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "c632df4322e22fd7",
+      "source_type": "news",
+      "source_name": "澎湖日報",
+      "title": "七美街頭上演巨無霸海鱺現切秀",
+      "url": "https://penghudaily.blogspot.com/2026/12/blog-post_639.html",
+      "published_at": "2026-12-08T07:12:00+08:00",
+      "summary": "船長福麟以延繩釣捕獲重達34公斤肥美海鱺 吸引鄉親駐足圍觀搶購 【記者黃瓊蕙報導】​澎湖縣七美鄉小龍埕便當店前日前有一波小騷動，一尾體型碩大的野生海鱺甫一登場，立刻成為街頭最吸睛的焦點。這尾由當地漁民福麟船長透過傳統「放緄」（延繩釣）技法捕獲的戰利品，魚身極為飽滿厚實，引得騎車路過的左鄰右舍紛紛停下車輛圍觀，眾人對魚體的肥美程度讚不絕口，更有鄉親直呼「光是魚肚就有好幾斤重」。 現場過磅時更出現一段令人津津樂道的插曲。捕到這條大傢伙的福麟船長憑藉多年討海經驗，在魚獲上秤前目測估重約三十四公斤，隨後放上電子秤實測，螢幕顯示的數字竟真停在三十四公斤，精準眼力贏得現場一陣喝采。 闆娘喜悅地向鄉親分享這份大海的饋贈，隨即交由跟隨船隊十餘年的資深漁工現場操刀分解。只見漁工熟練地鋪好紙板，手起刀落展現俐落刀工，將厚實魚身精準分切。一旁熟門熟路的鄉親也熱情建議「大魚就是要切厚一點才過癮」，看著粉嫩透亮的鮮",
+      "query": "rss",
+      "fetched_at": "2026-12-09T15:04:44+08:00",
+      "extra": {
+        "domain": "penghudaily.blogspot.com"
+      },
+      "topics": [],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "d8d2260cd090242e",
+      "source_type": "news",
+      "source_name": "澎湖日報",
+      "title": "慎防詐騙！11月份澎警聯合金融機構阻詐200萬",
+      "url": "https://penghudaily.blogspot.com/2026/12/11200.html",
+      "published_at": "2026-12-08T07:13:00+08:00",
+      "summary": "【記者鄭家瑜報導】115年11月份澎湖縣警方再度攜手金融機構攔阻民眾遭詐達新臺幣200萬元，副縣長林皆興特別於本(12)月縣務會議中表揚防制詐騙有功人員：第一銀行澎湖分行副理蕭整良、中華郵政澎湖鎖港郵局行員許瑞昕、馬公分局光明派出所警員廖家豪、許永霈、馬公分局鎖港派出所警員翁婉盈等人，肯定警銀聯合阻詐成效優異。 11月間一名婦人前往第一銀行澎湖分行匯款，聲稱要支付房屋裝潢費，副理蕭整良機警通報馬公分局光明派出所，警員廖家豪到場檢視婦人與裝潢公司設計師對話紀錄，赫然發現包含股票投資網站等內容，顯然遭假投資詐騙，阻止婦人匯款新臺幣150萬元。 隔幾日一男子前往第一銀行澎湖分行，稱欲匯款期貨保證金到某私人帳戶，副理蕭整良察覺異樣再次通報警方到場，警員許永霈發現男子係透過LINE網友得知投資網站訊息，又是假投資詐騙標準手法，立即阻止男子匯款10萬元。 另，一名男子前往中華郵政馬公鎖港郵局稱要匯款房",
+      "query": "rss",
+      "fetched_at": "2026-12-09T15:04:44+08:00",
+      "extra": {
+        "domain": "penghudaily.blogspot.com"
+      },
+      "topics": [
+        "地方治理"
+      ],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "48723e5638fec87a",
+      "source_type": "news",
+      "source_name": "澎湖日報",
+      "title": "七美鄉民代表會新大樓揭牌啟用 歷時10年重建迎來嶄新里程碑",
+      "url": "https://penghudaily.blogspot.com/2026/12/10.html",
+      "published_at": "2026-12-08T07:14:00+08:00",
+      "summary": "【記者莊惠惠報導】歷經10年規劃與興建，七美鄉民代表會新辦公大樓終於落成啟用，為七美地方民主議政與公共服務開啟嶄新篇章。7日由澎湖縣政府參議馬金足、七美鄉民代表會主席陳吉富，以及湖西鄉民代表會主席陳紘諒、西嶼鄉民代表會主席蔡建習等人共同主持揭牌儀式，見證七美鄉重要公共建設正式啟用，也象徵地方議政環境與為民服務品質邁入新的里程碑。 回顧整建歷程，2016年莫蘭蒂颱風過境後，七美鄉民代表會原有建築受損，逐漸成為危險建物。舊大樓啟用至今已逾35年，七美四面環海，長期受到海風及鹽分侵蝕，造成鋼筋鏽蝕、部分樑柱龜裂及建物老舊等問題，建築結構安全不僅讓辦公同仁憂心，也影響鄉親洽公時的安全與便利，因此重建新辦公大樓成為地方殷切期盼。 在中央與地方共同努力下，七美鄉公所成功爭取行政院「離島建設基金」補助新臺幣2,400萬元，另由縣府補助600萬元、七美鄉公所自籌500萬元，初期工程經費共計3,500萬元。",
+      "query": "rss",
+      "fetched_at": "2026-12-09T15:04:43+08:00",
+      "extra": {
+        "domain": "penghudaily.blogspot.com"
+      },
+      "topics": [
+        "地方治理"
+      ],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "0958b86d7acc556c",
+      "source_type": "news",
+      "source_name": "澎湖日報",
+      "title": "暖冬家訪送暖菊島 北醫楓杏持續追蹤澎湖居民健康",
+      "url": "https://penghudaily.blogspot.com/2026/12/blog-post_772.html",
+      "published_at": "2026-12-08T07:15:00+08:00",
+      "summary": "【記者嚴光澎報導】臺北醫學大學楓杏社會醫療暨醫學知識推廣服務隊在暑假巡迴義診與家訪結束後，針對服務個案進行系統性整理，攜手專業醫護人員利用週末展開每兩個月一次的「天人菊持續關懷計畫」，盼透過長期追蹤改善居民的健康狀況。 此次計畫訪視湖西鄉、西嶼鄉、白沙鄉、馬公市共49位澎湖居民。訪視期間實際走入居民家中，除運用血壓計、血糖機與尿酸機量測並評估身體數值外，也深入觀察居民的生活習慣，涵蓋傷口照護與感染預防、藥品存放與使用情形，以及居家環境安全評估，例如檢視長者家中廁所是否裝設扶手、地板材質是否具備止滑功能等細節。 在掌握各項健康與生活風險後，北醫楓杏隊員會針對每位居民的個別狀況，與專業醫護人員合作提供淺顯易懂的衛教宣導、指導簡易復健動作，幫助居民正視自身健康問題，並清楚知道如何著手改善。 楓杏澎湖醫療隊林同學表示，團隊透過資料整理與定期訪視安排，對澎湖鄉親的健康問題進行持續且長期的追蹤，協助改",
+      "query": "rss",
+      "fetched_at": "2026-12-09T15:04:43+08:00",
+      "extra": {
+        "domain": "penghudaily.blogspot.com"
+      },
+      "topics": [],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
       "id": "58a4b564cbc106b1",
       "source_type": "news",
       "source_name": "澎湖日報",
@@ -174,7 +301,7 @@
       "published_at": "2026-12-08T07:16:00+08:00",
       "summary": "【記者鄭家瑜報導】澎湖縣政府7日召開本屆最後一次縣務會議，由副縣長林皆興主持。林皆興表示，自今年2月17日代理縣長職務以來，近十個月的時間，感謝各局處首長及全體同仁堅守崗位、盡心盡力，讓各項縣政建設及為民服務工作得以順利推動。 林皆興指出，縣政的推動並非一人之功，而是有賴縣府團隊各司其職、相互協調與合作，才能克服各項挑戰，逐一完成任務。這段期間，感謝各局處首長及同仁的支持與付出，也期勉大家在新任縣長上任後，秉持一貫的專業與服務熱忱，持續做好各項縣政工作，為澎湖鄉親提供更優質的服務。 會中也頒獎表揚各領域表現優異的機關、團體及個人，肯定大家在防詐、公共工程、環境保護、社區營造及衛生福利等方面的努力與貢獻。揚名單如下： 一、第一銀行澎湖分行副理蕭整良、中華郵政馬公鎖港郵局專員許瑞昕、縣府警察局光明派出所警員廖家豪、許永霈及鎖港派出所警員翁婉盈，成功攔阻詐騙案件，共同守護縣民財產安全。 二、澎雄",
       "query": "rss",
-      "fetched_at": "2026-12-08T19:02:24+08:00",
+      "fetched_at": "2026-12-09T15:04:43+08:00",
       "extra": {
         "domain": "penghudaily.blogspot.com"
       },
@@ -227,7 +354,7 @@
       "published_at": "2026-12-08T07:20:10+08:00",
       "summary": "中國醫藥大學附設醫院深耕澎湖10年 推動中西醫整合醫療 澎湖日報",
       "query": "澎湖",
-      "fetched_at": "2026-12-08T19:02:02+08:00",
+      "fetched_at": "2026-12-09T15:04:22+08:00",
       "extra": {
         "domain": "penghudaily.blogspot.com"
       },
@@ -334,10 +461,10 @@
       "source_name": "自由電子報",
       "title": "澎湖「白鑽」白腹魚大豐收 撿便宜趁其時",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1rWUJoTzUzWU9VRV9ETGY5dlI3SWtFRzhsN2s5bEx4cjhjWnR1ellITFF1TEtIekd2Vk9IS2d5ZFc0ejlaampveWxYVXlKWlhRVW1Pam1n?oc=5",
-      "published_at": "2026-12-08T10:33:26+08:00",
+      "published_at": "2026-12-08T09:32:57+08:00",
       "summary": "澎湖「白鑽」白腹魚大豐收 撿便宜趁其時 | 自由電子報 LINE TODAY",
       "query": "澎湖",
-      "fetched_at": "2026-12-08T19:02:02+08:00",
+      "fetched_at": "2026-12-09T15:04:22+08:00",
       "extra": {
         "domain": "today.line.me",
         "aggregator": "LINE TODAY",
@@ -356,7 +483,7 @@
       "published_at": "2026-12-08T10:41:05+08:00",
       "summary": "關懷新住民 澎警加強婦幼保護與友善移民宣導 澎湖日報",
       "query": "澎湖",
-      "fetched_at": "2026-12-08T19:02:02+08:00",
+      "fetched_at": "2026-12-09T15:04:22+08:00",
       "extra": {
         "domain": "penghudaily.blogspot.com"
       },
@@ -426,7 +553,7 @@
       "published_at": "2026-12-08T14:18:00+08:00",
       "summary": "影音／澎湖白腹魚大豐收！每公斤降600元 採買正是時候 TVBS新聞",
       "query": "澎湖",
-      "fetched_at": "2026-12-08T19:02:02+08:00",
+      "fetched_at": "2026-12-09T15:04:22+08:00",
       "extra": {
         "domain": "news.tvbs.com.tw"
       },
@@ -443,7 +570,7 @@
       "published_at": "2026-12-08T14:22:21+08:00",
       "summary": "澎湖考區115年地方特考座談會 促進離島人才留任與考試服務 蕃新聞",
       "query": "澎湖",
-      "fetched_at": "2026-12-08T19:02:02+08:00",
+      "fetched_at": "2026-12-09T15:04:22+08:00",
       "extra": {
         "domain": "n.yam.com"
       },
@@ -452,22 +579,41 @@
       "evergreen": false
     },
     {
-      "id": "25d24863d29c5533",
+      "id": "802f76de6a42efd6",
       "source_type": "news",
-      "source_name": "Yahoo新聞",
-      "title": "澎湖海鮮吃出潮粵功夫！澎澄飯店年菜早鳥９折開跑",
-      "url": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxOeFJ6RmpLenA1bzB4WUtFSGs1eWkxQ1Q5VlNxR0NsQW5tNWg2OHdQeUQtOHV0aW1QbFZyT2d2SFhvaWRkOGFrcTNDTTRhdUZKUk9lWHQzNXN3T05ZNVZnSGt6OXEzYjQtU1JBVmdBRVl0dFhpY05sRDRxb1FUVVgzajFReGN6R3RBMnUyZXpfSG1MSEJvb25YYllnSEhGcjc3ZXlSUHhOamxkSXAtOWxhdU5WaHRGSlhtMUpOaW5kQ3ZLVTJlVGhXZ1V5eHdNN2R4UlZEOUtzOXQ4OHVXSnMwSk50MUw5cXBXaFVoalZzZFE5UHZVSU9rRU9EOElBZm9qMmxtdG9MeERoal9vbDdYU29UQ2p6aExxUW93aGhaZjN6VUZQVGpBRXRnN3MwenY5bnh6N3JjQjRiSUdEbjE3UERYTlljSXd2bUtmZXg4ZXFuUQ?oc=5",
+      "source_name": "PChome Online 新聞",
+      "title": "澎湖海鮮吃出潮粵功夫！澎澄飯店年菜早鳥９折開跑- 生活新聞",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOTHVFSU1aU1JSZEI5ZUdKV1FieDhsSFAtU0w4UUF6T3hOd2xxVk1NQU1JbXpNRG9nT1pOcDhHM0plMnMxZGtFRWhWSjNXbXFVSmxDOXF6alRSRWpqRUtweTFOdnhXZ1NCMTBRU3NPWHU0dVlEbFFhTnRJSFFTb01ldm8xSEVCVkNGRzhyalVVQWFlbjQ?oc=5",
       "published_at": "2026-12-08T14:38:20+08:00",
-      "summary": "澎湖海鮮吃出潮粵功夫！澎澄飯店年菜早鳥９折開跑 Yahoo新聞",
+      "summary": "澎湖海鮮吃出潮粵功夫！澎澄飯店年菜早鳥９折開跑- 生活新聞 PChome Online 新聞",
       "query": "澎湖",
-      "fetched_at": "2026-12-08T19:02:02+08:00",
+      "fetched_at": "2026-12-09T15:04:22+08:00",
       "extra": {
-        "domain": "tw.news.yahoo.com"
+        "domain": "news.pchome.com.tw"
       },
       "topics": [
         "餐飲美食",
         "住宿"
       ],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "8db323e4e7139aa0",
+      "source_type": "news",
+      "source_name": "TVBS",
+      "title": "澎湖白腹魚大豐收！每公斤降600元 採買正是時候",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE41R05xQmNSSnRnTEhWNnRrWEtOU2lsZXRBTHdRc1dMS2pudFk1WktSMi1ObEkyaDhnOHI2bjVQNW5MQjk3cng0Y3hXMnQwXzZZb19Ia1pR?oc=5",
+      "published_at": "2026-12-08T14:43:57+08:00",
+      "summary": "澎湖白腹魚大豐收！每公斤降600元 採買正是時候 | TVBS LINE TODAY",
+      "query": "澎湖",
+      "fetched_at": "2026-12-09T15:04:22+08:00",
+      "extra": {
+        "domain": "today.line.me",
+        "aggregator": "LINE TODAY",
+        "outlet": "TVBS"
+      },
+      "topics": [],
       "topics_ver": "2026-12-04.v2",
       "evergreen": false
     },
@@ -485,6 +631,26 @@
         "domain": "udn.com"
       },
       "topics": [],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "25d24863d29c5533",
+      "source_type": "news",
+      "source_name": "Yahoo新聞",
+      "title": "澎湖海鮮吃出潮粵功夫！澎澄飯店年菜早鳥９折開跑",
+      "url": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxOeFJ6RmpLenA1bzB4WUtFSGs1eWkxQ1Q5VlNxR0NsQW5tNWg2OHdQeUQtOHV0aW1QbFZyT2d2SFhvaWRkOGFrcTNDTTRhdUZKUk9lWHQzNXN3T05ZNVZnSGt6OXEzYjQtU1JBVmdBRVl0dFhpY05sRDRxb1FUVVgzajFReGN6R3RBMnUyZXpfSG1MSEJvb25YYllnSEhGcjc3ZXlSUHhOamxkSXAtOWxhdU5WaHRGSlhtMUpOaW5kQ3ZLVTJlVGhXZ1V5eHdNN2R4UlZEOUtzOXQ4OHVXSnMwSk50MUw5cXBXaFVoalZzZFE5UHZVSU9rRU9EOElBZm9qMmxtdG9MeERoal9vbDdYU29UQ2p6aExxUW93aGhaZjN6VUZQVGpBRXRnN3MwenY5bnh6N3JjQjRiSUdEbjE3UERYTlljSXd2bUtmZXg4ZXFuUQ?oc=5",
+      "published_at": "2026-12-08T14:58:05+08:00",
+      "summary": "澎湖海鮮吃出潮粵功夫！澎澄飯店年菜早鳥９折開跑 Yahoo新聞",
+      "query": "澎湖",
+      "fetched_at": "2026-12-09T15:04:22+08:00",
+      "extra": {
+        "domain": "tw.news.yahoo.com"
+      },
+      "topics": [
+        "餐飲美食",
+        "住宿"
+      ],
       "topics_ver": "2026-12-04.v2",
       "evergreen": false
     },
@@ -517,7 +683,7 @@
       "published_at": "2026-12-08T15:22:56+08:00",
       "summary": "中選會頒發澎湖縣長當選證書 陳振中表示新縣府團隊藍圖構思已完成 自由時報",
       "query": "澎湖",
-      "fetched_at": "2026-12-08T19:02:02+08:00",
+      "fetched_at": "2026-12-09T15:04:22+08:00",
       "extra": {
         "domain": "news.ltn.com.tw"
       },
@@ -537,7 +703,7 @@
       "published_at": "2026-12-08T15:36:44+08:00",
       "summary": "澎湖縣圖書館兒童室115年12月16日暫時閉館 蕃新聞",
       "query": "澎湖",
-      "fetched_at": "2026-12-08T19:02:02+08:00",
+      "fetched_at": "2026-12-09T15:04:22+08:00",
       "extra": {
         "domain": "n.yam.com"
       },
@@ -554,7 +720,7 @@
       "published_at": "2026-12-08T15:36:47+08:00",
       "summary": "澎湖公務機密洩漏案 涉及不法利益472萬元 蕃新聞",
       "query": "澎湖",
-      "fetched_at": "2026-12-08T19:02:02+08:00",
+      "fetched_at": "2026-12-09T15:04:22+08:00",
       "extra": {
         "domain": "n.yam.com"
       },
@@ -571,7 +737,7 @@
       "published_at": "2026-12-08T15:38:20+08:00",
       "summary": "陳振中獲澎湖縣長當選證書新團隊人選徵詢中- 地方 華視新聞網",
       "query": "澎湖",
-      "fetched_at": "2026-12-08T19:02:02+08:00",
+      "fetched_at": "2026-12-09T15:04:22+08:00",
       "extra": {
         "domain": "news.cts.com.tw"
       },
@@ -590,7 +756,7 @@
       "published_at": "2026-12-08T16:17:54+08:00",
       "summary": "澎湖白沙分隊舉辦AZ救援腳架立坑救助訓練 蕃新聞",
       "query": "澎湖",
-      "fetched_at": "2026-12-08T19:02:02+08:00",
+      "fetched_at": "2026-12-09T15:04:22+08:00",
       "extra": {
         "domain": "n.yam.com"
       },
@@ -607,7 +773,7 @@
       "published_at": "2026-12-08T16:17:57+08:00",
       "summary": "花嶼國小舉辦CPR與AED宣導 澎湖消防局強化急救能力 蕃新聞",
       "query": "澎湖",
-      "fetched_at": "2026-12-08T19:02:02+08:00",
+      "fetched_at": "2026-12-09T15:04:22+08:00",
       "extra": {
         "domain": "n.yam.com"
       },
@@ -626,7 +792,7 @@
       "published_at": "2026-12-08T16:23:54+08:00",
       "summary": "澎湖家扶歲末園遊會千人湧入! 逾110攤愛心力挺 陪伴300戶受助家庭溫暖過冬! | 觀傳媒 LINE TODAY",
       "query": "澎湖",
-      "fetched_at": "2026-12-08T19:02:02+08:00",
+      "fetched_at": "2026-12-09T15:04:22+08:00",
       "extra": {
         "domain": "today.line.me",
         "aggregator": "LINE TODAY",
@@ -647,7 +813,7 @@
       "published_at": "2026-12-08T16:47:19+08:00",
       "summary": "陳振中獲澎湖縣長當選證書新團隊人選徵詢中| 九合一選後焦點| 要聞 UDN",
       "query": "澎湖",
-      "fetched_at": "2026-12-08T19:02:02+08:00",
+      "fetched_at": "2026-12-09T15:04:22+08:00",
       "extra": {
         "domain": "udn.com"
       },
@@ -666,12 +832,31 @@
       "published_at": "2026-12-08T17:07:43+08:00",
       "summary": "澎湖縣長當選證書到手 陳振中：新縣府團隊人選洽詢中 udn",
       "query": "澎湖",
-      "fetched_at": "2026-12-08T19:02:02+08:00",
+      "fetched_at": "2026-12-09T15:04:22+08:00",
       "extra": {
         "domain": "udn.com"
       },
       "topics": [
         "政策補助",
+        "地方治理"
+      ],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "b72ac3dd44348fd7",
+      "source_type": "news",
+      "source_name": "中國評論新聞",
+      "title": "陳振中獲頒澎湖縣長當選證書 新團隊徵詢中",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1XY3dxWWxwcG9VYlRiNHRnVmlKd0VjamRhZXRmNjk0OFluZ3RSdXhaWkw3TEZJTnVmMEY5RHZmMUdmY0RpMFlWMm1HdVRzX0FFV01pYklGUGVFZVppS0hwQUtsMUVyb1U?oc=5",
+      "published_at": "2026-12-08T18:05:25+08:00",
+      "summary": "陳振中獲頒澎湖縣長當選證書 新團隊徵詢中 中國評論新聞",
+      "query": "澎湖",
+      "fetched_at": "2026-12-09T15:04:22+08:00",
+      "extra": {
+        "domain": "hk.crntt.com"
+      },
+      "topics": [
         "地方治理"
       ],
       "topics_ver": "2026-12-04.v2",
@@ -705,7 +890,7 @@
       "published_at": "2026-12-08T18:15:43+08:00",
       "summary": "澎湖學子體驗農場課程 透過五感探索在地食農 蕃新聞",
       "query": "澎湖",
-      "fetched_at": "2026-12-08T19:02:02+08:00",
+      "fetched_at": "2026-12-09T15:04:22+08:00",
       "extra": {
         "domain": "n.yam.com"
       },
@@ -722,9 +907,26 @@
       "published_at": "2026-12-08T18:20:41+08:00",
       "summary": "黃大煒最後身影！澎湖客串《藍調》過60大壽 柴智屏揭拍攝內幕 NOWnews今日新聞",
       "query": "澎湖",
-      "fetched_at": "2026-12-08T19:02:02+08:00",
+      "fetched_at": "2026-12-09T15:04:22+08:00",
       "extra": {
         "domain": "nownews.com"
+      },
+      "topics": [],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "8eddfd7e2bde1051",
+      "source_type": "news",
+      "source_name": "經濟日報",
+      "title": "嘉義好油攜手澎湖特色物產共創商機 澎湖特色物產展登場",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1INkc0aXlRR0Rka1dhdC1mTGlDeFZHUTFVZW5XVEo3ZmdoMFhydG9ZS01pXzVhU1FxcFRUbkhacEpMbTBjTmZXYlJiZ04yYUpwRlByZEpvclpGVENN0gFiQVVfeXFMT05IdFdwU1hJblMtdVZCZjQ1T3F2WHhORjdFcUN0d0QwNTFZRlQteGZHMHpxdnBmNzBLZzFBM3dDZDdGeHFrVDJDYVUwNy1mN29ESXlJZFUtblVLa0ZrNm1MWlE?oc=5",
+      "published_at": "2026-12-08T18:32:27+08:00",
+      "summary": "嘉義好油攜手澎湖特色物產共創商機 澎湖特色物產展登場 經濟日報",
+      "query": "澎湖",
+      "fetched_at": "2026-12-09T15:04:22+08:00",
+      "extra": {
+        "domain": "money.udn.com"
       },
       "topics": [],
       "topics_ver": "2026-12-04.v2",
@@ -736,10 +938,10 @@
       "source_name": "觀傳媒",
       "title": "中選會頒發澎湖縣長當選證書 陳振中新縣府團隊徵詢評估中",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFByTndIemdzWC1aaFNVVDRhdTNyd3RENFpHRGY5N2h4ZWpYUjdQUWU3ckJQeUl4ak5zX2ZJZDZXalpLZlFJR090Y3hUZHlUWjh5cGpsR1Bn?oc=5",
-      "published_at": "2026-12-08T18:30:46+08:00",
+      "published_at": "2026-12-08T18:43:46+08:00",
       "summary": "中選會頒發澎湖縣長當選證書 陳振中新縣府團隊徵詢評估中 | 觀傳媒 LINE TODAY",
       "query": "澎湖",
-      "fetched_at": "2026-12-08T19:02:02+08:00",
+      "fetched_at": "2026-12-09T15:04:22+08:00",
       "extra": {
         "domain": "today.line.me",
         "aggregator": "LINE TODAY",
@@ -753,17 +955,17 @@
       "evergreen": false
     },
     {
-      "id": "8eddfd7e2bde1051",
+      "id": "12cfbeb524ee6cd4",
       "source_type": "news",
-      "source_name": "經濟日報",
-      "title": "嘉義好油攜手澎湖特色物產共創商機 澎湖特色物產展登場",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1INkc0aXlRR0Rka1dhdC1mTGlDeFZHUTFVZW5XVEo3ZmdoMFhydG9ZS01pXzVhU1FxcFRUbkhacEpMbTBjTmZXYlJiZ04yYUpwRlByZEpvclpGVENN0gFiQVVfeXFMT05IdFdwU1hJblMtdVZCZjQ1T3F2WHhORjdFcUN0d0QwNTFZRlQteGZHMHpxdnBmNzBLZzFBM3dDZDdGeHFrVDJDYVUwNy1mN29ESXlJZFUtblVLa0ZrNm1MWlE?oc=5",
-      "published_at": "2026-12-08T18:32:27+08:00",
-      "summary": "嘉義好油攜手澎湖特色物產共創商機 澎湖特色物產展登場 經濟日報",
+      "source_name": "NOWnews今日新聞",
+      "title": "《我們的藍調時光》跟韓版差在哪？濟州島變澎湖、小島故事超感人",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE4zSUcxUDZQYUJNUVlnVWtxYmtteXVCMS15VmVDYUd1elRFXzN2UV9hVFZiWjJZTEphOXBBcDRKbEY2UHB5blZIRm94di3SAVJBVV95cUxQcFdYblBfNFJ0dnRndUliRXFnN2RaVUZTcWhwNGI5dlFvNUFYMG5Hdmd4YVR1dDdxVllhanRRV1BxYU1kcldsVW5DWmNSS1lYNVdn?oc=5",
+      "published_at": "2026-12-08T23:03:10+08:00",
+      "summary": "《我們的藍調時光》跟韓版差在哪？濟州島變澎湖、小島故事超感人 NOWnews今日新聞",
       "query": "澎湖",
-      "fetched_at": "2026-12-08T19:02:02+08:00",
+      "fetched_at": "2026-12-09T15:04:22+08:00",
       "extra": {
-        "domain": "money.udn.com"
+        "domain": "nownews.com"
       },
       "topics": [],
       "topics_ver": "2026-12-04.v2",
