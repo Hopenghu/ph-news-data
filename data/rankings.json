@@ -1,10 +1,370 @@
 {
-  "updated_at": "2026-12-09T15:29:33+08:00",
+  "updated_at": "2026-12-09T20:07:11+08:00",
   "basis": {
     "video": "觀看數（views）",
     "blog": "人氣數（views，抓得到才有），其餘依搜尋排名（search_rank）"
   },
   "video": [
+    {
+      "id": "72552524d3fcc483",
+      "source_type": "video",
+      "source_name": "普通女子 孫女",
+      "title": "超冷門島嶼一個50年不變的島，兩天吃了5碗神仙豆花！！30個人卻有600頭羊、港口就能看海龜、對面無人島還有窟盧塔族？？？你想來澎湖東吉嶼住一晚嗎？",
+      "url": "https://www.youtube.com/watch?v=FV5ch-bwiV4",
+      "published_at": "2025-12-09T20:00:09+08:00",
+      "summary": "",
+      "query": "popular:澎湖 旅遊",
+      "fetched_at": "2026-12-09T20:00:09+08:00",
+      "extra": {
+        "video_id": "FV5ch-bwiV4",
+        "views_text": "觀看次數：2,282,785次",
+        "published_text": "1 年前",
+        "pool": "popular",
+        "length": "24:36",
+        "duration": 1476,
+        "views": 2282785
+      }
+    },
+    {
+      "id": "4fd0459b1a23aaca",
+      "source_type": "video",
+      "source_name": "普通女子 孫女",
+      "title": "澎湖鳥嶼住一晚！運動會是挖螺獅比賽？畢旅直接搭飛機？解鎖超衝擊人參螺？",
+      "url": "https://www.youtube.com/watch?v=RWtAWScE6U0",
+      "published_at": "2026-07-12T20:00:09+08:00",
+      "summary": "",
+      "query": "popular:澎湖 旅遊",
+      "fetched_at": "2026-12-09T20:00:09+08:00",
+      "extra": {
+        "video_id": "RWtAWScE6U0",
+        "views_text": "觀看次數：935,801次",
+        "published_text": "5 個月前",
+        "pool": "popular",
+        "length": "26:16",
+        "duration": 1576,
+        "views": 935801
+      }
+    },
+    {
+      "id": "65820fd156f495b1",
+      "source_type": "video",
+      "source_name": "恩恩老師EanTV",
+      "title": "澎湖親子旅遊 ｜上集｜第一次挑戰睡在船上 一路睡到澎湖 會暈船嗎？ - 恩恩老師 Ean TV",
+      "url": "https://www.youtube.com/watch?v=aK3Rxydhz0M",
+      "published_at": "2025-12-09T20:00:09+08:00",
+      "summary": "",
+      "query": "popular:澎湖 旅遊",
+      "fetched_at": "2026-12-09T20:00:09+08:00",
+      "extra": {
+        "video_id": "aK3Rxydhz0M",
+        "views_text": "觀看次數：809,295次",
+        "published_text": "1 年前",
+        "pool": "popular",
+        "length": "21:50",
+        "duration": 1310,
+        "views": 809295
+      }
+    },
+    {
+      "id": "25d98c1da2dd85fd",
+      "source_type": "video",
+      "source_name": "ANDY王崇睿",
+      "title": "最後悔決定！”困機場6小時“差點回不來！挑戰機車環島｜澎湖篇【Andy老師】",
+      "url": "https://www.youtube.com/watch?v=GlHsmVXXHxw",
+      "published_at": "2025-12-09T20:00:09+08:00",
+      "summary": "",
+      "query": "popular:澎湖 旅遊",
+      "fetched_at": "2026-12-09T20:00:09+08:00",
+      "extra": {
+        "video_id": "GlHsmVXXHxw",
+        "views_text": "觀看次數：561,469次",
+        "published_text": "1 年前",
+        "pool": "popular",
+        "length": "19:55",
+        "duration": 1195,
+        "views": 561469
+      }
+    },
+    {
+      "id": "8a38db74085f7ec4",
+      "source_type": "video",
+      "source_name": "寶島漁很大和2",
+      "title": "等待十年重磅回歸 菊島澎湖完成人生清單！ 釣魚 美食 露營 首集竟打龜收場？！｜寶島漁很大Let's go fishing｜EP01｜完整版",
+      "url": "https://www.youtube.com/watch?v=qQer7TF1TKE",
+      "published_at": "2026-10-10T20:00:13+08:00",
+      "summary": "",
+      "query": "popular:澎湖 美食",
+      "fetched_at": "2026-12-09T20:00:13+08:00",
+      "extra": {
+        "video_id": "qQer7TF1TKE",
+        "views_text": "觀看次數：483,157次",
+        "published_text": "2 個月前",
+        "pool": "popular",
+        "length": "45:57",
+        "duration": 2757,
+        "views": 483157
+      }
+    },
+    {
+      "id": "1c6e57e72cb43632",
+      "source_type": "video",
+      "source_name": "牛排",
+      "title": "【澎湖花火節】入住澎湖最高級酒店，住一晚噴1萬5值得嗎？『4天3夜美食爽吃！』",
+      "url": "https://www.youtube.com/watch?v=szLJEYeoU2g",
+      "published_at": "2026-11-09T20:00:15+08:00",
+      "summary": "",
+      "query": "popular:澎湖 自由行",
+      "fetched_at": "2026-12-09T20:00:15+08:00",
+      "extra": {
+        "video_id": "szLJEYeoU2g",
+        "views_text": "觀看次數：478,963次",
+        "published_text": "1 個月前",
+        "pool": "popular",
+        "length": "25:14",
+        "duration": 1514,
+        "views": 478963
+      }
+    },
+    {
+      "id": "bc80a22410ac5882",
+      "source_type": "video",
+      "source_name": "那個女生 Kiki",
+      "title": "【Kiki】帶爸媽去澎湖！爆吃爆玩四天三夜究竟花多少錢！？",
+      "url": "https://www.youtube.com/watch?v=AL_Yz0fz73Y",
+      "published_at": "2026-09-10T20:00:09+08:00",
+      "summary": "",
+      "query": "popular:澎湖 旅遊",
+      "fetched_at": "2026-12-09T20:00:09+08:00",
+      "extra": {
+        "video_id": "AL_Yz0fz73Y",
+        "views_text": "觀看次數：453,589次",
+        "published_text": "3 個月前",
+        "pool": "popular",
+        "length": "45:52",
+        "duration": 2752,
+        "views": 453589
+      }
+    },
+    {
+      "id": "765bd82fb6192999",
+      "source_type": "video",
+      "source_name": "賴去浪溜漣 like it long gogo",
+      "title": "全國最狂元宵節在這裡！1000元換三隻活龍蝦丨聖杯通通帶走，現撈活龍蝦、活藍瓜石斑、土魠魚 丨冬季澎湖旅遊收藏清單",
+      "url": "https://www.youtube.com/watch?v=6l3VAhJY4uQ",
+      "published_at": "2025-12-09T20:00:09+08:00",
+      "summary": "",
+      "query": "popular:澎湖 旅遊",
+      "fetched_at": "2026-12-09T20:00:09+08:00",
+      "extra": {
+        "video_id": "6l3VAhJY4uQ",
+        "views_text": "觀看次數：420,619次",
+        "published_text": "1 年前",
+        "pool": "popular",
+        "length": "27:42",
+        "duration": 1662,
+        "views": 420619
+      }
+    },
+    {
+      "id": "1ca48de2352599ab",
+      "source_type": "video",
+      "source_name": "賴去浪溜漣 like it long gogo",
+      "title": "挑戰澎湖一天只吃在地人口袋海鮮小吃名單丨不貴耶!!被秒殺的船釣極品漁獲丨氣喘吁吁追著三場定置魚場跑",
+      "url": "https://www.youtube.com/watch?v=P_9nEa58QN0",
+      "published_at": "2025-12-09T20:00:13+08:00",
+      "summary": "",
+      "query": "popular:澎湖 美食",
+      "fetched_at": "2026-12-09T20:00:13+08:00",
+      "extra": {
+        "video_id": "P_9nEa58QN0",
+        "views_text": "觀看次數：395,288次",
+        "published_text": "1 年前",
+        "pool": "popular",
+        "length": "23:46",
+        "duration": 1426,
+        "views": 395288
+      }
+    },
+    {
+      "id": "67a80fc9dba3a796",
+      "source_type": "video",
+      "source_name": "吃貨豪豪HowHowEat",
+      "title": "【大胃王挑戰】瘋狂投餵的熱情老闆！隱藏菜單一直上！澎湖早餐 一早就吃豐盛海產｜超扯物價！我到底能吃多少？掃光店內全品項！澎湖 六六早餐｜ft.爆哥 @baogerneal｜Food Challenge",
+      "url": "https://www.youtube.com/watch?v=4DZ7QYOX7vY",
+      "published_at": "2026-08-11T20:00:13+08:00",
+      "summary": "",
+      "query": "popular:澎湖 美食",
+      "fetched_at": "2026-12-09T20:00:13+08:00",
+      "extra": {
+        "video_id": "4DZ7QYOX7vY",
+        "views_text": "觀看次數：370,675次",
+        "published_text": "4 個月前",
+        "pool": "popular",
+        "length": "21:27",
+        "duration": 1287,
+        "views": 370675
+      }
+    },
+    {
+      "id": "771776f7e85cb463",
+      "source_type": "video",
+      "source_name": "野人七號部落",
+      "title": "KID's Vlog#230 野人一家一起去澎湖玩！！",
+      "url": "https://www.youtube.com/watch?v=u63oNDtUD6g",
+      "published_at": "2025-12-09T20:00:09+08:00",
+      "summary": "",
+      "query": "popular:澎湖 旅遊",
+      "fetched_at": "2026-12-09T20:00:09+08:00",
+      "extra": {
+        "video_id": "u63oNDtUD6g",
+        "views_text": "觀看次數：354,732次",
+        "published_text": "1 年前",
+        "pool": "popular",
+        "length": "11:42",
+        "duration": 702,
+        "views": 354732
+      }
+    },
+    {
+      "id": "105c9e2229eea8bf",
+      "source_type": "video",
+      "source_name": "恩恩老師EanTV",
+      "title": "澎湖親子旅遊｜下集｜入住澎澄飯店 體驗海邊捕魚 挖石蚵 吃燒烤 - 恩恩老師EanTV",
+      "url": "https://www.youtube.com/watch?v=ZfSNYUyjxV0",
+      "published_at": "2025-12-09T20:00:09+08:00",
+      "summary": "",
+      "query": "popular:澎湖 旅遊",
+      "fetched_at": "2026-12-09T20:00:09+08:00",
+      "extra": {
+        "video_id": "ZfSNYUyjxV0",
+        "views_text": "觀看次數：233,809次",
+        "published_text": "1 年前",
+        "pool": "popular",
+        "length": "17:03",
+        "duration": 1023,
+        "views": 233809
+      }
+    },
+    {
+      "id": "f659d9156bfb7c61",
+      "source_type": "video",
+      "source_name": "鬧著玩 Nowyouon",
+      "title": "我們竟然沒看過花火節?第一次看就要搭船出海看最好角度!｜這次不坐飛機要開車去澎湖!再開箱澎湖輪的頂級VIP套房到底多高菊?｜爆漿起司餡餅、炸功一流炸粿、全新開幕質感民宿!【鬧著玩 690】",
+      "url": "https://www.youtube.com/watch?v=LjroQcxXRU8",
+      "published_at": "2026-08-11T20:00:20+08:00",
+      "summary": "",
+      "query": "popular:澎湖 花火節",
+      "fetched_at": "2026-12-09T20:00:20+08:00",
+      "extra": {
+        "video_id": "LjroQcxXRU8",
+        "views_text": "觀看次數：212,039次",
+        "published_text": "4 個月前",
+        "pool": "popular",
+        "length": "33:05",
+        "duration": 1985,
+        "views": 212039
+      }
+    },
+    {
+      "id": "76c6f0e1bcffbb27",
+      "source_type": "video",
+      "source_name": "愛做夢的大叔 Mr.Dreamer",
+      "title": "挑戰 澎湖 289個景點！馬來西亞觀眾 飛來台灣一起嗨！發現好多秘境美食，4小時43分鐘全記錄。",
+      "url": "https://www.youtube.com/watch?v=sRNWiuazBYI",
+      "published_at": "2025-12-09T20:00:11+08:00",
+      "summary": "",
+      "query": "popular:澎湖 景點",
+      "fetched_at": "2026-12-09T20:00:11+08:00",
+      "extra": {
+        "video_id": "sRNWiuazBYI",
+        "views_text": "觀看次數：209,397次",
+        "published_text": "1 年前",
+        "pool": "popular",
+        "length": "4:43:38",
+        "duration": 17018,
+        "views": 209397
+      }
+    },
+    {
+      "id": "deabdc292470301f",
+      "source_type": "video",
+      "source_name": "三立新聞網SETN",
+      "title": "張俊傑恐澎湖轉點「跳島偷渡」？ 檢警逮第5位共犯「疑助破壞電子手環」見記者怒嗆：拍什麼？｜三立新聞網 SETN.com",
+      "url": "https://www.youtube.com/watch?v=V64d9fp-Ups",
+      "published_at": "2026-10-10T20:00:22+08:00",
+      "summary": "",
+      "query": "popular:澎湖 跳島",
+      "fetched_at": "2026-12-09T20:00:22+08:00",
+      "extra": {
+        "video_id": "V64d9fp-Ups",
+        "views_text": "觀看次數：195,537次",
+        "published_text": "2 個月前",
+        "pool": "popular",
+        "length": "15:58",
+        "duration": 958,
+        "views": 195537
+      }
+    },
+    {
+      "id": "921cfd67e2a78f79",
+      "source_type": "video",
+      "source_name": "鬧著玩 Nowyouon",
+      "title": "在澎湖開車漫遊一天!閒晃白沙+西嶼!｜波浪海堤最美海景拍美照超容易!在地吃貨推薦的秘密漁村海鮮料理!當地人貢獻的絕美夕陽秘境｜亂逛二崁聚落竟然闖進古早二崁首富的家?【鬧著玩 691】",
+      "url": "https://www.youtube.com/watch?v=yIJxJE6peIQ",
+      "published_at": "2026-08-11T20:00:15+08:00",
+      "summary": "",
+      "query": "popular:澎湖 自由行",
+      "fetched_at": "2026-12-09T20:00:15+08:00",
+      "extra": {
+        "video_id": "yIJxJE6peIQ",
+        "views_text": "觀看次數：169,032次",
+        "published_text": "4 個月前",
+        "pool": "popular",
+        "length": "42:20",
+        "duration": 2540,
+        "views": 169032
+      }
+    },
+    {
+      "id": "085dbf0784f6513a",
+      "source_type": "video",
+      "source_name": "我是Mana",
+      "title": "這裡真的是在台灣嗎？太美了！🔥人生第一次的三天兩夜澎湖小蜜月旅行！感受到在地人慢慢人情味！｜【Ma的日本太太日常】｜VLOG｜【我是Mana】",
+      "url": "https://www.youtube.com/watch?v=tapw9gLMlyI",
+      "published_at": "2025-12-09T20:00:17+08:00",
+      "summary": "",
+      "query": "popular:澎湖 三天兩夜",
+      "fetched_at": "2026-12-09T20:00:17+08:00",
+      "extra": {
+        "video_id": "tapw9gLMlyI",
+        "views_text": "觀看次數：163,380次",
+        "published_text": "1 年前",
+        "pool": "popular",
+        "length": "19:10",
+        "duration": 1150,
+        "views": 163380
+      }
+    },
+    {
+      "id": "468fe937836e3000",
+      "source_type": "video",
+      "source_name": "厭世甜點店",
+      "title": "10間澎湖超強美食！沒預約吃不到夢幻餐廳？海膽仙人掌炒飯、阿嬤小管麵線＋冰捲",
+      "url": "https://www.youtube.com/watch?v=MfzMHrCgEHw",
+      "published_at": "2026-07-12T20:00:17+08:00",
+      "summary": "",
+      "query": "popular:澎湖 三天兩夜",
+      "fetched_at": "2026-12-09T20:00:17+08:00",
+      "extra": {
+        "video_id": "MfzMHrCgEHw",
+        "views_text": "觀看次數：138,663次",
+        "published_text": "5 個月前",
+        "pool": "popular",
+        "length": "23:15",
+        "duration": 1395,
+        "views": 138663
+      }
+    },
     {
       "id": "5a27aa2bdc6b212d",
       "source_type": "video",
@@ -30,6 +390,348 @@
       "evergreen": true
     },
     {
+      "id": "9a82823a46c3993a",
+      "source_type": "video",
+      "source_name": "ChenChen  VANLIFE",
+      "title": "EP72【國旅】澎湖機車環島｜沒有跳島沒有花火節｜澎湖野性美｜被狂風無情的尻著",
+      "url": "https://www.youtube.com/watch?v=ARcxSvr4dv4",
+      "published_at": "2025-12-09T20:00:17+08:00",
+      "summary": "",
+      "query": "popular:澎湖 三天兩夜",
+      "fetched_at": "2026-12-09T20:00:17+08:00",
+      "extra": {
+        "video_id": "ARcxSvr4dv4",
+        "views_text": "觀看次數：133,094次",
+        "published_text": "1 年前",
+        "pool": "popular",
+        "length": "37:32",
+        "duration": 2252,
+        "views": 133094
+      }
+    },
+    {
+      "id": "12dd4dca8cb88440",
+      "source_type": "video",
+      "source_name": "民視綜藝娛樂 Formosa TV Entertainments",
+      "title": "【澎湖】最強「打卡景點」通通玩一遍！媽祖廟尋訪黃金美人圖🔎望安遇見天選綠蠵龜🐢 網友推薦\"最公道\"海鮮餐廳🦞 黑糖糕進化成布朗尼？！｜《GoGoTaiwan》20250824 完整版",
+      "url": "https://www.youtube.com/watch?v=QWdjOhll4Xw",
+      "published_at": "2025-12-09T20:00:26+08:00",
+      "summary": "",
+      "query": "popular:望安 旅遊",
+      "fetched_at": "2026-12-09T20:00:26+08:00",
+      "extra": {
+        "video_id": "QWdjOhll4Xw",
+        "views_text": "觀看次數：131,816次",
+        "published_text": "1 年前",
+        "pool": "popular",
+        "length": "45:32",
+        "duration": 2732,
+        "views": 131816
+      }
+    },
+    {
+      "id": "39eef5ccb81273f8",
+      "source_type": "video",
+      "source_name": "蔡淘貴",
+      "title": "【不太專業Vlog】EP173 原來這個真的能開下水!!而且還能飆很快欸!! 澎湖竹灣大義宮王船試航! #竹灣大義宮 #王船 #廟會",
+      "url": "https://www.youtube.com/watch?v=CFMJ2itAYOs",
+      "published_at": "2026-09-10T20:00:18+08:00",
+      "summary": "",
+      "query": "popular:澎湖 vlog",
+      "fetched_at": "2026-12-09T20:00:18+08:00",
+      "extra": {
+        "video_id": "CFMJ2itAYOs",
+        "views_text": "觀看次數：126,976次",
+        "published_text": "3 個月前",
+        "pool": "popular",
+        "length": "16:31",
+        "duration": 991,
+        "views": 126976
+      }
+    },
+    {
+      "id": "b047a541c0a87b0e",
+      "source_type": "video",
+      "source_name": "小依 Sweat Diary",
+      "title": "『澎湖四天三夜』怎麼玩？北環&南環推薦景點⭐️台灣本島吃不到的仙草冰😍｜白沙 ｜湖西 ｜西嶼 ｜馬公｜離島旅遊",
+      "url": "https://www.youtube.com/watch?v=gVcmulP5Ad0",
+      "published_at": "2026-04-13T20:00:20+08:00",
+      "summary": "",
+      "query": "popular:澎湖 花火節",
+      "fetched_at": "2026-12-09T20:00:20+08:00",
+      "extra": {
+        "video_id": "gVcmulP5Ad0",
+        "views_text": "觀看次數：110,957次",
+        "published_text": "8 個月前",
+        "pool": "popular",
+        "length": "21:32",
+        "duration": 1292,
+        "views": 110957
+      }
+    },
+    {
+      "id": "6d601c5428e350cb",
+      "source_type": "video",
+      "source_name": "Kummel阿毛",
+      "title": "國旅真的貴？澎湖花火節4天3夜花多少錢？住宿竟然差點訂不到！｜Kummel阿毛",
+      "url": "https://www.youtube.com/watch?v=rWQ6NFItC6U",
+      "published_at": "2026-08-11T20:00:20+08:00",
+      "summary": "",
+      "query": "popular:澎湖 花火節",
+      "fetched_at": "2026-12-09T20:00:20+08:00",
+      "extra": {
+        "video_id": "rWQ6NFItC6U",
+        "views_text": "觀看次數：97,632次",
+        "published_text": "4 個月前",
+        "pool": "popular",
+        "length": "34:49",
+        "duration": 2089,
+        "views": 97632
+      }
+    },
+    {
+      "id": "6de3be689f6882f8",
+      "source_type": "video",
+      "source_name": "Kokee講",
+      "title": "澎湖2026年情侶一日遊攻略 本地人才會去的在地美食和玩法! l 台灣自由行 EP82",
+      "url": "https://www.youtube.com/watch?v=neuvbX9zBuA",
+      "published_at": "2026-09-10T20:00:31+08:00",
+      "summary": "",
+      "query": "popular:澎湖 民宿 開箱",
+      "fetched_at": "2026-12-09T20:00:31+08:00",
+      "extra": {
+        "video_id": "neuvbX9zBuA",
+        "views_text": "觀看次數：94,395次",
+        "published_text": "3 個月前",
+        "pool": "popular",
+        "length": "19:27",
+        "duration": 1167,
+        "views": 94395
+      }
+    },
+    {
+      "id": "ff04dbeecad01b92",
+      "source_type": "video",
+      "source_name": "麻由不是麻油🐣まゆです",
+      "title": "日本女生首次澎湖跳島❤️居然有「只住1000人」的仙境小島？驚呼：這地方不紅太可惜！｜Japanese Girls｜Taiwan travel｜Taiwan youtuber",
+      "url": "https://www.youtube.com/watch?v=PGqxuYf3SDI",
+      "published_at": "2025-12-09T20:00:22+08:00",
+      "summary": "",
+      "query": "popular:澎湖 跳島",
+      "fetched_at": "2026-12-09T20:00:22+08:00",
+      "extra": {
+        "video_id": "PGqxuYf3SDI",
+        "views_text": "觀看次數：73,429次",
+        "published_text": "1 年前",
+        "pool": "popular",
+        "length": "23:34",
+        "duration": 1414,
+        "views": 73429
+      }
+    },
+    {
+      "id": "1813414f41067af5",
+      "source_type": "video",
+      "source_name": "Summer在這邊",
+      "title": "澎湖超強攻略｜花火節旅遊懶人包、小希臘看夕陽、摩西分海奇景、跳島七美雙心石滬、東吉嶼一次玩透透！",
+      "url": "https://www.youtube.com/watch?v=VoK-EMY6MVQ",
+      "published_at": "2025-12-09T20:00:20+08:00",
+      "summary": "",
+      "query": "popular:澎湖 花火節",
+      "fetched_at": "2026-12-09T20:00:20+08:00",
+      "extra": {
+        "video_id": "VoK-EMY6MVQ",
+        "views_text": "觀看次數：60,507次",
+        "published_text": "1 年前",
+        "pool": "popular",
+        "length": "24:15",
+        "duration": 1455,
+        "views": 60507
+      }
+    },
+    {
+      "id": "272a11e7eb5508c3",
+      "source_type": "video",
+      "source_name": "緯來綜合台",
+      "title": "澎湖夏日這樣玩！從五星級飯店吃到65道巷弄美食，解鎖熱門打卡美景，開箱全新包棟民宿💥 ft.電豹女 小楓、仔仔",
+      "url": "https://www.youtube.com/watch?v=itpkXw93V34",
+      "published_at": "2026-08-11T20:00:31+08:00",
+      "summary": "",
+      "query": "popular:澎湖 民宿 開箱",
+      "fetched_at": "2026-12-09T20:00:31+08:00",
+      "extra": {
+        "video_id": "itpkXw93V34",
+        "views_text": "觀看次數：51,956次",
+        "published_text": "4 個月前",
+        "pool": "popular",
+        "length": "28:47",
+        "duration": 1727,
+        "views": 51956
+      }
+    },
+    {
+      "id": "2dad9a3e38c4c14a",
+      "source_type": "video",
+      "source_name": "崙 Lun",
+      "title": "【澎湖VLOG】我跟「10位實況主」住了兩個晚上...【Crazyface】",
+      "url": "https://www.youtube.com/watch?v=Qoxwwu-trWQ",
+      "published_at": "2026-03-14T20:00:18+08:00",
+      "summary": "",
+      "query": "popular:澎湖 vlog",
+      "fetched_at": "2026-12-09T20:00:18+08:00",
+      "extra": {
+        "video_id": "Qoxwwu-trWQ",
+        "views_text": "觀看次數：51,360次",
+        "published_text": "9 個月前",
+        "pool": "popular",
+        "length": "10:14",
+        "duration": 614,
+        "views": 51360
+      }
+    },
+    {
+      "id": "346de9e5636c163d",
+      "source_type": "video",
+      "source_name": "跟著我們一起Chill with us",
+      "title": "2025澎湖國際花火節｜史努比無人機！法國v.s俄羅斯哪場更精彩 Taiwan Penghu International Sea Fireworks Festival Snoopy drone!",
+      "url": "https://www.youtube.com/watch?v=FAzXG0FHKNg",
+      "published_at": "2025-12-09T20:00:20+08:00",
+      "summary": "",
+      "query": "popular:澎湖 花火節",
+      "fetched_at": "2026-12-09T20:00:20+08:00",
+      "extra": {
+        "video_id": "FAzXG0FHKNg",
+        "views_text": "觀看次數：49,831次",
+        "published_text": "1 年前",
+        "pool": "popular",
+        "length": "38:47",
+        "duration": 2327,
+        "views": 49831
+      }
+    },
+    {
+      "id": "8faf53ccf4b90f39",
+      "source_type": "video",
+      "source_name": "食尚玩家",
+      "title": "24小時快閃澎湖花火節 海上看花好浪漫! 無人島搶拍秘境沙灘｜#林莎 #大文 #李易 SuperTaste Taiwan｜#食尚玩家瘋狂總部 完整版 20260330 📍澎湖",
+      "url": "https://www.youtube.com/watch?v=gqKptmv5LqA",
+      "published_at": "2026-04-13T20:00:20+08:00",
+      "summary": "",
+      "query": "popular:澎湖 花火節",
+      "fetched_at": "2026-12-09T20:00:20+08:00",
+      "extra": {
+        "video_id": "gqKptmv5LqA",
+        "views_text": "觀看次數：40,165次",
+        "published_text": "8 個月前",
+        "pool": "popular",
+        "length": "47:07",
+        "duration": 2827,
+        "views": 40165
+      }
+    },
+    {
+      "id": "4e37b75ef28b15f9",
+      "source_type": "video",
+      "source_name": "跟著我們一起Chill with us",
+      "title": "2025澎湖深度旅遊EP3｜北環篇 全景點免費｜銅板美食｜秘境玄武岩！ 11 attractions 8 delicious snacks in Taiwan’s Penghu North Ring",
+      "url": "https://www.youtube.com/watch?v=TPbuKd3eFOU",
+      "published_at": "2025-12-09T20:00:28+08:00",
+      "summary": "",
+      "query": "popular:澎湖北環",
+      "fetched_at": "2026-12-09T20:00:28+08:00",
+      "extra": {
+        "video_id": "TPbuKd3eFOU",
+        "views_text": "觀看次數：36,296次",
+        "published_text": "1 年前",
+        "pool": "popular",
+        "length": "40:12",
+        "duration": 2412,
+        "views": 36296
+      }
+    },
+    {
+      "id": "4342df192d05a3b6",
+      "source_type": "video",
+      "source_name": "東森新聞 CH51",
+      "title": "昔一尾飆10萬！澎湖「海中和牛」大豐收！白腹魚產量增3成、價格砍半賣【頭條600秒】",
+      "url": "https://www.youtube.com/watch?v=vkOrKrG0K58",
+      "published_at": "2026-12-08T19:42:04+08:00",
+      "summary": "",
+      "query": "澎湖",
+      "fetched_at": "2026-12-09T19:42:05+08:00",
+      "extra": {
+        "video_id": "vkOrKrG0K58",
+        "views_text": "觀看次數：33,419次",
+        "published_text": "1 天前",
+        "length": "13:13",
+        "duration": 793,
+        "views": 33419
+      },
+      "topics": [],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": true
+    },
+    {
+      "id": "b53c3446b3fded42",
+      "source_type": "video",
+      "source_name": "上山下海過一夜",
+      "title": "【旅遊推薦】台灣澎湖｜海龜我們來了！澎湖望安追龜、姑婆嶼無人島過夜一次玩透透！｜上山下海過一夜 合集",
+      "url": "https://www.youtube.com/watch?v=4APv_oLkdAM",
+      "published_at": "2026-08-11T20:00:26+08:00",
+      "summary": "",
+      "query": "popular:望安 旅遊",
+      "fetched_at": "2026-12-09T20:00:26+08:00",
+      "extra": {
+        "video_id": "4APv_oLkdAM",
+        "views_text": "觀看次數：30,413次",
+        "published_text": "4 個月前",
+        "pool": "popular",
+        "length": "1:27:51",
+        "duration": 5271,
+        "views": 30413
+      }
+    },
+    {
+      "id": "7e38a18170865af4",
+      "source_type": "video",
+      "source_name": "跟著Kobe不BLUE",
+      "title": "2026澎湖必吃美食攻略｜Google高評價＋在地人推薦16家，一路從馬公吃到西嶼！",
+      "url": "https://www.youtube.com/watch?v=0BHob7Tfd-Q",
+      "published_at": "2026-08-11T20:00:31+08:00",
+      "summary": "",
+      "query": "popular:澎湖 民宿 開箱",
+      "fetched_at": "2026-12-09T20:00:31+08:00",
+      "extra": {
+        "video_id": "0BHob7Tfd-Q",
+        "views_text": "觀看次數：26,284次",
+        "published_text": "4 個月前",
+        "pool": "popular",
+        "length": "53:04",
+        "duration": 3184,
+        "views": 26284
+      }
+    },
+    {
+      "id": "9cfb1799153ae94f",
+      "source_type": "video",
+      "source_name": "台灣第一等 八大電視",
+      "title": "[全新] 澎湖【藍洞神秘視角新發現！「浮潛天堂藏美景」季節限定 秘境重生\"海底薰衣草森林\"/大海冰箱「礁岩蚵田、龍蝦泡麵、海膽大富翁」鮮甜爆漿 吃到飽！】│2026.06.14│《台灣第一等》完整版",
+      "url": "https://www.youtube.com/watch?v=INniJuboIEc",
+      "published_at": "2026-07-12T20:00:23+08:00",
+      "summary": "",
+      "query": "popular:澎湖 浮潛",
+      "fetched_at": "2026-12-09T20:00:23+08:00",
+      "extra": {
+        "video_id": "INniJuboIEc",
+        "views_text": "觀看次數：19,908次",
+        "published_text": "5 個月前",
+        "pool": "popular",
+        "length": "45:20",
+        "duration": 2720,
+        "views": 19908
+      }
+    },
+    {
       "id": "905d03a43da9e4b1",
       "source_type": "video",
       "source_name": "釣舞者順興",
@@ -52,6 +754,46 @@
       "evergreen": true
     },
     {
+      "id": "fa8d39158ee12f5b",
+      "source_type": "video",
+      "source_name": "KUO YUAN",
+      "title": "Kuoyuan澎湖單車露營 第三天 離島中的離島 去望安露營",
+      "url": "https://www.youtube.com/watch?v=RvvRJklBEf8",
+      "published_at": "2026-07-12T20:00:26+08:00",
+      "summary": "",
+      "query": "popular:望安 旅遊",
+      "fetched_at": "2026-12-09T20:00:26+08:00",
+      "extra": {
+        "video_id": "RvvRJklBEf8",
+        "views_text": "觀看次數：19,132次",
+        "published_text": "5 個月前",
+        "pool": "popular",
+        "length": "29:54",
+        "duration": 1794,
+        "views": 19132
+      }
+    },
+    {
+      "id": "6d83ec19309972f6",
+      "source_type": "video",
+      "source_name": "台灣媳婦飄飄",
+      "title": "澎湖一日跳島 ￼七美、望安！大陸老媽越來越融入台灣！直呼：這次旅行時間太短玩不夠好嗎⋯ #旅行 #大熱門 #台灣 #美食 #陸配 #推薦 #新住民 #兩岸 #大陸人",
+      "url": "https://www.youtube.com/watch?v=8J84QInoh1I",
+      "published_at": "2025-12-09T20:00:26+08:00",
+      "summary": "",
+      "query": "popular:望安 旅遊",
+      "fetched_at": "2026-12-09T20:00:26+08:00",
+      "extra": {
+        "video_id": "8J84QInoh1I",
+        "views_text": "觀看次數：16,982次",
+        "published_text": "1 年前",
+        "pool": "popular",
+        "length": "20:27",
+        "duration": 1227,
+        "views": 16982
+      }
+    },
+    {
       "id": "cbdec07e04d0b1b7",
       "source_type": "video",
       "source_name": "台視新聞 TTV NEWS",
@@ -70,6 +812,26 @@
       "topics": [],
       "topics_ver": "2026-12-04.v2",
       "evergreen": true
+    },
+    {
+      "id": "008a6114b6f0cb72",
+      "source_type": "video",
+      "source_name": "屁卡",
+      "title": "澎湖花火節怎麼玩？EP1 北環篇",
+      "url": "https://www.youtube.com/watch?v=obLMLNJbHSM",
+      "published_at": "2025-12-09T20:00:28+08:00",
+      "summary": "",
+      "query": "popular:澎湖北環",
+      "fetched_at": "2026-12-09T20:00:28+08:00",
+      "extra": {
+        "video_id": "obLMLNJbHSM",
+        "views_text": "觀看次數：12,135次",
+        "published_text": "1 年前",
+        "pool": "popular",
+        "length": "22:53",
+        "duration": 1373,
+        "views": 12135
+      }
     },
     {
       "id": "99539fd690811c9d",
@@ -110,6 +872,150 @@
         "length": "47:32",
         "duration": 2852,
         "views": 10572
+      },
+      "topics": [],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": true
+    },
+    {
+      "id": "f3dd9a504deba16d",
+      "source_type": "video",
+      "source_name": "陳小沁",
+      "title": "澎湖跳島這樣玩｜七美雙心石滬｜藍紫珊瑚礁浮潛｜牡蠣吃到飽",
+      "url": "https://www.youtube.com/watch?v=yWhj4qNX0Kk",
+      "published_at": "2025-12-09T20:00:25+08:00",
+      "summary": "",
+      "query": "popular:七美 一日遊",
+      "fetched_at": "2026-12-09T20:00:25+08:00",
+      "extra": {
+        "video_id": "yWhj4qNX0Kk",
+        "views_text": "觀看次數：8,174次",
+        "published_text": "1 年前",
+        "pool": "popular",
+        "length": "16:46",
+        "duration": 1006,
+        "views": 8174
+      }
+    },
+    {
+      "id": "5468a91662342b82",
+      "source_type": "video",
+      "source_name": "57爆新聞",
+      "title": "澎湖也有「亞特蘭提斯」？千米海底驚見黃磚路！ - 馬西屏 徐俊相《57爆新聞》20261206-4",
+      "url": "https://www.youtube.com/watch?v=CdH2nQjx2QU",
+      "published_at": "2026-12-08T22:42:04+08:00",
+      "summary": "",
+      "query": "澎湖",
+      "fetched_at": "2026-12-09T19:42:05+08:00",
+      "extra": {
+        "video_id": "CdH2nQjx2QU",
+        "views_text": "觀看次數：8,019次",
+        "published_text": "21 小時前",
+        "length": "11:50",
+        "duration": 710,
+        "views": 8019
+      },
+      "topics": [],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": true
+    },
+    {
+      "id": "e394b930b54a8fdb",
+      "source_type": "video",
+      "source_name": "屁卡",
+      "title": "澎湖花火節怎麼玩？EP2 跳島篇",
+      "url": "https://www.youtube.com/watch?v=d1CrVmZ0gfg",
+      "published_at": "2025-12-09T20:00:30+08:00",
+      "summary": "",
+      "query": "popular:澎湖南環",
+      "fetched_at": "2026-12-09T20:00:30+08:00",
+      "extra": {
+        "video_id": "d1CrVmZ0gfg",
+        "views_text": "觀看次數：7,998次",
+        "published_text": "1 年前",
+        "pool": "popular",
+        "length": "34:38",
+        "duration": 2078,
+        "views": 7998
+      }
+    },
+    {
+      "id": "97ada68b915013bd",
+      "source_type": "video",
+      "source_name": "露の輕Camping_Life",
+      "title": "2025澎湖花火節來囉!!史奴比75週年聯名｜澎湖本島景點走拍｜澎湖人氣美食試吃｜推薦優質住宿：兄弟會館民宿",
+      "url": "https://www.youtube.com/watch?v=nc5b4LmGUqE",
+      "published_at": "2025-12-09T20:00:31+08:00",
+      "summary": "",
+      "query": "popular:澎湖 民宿 開箱",
+      "fetched_at": "2026-12-09T20:00:31+08:00",
+      "extra": {
+        "video_id": "nc5b4LmGUqE",
+        "views_text": "觀看次數：7,888次",
+        "published_text": "1 年前",
+        "pool": "popular",
+        "length": "18:08",
+        "duration": 1088,
+        "views": 7888
+      }
+    },
+    {
+      "id": "95c6ca4bb0789ff1",
+      "source_type": "video",
+      "source_name": "介介 kosuke",
+      "title": "Penghu 澎湖花火節 目斗嶼 吉貝島 澎湖跨海大橋 北環&南環之旅 史努比SNOOPY",
+      "url": "https://www.youtube.com/watch?v=j28qEhuyj5c",
+      "published_at": "2025-12-09T20:00:30+08:00",
+      "summary": "",
+      "query": "popular:澎湖南環",
+      "fetched_at": "2026-12-09T20:00:30+08:00",
+      "extra": {
+        "video_id": "j28qEhuyj5c",
+        "views_text": "觀看次數：7,010次",
+        "published_text": "1 年前",
+        "pool": "popular",
+        "length": "15:07",
+        "duration": 907,
+        "views": 7010
+      }
+    },
+    {
+      "id": "ec71e14c868695cc",
+      "source_type": "video",
+      "source_name": "週休一日",
+      "title": "【澎湖上集】 五天四夜｜北環一整天｜第一次看花火節｜手機墜海事件好尷尬",
+      "url": "https://www.youtube.com/watch?v=_0zYTwvv2cY",
+      "published_at": "2025-12-09T20:00:28+08:00",
+      "summary": "",
+      "query": "popular:澎湖北環",
+      "fetched_at": "2026-12-09T20:00:28+08:00",
+      "extra": {
+        "video_id": "_0zYTwvv2cY",
+        "views_text": "觀看次數：6,083次",
+        "published_text": "1 年前",
+        "pool": "popular",
+        "length": "16:15",
+        "duration": 975,
+        "views": 6083
+      }
+    },
+    {
+      "id": "8aef7b811827d179",
+      "source_type": "video",
+      "source_name": "寰宇新聞 頻道",
+      "title": "樣樣都漲唯獨它降價！澎湖白腹魚大豐收 「海中和牛」從1800元降到1200元 愛吃魚的有口福了！｜#寰宇新聞",
+      "url": "https://www.youtube.com/watch?v=eD71_0xwL74",
+      "published_at": "2026-12-08T19:42:04+08:00",
+      "summary": "",
+      "query": "澎湖",
+      "fetched_at": "2026-12-09T19:42:05+08:00",
+      "extra": {
+        "video_id": "eD71_0xwL74",
+        "views_text": "觀看次數：4,993次",
+        "published_text": "1 天前",
+        "length": "11:29",
+        "duration": 689,
+        "views": 4993
       },
       "topics": [],
       "topics_ver": "2026-12-04.v2",
@@ -336,28 +1242,6 @@
       "evergreen": true
     },
     {
-      "id": "8aef7b811827d179",
-      "source_type": "video",
-      "source_name": "寰宇新聞 頻道",
-      "title": "樣樣都漲唯獨它降價！澎湖白腹魚大豐收 「海中和牛」從1800元降到1200元 愛吃魚的有口福了！｜#寰宇新聞",
-      "url": "https://www.youtube.com/watch?v=eD71_0xwL74",
-      "published_at": "2026-12-08T18:45:41+08:00",
-      "summary": "",
-      "query": "澎湖 海鮮",
-      "fetched_at": "2026-12-08T19:02:01+08:00",
-      "extra": {
-        "video_id": "eD71_0xwL74",
-        "views_text": "觀看次數：47次",
-        "published_text": "16 分鐘前",
-        "length": "11:29",
-        "duration": 689,
-        "views": 47
-      },
-      "topics": [],
-      "topics_ver": "2026-12-04.v2",
-      "evergreen": true
-    },
-    {
       "id": "72c948e3b1623dd0",
       "source_type": "video",
       "source_name": "澎湖縣運動觀光發展協會",
@@ -532,12 +1416,12 @@
       "published_at": null,
       "summary": "澎湖有藍天、白沙、透明海水、新鮮海鮮，還有豐富的人文歷史，無論是第一次來還是老朋友，都能找到專屬的美好回憶。這篇攻略以三天兩夜為主軸，也提供四天三夜延伸建議，涵蓋交通、住宿、租車、必訪景點、浮潛跳島、...",
       "query": "seed:blog",
-      "fetched_at": "2026-12-09T15:24:33+08:00",
+      "fetched_at": "2026-12-09T20:02:11+08:00",
       "extra": {
         "domain": "blog.udn.com",
         "pool": "popular",
         "seed": true,
-        "views": 2447959,
+        "views": 2443345,
         "metric_label": "人氣"
       }
     },
@@ -550,7 +1434,7 @@
       "published_at": "2026-08-06T17:53:24+08:00",
       "summary": "踏上澎湖後除了品嘗馬公市區澎湃海鮮與欣賞令人驚嘆的玄武岩奇景，在澎湖南端更是一處能讓你瞬間「偷得浮生半日閒」的…",
       "query": "wp-site:dongandwilliam.tw",
-      "fetched_at": "2026-12-09T15:25:41+08:00",
+      "fetched_at": "2026-12-09T20:03:17+08:00",
       "extra": {
         "domain": "dongandwilliam.tw",
         "platform": "wordpress",
@@ -568,7 +1452,7 @@
       "published_at": "2025-04-30T00:00:37+08:00",
       "summary": "說到澎湖，大家第一個想到的可能是藍天白雲、海鮮美食、跨海大橋 但如果你問我：「澎湖最讓你印象深刻的地景是哪一個…",
       "query": "wp-site:dongandwilliam.tw",
-      "fetched_at": "2026-12-09T15:25:41+08:00",
+      "fetched_at": "2026-12-09T20:03:17+08:00",
       "extra": {
         "domain": "dongandwilliam.tw",
         "platform": "wordpress",
@@ -586,7 +1470,7 @@
       "published_at": "2026-12-03T13:25:11+08:00",
       "summary": "跟著 Netflix《我們的藍調時光》去旅行，遇見冬日最溫柔的澎湖！ Continue reading on Medium »",
       "query": "medium:澎湖",
-      "fetched_at": "2026-12-09T15:23:48+08:00",
+      "fetched_at": "2026-12-09T20:01:19+08:00",
       "extra": {
         "domain": "medium.com",
         "platform": "medium",
@@ -603,7 +1487,7 @@
       "published_at": "2026-05-24T20:45:24+08:00",
       "summary": "與 Google AI 的隔空對話 Continue reading on Medium »",
       "query": "medium:澎湖",
-      "fetched_at": "2026-12-09T15:23:48+08:00",
+      "fetched_at": "2026-12-09T20:01:19+08:00",
       "extra": {
         "domain": "medium.com",
         "platform": "medium",
@@ -620,7 +1504,7 @@
       "published_at": "2025-12-31T09:40:10+08:00",
       "summary": "🔥💥 戰鬥力集結！夏夜全面覺醒！ 💥🔥 2026 澎湖國際海上花火節 ×《七龍珠Z》 — — 傳說中的限定企劃正式降臨 — — Continue reading on Medium »",
       "query": "medium:澎湖",
-      "fetched_at": "2026-12-09T15:23:48+08:00",
+      "fetched_at": "2026-12-09T20:01:19+08:00",
       "extra": {
         "domain": "medium.com",
         "platform": "medium",
@@ -637,7 +1521,7 @@
       "published_at": "2025-12-08T00:59:28+08:00",
       "summary": "🚢一艘影響我深遠的海上圖書館船 Continue reading on Medium »",
       "query": "medium:澎湖",
-      "fetched_at": "2026-12-09T15:23:48+08:00",
+      "fetched_at": "2026-12-09T20:01:19+08:00",
       "extra": {
         "domain": "medium.com",
         "platform": "medium",
@@ -654,7 +1538,7 @@
       "published_at": "2025-08-19T10:49:56+08:00",
       "summary": "秋風一到 好康報到 Continue reading on Medium »",
       "query": "medium:澎湖",
-      "fetched_at": "2026-12-09T15:23:48+08:00",
+      "fetched_at": "2026-12-09T20:01:19+08:00",
       "extra": {
         "domain": "medium.com",
         "platform": "medium",
@@ -671,7 +1555,7 @@
       "published_at": "2025-07-11T14:09:50+08:00",
       "summary": "2025 澎湖國際沙灘狂想曲｜8/15–23演出陣容一次全公開 ！ 澎湖最美海岸「隘門沙灘」，將迎來一個最狂的音樂夜晚！ 連續三週 ✕ 四大主題 ✕ 超強卡司 ✕ 最美沙灘 ✕狂想不停歇！ Continue reading on Medium »",
       "query": "medium:澎湖",
-      "fetched_at": "2026-12-09T15:23:48+08:00",
+      "fetched_at": "2026-12-09T20:01:19+08:00",
       "extra": {
         "domain": "medium.com",
         "platform": "medium",
@@ -688,7 +1572,7 @@
       "published_at": "2025-05-17T13:49:19+08:00",
       "summary": "趣澎湖假期給你爽夏好康！ 五月、六月 台北出發3天2夜 機機酒 輕旅行！ 週一、週三出發 每人只要4999元起！ Continue reading on Medium »",
       "query": "medium:澎湖",
-      "fetched_at": "2026-12-09T15:23:48+08:00",
+      "fetched_at": "2026-12-09T20:01:19+08:00",
       "extra": {
         "domain": "medium.com",
         "platform": "medium",
@@ -705,7 +1589,7 @@
       "published_at": "2025-04-25T12:05:45+08:00",
       "summary": "2025 #史努比花火節～FB打卡抽好禮，有機會獲得IPAD及機票、船票、住宿券、海洋牧場體驗券等好禮唷！ Continue reading on Medium »",
       "query": "medium:澎湖",
-      "fetched_at": "2026-12-09T15:23:48+08:00",
+      "fetched_at": "2026-12-09T20:01:19+08:00",
       "extra": {
         "domain": "medium.com",
         "platform": "medium",
@@ -722,7 +1606,7 @@
       "published_at": "2026-05-30T23:37:18+08:00",
       "summary": "與 Google AI 的隔空對話 Continue reading on Medium »",
       "query": "medium:penghu",
-      "fetched_at": "2026-12-09T15:23:49+08:00",
+      "fetched_at": "2026-12-09T20:01:19+08:00",
       "extra": {
         "domain": "medium.com",
         "platform": "medium",
@@ -739,7 +1623,7 @@
       "published_at": "2026-05-25T21:40:04+08:00",
       "summary": "與 Google AI 的隔空對話 Continue reading on Medium »",
       "query": "medium:penghu",
-      "fetched_at": "2026-12-09T15:23:49+08:00",
+      "fetched_at": "2026-12-09T20:01:19+08:00",
       "extra": {
         "domain": "medium.com",
         "platform": "medium",
@@ -756,7 +1640,7 @@
       "published_at": "2025-03-25T13:06:38+08:00",
       "summary": "4月離峰促銷 Continue reading on Medium »",
       "query": "medium:penghu",
-      "fetched_at": "2026-12-09T15:23:49+08:00",
+      "fetched_at": "2026-12-09T20:01:19+08:00",
       "extra": {
         "domain": "medium.com",
         "platform": "medium",
@@ -773,7 +1657,7 @@
       "published_at": "2025-03-10T13:22:02+08:00",
       "summary": "趣澎湖給你雙爽烤一夏！ 👍海洋牧場鮮蚵吃到飽＋👍OK燒烤!BBQ自助烤肉吃到飽 ㊙️只要999元㊙️ Continue reading on Medium »",
       "query": "medium:penghu",
-      "fetched_at": "2026-12-09T15:23:49+08:00",
+      "fetched_at": "2026-12-09T20:01:19+08:00",
       "extra": {
         "domain": "medium.com",
         "platform": "medium",
@@ -790,7 +1674,7 @@
       "published_at": "2025-02-19T15:34:41+08:00",
       "summary": "TRIP PENGHU PARKING INDICATIONS Continue reading on Medium »",
       "query": "medium:penghu",
-      "fetched_at": "2026-12-09T15:23:49+08:00",
+      "fetched_at": "2026-12-09T20:01:19+08:00",
       "extra": {
         "domain": "medium.com",
         "platform": "medium",
@@ -807,7 +1691,7 @@
       "published_at": "2025-02-18T09:16:16+08:00",
       "summary": "和旅旅行社 立榮航空澎湖居民專享台中五星小旅行！ Continue reading on Medium »",
       "query": "medium:penghu",
-      "fetched_at": "2026-12-09T15:23:49+08:00",
+      "fetched_at": "2026-12-09T20:01:19+08:00",
       "extra": {
         "domain": "medium.com",
         "platform": "medium",
@@ -824,7 +1708,7 @@
       "published_at": "2024-10-26T12:11:27+08:00",
       "summary": "Sustain the planet, sustain our future! Continue reading on Medium »",
       "query": "medium:penghu",
-      "fetched_at": "2026-12-09T15:23:49+08:00",
+      "fetched_at": "2026-12-09T20:01:19+08:00",
       "extra": {
         "domain": "medium.com",
         "platform": "medium",
@@ -841,7 +1725,7 @@
       "published_at": "2026-11-05T10:00:00+08:00",
       "summary": "澎湖福朋喜來登宜客樂海港百匯 2026 最新價位：晚餐 NT$1,180+10%，冬季週二公休提醒，Klook、KKday 餐券、信用卡 9 折、壽星 5 折與訂位交通一次看。",
       "query": "wp:澎湖 旅遊",
-      "fetched_at": "2026-12-09T15:24:08+08:00",
+      "fetched_at": "2026-12-09T20:01:23+08:00",
       "extra": {
         "domain": "taiwanbuffet.com",
         "platform": "wordpress",
@@ -857,7 +1741,7 @@
       "published_at": "2026-11-04T09:31:22+08:00",
       "summary": "前言 在數位行銷逐漸成為企業經營核心的時代，網站不只是品牌展示的線上門面，更是企業與消費者建立關係、傳遞服務資訊及創造商業機會的重要平台。對於澎湖、金門與馬祖等離島地區的業者而言，網站更具有突破地理限制的價值。無論是觀光旅宿、特色餐飲、地方伴手禮、文化體驗，或在地服務產業，都能透過完善的網站設計，讓外地消費者在出發前認識品牌，也讓有需求的客戶更容易找到服務。 然而，離島企業在網站規劃上，不能只追求畫面美觀，更需要考慮目標客群、行動裝置使用習慣、內容呈現、搜尋引擎曝光，以及後續維護管理。本文將從澎湖、金門與馬祖的產業特色出發，深入說明網站設計的規劃方向、功",
       "query": "wp:澎湖 旅遊",
-      "fetched_at": "2026-12-09T15:24:08+08:00",
+      "fetched_at": "2026-12-09T20:01:23+08:00",
       "extra": {
         "domain": "sharronlegacy.wordpress.com",
         "platform": "wordpress",
@@ -873,7 +1757,7 @@
       "published_at": "2026-11-03T09:58:58+08:00",
       "summary": "前言 在數位行銷快速發展的時代，消費者習慣透過Google搜尋商品、服務及旅遊資訊，企業網站能否出現在搜尋結果中，已成為影響品牌曝光與客戶開發的重要因素。對澎湖、金門及馬祖的企業而言，如何運用SEO搜尋引擎優化，突破地理區域限制，讓更多外地消費者認識品牌，是值得長期投入的行銷策略。 離島市場具有獨特的產業結構與消費需求，從觀光旅遊、民宿住宿、餐飲服務，到農漁產品、零售及專業服務，都能透過網站建立更廣泛的客戶接觸管道。有效的SEO不只是提升關鍵字排名，更需要整合內容品質、網站架構、技術效能與使用者體驗，讓搜尋流量逐步轉化為實際商機。 離島企業為什麼需要SE",
       "query": "wp:澎湖 旅遊",
-      "fetched_at": "2026-12-09T15:24:08+08:00",
+      "fetched_at": "2026-12-09T20:01:23+08:00",
       "extra": {
         "domain": "verniamcilhaney.wordpress.com",
         "platform": "wordpress",
@@ -889,7 +1773,7 @@
       "published_at": "2026-10-28T09:34:24+08:00",
       "summary": "在數位行銷競爭日益激烈的環境中，搜尋引擎優化（SEO）已成為企業建立品牌知名度、吸引潛在客戶與提升網站轉換率的重要方法。對於澎湖、金門與馬祖等具有地域特色的市場而言，企業不只需要讓網站被搜尋引擎看見，更需要讓真正有需求的消費者，在搜尋相關產品或服務時，能夠快速找到品牌、理解服務優勢並採取行動。 有效的 SEO 優化並非單純增加關鍵字，而是從搜尋意圖、網站架構、內容品質、使用者體驗及數據分析等面向著手，逐步建立穩定的自然流量。只要掌握正確方向，即使企業規模不大，也能透過精準的內容策略與在地搜尋布局，創造更具持續性的網路曝光。 SEO優化為什麼是企業成長的重",
       "query": "wp:澎湖 旅遊",
-      "fetched_at": "2026-12-09T15:24:08+08:00",
+      "fetched_at": "2026-12-09T20:01:23+08:00",
       "extra": {
         "domain": "porfirioplumb.wordpress.com",
         "platform": "wordpress",
@@ -905,7 +1789,7 @@
       "published_at": "2026-11-05T13:39:05+08:00",
       "summary": "前言 在數位行銷快速發展的時代，網站早已不只是企業展示產品與服務的線上門面，更是品牌爭取曝光、累積客戶信任及創造商業機會的重要管道。無論是地方觀光業、民宿經營者、零售商家，還是提供專業服務的企業，都需要透過穩定且快速的網站，讓潛在客戶能夠順利找到品牌資訊。然而，許多企業投入大量資源經營社群、製作內容及執行廣告，卻忽略網站載入速度、使用體驗與技術架構，導致流量進入網站後無法有效留存。想要提高品牌曝光，除了持續創造優質內容，更必須從網站效能著手，建立兼具速度、品質與搜尋友善度的數位平台。 網站效能與品牌曝光之間的密切關係 在網路資訊高度競爭的環境中，使用者通",
       "query": "wp:澎湖 民宿",
-      "fetched_at": "2026-12-09T15:24:13+08:00",
+      "fetched_at": "2026-12-09T20:01:29+08:00",
       "extra": {
         "domain": "sharronlegacy.wordpress.com",
         "platform": "wordpress",
@@ -921,7 +1805,7 @@
       "published_at": "2026-08-06T17:53:24+08:00",
       "summary": "澎湖-玩樂-分類文章彙整。 @D&amp;W黑白雙搭",
       "query": "seed:blog",
-      "fetched_at": "2026-12-09T15:24:32+08:00",
+      "fetched_at": "2026-12-09T20:02:10+08:00",
       "extra": {
         "domain": "dongandwilliam.tw",
         "pool": "popular",
@@ -937,7 +1821,7 @@
       "published_at": "2026-05-03T00:01:39+08:00",
       "summary": "這篇澎湖自由行兩天一夜行程推薦串聯馬公港古韻到澎南海岸秘境，再探湖西奇景等免門票且Google高好評的澎湖景點 …",
       "query": "wp-site:kenalice.tw",
-      "fetched_at": "2026-12-09T15:25:43+08:00",
+      "fetched_at": "2026-12-09T20:03:20+08:00",
       "extra": {
         "domain": "kenalice.tw",
         "pool": "popular",
@@ -954,7 +1838,7 @@
       "published_at": "2024-08-23T12:20:26+08:00",
       "summary": "2024最新 澎湖旅遊 怎麼玩，直接給大家超過20個澎湖景點， 澎湖小島怎麼玩 、澎湖住宿推薦、澎湖網美景點、搭車澎湖南環一日遊/北環一日遊景點，西嶼景點、 吉貝島一日遊，七美島一日遊，澎湖東海跳島之旅，還有 海上活動SUP獨木舟，澎湖海灘，跳島釣魚海上BBQ行程 ， 澎湖美食 這裏通通提供給大家， 各種不同的 澎湖自",
       "query": "seed:blog",
-      "fetched_at": "2026-12-09T15:25:01+08:00",
+      "fetched_at": "2026-12-09T20:02:37+08:00",
       "extra": {
         "domain": "maggieblog.tw",
         "pool": "popular",
@@ -970,7 +1854,7 @@
       "published_at": "2025-05-15T21:43:43+08:00",
       "summary": "澎湖二崁聚落有許多隱藏的寶藏店家，這間「魚好」就是許多網友推薦要來探訪的好吃名店，在四周環海的澎湖，許多產業都…",
       "query": "wp-site:dongandwilliam.tw",
-      "fetched_at": "2026-12-09T15:25:41+08:00",
+      "fetched_at": "2026-12-09T20:03:17+08:00",
       "extra": {
         "domain": "dongandwilliam.tw",
         "platform": "wordpress",
@@ -986,7 +1870,7 @@
       "published_at": "2025-05-14T21:37:11+08:00",
       "summary": "走進澎湖西嶼的二崁聚落，總會被這裡的古厝氛圍和緩慢步調吸引 穿梭在蜿蜒的石板巷弄間，陽光斜灑在咾咕石牆上，空氣…",
       "query": "wp-site:dongandwilliam.tw",
-      "fetched_at": "2026-12-09T15:25:41+08:00",
+      "fetched_at": "2026-12-09T20:03:17+08:00",
       "extra": {
         "domain": "dongandwilliam.tw",
         "platform": "wordpress",
@@ -1002,7 +1886,7 @@
       "published_at": "2025-05-14T00:00:16+08:00",
       "summary": "2025年澎湖花火節即將開始，今年是跟史努比主題配合，近距離施放煙火真的是有夠美麗 澎湖的美，不只在絢爛的煙火…",
       "query": "wp-site:dongandwilliam.tw",
-      "fetched_at": "2026-12-09T15:25:41+08:00",
+      "fetched_at": "2026-12-09T20:03:17+08:00",
       "extra": {
         "domain": "dongandwilliam.tw",
         "platform": "wordpress",
@@ -1018,7 +1902,7 @@
       "published_at": "2025-05-13T22:14:57+08:00",
       "summary": "澎湖旅遊一定不能少了這家藍卡餐酒館，白色餐廳超好拍照，旁邊就是沙灘跟大海，也是很多衝浪客的愛店！微醺配美食，外…",
       "query": "wp-site:dongandwilliam.tw",
-      "fetched_at": "2026-12-09T15:25:41+08:00",
+      "fetched_at": "2026-12-09T20:03:17+08:00",
       "extra": {
         "domain": "dongandwilliam.tw",
         "platform": "wordpress",
@@ -1034,7 +1918,7 @@
       "published_at": "2025-04-29T21:57:02+08:00",
       "summary": "澎湖，每年夏天總是吸引無數旅人前往，除了蔚藍的海岸線外，還有讓人魂牽夢縈的在地美食 這次要帶大家深入西嶼小門嶼…",
       "query": "wp-site:dongandwilliam.tw",
-      "fetched_at": "2026-12-09T15:25:41+08:00",
+      "fetched_at": "2026-12-09T20:03:17+08:00",
       "extra": {
         "domain": "dongandwilliam.tw",
         "platform": "wordpress",
@@ -1050,7 +1934,7 @@
       "published_at": "2025-04-22T23:06:14+08:00",
       "summary": "必去的澎湖旅遊景點之一，這個風櫃洞絕對是推薦行程。不僅有特殊的海蝕地形之外，更因為洞口浪花衝擊，造成氣流迴盪產…",
       "query": "wp-site:dongandwilliam.tw",
-      "fetched_at": "2026-12-09T15:25:41+08:00",
+      "fetched_at": "2026-12-09T20:03:17+08:00",
       "extra": {
         "domain": "dongandwilliam.tw",
         "platform": "wordpress",
@@ -1066,7 +1950,7 @@
       "published_at": "2025-04-18T21:12:31+08:00",
       "summary": "走進澎湖篤行十村，探訪張雨生與潘安邦的音樂足跡，在老屋與海風交織的眷村裡體驗最純粹的離島日常。跟著這篇一日散策…",
       "query": "wp-site:dongandwilliam.tw",
-      "fetched_at": "2026-12-09T15:25:41+08:00",
+      "fetched_at": "2026-12-09T20:03:17+08:00",
       "extra": {
         "domain": "dongandwilliam.tw",
         "platform": "wordpress",
@@ -1082,7 +1966,7 @@
       "published_at": "2025-04-17T21:12:46+08:00",
       "summary": "之前一直聽說澎湖有個「小希臘」，這次終於有機會親自來外垵漁港景觀台朝聖！如果你跟我一樣 對那種藍白色調、靠海的…",
       "query": "wp-site:dongandwilliam.tw",
-      "fetched_at": "2026-12-09T15:25:41+08:00",
+      "fetched_at": "2026-12-09T20:03:17+08:00",
       "extra": {
         "domain": "dongandwilliam.tw",
         "platform": "wordpress",
@@ -1098,7 +1982,7 @@
       "published_at": "2025-04-14T00:00:44+08:00",
       "summary": "之前介紹是山水沙灘的時候，有講到附近有個山水高地，今天就是要介紹這近年來新推出的景點 這景點平常白天來可能沒啥…",
       "query": "wp-site:dongandwilliam.tw",
-      "fetched_at": "2026-12-09T15:25:41+08:00",
+      "fetched_at": "2026-12-09T20:03:17+08:00",
       "extra": {
         "domain": "dongandwilliam.tw",
         "platform": "wordpress",
@@ -1114,7 +1998,7 @@
       "published_at": "2025-04-13T17:49:47+08:00",
       "summary": "想深入了解澎湖這座島嶼的前世今生嗎？不妨來一趟澎湖開拓館。這棟座落於馬公市中心的百年洋樓，是了解澎湖歷史文化的…",
       "query": "wp-site:dongandwilliam.tw",
-      "fetched_at": "2026-12-09T15:25:41+08:00",
+      "fetched_at": "2026-12-09T20:03:17+08:00",
       "extra": {
         "domain": "dongandwilliam.tw",
         "platform": "wordpress",
@@ -1130,7 +2014,7 @@
       "published_at": "2025-04-09T23:23:20+08:00",
       "summary": "話說這個小管漁港真的是開車時閒晃無意間發現到的，本來想說沿著海岸線走居然發現這個很有趣的地方 沒想到莫名的就來…",
       "query": "wp-site:dongandwilliam.tw",
-      "fetched_at": "2026-12-09T15:25:41+08:00",
+      "fetched_at": "2026-12-09T20:03:17+08:00",
       "extra": {
         "domain": "dongandwilliam.tw",
         "platform": "wordpress",
@@ -1146,7 +2030,7 @@
       "published_at": "2025-04-08T09:14:44+08:00",
       "summary": "又到了一年一度的澎湖花火節 哪一定要來推薦海邊玩一下的阿！！ 澎湖海灘這麼多你知道哪個最好玩嗎？ 除了之前介紹…",
       "query": "wp-site:dongandwilliam.tw",
-      "fetched_at": "2026-12-09T15:25:41+08:00",
+      "fetched_at": "2026-12-09T20:03:17+08:00",
       "extra": {
         "domain": "dongandwilliam.tw",
         "platform": "wordpress",
@@ -1162,7 +2046,7 @@
       "published_at": "2025-03-28T17:20:19+08:00",
       "summary": "來澎湖絕對不能錯過的就是澎湖的海灘，不同於台灣本島的沙灘，澎湖的沙灘沒有擁擠的遊客，也沒有到處都有像是佔位的洋…",
       "query": "wp-site:dongandwilliam.tw",
-      "fetched_at": "2026-12-09T15:25:41+08:00",
+      "fetched_at": "2026-12-09T20:03:17+08:00",
       "extra": {
         "domain": "dongandwilliam.tw",
         "platform": "wordpress",
@@ -1178,7 +2062,7 @@
       "published_at": "2024-08-30T11:32:19+08:00",
       "summary": "澎湖網紅部落客推到爛掉的阿豹香腸攤，我真的覺得過譽，自灌糯米腸跟香腸還可以，但關東煮真的偏貴又普通，而且要開不…",
       "query": "wp-site:dongandwilliam.tw",
-      "fetched_at": "2026-12-09T15:25:41+08:00",
+      "fetched_at": "2026-12-09T20:03:17+08:00",
       "extra": {
         "domain": "dongandwilliam.tw",
         "platform": "wordpress",
@@ -1194,7 +2078,7 @@
       "published_at": "2024-08-27T16:13:50+08:00",
       "summary": "原來澎湖馬公也有這麼好吃的義式手工冰淇淋！憲作手工義式冰淇淋用新鮮水果製成，加上特殊研製的風味，讓冰淇淋多了許…",
       "query": "wp-site:dongandwilliam.tw",
-      "fetched_at": "2026-12-09T15:25:41+08:00",
+      "fetched_at": "2026-12-09T20:03:17+08:00",
       "extra": {
         "domain": "dongandwilliam.tw",
         "platform": "wordpress",
@@ -1210,7 +2094,7 @@
       "published_at": "2024-07-12T13:53:19+08:00",
       "summary": "湖縣國定古蹟馬公金龜頭礮臺文化園區又叫做天南鎖鑰，園區內的地下坑道「澎湖戰役秘徑」，從戰役基地從地底直通到海邊…",
       "query": "wp-site:dongandwilliam.tw",
-      "fetched_at": "2026-12-09T15:25:41+08:00",
+      "fetched_at": "2026-12-09T20:03:17+08:00",
       "extra": {
         "domain": "dongandwilliam.tw",
         "platform": "wordpress",
@@ -1226,7 +2110,7 @@
       "published_at": "2024-07-06T18:53:39+08:00",
       "summary": "澎湖摩西分海是到澎湖旅遊的必訪澎湖景點之一，限定時間才可以走的夢幻海中步道，時間還沒到就充滿了人潮！看到道路一…",
       "query": "wp-site:dongandwilliam.tw",
-      "fetched_at": "2026-12-09T15:25:41+08:00",
+      "fetched_at": "2026-12-09T20:03:17+08:00",
       "extra": {
         "domain": "dongandwilliam.tw",
         "platform": "wordpress",
@@ -1242,7 +2126,7 @@
       "published_at": "2024-06-12T23:38:49+08:00",
       "summary": "澎湖海景推薦澎湖海洋保育教育中心，這邊不只是有教育意義澎湖景點，二樓更是擁有無敵海景隱藏版觀海平台，超少人知道…",
       "query": "wp-site:dongandwilliam.tw",
-      "fetched_at": "2026-12-09T15:25:41+08:00",
+      "fetched_at": "2026-12-09T20:03:17+08:00",
       "extra": {
         "domain": "dongandwilliam.tw",
         "platform": "wordpress",
@@ -1258,7 +2142,7 @@
       "published_at": "2024-06-02T18:22:47+08:00",
       "summary": "澎湖馬路益燒肉可以說是澎湖美食必吃首選！如果說馬公市燒肉飯有排名，那馬路益燒肉的人潮肯定是前三名！價格CP值很…",
       "query": "wp-site:dongandwilliam.tw",
-      "fetched_at": "2026-12-09T15:25:41+08:00",
+      "fetched_at": "2026-12-09T20:03:17+08:00",
       "extra": {
         "domain": "dongandwilliam.tw",
         "platform": "wordpress",
@@ -1274,7 +2158,7 @@
       "published_at": "2024-05-27T01:07:12+08:00",
       "summary": "澎湖花火節真的很精彩，而且澎湖也是許多人喜歡的國內旅遊地點之一，安排個三天兩夜都可以玩得輕鬆又開心；這家復國八…",
       "query": "wp-site:dongandwilliam.tw",
-      "fetched_at": "2026-12-09T15:25:41+08:00",
+      "fetched_at": "2026-12-09T20:03:17+08:00",
       "extra": {
         "domain": "dongandwilliam.tw",
         "platform": "wordpress",
@@ -1290,7 +2174,7 @@
       "published_at": "2024-05-09T11:44:28+08:00",
       "summary": "到澎湖旅遊必吃的澎湖冰店就是《玉冠嫩仙草》，他的翡翠仙草綜合冰一定要吃，料多味美就連冰本身也是滿滿仙草味！好吃…",
       "query": "wp-site:dongandwilliam.tw",
-      "fetched_at": "2026-12-09T15:25:41+08:00",
+      "fetched_at": "2026-12-09T20:03:17+08:00",
       "extra": {
         "domain": "dongandwilliam.tw",
         "platform": "wordpress",
@@ -1306,7 +2190,7 @@
       "published_at": "2024-05-08T22:32:15+08:00",
       "summary": "距離之前介紹的小池角雙曲橋旁邊有一個更驚人的網紅必拍景點，那就是【池西岩瀑】 這個是澎湖特殊景觀玄武岩柱排列出…",
       "query": "wp-site:dongandwilliam.tw",
-      "fetched_at": "2026-12-09T15:25:41+08:00",
+      "fetched_at": "2026-12-09T20:03:17+08:00",
       "extra": {
         "domain": "dongandwilliam.tw",
         "platform": "wordpress",
@@ -1322,7 +2206,7 @@
       "published_at": "2024-05-04T10:25:37+08:00",
       "summary": "澎湖排隊名店《二信飯糰》是很多人的澎湖早餐推薦必吃之一。我們運氣很好，民宿願意幫我們準備所以不用自己排隊，吃了…",
       "query": "wp-site:dongandwilliam.tw",
-      "fetched_at": "2026-12-09T15:25:41+08:00",
+      "fetched_at": "2026-12-09T20:03:17+08:00",
       "extra": {
         "domain": "dongandwilliam.tw",
         "platform": "wordpress",
@@ -1338,7 +2222,7 @@
       "published_at": "2024-05-03T08:15:30+08:00",
       "summary": "到澎湖玩沒到這個景點就遜掉拉!【小池角雙曲橋】可是近來年大家來澎湖必來的景點之一，只要滑IG找澎湖好玩一定都有…",
       "query": "wp-site:dongandwilliam.tw",
-      "fetched_at": "2026-12-09T15:25:41+08:00",
+      "fetched_at": "2026-12-09T20:03:17+08:00",
       "extra": {
         "domain": "dongandwilliam.tw",
         "platform": "wordpress",
@@ -1354,7 +2238,7 @@
       "published_at": "2024-05-02T22:00:16+08:00",
       "summary": "澎湖花火節釋放前，這家必吃在北辰市場外的30年老店《禾豐雞蛋糕》從觀音亭走路就可以到！可以當作是馬公市內美食行…",
       "query": "wp-site:dongandwilliam.tw",
-      "fetched_at": "2026-12-09T15:25:41+08:00",
+      "fetched_at": "2026-12-09T20:03:17+08:00",
       "extra": {
         "domain": "dongandwilliam.tw",
         "platform": "wordpress",
@@ -1370,7 +2254,7 @@
       "published_at": "2024-05-01T00:25:09+08:00",
       "summary": "《2024澎湖海上花火節》盛大開幕，這次的《澎湖花火節》結合了航海王，還有最新的五檔尼卡魯夫超級帥氣！最棒的是…",
       "query": "wp-site:dongandwilliam.tw",
-      "fetched_at": "2026-12-09T15:25:41+08:00",
+      "fetched_at": "2026-12-09T20:03:17+08:00",
       "extra": {
         "domain": "dongandwilliam.tw",
         "platform": "wordpress",
@@ -1386,7 +2270,7 @@
       "published_at": "2026-06-21T00:01:08+08:00",
       "summary": "隱身於澎湖西嶼外垵漁村的「漁村川菜活海鮮」，雖然沒有繁華的裝潢，卻用最新鮮的海味與合理的價格，征服了無數在地人 …",
       "query": "wp-site:kenalice.tw",
-      "fetched_at": "2026-12-09T15:25:43+08:00",
+      "fetched_at": "2026-12-09T20:03:20+08:00",
       "extra": {
         "domain": "kenalice.tw",
         "platform": "wordpress",
@@ -1402,7 +2286,7 @@
       "published_at": "2026-06-17T00:01:18+08:00",
       "summary": "在澎湖西嶼最西邊的內垵漁村，「歇一下看海吧」靜靜守候在大海邊。這家澎湖海景咖啡廳不僅是IG打卡勝地，更是結合澎 …",
       "query": "wp-site:kenalice.tw",
-      "fetched_at": "2026-12-09T15:25:43+08:00",
+      "fetched_at": "2026-12-09T20:03:20+08:00",
       "extra": {
         "domain": "kenalice.tw",
         "platform": "wordpress",
@@ -1418,7 +2302,7 @@
       "published_at": "2026-06-10T00:01:07+08:00",
       "summary": "澎湖花火節或暑假澎湖旅遊，除了到馬公遊玩，推薦到西嶼用更生活感的方式，體驗這座小島的魅力。這篇澎湖西嶼兩天兩夜 …",
       "query": "wp-site:kenalice.tw",
-      "fetched_at": "2026-12-09T15:25:43+08:00",
+      "fetched_at": "2026-12-09T20:03:20+08:00",
       "extra": {
         "domain": "kenalice.tw",
         "platform": "wordpress",
@@ -1434,7 +2318,7 @@
       "published_at": "2026-05-15T00:01:57+08:00",
       "summary": "「花菜干人文懷舊餐館」不僅是一間中式澎湖餐廳，更像是保存當地農村記憶的美食站，鮖鮔滷肉、炒花菜干、高麗菜干魚湯 …",
       "query": "wp-site:kenalice.tw",
-      "fetched_at": "2026-12-09T15:25:43+08:00",
+      "fetched_at": "2026-12-09T20:03:20+08:00",
       "extra": {
         "domain": "kenalice.tw",
         "platform": "wordpress",
@@ -1450,7 +2334,7 @@
       "published_at": "2026-05-12T00:01:23+08:00",
       "summary": "坐落於隘門沙灘旁的「笑ㄟ咖啡」，以無敵海景與集團榮獲<全球70大披薩店>的雙優勢，成為高人氣的IG …",
       "query": "wp-site:kenalice.tw",
-      "fetched_at": "2026-12-09T15:25:43+08:00",
+      "fetched_at": "2026-12-09T20:03:20+08:00",
       "extra": {
         "domain": "kenalice.tw",
         "platform": "wordpress",
@@ -1466,7 +2350,7 @@
       "published_at": "2026-05-09T00:01:45+08:00",
       "summary": "如果你正在搜尋”澎湖午餐推薦”、”澎湖義大利麵”或”澎湖約會餐廳”，那麼位於馬公市的「癮餐廳」絕對值得排進行程 …",
       "query": "wp-site:kenalice.tw",
-      "fetched_at": "2026-12-09T15:25:43+08:00",
+      "fetched_at": "2026-12-09T20:03:20+08:00",
       "extra": {
         "domain": "kenalice.tw",
         "platform": "wordpress",
@@ -1482,7 +2366,7 @@
       "published_at": "2026-04-30T00:01:59+08:00",
       "summary": "來澎湖旅遊，最後一站的澎湖伴手禮採購絕對不能馬虎，特色名產如冰心糕、花生酥、鹹餅、風茹茶…之所以迷 …",
       "query": "wp-site:kenalice.tw",
-      "fetched_at": "2026-12-09T15:25:43+08:00",
+      "fetched_at": "2026-12-09T20:03:20+08:00",
       "extra": {
         "domain": "kenalice.tw",
         "platform": "wordpress",
@@ -1498,7 +2382,7 @@
       "published_at": "2026-04-12T00:01:34+08:00",
       "summary": "極具風格的澎湖清水模民宿「嶼光角落」，重新定義了住宿樣貌，以清水模建築、陽光與海景營造出寧靜放鬆的留白空間，創 …",
       "query": "wp-site:kenalice.tw",
-      "fetched_at": "2026-12-09T15:25:43+08:00",
+      "fetched_at": "2026-12-09T20:03:20+08:00",
       "extra": {
         "domain": "kenalice.tw",
         "platform": "wordpress",
@@ -1514,7 +2398,7 @@
       "published_at": "2026-04-09T00:01:29+08:00",
       "summary": "多數人對澎湖的想像，是陽光、沙灘、花火節，如果你嚮往愜意的旅行方式，那麼可將澎湖清水模民宿「朗朗山水民宿(LO …",
       "query": "wp-site:kenalice.tw",
-      "fetched_at": "2026-12-09T15:25:43+08:00",
+      "fetched_at": "2026-12-09T20:03:20+08:00",
       "extra": {
         "domain": "kenalice.tw",
         "platform": "wordpress",
@@ -1530,7 +2414,7 @@
       "published_at": "2026-04-02T00:03:39+08:00",
       "summary": "正在找2026澎湖花火節民宿推薦？推薦位於西嶼的澎湖海景民宿「MOON月行館」，住宿即行程！澎湖三天兩夜的充實 …",
       "query": "wp-site:kenalice.tw",
-      "fetched_at": "2026-12-09T15:25:43+08:00",
+      "fetched_at": "2026-12-09T20:03:20+08:00",
       "extra": {
         "domain": "kenalice.tw",
         "platform": "wordpress",
@@ -1546,7 +2430,7 @@
       "published_at": "2026-10-22T09:12:00+08:00",
       "summary": "瑪姬到了澎湖，一下飛機去民宿放了行李就立馬搭快艇奔來吉貝拉～ 來到了菊島怎麼可以不來個跳島之旅呢！",
       "query": "wp-site:maggieblog.tw",
-      "fetched_at": "2026-12-09T15:26:11+08:00",
+      "fetched_at": "2026-12-09T20:03:47+08:00",
       "extra": {
         "domain": "maggieblog.tw",
         "platform": "wordpress",
@@ -1562,7 +2446,7 @@
       "published_at": "2026-04-10T10:37:53+08:00",
       "summary": "及林春咖啡館，在澎湖的林投公園內，靠近白沙沙灘的地方，有個及林春咖啡館，瑪姬來澎湖度假，就這個地方，讓瑪姬捨不 […]",
       "query": "wp-site:maggieblog.tw",
-      "fetched_at": "2026-12-09T15:26:11+08:00",
+      "fetched_at": "2026-12-09T20:03:47+08:00",
       "extra": {
         "domain": "maggieblog.tw",
         "platform": "wordpress",
@@ -1578,7 +2462,7 @@
       "published_at": "2025-08-25T00:53:00+08:00",
       "summary": "這趟來澎湖，我最最想做的事就是浮濳，看澎湖的海底景觀， 聽說七美這個地方的海景景色，還是很天然的，很美， 所以 […]",
       "query": "wp-site:maggieblog.tw",
-      "fetched_at": "2026-12-09T15:26:11+08:00",
+      "fetched_at": "2026-12-09T20:03:47+08:00",
       "extra": {
         "domain": "maggieblog.tw",
         "platform": "wordpress",
@@ -1594,7 +2478,7 @@
       "published_at": "2025-06-25T12:56:01+08:00",
       "summary": "來澎湖就是要玩水啊！澎湖東海跳島一日遊行程，選這個就對了！澎湖｜東海跳島之旅：珊瑚礁釣魚浮潛＆餵海鷗＆海上獨木 […]",
       "query": "wp-site:maggieblog.tw",
-      "fetched_at": "2026-12-09T15:26:11+08:00",
+      "fetched_at": "2026-12-09T20:03:47+08:00",
       "extra": {
         "domain": "maggieblog.tw",
         "platform": "wordpress",
@@ -1610,7 +2494,7 @@
       "published_at": "2025-05-27T10:34:49+08:00",
       "summary": "海洋牧場，澎湖半日遊推薦搭船半日遊海洋牧場有海上自助烤牡蠣吃到飽，海鮮粥吃到飽，出海捕魚海上BBQ，卡拉OK無 […]",
       "query": "wp-site:maggieblog.tw",
-      "fetched_at": "2026-12-09T15:26:11+08:00",
+      "fetched_at": "2026-12-09T20:03:47+08:00",
       "extra": {
         "domain": "maggieblog.tw",
         "platform": "wordpress",
@@ -1626,7 +2510,7 @@
       "published_at": "2024-09-02T05:21:00+08:00",
       "summary": "二馬豆花是在澎湖二崁聚落，二馬豆花是去澎湖必吃的豆花， 二馬豆花是在二崁聚落，是澎湖有歷史古蹟的傳統老屋，二崁聚落保存區是個傳統聚落保存區，是台灣歷史建築百景之一，二馬豆花就在裡面，這家存手工製作的二碼豆花也算是澎湖必吃美食之一喔！",
       "query": "wp-site:maggieblog.tw",
-      "fetched_at": "2026-12-09T15:26:11+08:00",
+      "fetched_at": "2026-12-09T20:03:47+08:00",
       "extra": {
         "domain": "maggieblog.tw",
         "platform": "wordpress",
@@ -1642,7 +2526,7 @@
       "published_at": "2024-07-02T14:48:24+08:00",
       "summary": "澎湖喜來登酒店是澎湖很推薦的五星級飯店，這次去澎湖住在澎湖福朋喜來登酒店，五星飯店就是讚，住在這裡真的不想出門 […]",
       "query": "wp-site:maggieblog.tw",
-      "fetched_at": "2026-12-09T15:26:11+08:00",
+      "fetched_at": "2026-12-09T20:03:47+08:00",
       "extra": {
         "domain": "maggieblog.tw",
         "platform": "wordpress",
@@ -1658,7 +2542,7 @@
       "published_at": "2023-07-05T18:50:42+08:00",
       "summary": "澎湖老宅鎮海洋樓鎮海禮義廉恥洋樓這裡是最近的一個很紅的IG卡景點，有90年歷史的老宅，充滿了巴洛克建築風！就是 […]",
       "query": "wp-site:maggieblog.tw",
-      "fetched_at": "2026-12-09T15:26:11+08:00",
+      "fetched_at": "2026-12-09T20:03:47+08:00",
       "extra": {
         "domain": "maggieblog.tw",
         "platform": "wordpress",
@@ -1674,7 +2558,7 @@
       "published_at": "2023-06-02T02:02:20+08:00",
       "summary": "澎湖一日遊跳島行程推薦，澎湖｜東海跳島之旅：珊瑚礁釣魚浮潛＆餵海鷗＆海上獨木舟，澎湖最多的就是小 […]",
       "query": "wp-site:maggieblog.tw",
-      "fetched_at": "2026-12-09T15:26:11+08:00",
+      "fetched_at": "2026-12-09T20:03:47+08:00",
       "extra": {
         "domain": "maggieblog.tw",
         "platform": "wordpress",
@@ -1690,7 +2574,7 @@
       "published_at": "2023-05-22T20:25:02+08:00",
       "summary": "澎湖菓葉灰窯是很紅的澎湖南環的IG卡景點，這裏是湖西鄉果葉村的菓葉灰窯遺跡，這次是搭澎湖的島可夢環島專車｜東南 […]",
       "query": "wp-site:maggieblog.tw",
-      "fetched_at": "2026-12-09T15:26:11+08:00",
+      "fetched_at": "2026-12-09T20:03:47+08:00",
       "extra": {
         "domain": "maggieblog.tw",
         "platform": "wordpress",
@@ -1706,7 +2590,7 @@
       "published_at": "2023-05-18T01:02:38+08:00",
       "summary": "澎湖IG景點超紅的浮球秘境，這次是搭澎湖的島可夢環島專車｜東南環線 專車來的，真的超級方便，也不用看地圖找地方 […]",
       "query": "wp-site:maggieblog.tw",
-      "fetched_at": "2026-12-09T15:26:11+08:00",
+      "fetched_at": "2026-12-09T20:03:47+08:00",
       "extra": {
         "domain": "maggieblog.tw",
         "platform": "wordpress",
@@ -1722,7 +2606,7 @@
       "published_at": "2023-05-15T23:01:31+08:00",
       "summary": "澎湖SUP立槳推薦，到了澎湖一定要玩水，SUP立槳是這幾年非常紅的水上活動，立槳SUP我終於玩到了！SUP立式 […]",
       "query": "wp-site:maggieblog.tw",
-      "fetched_at": "2026-12-09T15:26:11+08:00",
+      "fetched_at": "2026-12-09T20:03:47+08:00",
       "extra": {
         "domain": "maggieblog.tw",
         "platform": "wordpress",
@@ -1738,7 +2622,7 @@
       "published_at": "2023-04-12T19:59:44+08:00",
       "summary": "澎湖搭船最新玩法，海洋牧場出海捕魚海上BBQ，海上自助烤牡蠣吃到飽，海鮮粥吃到飽，還有卡拉OK無限歡唱，整個大 […]",
       "query": "wp-site:maggieblog.tw",
-      "fetched_at": "2026-12-09T15:26:11+08:00",
+      "fetched_at": "2026-12-09T20:03:47+08:00",
       "extra": {
         "domain": "maggieblog.tw",
         "platform": "wordpress",
@@ -1754,7 +2638,7 @@
       "published_at": "2023-04-12T04:34:49+08:00",
       "summary": "澎湖現抓石斑魚體驗＆潮間帶，這次瑪姬參加了澎湖的石斑豐魚季現抓石斑魚體驗＆潮間帶導覽，超級特別的，抱墩捕魚你有 […]",
       "query": "wp-site:maggieblog.tw",
-      "fetched_at": "2026-12-09T15:26:11+08:00",
+      "fetched_at": "2026-12-09T20:03:47+08:00",
       "extra": {
         "domain": "maggieblog.tw",
         "platform": "wordpress",
@@ -1770,7 +2654,7 @@
       "published_at": "2023-04-11T19:01:15+08:00",
       "summary": "西嶼小池角雙曲橋是澎湖馬爾地夫小池角雙曲橋，超美的，西嶼小池角雙曲橋這裡美到有馬爾地夫之稱，也是澎湖超紅的IG […]",
       "query": "wp-site:maggieblog.tw",
-      "fetched_at": "2026-12-09T15:26:11+08:00",
+      "fetched_at": "2026-12-09T20:03:47+08:00",
       "extra": {
         "domain": "maggieblog.tw",
         "platform": "wordpress",
@@ -1786,7 +2670,7 @@
       "published_at": "2023-04-11T00:53:08+08:00",
       "summary": "西嶼三仙塔，台版希臘聖多里尼浪漫小希臘！澎湖有一秒到歐洲小希臘的地方澎湖聖托里尼，這裡真的超美的，好久沒出國， […]",
       "query": "wp-site:maggieblog.tw",
-      "fetched_at": "2026-12-09T15:26:11+08:00",
+      "fetched_at": "2026-12-09T20:03:47+08:00",
       "extra": {
         "domain": "maggieblog.tw",
         "platform": "wordpress",
@@ -1802,7 +2686,7 @@
       "published_at": "2023-04-02T10:50:48+08:00",
       "summary": "澎湖東南環必遊景點，IG景點超紅的風櫃洞/風櫃聽濤，這裏因為侯孝賢的電影，風櫃來的人而大紅，現在像香菇形狀的展 […]",
       "query": "wp-site:maggieblog.tw",
-      "fetched_at": "2026-12-09T15:26:11+08:00",
+      "fetched_at": "2026-12-09T20:03:47+08:00",
       "extra": {
         "domain": "maggieblog.tw",
         "platform": "wordpress",
@@ -1818,7 +2702,7 @@
       "published_at": "2023-03-12T19:48:07+08:00",
       "summary": "小門地質探索館是澎湖西嶼親子觀光景點，這裡很適合帶小孩來喔，小門地質探索館裡面有恐龍展覽，栩栩如生的，好刺激啊 […]",
       "query": "wp-site:maggieblog.tw",
-      "fetched_at": "2026-12-09T15:26:11+08:00",
+      "fetched_at": "2026-12-09T20:03:47+08:00",
       "extra": {
         "domain": "maggieblog.tw",
         "platform": "wordpress",
@@ -1834,7 +2718,7 @@
       "published_at": "2023-01-01T00:16:22+08:00",
       "summary": "澎湖海鮮吃到飽推薦，菜園情人碼頭BBQ我們離開了天堂路，就一路趕到民宿主人替我們預定的菜園情人碼頭BBQ去拉～ […]",
       "query": "wp-site:maggieblog.tw",
-      "fetched_at": "2026-12-09T15:26:11+08:00",
+      "fetched_at": "2026-12-09T20:03:47+08:00",
       "extra": {
         "domain": "maggieblog.tw",
         "platform": "wordpress",
@@ -1850,7 +2734,7 @@
       "published_at": "2022-12-11T00:59:51+08:00",
       "summary": "山水30高地公園是澎湖超級無敵美的360度觀景看海看煙火景點，山水30高地公園就在山水沙灘的右邊，鄰近濕地公園 […]",
       "query": "wp-site:maggieblog.tw",
-      "fetched_at": "2026-12-09T15:26:11+08:00",
+      "fetched_at": "2026-12-09T20:03:47+08:00",
       "extra": {
         "domain": "maggieblog.tw",
         "platform": "wordpress",
@@ -1866,7 +2750,7 @@
       "published_at": "2022-11-29T14:09:37+08:00",
       "summary": "澎湖最新IG打卡景點，位於西嶼的咾咕石公園，這裏有一艘彩繪船在這裡，超級吸睛的，原本是廢棄的漁船 一艘超有澎湖 […]",
       "query": "wp-site:maggieblog.tw",
-      "fetched_at": "2026-12-09T15:26:11+08:00",
+      "fetched_at": "2026-12-09T20:03:47+08:00",
       "extra": {
         "domain": "maggieblog.tw",
         "platform": "wordpress",
@@ -1882,7 +2766,7 @@
       "published_at": "2022-10-21T23:33:38+08:00",
       "summary": "澎湖必吃早餐，澎湖有平的文康街，這裡的北新橋牛雜湯，北新橋牛雜湯是在地人推薦澎湖必吃早餐之一，北新橋牛雜湯對面 […]",
       "query": "wp-site:maggieblog.tw",
-      "fetched_at": "2026-12-09T15:26:11+08:00",
+      "fetched_at": "2026-12-09T20:03:47+08:00",
       "extra": {
         "domain": "maggieblog.tw",
         "platform": "wordpress",
@@ -1898,7 +2782,7 @@
       "published_at": "2022-07-18T15:17:29+08:00",
       "summary": "澎湖室內景點咖啡廳，來到澎湖必去的澎湖二崁聚落這裡還有一間古色古香的牧羊人咖啡，這是屬於澎湖必拍景點喔！ 這間 […]",
       "query": "wp-site:maggieblog.tw",
-      "fetched_at": "2026-12-09T15:26:11+08:00",
+      "fetched_at": "2026-12-09T20:03:47+08:00",
       "extra": {
         "domain": "maggieblog.tw",
         "platform": "wordpress",
@@ -1914,7 +2798,7 @@
       "published_at": "2022-06-02T21:12:18+08:00",
       "summary": "澎湖在地人推薦的老蔡牛肉麵，這是澎湖在地人才知道的牛肉麵美食，是很道地的外省牛嗽麵口味喔！這家老蔡牛肉麵不是只 […]",
       "query": "wp-site:maggieblog.tw",
-      "fetched_at": "2026-12-09T15:26:11+08:00",
+      "fetched_at": "2026-12-09T20:03:47+08:00",
       "extra": {
         "domain": "maggieblog.tw",
         "platform": "wordpress",
@@ -1930,7 +2814,7 @@
       "published_at": "2022-06-02T20:39:18+08:00",
       "summary": "必吃澎湖早餐，文康商圈鐘記燒餅一定要吃，這是人氣滿滿的排隊美食，尤其是他們家的招牌，真的滿滿的干貝加油條燒餅真 […]",
       "query": "wp-site:maggieblog.tw",
-      "fetched_at": "2026-12-09T15:26:11+08:00",
+      "fetched_at": "2026-12-09T20:03:47+08:00",
       "extra": {
         "domain": "maggieblog.tw",
         "platform": "wordpress",
@@ -1946,7 +2830,7 @@
       "published_at": "2022-03-29T23:16:30+08:00",
       "summary": "二崁聚落保存區,位於澎湖縣西嶼鄉二崁村，為國內第一個傳統聚落保存區， 聚落仍保有許多傳統特色， 在保存漢人開拓 […]",
       "query": "wp-site:maggieblog.tw",
-      "fetched_at": "2026-12-09T15:26:11+08:00",
+      "fetched_at": "2026-12-09T20:03:47+08:00",
       "extra": {
         "domain": "maggieblog.tw",
         "platform": "wordpress",
@@ -1962,7 +2846,7 @@
       "published_at": "2022-03-27T08:42:21+08:00",
       "summary": "來到澎湖一定要來澎湖水族館啊！走進澎湖水族館，觀賞海底生物，以及澎湖的海洋生態，這裏有海龜， 有長達14公尺的 […]",
       "query": "wp-site:maggieblog.tw",
-      "fetched_at": "2026-12-09T15:26:11+08:00",
+      "fetched_at": "2026-12-09T20:03:47+08:00",
       "extra": {
         "domain": "maggieblog.tw",
         "platform": "wordpress",
@@ -1978,7 +2862,7 @@
       "published_at": "2021-04-26T22:28:39+08:00",
       "summary": "澎湖喜來登酒店是澎湖花火節開始我第一想去住的，這次我四月份去了一趟澎湖，這次入住了澎湖福朋喜來登酒店，真的好開 […]",
       "query": "wp-site:maggieblog.tw",
-      "fetched_at": "2026-12-09T15:26:11+08:00",
+      "fetched_at": "2026-12-09T20:03:47+08:00",
       "extra": {
         "domain": "maggieblog.tw",
         "platform": "wordpress",
@@ -1994,7 +2878,7 @@
       "published_at": "2021-04-26T20:32:41+08:00",
       "summary": "2021/4/4全新開幕的和寓旅店 zzinn就在澎湖馬公市區，真的很幸運著到這家全新裝潢的新旅店， 很時尚也 […]",
       "query": "wp-site:maggieblog.tw",
-      "fetched_at": "2026-12-09T15:26:11+08:00",
+      "fetched_at": "2026-12-09T20:03:47+08:00",
       "extra": {
         "domain": "maggieblog.tw",
         "platform": "wordpress",
@@ -2010,7 +2894,7 @@
       "published_at": "2021-04-22T20:27:38+08:00",
       "summary": "澎湖南環的山水沙灘，這裏算是來澎湖必遊的沙灘，這裏近日有越來越多的民宿，所以喜歡住在海邊的朋友， 也可以選擇這 […]",
       "query": "wp-site:maggieblog.tw",
-      "fetched_at": "2026-12-09T15:26:11+08:00",
+      "fetched_at": "2026-12-09T20:03:47+08:00",
       "extra": {
         "domain": "maggieblog.tw",
         "platform": "wordpress",
@@ -2026,7 +2910,7 @@
       "published_at": "2021-04-20T23:22:21+08:00",
       "summary": "這次搭澎湖｜島可夢環島專車｜東南環線・北環線・大環線去林投公園之後，我們一大群人通通衝去花枝丸攤， 這可是在地 […]",
       "query": "wp-site:maggieblog.tw",
-      "fetched_at": "2026-12-09T15:26:11+08:00",
+      "fetched_at": "2026-12-09T20:03:47+08:00",
       "extra": {
         "domain": "maggieblog.tw",
         "platform": "wordpress",
@@ -2042,7 +2926,7 @@
       "published_at": "2021-04-20T17:23:03+08:00",
       "summary": "澎湖有個好美的林投公園，這裏是澎湖唯一的公園，廣大的人造林，木麻黃植栽廣達1公頃，林投公園有樹林有個秘境黃金沙 […]",
       "query": "wp-site:maggieblog.tw",
-      "fetched_at": "2026-12-09T15:26:11+08:00",
+      "fetched_at": "2026-12-09T20:03:47+08:00",
       "extra": {
         "domain": "maggieblog.tw",
         "platform": "wordpress",
@@ -2058,7 +2942,7 @@
       "published_at": "2021-04-20T16:03:27+08:00",
       "summary": "來澎湖玩如果晚上想要放鬆喝個小酒，瑪姬介紹大家一個很讚的地方，澎湖福朋喜來登酒店的B2有個Swave bar […]",
       "query": "wp-site:maggieblog.tw",
-      "fetched_at": "2026-12-09T15:26:11+08:00",
+      "fetched_at": "2026-12-09T20:03:47+08:00",
       "extra": {
         "domain": "maggieblog.tw",
         "platform": "wordpress",
@@ -2074,7 +2958,7 @@
       "published_at": "2021-04-19T15:01:01+08:00",
       "summary": "澎湖在地人帶路吃早餐，大家來到澎湖大家一定會去澎湖最熱鬧的澎湖文康早餐街吃早餐吧，在澎湖文康街7號，有家物美價 […]",
       "query": "wp-site:maggieblog.tw",
-      "fetched_at": "2026-12-09T15:26:11+08:00",
+      "fetched_at": "2026-12-09T20:03:47+08:00",
       "extra": {
         "domain": "maggieblog.tw",
         "platform": "wordpress",
@@ -2090,7 +2974,7 @@
       "published_at": "2020-07-14T21:49:00+08:00",
       "summary": "這次瑪姬去澎湖，在網路上訂到了機票之後，就在找民宿， 瑪姬住過很多民宿包含泰國的，貴的便宜的，最後，瑪姬覺得對 […]",
       "query": "wp-site:maggieblog.tw",
-      "fetched_at": "2026-12-09T15:26:11+08:00",
+      "fetched_at": "2026-12-09T20:03:47+08:00",
       "extra": {
         "domain": "maggieblog.tw",
         "platform": "wordpress",
@@ -2106,7 +2990,7 @@
       "published_at": "2019-03-03T13:42:03+08:00",
       "summary": "2019澎湖的花火節 2019澎湖國際海上花火節時間出爐了！將在2019年4月18日 […]",
       "query": "wp-site:maggieblog.tw",
-      "fetched_at": "2026-12-09T15:26:11+08:00",
+      "fetched_at": "2026-12-09T20:03:47+08:00",
       "extra": {
         "domain": "maggieblog.tw",
         "platform": "wordpress",
@@ -2122,7 +3006,7 @@
       "published_at": "2018-04-28T18:15:31+08:00",
       "summary": "澎湖的花火節已經開始,瑪姬把我這次去澎湖吃的美食整理出來, 讓大家參考，其中有好幾家,瑪姬覺得是必吃美食,還有 […]",
       "query": "wp-site:maggieblog.tw",
-      "fetched_at": "2026-12-09T15:26:11+08:00",
+      "fetched_at": "2026-12-09T20:03:47+08:00",
       "extra": {
         "domain": "maggieblog.tw",
         "platform": "wordpress",
@@ -2138,7 +3022,7 @@
       "published_at": "2018-04-28T18:03:04+08:00",
       "summary": "我們第一天抵達澎湖，就要去吉貝島， 由於瑪姬肚子很餓，所以民宿老闆帶我到這家40年老店的魚麵店， 買了一碗海鮮 […]",
       "query": "wp-site:maggieblog.tw",
-      "fetched_at": "2026-12-09T15:26:11+08:00",
+      "fetched_at": "2026-12-09T20:03:47+08:00",
       "extra": {
         "domain": "maggieblog.tw",
         "platform": "wordpress",
