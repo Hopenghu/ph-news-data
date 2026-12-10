@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-10 19:17",
+ "updated_at": "2026-12-10 23:09",
  "place": "澎湖・馬公",
  "days": [
   {
@@ -13,23 +13,23 @@
    "gust": 73.4,
    "code": 95,
    "text": "雷雨",
-   "wave": 2.26,
-   "period": 6.15,
+   "wave": 2.32,
+   "period": 6.35,
    "risk": "風浪偏大，船班可能停航，跳島與浮潛建議改期或先問業者。"
   },
   {
    "date": "2026-12-11",
    "weekday": "週五",
    "month_day": "12/11",
-   "tmax": 23.2,
-   "tmin": 22.3,
+   "tmax": 23.4,
+   "tmin": 22.4,
    "pop": 41,
-   "wind": 56.9,
+   "wind": 56.5,
    "gust": 73.1,
-   "code": 81,
-   "text": "陣雨",
-   "wave": 2.58,
-   "period": 6.4,
+   "code": 51,
+   "text": "毛毛雨",
+   "wave": 2.42,
+   "period": 6.3,
    "risk": "風浪偏大，船班可能停航，跳島與浮潛建議改期或先問業者。"
   },
   {
@@ -37,74 +37,74 @@
    "weekday": "週六",
    "month_day": "12/12",
    "tmax": 24.2,
-   "tmin": 22.8,
+   "tmin": 22.7,
    "pop": 6,
-   "wind": 59.7,
-   "gust": 77.4,
+   "wind": 61.3,
+   "gust": 79.9,
    "code": 3,
    "text": "陰",
-   "wave": 2.76,
-   "period": 6.45,
+   "wave": 2.58,
+   "period": 6.4,
    "risk": "風浪偏大，船班可能停航，跳島與浮潛建議改期或先問業者。"
   },
   {
    "date": "2026-12-13",
    "weekday": "週日",
    "month_day": "12/13",
-   "tmax": 24.6,
-   "tmin": 22.9,
+   "tmax": 26.2,
+   "tmin": 22.5,
    "pop": 10,
-   "wind": 35.0,
-   "gust": 45.0,
-   "code": 2,
-   "text": "多雲",
-   "wave": 1.56,
-   "period": 5.85,
+   "wind": 32.6,
+   "gust": 46.4,
+   "code": 95,
+   "text": "雷雨",
+   "wave": 1.62,
+   "period": 5.75,
    "risk": "風浪稍強，搭船易暈、浮潛能見度受影響，行程留點緩衝。"
   },
   {
    "date": "2026-12-14",
    "weekday": "週一",
    "month_day": "12/14",
-   "tmax": 24.7,
-   "tmin": 22.2,
+   "tmax": 23.7,
+   "tmin": 21.4,
    "pop": 49,
-   "wind": 58.9,
-   "gust": 77.4,
-   "code": 53,
-   "text": "小雨",
-   "wave": 2.58,
-   "period": 6.3,
+   "wind": 59.9,
+   "gust": 77.8,
+   "code": 95,
+   "text": "雷雨",
+   "wave": 2.56,
+   "period": 6.2,
    "risk": "風浪偏大，船班可能停航，跳島與浮潛建議改期或先問業者。"
   },
   {
    "date": "2026-12-15",
    "weekday": "週二",
    "month_day": "12/15",
-   "tmax": 22.6,
-   "tmin": 21.3,
+   "tmax": 22.3,
+   "tmin": 20.9,
    "pop": 4,
-   "wind": 64.1,
-   "gust": 83.9,
+   "wind": 63.0,
+   "gust": 81.7,
    "code": 3,
    "text": "陰",
-   "wave": 3.02,
-   "period": 6.9,
+   "wave": 2.92,
+   "period": 6.8,
    "risk": "風浪偏大，船班可能停航，跳島與浮潛建議改期或先問業者。"
   },
   {
    "date": "2026-12-16",
    "weekday": "週三",
    "month_day": "12/16",
-   "tmax": 23.2,
+   "tmax": 22.8,
    "tmin": 21.4,
    "pop": 2,
-   "wind": 50.8,
-   "gust": 68.8,
+   "wind": 44.4,
+   "gust": 65.5,
    "code": 3,
    "text": "陰",
-   "wave": 2.14,
-   "period": 6.3,
+   "wave": 2.32,
+   "period": 6.35,
    "risk": "風浪偏大，船班可能停航，跳島與浮潛建議改期或先問業者。"
   }
  ],
@@ -259,7 +259,7 @@
  "ships": {
   "ok": true,
   "reason": "",
-  "updated_at": "12-10 19:16",
+  "updated_at": "12-10 23:08",
   "items": [],
   "schedule": [
    {
@@ -289,14 +289,14 @@
  "air": {
   "ok": false,
   "reason": "TDX 限流或查無航班資料",
-  "updated_at": "12-10 19:17",
+  "updated_at": "12-10 23:09",
   "departures": [],
   "arrivals": []
  },
  "bus": {
   "ok": true,
   "reason": "",
-  "updated_at": "12-10 19:17",
+  "updated_at": "12-10 23:09",
   "routes": [
    {
     "id": "0806",
@@ -475,12 +475,7 @@
      }
     ],
     "pdfs": {},
-    "live": [
-     {
-      "s": "長岸西站",
-      "m": 1
-     }
-    ]
+    "live": []
    },
    {
     "id": "0766",
@@ -642,12 +637,7 @@
      }
     ],
     "pdfs": {},
-    "live": [
-     {
-      "s": "西文上站",
-      "m": 1
-     }
-    ]
+    "live": []
    },
    {
     "id": "0768",
@@ -865,12 +855,7 @@
      }
     ],
     "pdfs": {},
-    "live": [
-     {
-      "s": "中正國中站",
-      "m": 1
-     }
-    ]
+    "live": []
    },
    {
     "id": "0773",
@@ -935,7 +920,7 @@
   "trip": {
    "ok": true,
    "reason": "",
-   "updated_at": "12-10 19:17",
+   "updated_at": "12-10 23:09",
    "routes": [
     {
      "id": "R0031",

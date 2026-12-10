@@ -1,11 +1,11 @@
 {
   "date": "2026-12-10",
   "coverage": "live",
-  "generated_at": "2026-12-10T19:01:50+08:00",
+  "generated_at": "2026-12-10T22:54:13+08:00",
   "counts": {
     "gov": 1,
-    "news": 43,
-    "video": 1
+    "news": 56,
+    "video": 2
   },
   "items": [
     {
@@ -17,7 +17,7 @@
       "published_at": "2026-12-10T00:02:40+08:00",
       "summary": "-20餘艘澎湖漁船進入金門海域 漁會籲速訂管理規範 金門日報",
       "query": "澎湖",
-      "fetched_at": "2026-12-10T18:44:25+08:00",
+      "fetched_at": "2026-12-10T22:36:47+08:00",
       "extra": {
         "domain": "kmdn.gov.tw"
       },
@@ -36,7 +36,7 @@
       "published_at": "2026-12-10T00:03:37+08:00",
       "summary": "《我們的藍調時光》引發熱烈迴響 澎湖縣政府邀您走進劇中風景 尋找自己的藍調時光 澎湖e傳媒",
       "query": "澎湖",
-      "fetched_at": "2026-12-10T18:44:25+08:00",
+      "fetched_at": "2026-12-10T22:36:47+08:00",
       "extra": {
         "domain": "phnes.net"
       },
@@ -55,7 +55,7 @@
       "published_at": "2026-12-10T00:03:37+08:00",
       "summary": "澎湖區漁會115年11月份抽驗魚貨全部合格 澎湖e傳媒",
       "query": "澎湖",
-      "fetched_at": "2026-12-10T18:44:25+08:00",
+      "fetched_at": "2026-12-10T22:36:47+08:00",
       "extra": {
         "domain": "phnes.net"
       },
@@ -123,7 +123,7 @@
       "published_at": "2026-12-10T00:08:37+08:00",
       "summary": "115年度澎湖縣政府工程品質管理教育訓練–工程人員實地觀摩圓滿結束 澎湖e傳媒",
       "query": "澎湖縣政府",
-      "fetched_at": "2026-12-10T18:44:27+08:00",
+      "fetched_at": "2026-12-10T22:36:50+08:00",
       "extra": {
         "domain": "phnes.net"
       },
@@ -151,6 +151,25 @@
       "evergreen": false
     },
     {
+      "id": "f039b840b4ab0624",
+      "source_type": "news",
+      "source_name": "青年日報",
+      "title": "《循著藍調，走進澎湖》 感受迷人菊島風光",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8zOVFudlI0WXBMQmtNTlFzaE1kMTdDbDhGTXNIalMydmZkTU1CMHg5S1Y3a1M5SGFmeXpSUEVSeDFaT1ZFVWxjVVNJOHJ0dlltQ09WaWpR?oc=5",
+      "published_at": "2026-12-10T01:48:39+08:00",
+      "summary": "《循著藍調，走進澎湖》 感受迷人菊島風光 | 青年日報 LINE TODAY",
+      "query": "澎湖",
+      "fetched_at": "2026-12-10T22:36:47+08:00",
+      "extra": {
+        "domain": "today.line.me",
+        "aggregator": "LINE TODAY",
+        "outlet": "青年日報"
+      },
+      "topics": [],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
       "id": "993060bea8fd83b5",
       "source_type": "news",
       "source_name": "民視新聞網",
@@ -159,7 +178,7 @@
       "published_at": "2026-12-10T06:34:52+08:00",
       "summary": "「我們的藍調時光」掀熱潮！ 觀光署趁勢推廣澎湖海島魅力－民視新聞- 民視新聞網 民視新聞網",
       "query": "澎湖",
-      "fetched_at": "2026-12-10T18:44:25+08:00",
+      "fetched_at": "2026-12-10T22:36:47+08:00",
       "extra": {
         "domain": "ftvnews.com.tw"
       },
@@ -178,7 +197,7 @@
       "published_at": "2026-12-10T07:00:00+08:00",
       "summary": "【本報訊】澎湖縣政府公共車船管理處表示，配合潭邊村道路施工，115年12月10日（星期四）上午8時至當日24時止，行經潭邊村之沙港線公車將配合調整行駛路線，暫不駛入潭邊村內。 施工期間，請有搭乘需求之民眾改至鄰近站位候車，並提前妥善安排行程。 隱私權保護政策 新聞授權規範 Copyright © 澎湖日報 All rights reserved. Designed by 澎湖日報 & 瑋瑜有限公司",
       "query": "rss",
-      "fetched_at": "2026-12-10T18:44:40+08:00",
+      "fetched_at": "2026-12-10T22:37:04+08:00",
       "extra": {
         "domain": "penghudaily.blogspot.com"
       },
@@ -197,7 +216,7 @@
       "published_at": "2026-12-10T07:01:00+08:00",
       "summary": "【本報訊】澎湖縣政府稅務局表示，財政部與交通部會銜修正「「使用牌照稅法與道路交通管理處罰條例涉及裁罰競合作業原則」（下稱競合作業原則）第2點及第4點，自114年9月30日生效，主要修正調整裁罰管轄權認定標準，使相關作業規定與現行法令一致。 稅務局說明，部分車輛違規行為可能同時涉及使用牌照稅法及道路交通管理處罰條例（以下簡稱道交條例），例如新購車輛尚未領牌、已辦理報停、繳銷或註銷或移用牌照而行駛公共道路等情形。由於同一行為可能同時違反兩項法規，為避免裁罰權責不明，財政部與交通部訂定競合作業原則，明確規範稅務及監理機關的裁罰管轄權。 因應道交條例第12條第1項罰鍰上限調高，財政部配合修正競合作業原則，將裁處管轄權認定標準由新臺幣1萬800元調整為3萬6,000元，超過該限額者，由地方稅稽徵機關裁罰，未達限額者，由公路監理機關裁罰。 稅務局特別提醒民眾，車輛行駛前應確認牌照狀態是否正常，新購車輛",
       "query": "rss",
-      "fetched_at": "2026-12-10T18:44:40+08:00",
+      "fetched_at": "2026-12-10T22:37:04+08:00",
       "extra": {
         "domain": "penghudaily.blogspot.com"
       },
@@ -216,7 +235,7 @@
       "published_at": "2026-12-10T07:03:00+08:00",
       "summary": "【本報訊】為控管本縣水產品品質及讓民眾買魚消費安心，縣府農漁局積極輔導澎湖區漁會每月不定期在第三漁港魚市場執行抽驗進場魚貨工作，本年11月份3次抽驗結果全部合格，鄉親可以放心採購食用。 農漁局表示魚市場每月都會不定期進行魚貨抽驗工作，主要檢驗項目計有：二氧化硫、甲醛(福馬林)、過氧化氫、硼砂及螢光劑等5種常用保鮮劑，而澎湖區漁會也於115年11月2、13、18日針對縣內進場魚貨進行採樣，抽驗物種計有午仔魚、紅魚、狗母、小管、加網魚、紅高力、鰺、盤仔等計20件，所有採樣樣品全部合格，農漁局將持續輔導澎湖區漁會辦理第三漁港魚市場執行抽驗進場魚貨工作，請民眾安心購買消費享用。 隱私權保護政策 新聞授權規範 Copyright © 澎湖日報 All rights reserved. Designed by 澎湖日報 & 瑋瑜有限公司",
       "query": "rss",
-      "fetched_at": "2026-12-10T18:44:40+08:00",
+      "fetched_at": "2026-12-10T22:37:04+08:00",
       "extra": {
         "domain": "penghudaily.blogspot.com"
       },
@@ -233,7 +252,7 @@
       "published_at": "2026-12-10T07:04:00+08:00",
       "summary": "【本報訊】本縣115年12月份役男徵兵檢查作業訂於12日(星期六) 假衛生福利部澎湖醫院(馬公市中正路10號)辦理，此次徵兵體格檢查對象為97年次未在學及應屆畢業役男；共計排檢246人。 縣府民政處表示：役男請於體檢前避免熬夜及不當飲食，以維持身體狀態穩定，另基於公共衛生及傳染病防治，徵兵檢查時建議配戴防疫口罩。 役男參加徵兵體檢應注意事項如下： 一、攜帶體檢通知書、國民身分證、私章及最近3個月內1吋半身正面脫帽彩色相片1張，按照規定時間、地點準時前往檢查。 二、本縣在外就業役男如不能返回戶籍地受檢時，可透過各縣市政府網站「外縣市役男申請代辦體檢線上預約系統」線上申請代檢。 三、外縣、市役男於本縣就業、就學，並已收受原列管鄉、鎮、市區公所體檢通知書者，可由本府全球資訊網首頁「兵役代檢線上申請」登入，線上申請兵役代檢。 四、役男若領有身心障礙手冊或重大傷病證明與體位區分標準項次符合者，可檢具",
       "query": "rss",
-      "fetched_at": "2026-12-10T18:44:40+08:00",
+      "fetched_at": "2026-12-10T22:37:04+08:00",
       "extra": {
         "domain": "penghudaily.blogspot.com"
       },
@@ -250,7 +269,7 @@
       "published_at": "2026-12-10T07:05:00+08:00",
       "summary": "【記者張小瑜報導】116年澎湖縣政府文化局國樂研習班第二次招生，已於本(115)年12月7日招生截止，共錄取二胡組(學生組/吳0芯、趙0甯、呂0萱、蕭0㛓、丁0修，成人組/李0、成0哲、曾0婷、李0娟)，吹管組(學生組/劉0岳，成人組/張0珠、黃0蕙、廖0蘭、陳0秋)，彈撥組(學生組柳琴/陳0廷，成人組琵琶/李0璦、陳0安、林0婕，成人組柳琴/蔡0雪)及古箏組(呂0蔚)，總計20名學員。 澎湖縣政府文化局表示，國樂研習班是為培養縣民對國樂藝術的興趣與素養，並加深對國樂文化內涵的理解與認識，本次各組錄取學員首次上課日期為116年1月10日(日)於本縣演藝廳多功能教室(請由演藝廳2號門進出，詳如新生上課地點指引圖)。 隱私權保護政策 新聞授權規範 Copyright © 澎湖日報 All rights reserved. Designed by 澎湖日報 & 瑋瑜有限公司",
       "query": "rss",
-      "fetched_at": "2026-12-10T18:44:40+08:00",
+      "fetched_at": "2026-12-10T22:37:04+08:00",
       "extra": {
         "domain": "penghudaily.blogspot.com"
       },
@@ -269,7 +288,7 @@
       "published_at": "2026-12-10T07:05:20+08:00",
       "summary": "115年度工程人員實地觀摩圓滿結束 澎湖日報",
       "query": "澎湖",
-      "fetched_at": "2026-12-10T18:44:25+08:00",
+      "fetched_at": "2026-12-10T22:36:47+08:00",
       "extra": {
         "domain": "penghudaily.blogspot.com"
       },
@@ -286,7 +305,7 @@
       "published_at": "2026-12-10T07:10:20+08:00",
       "summary": "台北市澎湖縣同鄉會會員大會 12月19日萬華區凱達大飯店舉行 澎湖日報",
       "query": "澎湖",
-      "fetched_at": "2026-12-10T18:44:25+08:00",
+      "fetched_at": "2026-12-10T22:36:47+08:00",
       "extra": {
         "domain": "penghudaily.blogspot.com"
       },
@@ -305,7 +324,7 @@
       "published_at": "2026-12-10T07:10:20+08:00",
       "summary": "產官學攜手打造智慧長照島! 澎湖日報",
       "query": "澎湖",
-      "fetched_at": "2026-12-10T18:44:25+08:00",
+      "fetched_at": "2026-12-10T22:36:47+08:00",
       "extra": {
         "domain": "penghudaily.blogspot.com"
       },
@@ -322,7 +341,7 @@
       "published_at": "2026-12-10T07:10:20+08:00",
       "summary": "新春FOCASA《馬戲派對》邀您一起參加 12/15售票 澎湖日報",
       "query": "澎湖",
-      "fetched_at": "2026-12-10T18:44:25+08:00",
+      "fetched_at": "2026-12-10T22:36:47+08:00",
       "extra": {
         "domain": "penghudaily.blogspot.com"
       },
@@ -339,7 +358,7 @@
       "published_at": "2026-12-10T07:10:20+08:00",
       "summary": "馬公中學初30屆 高24屆同學會溪頭&杉林溪之旅 澎湖日報",
       "query": "澎湖",
-      "fetched_at": "2026-12-10T18:44:25+08:00",
+      "fetched_at": "2026-12-10T22:36:47+08:00",
       "extra": {
         "domain": "penghudaily.blogspot.com"
       },
@@ -356,7 +375,7 @@
       "published_at": "2026-12-10T07:10:20+08:00",
       "summary": "西嶼警赴池東國小宣導防空避難、婦幼安全及反詐騙 澎湖日報",
       "query": "澎湖",
-      "fetched_at": "2026-12-10T18:44:25+08:00",
+      "fetched_at": "2026-12-10T22:36:47+08:00",
       "extra": {
         "domain": "penghudaily.blogspot.com"
       },
@@ -375,7 +394,7 @@
       "published_at": "2026-12-10T07:15:00+08:00",
       "summary": "【記者鄭家瑜報導】澎湖縣政府因應12月25日行憲紀念日連續假期，民眾赴台及返鄉搭機需求，主動協調立榮航空公司，增開12月24日、27日台北-澎湖往返加班機，12月10日(四)上午9點開放訂位。 行憲紀念日連續假期加班機，由澎湖縣政府、立委楊曜服務處、交通部民航局與立榮航空協調，時間如下：12月24日台北-澎湖，晚間8點20分；澎湖-台北，晚間9點55分；12月27日台北-澎湖，晚間6點20分；澎湖-台北，晚間7點45分，有需要民眾請把握機會。 澎湖縣政府旅遊處提醒，請儘早完成訂位及開票，如未訂得機位，請先向航空公司辦理候補登記，以利掌握實際需求。行程如有異動，請儘早取消訂位，將機位留給有需要的旅客。請攜帶有效身分證件，提早抵達機場辦理報到。實際航班資訊以航空公司公告為準。 澎湖縣政府持續掌握訂位及現場候補情形，依實際需求協調滾動調整運能；後續安排仍須配合航空公司可調度的機隊及機組人員。 隱",
       "query": "rss",
-      "fetched_at": "2026-12-10T18:44:40+08:00",
+      "fetched_at": "2026-12-10T22:37:04+08:00",
       "extra": {
         "domain": "penghudaily.blogspot.com"
       },
@@ -394,7 +413,7 @@
       "published_at": "2026-12-10T07:15:20+08:00",
       "summary": "歡喜來逗陣街頭藝人走進澎湖老人之家 音樂歌唱陪伴長輩歡度午后 澎湖日報",
       "query": "澎湖",
-      "fetched_at": "2026-12-10T18:44:25+08:00",
+      "fetched_at": "2026-12-10T22:36:47+08:00",
       "extra": {
         "domain": "penghudaily.blogspot.com"
       },
@@ -411,7 +430,7 @@
       "published_at": "2026-12-10T07:15:20+08:00",
       "summary": "韌性深耕護心安 社區共照暖銀髮 澎湖日報",
       "query": "澎湖",
-      "fetched_at": "2026-12-10T18:44:25+08:00",
+      "fetched_at": "2026-12-10T22:36:47+08:00",
       "extra": {
         "domain": "penghudaily.blogspot.com"
       },
@@ -428,7 +447,24 @@
       "published_at": "2026-12-10T07:15:20+08:00",
       "summary": "勇奪全國六連霸 楊寶寶基金會執行長李家萱親赴西嶼兩校頒獎 澎湖日報",
       "query": "澎湖",
-      "fetched_at": "2026-12-10T18:44:25+08:00",
+      "fetched_at": "2026-12-10T22:36:47+08:00",
+      "extra": {
+        "domain": "penghudaily.blogspot.com"
+      },
+      "topics": [],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "d3b86cffad4073c7",
+      "source_type": "news",
+      "source_name": "澎湖日報",
+      "title": "「警」用行動寫感動 暖心服務好給力",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1BNko2Nmc2cURtQnlZWlk5WF90em53bnYxSHZmZkZhUWdMYXk3VlNqNm9HTzFNSDh0TnpFbnMxLS1HMVE3aTBTZnNLWFU3eE9jNmZVeFBXWXd6RXNZRnRISjhjejM4NEZ6MHhF?oc=5",
+      "published_at": "2026-12-10T07:15:20+08:00",
+      "summary": "「警」用行動寫感動 暖心服務好給力 澎湖日報",
+      "query": "澎湖",
+      "fetched_at": "2026-12-10T22:36:47+08:00",
       "extra": {
         "domain": "penghudaily.blogspot.com"
       },
@@ -445,7 +481,7 @@
       "published_at": "2026-12-10T07:20:21+08:00",
       "summary": "澎湖褒歌桌曆台中來的民眾搶第一 澎湖日報",
       "query": "澎湖",
-      "fetched_at": "2026-12-10T18:44:25+08:00",
+      "fetched_at": "2026-12-10T22:36:47+08:00",
       "extra": {
         "domain": "penghudaily.blogspot.com"
       },
@@ -462,7 +498,7 @@
       "published_at": "2026-12-10T07:20:21+08:00",
       "summary": "臉書社團多次PO文指控他人「騙子」、男子遭判5個月徒刑、緩刑2年 澎湖日報",
       "query": "澎湖",
-      "fetched_at": "2026-12-10T18:44:25+08:00",
+      "fetched_at": "2026-12-10T22:36:47+08:00",
       "extra": {
         "domain": "penghudaily.blogspot.com"
       },
@@ -498,7 +534,7 @@
       "published_at": "2026-12-10T07:44:02+08:00",
       "summary": "《我們的藍調時光》掀追劇熱 澎湖縣政府邀您尋找自己的藍調時光 澎湖日報",
       "query": "澎湖",
-      "fetched_at": "2026-12-10T18:44:25+08:00",
+      "fetched_at": "2026-12-10T22:36:47+08:00",
       "extra": {
         "domain": "penghudaily.blogspot.com"
       },
@@ -517,7 +553,7 @@
       "published_at": "2026-12-10T09:20:03+08:00",
       "summary": "《我們的藍調時光》掀追劇熱 觀光署宣傳影片邀旅客探索澎湖魅力 《旅奇傳媒》TR Omnimedia",
       "query": "澎湖 交通",
-      "fetched_at": "2026-12-10T18:44:31+08:00",
+      "fetched_at": "2026-12-10T22:36:54+08:00",
       "extra": {
         "domain": "tromnimedia.com"
       },
@@ -536,7 +572,7 @@
       "published_at": "2026-12-10T10:15:31+08:00",
       "summary": "中華民國關懷心臟病童協會 跨海三總澎湖分院散播歡樂分享愛 自由時報",
       "query": "澎湖",
-      "fetched_at": "2026-12-10T18:44:25+08:00",
+      "fetched_at": "2026-12-10T22:36:47+08:00",
       "extra": {
         "domain": "news.ltn.com.tw"
       },
@@ -553,7 +589,7 @@
       "published_at": "2026-12-10T10:30:16+08:00",
       "summary": "台灣更生保護會澎湖分會 慶祝更生保護節 自由時報",
       "query": "澎湖",
-      "fetched_at": "2026-12-10T18:44:25+08:00",
+      "fetched_at": "2026-12-10T22:36:47+08:00",
       "extra": {
         "domain": "news.ltn.com.tw"
       },
@@ -570,7 +606,7 @@
       "published_at": "2026-12-10T10:48:50+08:00",
       "summary": "樂土砂砱灰泥獲健康綠建材標章 澎湖珊瑚碎屑化為牆面新素材 | 建材新訊 | 商情 經濟日報",
       "query": "澎湖",
-      "fetched_at": "2026-12-10T18:44:25+08:00",
+      "fetched_at": "2026-12-10T22:36:47+08:00",
       "extra": {
         "domain": "money.udn.com"
       },
@@ -587,11 +623,30 @@
       "published_at": "2026-12-10T10:49:32+08:00",
       "summary": "追完《我們的藍調時光》就出發！誰說澎湖只能夏天去？走進冬日海島，吃肥美土魠魚、9大場館免費逛| 旅人生活| 品味 經濟日報",
       "query": "澎湖",
-      "fetched_at": "2026-12-10T18:44:25+08:00",
+      "fetched_at": "2026-12-10T22:36:47+08:00",
       "extra": {
         "domain": "money.udn.com"
       },
       "topics": [],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "9ca4d689a48c4f74",
+      "source_type": "news",
+      "source_name": "Yahoo新聞",
+      "title": "2027東部跨年晚會／花蓮跨年卡司出爐！台東、金門、馬祖、澎湖、綠島跨年時間地點不斷更新",
+      "url": "https://news.google.com/rss/articles/CBMiuARBVV95cUxNM012R203eWVQMDRMeWhyNUx6anpYUGJKdVdsRjhjTHl0MzZUUno5MTVHdkRIbDVaWHlzUUM4MGhGdmtvQ0FYTzNTZWNXUV9MRWdRWTBzd2NLcW9fSDhMVFV0emdKRndPYy1UejRoNzFoZVhMVEo2M1llZ3FYVy1YQ1dEM0luSDF4YlhDWXM1OU1qdUFQMFB4YU1kTWVSdmJNWkc0NGZKdnZ5ai1yUDNrTDVoNWpMNDBqaklDR0ItSWtKc1JpbEg5aXNMU2lhY0h5MXFYeno5UkpZbnB0elZvM3hkSTF1OEhEYW9ucS1RZFMwVHFxZWlwY3JTY2RiMFF4dnczYU1NR25WU3lZY010ZW9xVjZsWXV2WW1aTUtFV19KWGdvUTZPVDRIR1lqUGJETUZ3TnU3cEt5TjdER1VpeUU0d3kxM2xkb0k1UGN5UTBBcGVlR3Z0MDM2eUoxZDJic3pKUXo1X3d2VGYxUndmcDhPSjhGSUhVN194dF9pQ1RBZFdDQ2g5ZlNYUVR1SS1kNzZBbDhZVC1qYXFmRk4zdjl1cmpxbG9HUWVGM3p2ZEMwYV9ndVJoSnJqV2w3WkpIZlVfMmgzd0ZKRVZiVE9WbUxKZXczbFRRRGp4dV9vNDRIcThJXzNUT201RjcwcVZGMWhGUFhaZ0UxY045MHk3Vk54eFNZcnB5Q3pTektwUzUtZ1kyaVowREw1NEk4TnNYU0pjX3ZkUVk4bUxaTXVBUFlTUWZoUk1V?oc=5",
+      "published_at": "2026-12-10T13:02:09+08:00",
+      "summary": "2027東部跨年晚會／花蓮跨年卡司出爐！台東、金門、馬祖、澎湖、綠島跨年時間地點不斷更新 Yahoo新聞",
+      "query": "澎湖",
+      "fetched_at": "2026-12-10T22:36:47+08:00",
+      "extra": {
+        "domain": "tw.news.yahoo.com"
+      },
+      "topics": [
+        "節慶活動"
+      ],
       "topics_ver": "2026-12-04.v2",
       "evergreen": false
     },
@@ -601,10 +656,10 @@
       "source_name": "澎湖e傳媒",
       "title": "檢視過往策進未來！澎湖地檢署召開115年澎湖地區檢警聯席會議 凝聚執法共識 守護菊島治安",
       "url": "https://news.google.com/rss/articles/CBMiugJBVV95cUxNTHhybWFfZ0RlRG9JMTM4c1FyRkQxbngzOTVTZTVxaTgyalhwU1I3SG5zTnl0d2JHNG1NYTd0bTFENjRNMzd5anZELU13RjF6QUhzNnRFWkphRTJIdl9YZWNQbHBubktJN2dsLXhsRm1EMl9UM3ZrMWIzNDhSSjZ0SDdXWkJZdVFfSldKRXowYzZrNU11VEx2WVRYRWN0em4tSm9hMEczX1J2N3hnS1FkZ0ZwcXNyNmxnNk11OEVwSlNrVk5faFNqS3pXQVVfMDg4TEhIaFlZeXVHUWRaR0pYalNsRUt5dDF4ZlAtYldGbXNXWFBNUUZtcHFmWkJ5WmJ0TkpYSWJCTGUzYWNNbUYzTlJ6b2JsWjBIc3FnM2xYRWNCeVB5UzRPc0tlcUlkZjM5c0lMY190RTdXdw?oc=5",
-      "published_at": "2026-12-10T13:13:49+08:00",
+      "published_at": "2026-12-10T13:18:20+08:00",
       "summary": "檢視過往策進未來！澎湖地檢署召開115年澎湖地區檢警聯席會議 凝聚執法共識 守護菊島治安 澎湖e傳媒",
       "query": "澎湖",
-      "fetched_at": "2026-12-10T18:44:25+08:00",
+      "fetched_at": "2026-12-10T22:36:47+08:00",
       "extra": {
         "domain": "phnes.net"
       },
@@ -623,7 +678,7 @@
       "published_at": "2026-12-10T14:58:26+08:00",
       "summary": "抓賄直搗候選人配偶、攔阻千萬發票詐領澎湖檢警亮戰果| 司法 太報 TaiSounds",
       "query": "澎湖",
-      "fetched_at": "2026-12-10T18:44:25+08:00",
+      "fetched_at": "2026-12-10T22:36:47+08:00",
       "extra": {
         "domain": "taisounds.com"
       },
@@ -642,7 +697,7 @@
       "published_at": "2026-12-10T15:37:22+08:00",
       "summary": "澎湖檢警聯席會報 高檢署高雄檢察分署檢察長朱家崎回娘家 自由時報",
       "query": "澎湖",
-      "fetched_at": "2026-12-10T18:44:25+08:00",
+      "fetched_at": "2026-12-10T22:36:47+08:00",
       "extra": {
         "domain": "news.ltn.com.tw"
       },
@@ -659,7 +714,7 @@
       "published_at": "2026-12-10T15:58:00+08:00",
       "summary": "中華民國關懷心臟病童協會跨海澎湖送暖三總澎湖分院聖誕關懷活動溫馨登場- 社會新聞 PChome Online 新聞",
       "query": "澎湖",
-      "fetched_at": "2026-12-10T18:44:25+08:00",
+      "fetched_at": "2026-12-10T22:36:47+08:00",
       "extra": {
         "domain": "news.pchome.com.tw"
       },
@@ -675,8 +730,8 @@
       "url": "https://news.google.com/rss/articles/CBMi-gJBVV95cUxOd1Y4aEMtWlpnSjh2V0RpZERWWW05eEdpSmo0bjd6VFF5Y0VrbG85cXNzU0NHd0ZkUzJBSDY0TVNKSUZxeDFPN0NRY00yY1ZHSTZ0Zmh5VzFYZ1lKNVp2dUpiR2Jtdld3VHVvNUMzVjJxTTZ6aURpY3hXd0dtcUpWX2d4ekFTdXNKX1NkdlhYTzdMQjlXM2xET2NHQWE5aVB5MlRzQk1HOWRKMVpPYkhQT1NDUkJVbnRDdnNab2Q1aU95NW0zNGo3enFzTUFGbFp1QlZ4dk9MWFF0ZzZIZVlaY0NJN0s4NndkaVFsSUtEbnoyenlHZUpBRnhfSU56M1Jlcy1PVVR6dk51RHVjNk5aVkRoZVViY1RLb3hKdzZzT0pOUTFkTHNlYzlmZkk5RXFCTnZ0bENXZHRpLVdwcFY2Q2RnYUpFVC1rTzM0Q0JZRTVXckdraVhfQ2x4ZVhGUjJaaTdoUE5pVi1yU2VYSTRQVzRYNVp5Q2hLRVE?oc=5",
       "published_at": "2026-12-10T16:06:28+08:00",
       "summary": "澎湖南寮農村小旅行12月17日場尚有名額 媽宮城走讀免費探索古城 LIFE 生活網",
-      "query": "澎湖縣政府",
-      "fetched_at": "2026-12-10T18:44:27+08:00",
+      "query": "澎湖",
+      "fetched_at": "2026-12-10T22:36:47+08:00",
       "extra": {
         "domain": "life.tw"
       },
@@ -693,7 +748,7 @@
       "published_at": "2026-12-10T16:18:01+08:00",
       "summary": "澎湖南寮社區12/17農村小旅行名額有限 蕃新聞",
       "query": "澎湖",
-      "fetched_at": "2026-12-10T18:44:25+08:00",
+      "fetched_at": "2026-12-10T22:36:47+08:00",
       "extra": {
         "domain": "n.yam.com"
       },
@@ -710,7 +765,7 @@
       "published_at": "2026-12-10T16:18:29+08:00",
       "summary": "澎湖縣政府文化局推出澎湖時光大冒險活動邀請國小學童參與 蕃新聞",
       "query": "澎湖",
-      "fetched_at": "2026-12-10T18:44:25+08:00",
+      "fetched_at": "2026-12-10T22:36:47+08:00",
       "extra": {
         "domain": "n.yam.com"
       },
@@ -730,7 +785,7 @@
       "published_at": "2026-12-10T16:42:00+08:00",
       "summary": "澎湖檢警查賄選及發票冒領案展現治安執法成果| 地方 中央社 CNA",
       "query": "澎湖",
-      "fetched_at": "2026-12-10T18:44:25+08:00",
+      "fetched_at": "2026-12-10T22:36:47+08:00",
       "extra": {
         "domain": "cna.com.tw"
       },
@@ -749,7 +804,7 @@
       "published_at": "2026-12-10T16:52:46+08:00",
       "summary": "澎湖推出冬季農村小旅行 12月帶你走進雞母狗捏捏樂 Yahoo新聞",
       "query": "澎湖",
-      "fetched_at": "2026-12-10T18:44:25+08:00",
+      "fetched_at": "2026-12-10T22:36:47+08:00",
       "extra": {
         "domain": "tw.news.yahoo.com"
       },
@@ -766,7 +821,7 @@
       "published_at": "2026-12-10T16:54:30+08:00",
       "summary": "消防局召開115年度救護案例研討會暨提升緊急救護服務品質座談會 澎湖e傳媒",
       "query": "澎湖",
-      "fetched_at": "2026-12-10T18:44:25+08:00",
+      "fetched_at": "2026-12-10T22:36:47+08:00",
       "extra": {
         "domain": "phnes.net"
       },
@@ -797,22 +852,235 @@
       "evergreen": false
     },
     {
+      "id": "0e3cb50923ef0eb7",
+      "source_type": "news",
+      "source_name": "TVBS",
+      "title": "影音／澎湖漁業拚轉型！推干貝XO、小管醬 搶伴手禮商機",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBndmktSHJOdVE0VmZ1bDhMYnBYSVhJQTJqLS1CVHBzNFEtRl9Pam5FM3QxYlJJeTdJRTJxR29nYlZpZUJzUWhwc1pyNjhsYkdxcnpKSXRR?oc=5",
+      "published_at": "2026-12-10T17:56:59+08:00",
+      "summary": "影音／澎湖漁業拚轉型！推干貝XO、小管醬 搶伴手禮商機 | TVBS LINE TODAY",
+      "query": "澎湖",
+      "fetched_at": "2026-12-10T22:36:47+08:00",
+      "extra": {
+        "domain": "today.line.me",
+        "aggregator": "LINE TODAY",
+        "outlet": "TVBS"
+      },
+      "topics": [
+        "餐飲美食",
+        "海上活動"
+      ],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "f7242302777a3a6b",
+      "source_type": "news",
+      "source_name": "蕃新聞",
+      "title": "「澎湖永續幣」吸3千人搶換！觀光署澎管處揭曉「2026永續地圖」10大亮點店家",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5UX3Z5ZDRSSDUtY0JuYlBtU1RJbktBMV9WMk9xTmxrZUR5ZlY1RFdDUDE3OXJiblk4SVVUTWdoMmV6cXEyeVd5SWViRlJSd25nRlE?oc=5",
+      "published_at": "2026-12-10T18:16:54+08:00",
+      "summary": "「澎湖永續幣」吸3千人搶換！觀光署澎管處揭曉「2026永續地圖」10大亮點店家 蕃新聞",
+      "query": "澎湖",
+      "fetched_at": "2026-12-10T22:36:47+08:00",
+      "extra": {
+        "domain": "n.yam.com"
+      },
+      "topics": [
+        "景點地景"
+      ],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "0ab3195c4d3c5793",
+      "source_type": "news",
+      "source_name": "自由時報",
+      "title": "與女債務糾紛PO文控「騙子」 澎湖男洩個資判緩刑",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5OWkJNeDNPOFh2ZG5ReG9xeXJuTHBpem9TcmRtSkJzOWJ1MEpxRFhxakVUOG8wZUhjZ1Jxdnc1dFZWclhLZ0tSMkVPWUxhT3N1T2lFYU5zWWlrXzNDUlRFa09fREpJRklo0gFuQVVfeXFMTjNpVGM3NVFEclFjOVhxX0dKeWM2NFJVQ3gtXzBkcGxRZjBCWnhmYUNTYlFkNGhpUllxMEpqVHJ5QjlpaUo4cTVlcVF1ekpFeFQ2eHhCS2lhcDVCd3dvcEJHUlFLMmdrajBNZ3pjcUE?oc=5",
+      "published_at": "2026-12-10T18:45:56+08:00",
+      "summary": "與女債務糾紛PO文控「騙子」 澎湖男洩個資判緩刑 自由時報",
+      "query": "澎湖",
+      "fetched_at": "2026-12-10T22:36:47+08:00",
+      "extra": {
+        "domain": "news.ltn.com.tw"
+      },
+      "topics": [],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "6485c8f9d99b1190",
+      "source_type": "news",
+      "source_name": "CMoney",
+      "title": "與女債務糾紛PO文控「騙子」 澎湖男洩個資判緩刑- 股市爆料同學會",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBDOUREdXJHM045WGVTY2swdDNwcGNOSW94NmdfM1ZudXBuRzlSSWFsblFhbWVDRGREWEZVMk1CaFlDWEN1LXJXMVNLRGlReWkxUzd6aUVBU1k?oc=5",
+      "published_at": "2026-12-10T19:02:12+08:00",
+      "summary": "與女債務糾紛PO文控「騙子」 澎湖男洩個資判緩刑- 股市爆料同學會 CMoney",
+      "query": "澎湖",
+      "fetched_at": "2026-12-10T22:36:47+08:00",
+      "extra": {
+        "domain": "cmoney.tw"
+      },
+      "topics": [],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "b7a69f1472e5360e",
+      "source_type": "news",
+      "source_name": "自由時報",
+      "title": "澎湖消防職安評鑑 榮獲內政部消防署「特優」滿分",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBFeDVuY1kzdGxJaXRIQzc2ZmduRlV4NTdLNkYteHNiV0tEcHJlMjdyb2o5SmlBaV9ibXVZbnNYT1hsVFhsbTRNX0sxdzVXMXpZUEd4dzVUdjZnNUxEMkp2SVZBMC1WMFRO0gFuQVVfeXFMTi04OFdycDNWTlpDX2RaQUhha295VlIxc25mQjN4UFF0aU5ER2JNcHI0cEFEdF9wczZNMTNrbDBaVmFoSGRfYWdYQ05yaFRON0lyUkVRNmpfTXNtdzZ6VXBVZVdIeFpydm9kN1ZJZ2c?oc=5",
+      "published_at": "2026-12-10T19:03:28+08:00",
+      "summary": "澎湖消防職安評鑑 榮獲內政部消防署「特優」滿分 自由時報",
+      "query": "澎湖",
+      "fetched_at": "2026-12-10T22:36:47+08:00",
+      "extra": {
+        "domain": "news.ltn.com.tw"
+      },
+      "topics": [
+        "地方治理"
+      ],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "b5446e679fd17683",
+      "source_type": "news",
+      "source_name": "蕃新聞",
+      "title": "澎湖縣政府模擬假酒中毒事件緊急通報演練",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5FVEdaVjRoU1dqNFVsTDNCbkdZU0Q1YUFWcXdZWkhxaEMySGtvVEU4Tk1Yem5aRk1VRFp5WHNsSVBqQ3Zha0NaTHQxd1k3SGt4bEE?oc=5",
+      "published_at": "2026-12-10T19:23:49+08:00",
+      "summary": "澎湖縣政府模擬假酒中毒事件緊急通報演練 蕃新聞",
+      "query": "澎湖",
+      "fetched_at": "2026-12-10T22:36:47+08:00",
+      "extra": {
+        "domain": "n.yam.com"
+      },
+      "topics": [
+        "政策補助"
+      ],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "5de10010f5eb3c46",
+      "source_type": "news",
+      "source_name": "蕃新聞",
+      "title": "澎湖消防局召開115年度救護案例研討會 提升緊急救護服務品質",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBwb3c4bzlRZE15OHJjajA1RVNjRm50WjkwMXVZUXdqNGstaE1lVXJXZDhTdHZfOVZYVzhfS1oxc0VFVEpmZWZOQ1RBRWdjOUxoclE?oc=5",
+      "published_at": "2026-12-10T19:34:57+08:00",
+      "summary": "澎湖消防局召開115年度救護案例研討會 提升緊急救護服務品質 蕃新聞",
+      "query": "澎湖",
+      "fetched_at": "2026-12-10T22:36:47+08:00",
+      "extra": {
+        "domain": "n.yam.com"
+      },
+      "topics": [
+        "地方治理"
+      ],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "2f4a7f1dfd8fb07f",
+      "source_type": "news",
+      "source_name": "澎湖e傳媒",
+      "title": "澎湖縣消防局榮獲消防職安評鑑「特優」滿分佳績！",
+      "url": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxOd3JSY0NWdVVweTYwOE5JUHgweTV6V0ozRVJ0cjdfalZBaEJTa1dRZ3EtNXNfbmw3Z1VOZWJNX0ZsSnhDMVNJZmtYRE9YeUZwX2cxMlUtVkE1eUVaamhQSXVUeHdjbWpwaFhTNHN3cEFOSWgzWVQzVjJQZjlST1l6RUJnbjBTN3F1TGZ4cUNUV3o0Y3B4OEs3ZXhmcnI3QUxDR1dXbTdKSG45UzRSREFvaXNkQUx4Q085NFpHRTdWV3hYTV9KRUFQYXVIbzNhMFA3WFNqUXR6cU81dXFGdUtKN1RjZ1BGRGhkVzE4M3Q2R0dOSHNnN045UTRPRndOQXBiYk83VGNaVmc4R25CQVZYUXJzcFZDLWtPOFpCSVFhdFNEQkI5R0NSbVJlbkhTTUNGR0pkaHBuTEk2TWJxczV4a2ZB?oc=5",
+      "published_at": "2026-12-10T19:39:59+08:00",
+      "summary": "澎湖縣消防局榮獲消防職安評鑑「特優」滿分佳績！ 澎湖e傳媒",
+      "query": "澎湖",
+      "fetched_at": "2026-12-10T22:36:47+08:00",
+      "extra": {
+        "domain": "phnes.net"
+      },
+      "topics": [
+        "地方治理"
+      ],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "81dfd24a8034bcad",
+      "source_type": "news",
+      "source_name": "自由時報",
+      "title": "西嶼鄉長李添進捐贈選票補助款 給西嶼國中小學生發紅包",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5ubTI2U0g1UnFkUzRrN2NmazIteF9TQWlVaTZXZjZCOGxfWDdkRVhLQm1USlNPb1FKZlBtMEJKeTJ4ZzMyczN2bWlfLXZIT2p4V3d1UW42OTZrUjJfeWJVQzlESzfSAWpBVV95cUxQcE1RRUZ4Z2xvOW9oZUpCSWZ1MzM3Q3ozTWs3NjlxU3c5ZUt5OFNrdkdGUkREYXZUcTBrU0NYZXJxNUpIVHItZ0tEM0pkdnFLYkItRkRicnJiR1NWUFN2Y19mNXYwUF8xalZR?oc=5",
+      "published_at": "2026-12-10T21:12:34+08:00",
+      "summary": "西嶼鄉長李添進捐贈選票補助款 給西嶼國中小學生發紅包 自由時報",
+      "query": "西嶼",
+      "fetched_at": "2026-12-10T22:37:02+08:00",
+      "extra": {
+        "domain": "news.ltn.com.tw"
+      },
+      "topics": [
+        "政策補助",
+        "地方治理"
+      ],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "7ce2f4efccd1a289",
+      "source_type": "news",
+      "source_name": "CMoney",
+      "title": "西嶼鄉長李添進捐贈選票補助款給西嶼國中小學生發紅包- 股市爆料同學會",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5wdDNvRXNlanR1R3cwejJSWlZtSG9LUkl2M3RiRTFQaEEtcF9CalNIUHJWODNLN1pzM0lxNkpVSkxSOFA3RFA2c01nakNDc21hZ1gzMUotbnQ?oc=5",
+      "published_at": "2026-12-10T21:21:59+08:00",
+      "summary": "西嶼鄉長李添進捐贈選票補助款給西嶼國中小學生發紅包- 股市爆料同學會 CMoney",
+      "query": "西嶼",
+      "fetched_at": "2026-12-10T22:37:02+08:00",
+      "extra": {
+        "domain": "cmoney.tw"
+      },
+      "topics": [
+        "政策補助",
+        "地方治理"
+      ],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "2ca8cef275827e90",
+      "source_type": "video",
+      "source_name": "知識奇點",
+      "title": "照地形推算，101 看不到玉山，澎湖卻有人拍到山上登山客頭燈",
+      "url": "https://www.youtube.com/watch?v=ECGxYkKHewc",
+      "published_at": "2026-12-10T11:36:25+08:00",
+      "summary": "",
+      "query": "澎湖",
+      "fetched_at": "2026-12-10T22:36:27+08:00",
+      "extra": {
+        "video_id": "ECGxYkKHewc",
+        "views_text": "觀看次數：22,379次",
+        "published_text": "11 小時前",
+        "length": "11:22",
+        "duration": 682,
+        "views": 22379
+      },
+      "topics": [],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": true
+    },
+    {
       "id": "66801a445dc35e8e",
       "source_type": "video",
       "source_name": "三立新聞LIVE",
       "title": "澎湖海女端出大蛤飯如菊島版肉粽！海味十足特色小吃吸睛｜三立新聞LIVE",
       "url": "https://www.youtube.com/watch?v=LKEFXAnsn1Y",
-      "published_at": "2026-12-10T17:44:03+08:00",
+      "published_at": "2026-12-10T18:36:25+08:00",
       "summary": "",
       "query": "澎湖",
-      "fetched_at": "2026-12-10T18:44:05+08:00",
+      "fetched_at": "2026-12-10T22:36:27+08:00",
       "extra": {
         "video_id": "LKEFXAnsn1Y",
-        "views_text": "觀看次數：315次",
-        "published_text": "1 小時前",
+        "views_text": "觀看次數：4,762次",
+        "published_text": "4 小時前",
         "length": "1:59",
         "duration": 119,
-        "views": 315
+        "views": 4762
       },
       "topics": [
         "餐飲美食"
