@@ -1,9 +1,10 @@
 {
   "date": "2026-12-12",
   "coverage": "live",
-  "generated_at": "2026-12-12T20:11:01+08:00",
+  "generated_at": "2026-12-12T23:10:22+08:00",
   "counts": {
-    "news": 23
+    "news": 26,
+    "video": 1
   },
   "items": [
     {
@@ -15,7 +16,7 @@
       "published_at": "2026-12-12T00:08:21+08:00",
       "summary": "菊島冬日暖陽！澎湖榮服貼心關懷榮民眷 | 勁報 LINE TODAY",
       "query": "澎湖",
-      "fetched_at": "2026-12-12T19:57:42+08:00",
+      "fetched_at": "2026-12-12T22:56:45+08:00",
       "extra": {
         "domain": "today.line.me",
         "aggregator": "LINE TODAY",
@@ -34,7 +35,7 @@
       "published_at": "2026-12-12T01:19:51+08:00",
       "summary": "穩定護理人力提升照護品質 澎湖縣府舉辦護理人力留任研討會 三星傳媒",
       "query": "澎湖",
-      "fetched_at": "2026-12-12T19:57:42+08:00",
+      "fetched_at": "2026-12-12T22:56:45+08:00",
       "extra": {
         "domain": "tristarnews.com.tw"
       },
@@ -53,7 +54,7 @@
       "published_at": "2026-12-12T04:10:00+08:00",
       "summary": "西嶼鄉長選票補助款全數捐出 Yahoo新聞",
       "query": "西嶼",
-      "fetched_at": "2026-12-12T19:57:56+08:00",
+      "fetched_at": "2026-12-12T22:56:58+08:00",
       "extra": {
         "domain": "tw.news.yahoo.com"
       },
@@ -73,7 +74,7 @@
       "published_at": "2026-12-12T07:04:42+08:00",
       "summary": "宜蘭縣澎湖同鄉會大會12/20舉行 澎湖日報",
       "query": "澎湖",
-      "fetched_at": "2026-12-12T19:57:42+08:00",
+      "fetched_at": "2026-12-12T22:56:45+08:00",
       "extra": {
         "domain": "penghudaily.blogspot.com"
       },
@@ -90,7 +91,7 @@
       "published_at": "2026-12-12T07:04:42+08:00",
       "summary": "潭邊村道路持續施工 12月12日公車暫不駛入村內 澎湖日報",
       "query": "澎湖",
-      "fetched_at": "2026-12-12T19:57:42+08:00",
+      "fetched_at": "2026-12-12T22:56:45+08:00",
       "extra": {
         "domain": "penghudaily.blogspot.com"
       },
@@ -109,7 +110,7 @@
       "published_at": "2026-12-12T07:04:42+08:00",
       "summary": "澎水學生服務隊北台灣三天兩夜 跨域學習拓展視野! 澎湖日報",
       "query": "澎湖",
-      "fetched_at": "2026-12-12T19:57:42+08:00",
+      "fetched_at": "2026-12-12T22:56:45+08:00",
       "extra": {
         "domain": "penghudaily.blogspot.com"
       },
@@ -126,7 +127,7 @@
       "published_at": "2026-12-12T13:16:30+08:00",
       "summary": "南台灣晨報》高雄市府秘書長王啟川確定留任屏東藍營正副議長人選出爐、澎湖提醒道路施工改道 南部最大聲",
       "query": "澎湖",
-      "fetched_at": "2026-12-12T19:57:42+08:00",
+      "fetched_at": "2026-12-12T22:56:45+08:00",
       "extra": {
         "domain": "ssno1.net"
       },
@@ -146,7 +147,7 @@
       "published_at": "2026-12-12T15:02:46+08:00",
       "summary": "《我們的藍調時光》掀追劇熱 觀光署宣傳影片邀旅客探索澎湖魅力 udn 女子漾",
       "query": "澎湖",
-      "fetched_at": "2026-12-12T19:57:42+08:00",
+      "fetched_at": "2026-12-12T22:56:45+08:00",
       "extra": {
         "domain": "woman.udn.com"
       },
@@ -165,7 +166,7 @@
       "published_at": "2026-12-12T15:53:39+08:00",
       "summary": "澎湖海事跨海參展「科技輔助自主學習」 奪下全國第2名「人氣獎」 自由時報",
       "query": "澎湖",
-      "fetched_at": "2026-12-12T19:57:42+08:00",
+      "fetched_at": "2026-12-12T22:56:45+08:00",
       "extra": {
         "domain": "news.ltn.com.tw"
       },
@@ -182,7 +183,7 @@
       "published_at": "2026-12-12T15:54:42+08:00",
       "summary": "車禍破拆前先穩固 馬公分隊實作演練守護傷患安全 澎湖日報",
       "query": "澎湖",
-      "fetched_at": "2026-12-12T19:57:42+08:00",
+      "fetched_at": "2026-12-12T22:56:45+08:00",
       "extra": {
         "domain": "penghudaily.blogspot.com"
       },
@@ -201,7 +202,7 @@
       "published_at": "2026-12-12T15:54:42+08:00",
       "summary": "澎警肪片龜防詐 邀全民一起看電影識詐騙 澎湖日報",
       "query": "澎湖",
-      "fetched_at": "2026-12-12T19:57:42+08:00",
+      "fetched_at": "2026-12-12T22:56:45+08:00",
       "extra": {
         "domain": "penghudaily.blogspot.com"
       },
@@ -220,7 +221,7 @@
       "published_at": "2026-12-12T16:04:00+08:00",
       "summary": "馬高書法社「桃符迎歲」 校園增添濃濃年節氣息 澎湖日報",
       "query": "澎湖",
-      "fetched_at": "2026-12-12T19:57:42+08:00",
+      "fetched_at": "2026-12-12T22:56:45+08:00",
       "extra": {
         "domain": "penghudaily.blogspot.com"
       },
@@ -237,7 +238,7 @@
       "published_at": "2026-12-12T16:04:00+08:00",
       "summary": "馬公國小實習舞展登場 展現藝術教育成果(內有影片) 澎湖日報",
       "query": "澎湖",
-      "fetched_at": "2026-12-12T19:57:42+08:00",
+      "fetched_at": "2026-12-12T22:56:45+08:00",
       "extra": {
         "domain": "penghudaily.blogspot.com"
       },
@@ -254,7 +255,7 @@
       "published_at": "2026-12-12T16:09:02+08:00",
       "summary": "航港局優化船舶輸入程序 提升航運服務效能 澎湖日報",
       "query": "澎湖",
-      "fetched_at": "2026-12-12T19:57:42+08:00",
+      "fetched_at": "2026-12-12T22:56:45+08:00",
       "extra": {
         "domain": "penghudaily.blogspot.com"
       },
@@ -282,6 +283,25 @@
       "evergreen": false
     },
     {
+      "id": "6047b336bfbab98a",
+      "source_type": "news",
+      "source_name": "澎湖日報",
+      "title": "銀合歡變身「永續幣」 掀菊島永續旅遊潮",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1yTzhMSlFKd2FGNXl6VDZnam1YQzJfLTBNdGNydmZhT19pUUo1TmkwRUF0RFl5VjdKbHJrVUY2ekhvWE5LYVBDTW0zSElCbVBEczRDR1NFUldZTkpwb1c1TVBmMEgySFhQNFlj?oc=5",
+      "published_at": "2026-12-12T16:09:42+08:00",
+      "summary": "銀合歡變身「永續幣」 掀菊島永續旅遊潮 澎湖日報",
+      "query": "澎湖",
+      "fetched_at": "2026-12-12T22:56:45+08:00",
+      "extra": {
+        "domain": "penghudaily.blogspot.com"
+      },
+      "topics": [
+        "景點地景"
+      ],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
       "id": "08bd25113b607074",
       "source_type": "news",
       "source_name": "澎湖日報",
@@ -290,7 +310,7 @@
       "published_at": "2026-12-12T16:14:03+08:00",
       "summary": "澎湖慈安堂每月100元愛心會邀您一起加入 澎湖日報",
       "query": "澎湖",
-      "fetched_at": "2026-12-12T19:57:42+08:00",
+      "fetched_at": "2026-12-12T22:56:45+08:00",
       "extra": {
         "domain": "penghudaily.blogspot.com"
       },
@@ -307,30 +327,13 @@
       "published_at": "2026-12-12T16:14:03+08:00",
       "summary": "李添進推動外垵漁港環境整潔 籌組移工環保義工隊落實垃圾不落地 澎湖日報",
       "query": "澎湖",
-      "fetched_at": "2026-12-12T19:57:42+08:00",
+      "fetched_at": "2026-12-12T22:56:45+08:00",
       "extra": {
         "domain": "penghudaily.blogspot.com"
       },
       "topics": [
         "海上活動"
       ],
-      "topics_ver": "2026-12-04.v2",
-      "evergreen": false
-    },
-    {
-      "id": "a21c89cbc168d67c",
-      "source_type": "news",
-      "source_name": "澎湖日報",
-      "title": "善心捐贈454萬元救護車 澎湖首組電動擔架床配發白沙分隊",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBGUjZtMjhja2I0bzBTbTg1V0hSWk1oaUhhbkJGWGVSRklyRUNtMEZ4YURBZnVJclF3RkhobVFlcGNrS252M1EtOU9QbF9OcXl2eFpOQ2FqVlpUdmQ2X1E?oc=5",
-      "published_at": "2026-12-12T16:15:16+08:00",
-      "summary": "善心捐贈454萬元救護車 澎湖首組電動擔架床配發白沙分隊 澎湖日報",
-      "query": "澎湖",
-      "fetched_at": "2026-12-12T19:57:42+08:00",
-      "extra": {
-        "domain": "penghudaily.blogspot.com"
-      },
-      "topics": [],
       "topics_ver": "2026-12-04.v2",
       "evergreen": false
     },
@@ -352,6 +355,23 @@
       "evergreen": false
     },
     {
+      "id": "a21c89cbc168d67c",
+      "source_type": "news",
+      "source_name": "澎湖日報",
+      "title": "善心捐贈454萬元救護車 澎湖首組電動擔架床配發白沙分隊",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBGUjZtMjhja2I0bzBTbTg1V0hSWk1oaUhhbkJGWGVSRklyRUNtMEZ4YURBZnVJclF3RkhobVFlcGNrS252M1EtOU9QbF9OcXl2eFpOQ2FqVlpUdmQ2X1E?oc=5",
+      "published_at": "2026-12-12T16:19:03+08:00",
+      "summary": "善心捐贈454萬元救護車 澎湖首組電動擔架床配發白沙分隊 澎湖日報",
+      "query": "澎湖",
+      "fetched_at": "2026-12-12T22:56:45+08:00",
+      "extra": {
+        "domain": "penghudaily.blogspot.com"
+      },
+      "topics": [],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
       "id": "818554a3a4d614ac",
       "source_type": "news",
       "source_name": "澎湖日報",
@@ -360,13 +380,30 @@
       "published_at": "2026-12-12T16:19:03+08:00",
       "summary": "澎湖文史專家高啟進老師逝世 澎湖縣政府頒褒揚狀 澎湖日報",
       "query": "澎湖",
-      "fetched_at": "2026-12-12T19:57:42+08:00",
+      "fetched_at": "2026-12-12T22:56:45+08:00",
       "extra": {
         "domain": "penghudaily.blogspot.com"
       },
       "topics": [
         "政策補助"
       ],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "bce8ebcc8ec2a870",
+      "source_type": "news",
+      "source_name": "澎湖日報",
+      "title": "澎湖地檢署啟動食用油品等 落實查察囤積哄抬",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9LWjdsVE93elNLN1p2TExTc1JEVUlvdC1GOW8yWE9qeWx6MVNxU0pkLXlhdkR3NnhTa0lRbXZkNVc5aUJCV2Jpa0VFaFhMWXplczRjZlhRSnNuUDNrcHZuODNLZ014N0ItcTM4?oc=5",
+      "published_at": "2026-12-12T16:19:03+08:00",
+      "summary": "澎湖地檢署啟動食用油品等 落實查察囤積哄抬 澎湖日報",
+      "query": "澎湖",
+      "fetched_at": "2026-12-12T22:56:45+08:00",
+      "extra": {
+        "domain": "penghudaily.blogspot.com"
+      },
+      "topics": [],
       "topics_ver": "2026-12-04.v2",
       "evergreen": false
     },
@@ -379,7 +416,7 @@
       "published_at": "2026-12-12T16:24:04+08:00",
       "summary": "百麗航運併購澎湖航業、高雄航線納入布局 澎湖日報",
       "query": "澎湖",
-      "fetched_at": "2026-12-12T19:57:42+08:00",
+      "fetched_at": "2026-12-12T22:56:45+08:00",
       "extra": {
         "domain": "penghudaily.blogspot.com"
       },
@@ -398,7 +435,7 @@
       "published_at": "2026-12-12T16:30:11+08:00",
       "summary": "澎湖馬公麥當勞大樓外大亂鬥 互瞄一眼下秒4打2 自由時報",
       "query": "澎湖",
-      "fetched_at": "2026-12-12T19:57:42+08:00",
+      "fetched_at": "2026-12-12T22:56:45+08:00",
       "extra": {
         "domain": "news.ltn.com.tw"
       },
@@ -427,6 +464,50 @@
       ],
       "topics_ver": "2026-12-04.v2",
       "evergreen": false
+    },
+    {
+      "id": "e604a434f6833393",
+      "source_type": "news",
+      "source_name": "博識高科技",
+      "title": "前市議員李文正盼恢復台南澎湖海上航線帶動2地觀光",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBiZ2lQS0NucDdSbHI5dWZaRmtTUEtfYWRFNklNODJqUl9vWlh2THhVTlM0OHVfSFBEaG80eFNqV256Q1VSVG9WWDgwQ3N5RGhNVkFyUTBCOC02b2p0bkZndWl1N2NoQ19V?oc=5",
+      "published_at": "2026-12-12T17:04:05+08:00",
+      "summary": "前市議員李文正盼恢復台南澎湖海上航線帶動2地觀光 博識高科技",
+      "query": "澎湖",
+      "fetched_at": "2026-12-12T22:56:45+08:00",
+      "extra": {
+        "domain": "0916776467.posu.tw"
+      },
+      "topics": [
+        "交通運輸",
+        "景點地景",
+        "地方治理",
+        "海上活動"
+      ],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "47cb6174a658886e",
+      "source_type": "video",
+      "source_name": "andy楊",
+      "title": "澎湖住2晚竟然只要100元？！帶爸爸玩3天2夜！！",
+      "url": "https://www.youtube.com/watch?v=xHasWWRo9ns",
+      "published_at": "2026-12-12T22:46:24+08:00",
+      "summary": "",
+      "query": "澎湖 三天兩夜",
+      "fetched_at": "2026-12-12T22:56:42+08:00",
+      "extra": {
+        "video_id": "xHasWWRo9ns",
+        "views_text": "觀看次數：0次",
+        "published_text": "10 分鐘前",
+        "length": "13:35",
+        "duration": 815,
+        "views": 0
+      },
+      "topics": [],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": true
     }
   ]
 }
