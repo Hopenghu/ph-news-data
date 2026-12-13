@@ -1,9 +1,9 @@
 {
   "date": "2026-12-13",
   "coverage": "live",
-  "generated_at": "2026-12-13T18:03:06+08:00",
+  "generated_at": "2026-12-13T21:55:10+08:00",
   "counts": {
-    "news": 16,
+    "news": 22,
     "video": 1
   },
   "items": [
@@ -16,7 +16,7 @@
       "published_at": "2026-12-13T00:05:08+08:00",
       "summary": "馬戲歌舞秀歡樂登場！澎湖縣演藝廳新春邀您一起參加FOCASA《馬戲派對》 澎湖e傳媒",
       "query": "澎湖",
-      "fetched_at": "2026-12-13T17:45:44+08:00",
+      "fetched_at": "2026-12-13T21:37:51+08:00",
       "extra": {
         "domain": "phnes.net"
       },
@@ -33,7 +33,7 @@
       "published_at": "2026-12-13T00:05:08+08:00",
       "summary": "臉書購物別亂點 望安警教長者識破網拍詐騙 澎湖e傳媒",
       "query": "澎湖",
-      "fetched_at": "2026-12-13T17:45:44+08:00",
+      "fetched_at": "2026-12-13T21:37:51+08:00",
       "extra": {
         "domain": "phnes.net"
       },
@@ -70,7 +70,7 @@
       "published_at": "2026-12-13T00:22:34+08:00",
       "summary": "馬公市漁隆路（興港北街至興港南街段）預計115年12月14日起至12月26日施工道路封閉請民眾即早改道通行 澎湖e傳媒",
       "query": "澎湖",
-      "fetched_at": "2026-12-13T17:45:44+08:00",
+      "fetched_at": "2026-12-13T21:37:51+08:00",
       "extra": {
         "domain": "phnes.net"
       },
@@ -90,7 +90,7 @@
       "published_at": "2026-12-13T07:02:14+08:00",
       "summary": "海天佛剎130人彩繪燈籠迎新春 親子攜手實踐三好傳遞祝福 澎湖日報",
       "query": "澎湖",
-      "fetched_at": "2026-12-13T17:45:44+08:00",
+      "fetched_at": "2026-12-13T21:37:51+08:00",
       "extra": {
         "domain": "penghudaily.blogspot.com"
       },
@@ -107,7 +107,7 @@
       "published_at": "2026-12-13T07:02:14+08:00",
       "summary": "馬幼舉辦2026聖誕星光歡樂同樂會 親師生齊聚共享節慶喜悅 澎湖日報",
       "query": "澎湖",
-      "fetched_at": "2026-12-13T17:45:44+08:00",
+      "fetched_at": "2026-12-13T21:37:51+08:00",
       "extra": {
         "domain": "penghudaily.blogspot.com"
       },
@@ -126,7 +126,7 @@
       "published_at": "2026-12-13T07:02:14+08:00",
       "summary": "培育人才、留住人心! 菊島護理三院攜手，打造永續照護新力量 澎湖日報",
       "query": "澎湖",
-      "fetched_at": "2026-12-13T17:45:44+08:00",
+      "fetched_at": "2026-12-13T21:37:51+08:00",
       "extra": {
         "domain": "penghudaily.blogspot.com"
       },
@@ -143,7 +143,7 @@
       "published_at": "2026-12-13T07:04:43+08:00",
       "summary": "湖西警實施金融機構防搶演練 強化警銀合作守護財產安全 澎湖日報",
       "query": "澎湖",
-      "fetched_at": "2026-12-13T17:45:44+08:00",
+      "fetched_at": "2026-12-13T21:37:51+08:00",
       "extra": {
         "domain": "penghudaily.blogspot.com"
       },
@@ -160,7 +160,7 @@
       "published_at": "2026-12-13T07:09:43+08:00",
       "summary": "赤馬社區關懷據點第四季慶生 自助餐飄香長者共享幸福時光 澎湖日報",
       "query": "澎湖",
-      "fetched_at": "2026-12-13T17:45:44+08:00",
+      "fetched_at": "2026-12-13T21:37:51+08:00",
       "extra": {
         "domain": "penghudaily.blogspot.com"
       },
@@ -177,7 +177,7 @@
       "published_at": "2026-12-13T07:10:32+08:00",
       "summary": "凌晨麥當勞街頭暴力! 互瞄一眼4打2 澎湖日報",
       "query": "澎湖",
-      "fetched_at": "2026-12-13T17:45:44+08:00",
+      "fetched_at": "2026-12-13T21:37:51+08:00",
       "extra": {
         "domain": "penghudaily.blogspot.com"
       },
@@ -194,7 +194,7 @@
       "published_at": "2026-12-13T07:10:32+08:00",
       "summary": "舊家具重獲新生命 澎湖再生工坊家具拍賣推廣資源循環 澎湖日報",
       "query": "澎湖",
-      "fetched_at": "2026-12-13T17:45:44+08:00",
+      "fetched_at": "2026-12-13T21:37:51+08:00",
       "extra": {
         "domain": "penghudaily.blogspot.com"
       },
@@ -211,7 +211,7 @@
       "published_at": "2026-12-13T07:10:32+08:00",
       "summary": "白沙鄉推動本土語言傳承 「祖孫闖關趣」促進世代共學 澎湖日報",
       "query": "澎湖",
-      "fetched_at": "2026-12-13T17:45:44+08:00",
+      "fetched_at": "2026-12-13T21:37:51+08:00",
       "extra": {
         "domain": "penghudaily.blogspot.com"
       },
@@ -228,7 +228,7 @@
       "published_at": "2026-12-13T07:12:16+08:00",
       "summary": "地板滾球串聯澎湖社區 首屆聯誼賽促進跨世代交 澎湖日報",
       "query": "澎湖",
-      "fetched_at": "2026-12-13T17:45:44+08:00",
+      "fetched_at": "2026-12-13T21:37:51+08:00",
       "extra": {
         "domain": "penghudaily.blogspot.com"
       },
@@ -245,7 +245,7 @@
       "published_at": "2026-12-13T07:12:16+08:00",
       "summary": "撿到COACH皮夾竟私吞、澎湖男遭判罰8,000元 澎湖日報",
       "query": "澎湖",
-      "fetched_at": "2026-12-13T17:45:44+08:00",
+      "fetched_at": "2026-12-13T21:37:51+08:00",
       "extra": {
         "domain": "penghudaily.blogspot.com"
       },
@@ -262,7 +262,7 @@
       "published_at": "2026-12-13T07:16:11+08:00",
       "summary": "澎湖囝仔跨海AI 澎湖海事勇奪全國第 2 名「人氣獎」 澎湖日報",
       "query": "澎湖",
-      "fetched_at": "2026-12-13T17:45:44+08:00",
+      "fetched_at": "2026-12-13T21:37:51+08:00",
       "extra": {
         "domain": "penghudaily.blogspot.com"
       },
@@ -279,13 +279,125 @@
       "published_at": "2026-12-13T11:40:36+08:00",
       "summary": "2027春節連假2月4日起 高鐵1月5日預售 離島機票與澎湖輪已開訂 品傳媒",
       "query": "澎湖",
-      "fetched_at": "2026-12-13T17:45:44+08:00",
+      "fetched_at": "2026-12-13T21:37:51+08:00",
       "extra": {
         "domain": "pinnews.com.tw"
       },
       "topics": [
         "節慶活動"
       ],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "897b8459996640c2",
+      "source_type": "news",
+      "source_name": "華視新聞網",
+      "title": "觀光署搭上台劇話題推澎湖宣傳片放送美景- 綜合",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE02VHljR2ZmNjRJeU1KSmFuT1lHbWQ4OWRqX2w0TGZhU0ttS2dBQVh5S1lSYnRBVDJTUFBIdHlLeE8wQUs1MF9uaWNmMmxnRkF1bVRvS0pzUjNsdkpFZDFybUY5TnM3NG1KeDNib3gweEs?oc=5",
+      "published_at": "2026-12-13T18:50:00+08:00",
+      "summary": "觀光署搭上台劇話題推澎湖宣傳片放送美景- 綜合 華視新聞網",
+      "query": "澎湖",
+      "fetched_at": "2026-12-13T21:37:51+08:00",
+      "extra": {
+        "domain": "news.cts.com.tw"
+      },
+      "topics": [
+        "景點地景"
+      ],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "0f0b85a00ddfdb74",
+      "source_type": "news",
+      "source_name": "Yahoo新聞",
+      "title": "酒後看一眼「氣炸」 街頭上演「拳武行」1／澎湖鬧區爆全武行 疑「互看不順眼」追逐4打2",
+      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPLU93OFFlY2tQVFlsZHpjZHhvOHl1dW05MGx0VFgtSkRjR2dRVGVrdzhXSm5kSU8wZjc3aDduNE0yS0tGaVhUTTlaYmRyZTJSU1ZUc3RHd3BXbURnTnNKOUZpZTlaR2tTVFk2dnltbEZONmhUVmxlM0M2TFVVaHlBNzdXREtXN2tORG1hN1p4em93MDUyY2ZSVWxzUW1RczNyeEVSU0YydV9Xa19ST2FQRVZ4b3BPQVFrNnpMN0d5cWY3LWVoSHZtSEVCblcwejBnNDB6WmJJUW83OFJpVE9LZ1FTRXBzR21HQWdqMGZGcHozVkox?oc=5",
+      "published_at": "2026-12-13T19:03:00+08:00",
+      "summary": "酒後看一眼「氣炸」 街頭上演「拳武行」1／澎湖鬧區爆全武行 疑「互看不順眼」追逐4打2 Yahoo新聞",
+      "query": "澎湖",
+      "fetched_at": "2026-12-13T21:37:51+08:00",
+      "extra": {
+        "domain": "tw.news.yahoo.com"
+      },
+      "topics": [],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "01410f057ddfcad8",
+      "source_type": "news",
+      "source_name": "華視新聞",
+      "title": "觀光署搭上台劇話題 推澎湖宣傳片放送美景",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9BaVd4ZXdCUUtuYm41T1VRTzB0RXptYW13TEpzVDJybERZNnNNb3lPS2ZtZ0FRLWd6cHJiTWJqeXB4eFV0c1JLS2xBeWlOdXdzbmtiekNB?oc=5",
+      "published_at": "2026-12-13T19:09:56+08:00",
+      "summary": "觀光署搭上台劇話題 推澎湖宣傳片放送美景 | 華視新聞 LINE TODAY",
+      "query": "澎湖",
+      "fetched_at": "2026-12-13T21:37:51+08:00",
+      "extra": {
+        "domain": "today.line.me",
+        "aggregator": "LINE TODAY",
+        "outlet": "華視新聞"
+      },
+      "topics": [
+        "景點地景"
+      ],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "684128b6bbeb4cc6",
+      "source_type": "news",
+      "source_name": "自由時報",
+      "title": "澎湖漁船白腹魚大豐收 引發澎湖、金門兩地漁民糾紛",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBxQk9NdTBrczRlTkNRMU9ock51S2hOd0FvbUNUYVpoRXJ4V1RhenVXQV9pbjRxdFFENExHWGZpYVdHc2pKb181ZGFhamhnVlJoWGhqSm12djdveUg3UFM3V3RJYlDSAWpBVV95cUxPUUthN1dHMjBjNVJMeTlhSWRxMnBmVHJDRXRZemI2N0pZdnYweElNaEZ4S29ZRVlPMEtJa1lycWZoYjh3RkZsLW1US25DcU1ubDdyVHBMMXUyOXdRTjZnblUxYmJhT296YTl3?oc=5",
+      "published_at": "2026-12-13T19:29:52+08:00",
+      "summary": "澎湖漁船白腹魚大豐收 引發澎湖、金門兩地漁民糾紛 自由時報",
+      "query": "澎湖",
+      "fetched_at": "2026-12-13T21:37:51+08:00",
+      "extra": {
+        "domain": "news.ltn.com.tw"
+      },
+      "topics": [
+        "海上活動"
+      ],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "e06b7f79aae3d962",
+      "source_type": "news",
+      "source_name": "CMoney",
+      "title": "澎湖漁船白腹魚大豐收引發澎湖、金門兩地漁民糾紛- 股市爆料同學會",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1vbU16ZWlITGpRbHBRcnc0eDBHNTdNWVRvZ2NSalYzczMyeFdzYnhXYVRpT0Nuc3l2U0h5cFJyYjNIZENqb0FzdnNKX2Vwdk1BQk1Dc0xlYlc?oc=5",
+      "published_at": "2026-12-13T19:49:11+08:00",
+      "summary": "澎湖漁船白腹魚大豐收引發澎湖、金門兩地漁民糾紛- 股市爆料同學會 CMoney",
+      "query": "澎湖",
+      "fetched_at": "2026-12-13T21:37:51+08:00",
+      "extra": {
+        "domain": "cmoney.tw"
+      },
+      "topics": [
+        "海上活動"
+      ],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "662968bae99d9642",
+      "source_type": "news",
+      "source_name": "上下游",
+      "title": "悲傷的豐收！澎湖近百噸大船，到金門漁場搶魚，留下「幽靈漁網」，誰來守護近岸漁場？",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE4ydVgwUkowUmI2bmNwT29QRk5wbktydFpBZk52Z2FteGVNQTVpcGpPQUpmbDBHemMtZERnTG9xdkFTNTZfM0VrSVRMdDVZekdDSVRzdQ?oc=5",
+      "published_at": "2026-12-13T20:56:48+08:00",
+      "summary": "悲傷的豐收！澎湖近百噸大船，到金門漁場搶魚，留下「幽靈漁網」，誰來守護近岸漁場？ 上下游",
+      "query": "澎湖",
+      "fetched_at": "2026-12-13T21:37:51+08:00",
+      "extra": {
+        "domain": "newsmarket.com.tw"
+      },
+      "topics": [],
       "topics_ver": "2026-12-04.v2",
       "evergreen": false
     },
