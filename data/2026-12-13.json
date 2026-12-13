@@ -1,0 +1,315 @@
+{
+  "date": "2026-12-13",
+  "coverage": "live",
+  "generated_at": "2026-12-13T18:03:06+08:00",
+  "counts": {
+    "news": 16,
+    "video": 1
+  },
+  "items": [
+    {
+      "id": "12dcb3f9a69fe448",
+      "source_type": "news",
+      "source_name": "澎湖e傳媒",
+      "title": "馬戲歌舞秀歡樂登場！澎湖縣演藝廳新春邀您一起參加FOCASA《馬戲派對》",
+      "url": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxOU2hrTmNycU9tYWpHR0ZGb0cyRWJhT1FmdGpzLWx3TFFWS1ZxVkNXcXdWaDFpQ0lXZEVpM0N1QU9sX2doUkdSU05WbkN5S3prTGxJUjFxbDdMTURqYXFSMGR5TlI4SHBES2NiYlQ2TS1sV3kzb2lhVGRTLW9nZWlxR2NZSnI5Zk9pdkV5ZldNQm1wOE1TamE2MWVzdTNSVGNzTE55SjRkajFFTmtIcUZhMHBSWUNsb1BtcVVKc1RTQldhcjFwVGpYYmFlVTNIZ3lOcGNFNEFKMm9mZW5BcWRSR2sxUEFlMG90d1BQOWV1UTI0cmxhY2plUXVKSVJaRklVN2I2YWpUWEkxR0cyVERONnJFLXhiUlZjSHFzQkdwVzk0dUdHMnFLcHY1N0NEMGxOUDNabzJVMllDZEFobkZnQU13?oc=5",
+      "published_at": "2026-12-13T00:05:08+08:00",
+      "summary": "馬戲歌舞秀歡樂登場！澎湖縣演藝廳新春邀您一起參加FOCASA《馬戲派對》 澎湖e傳媒",
+      "query": "澎湖",
+      "fetched_at": "2026-12-13T17:45:44+08:00",
+      "extra": {
+        "domain": "phnes.net"
+      },
+      "topics": [],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "cefba1cfe7a2def8",
+      "source_type": "news",
+      "source_name": "澎湖e傳媒",
+      "title": "臉書購物別亂點 望安警教長者識破網拍詐騙",
+      "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxOS1FsQnFrdVlHZlkwNHdCRWh5b011X05sMnhXc2o1bnFiOXRMc0VoNjBRWENuMC11RUFoYmc3SU5lckpZQkRVQU91aWgxNXdxUk5iVklZdExSd3pOMDBlby1Bdl9sVnh5RkhnUl9nMEdzQzVWdjJsRXpRZ0pyS3RmSWVHS1dKRTV5V3lFb1hJVFlDbFhmN1JOUkhKTG9nc1RoNV9GbWpPcEw2dWFUaHNhek5GRmxRNlZsRmZBQUMtWnhUTTRpMDJJU0NPQWNFM0hzdjNCQUtUTWprendvaDM0M3ZkZXhyUUJMZTBpQ19GdHI3NkxCN2xlbkdQSWlhQjhsaGlYZVNzWERuMV9pWnN2Q0FoeWNURmpOcDhLUUh0Yw?oc=5",
+      "published_at": "2026-12-13T00:05:08+08:00",
+      "summary": "臉書購物別亂點 望安警教長者識破網拍詐騙 澎湖e傳媒",
+      "query": "澎湖",
+      "fetched_at": "2026-12-13T17:45:44+08:00",
+      "extra": {
+        "domain": "phnes.net"
+      },
+      "topics": [
+        "地方治理"
+      ],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "7436e6d49649a66a",
+      "source_type": "news",
+      "source_name": "澎湖e傳媒",
+      "title": "台灣中油12月14日至12月20日汽、柴油價格維持不調整",
+      "url": "https://news.google.com/rss/articles/CBMitAJBVV95cUxOVEdaaWFwbkN4VFE0OUVIMEVRM0tPUkY4SFBzNTVlcTlhazRmVjlxaWFrZGJOZ0JWX0RFVjZob0dkUWVqYlRRVE1NVE9Kam5LNXpuamh5NVdlZHNOT0RZUy0wRjFIQnd2WWpPWGhoV3VESmlQT0NNQ242N0pVazcwN3hrUHA5dzA5NFhnT1pfallrazhEaEV4Vnp6N0ZLTVB2RklWc1h5UGVXUGNXOHFjVDBjaEJmLVNhVDcxWmhEdlFtV0gtclRJRTlGX0dmeXNZc0t6LW1CZm1rR1l1N3ZBdDVzVHVKYTZQRDZNb09qT3F1SnBkWFRTNURyOHBZZDBXX21CQjQ3Z0VJWUtNSWRyNktiQ3FwY1gyaW9OeUxrMmVHb0xTMDNrYW9Ray1CUS1Ud3Q3Tw?oc=5",
+      "published_at": "2026-12-13T00:05:08+08:00",
+      "summary": "台灣中油12月14日至12月20日汽、柴油價格維持不調整 澎湖e傳媒",
+      "query": "澎湖",
+      "fetched_at": "2026-12-13T17:45:44+08:00",
+      "extra": {
+        "domain": "phnes.net"
+      },
+      "topics": [],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false,
+      "expires_at": "2026-12-20"
+    },
+    {
+      "id": "435ee7c93618d3e9",
+      "source_type": "news",
+      "source_name": "澎湖e傳媒",
+      "title": "馬公市漁隆路（興港北街至興港南街段）預計115年12月14日起至12月26日施工道路封閉請民眾即早改道通行",
+      "url": "https://news.google.com/rss/articles/CBMivAJBVV95cUxNd215czE1NGVNMm8yV25BNExFMmhTaE1VWWl1VDdOemtUbGdzWGhnNXhVVElFaXg5aW96TjdDYm15Um50cDFVVGl2NkNSa09CNG9OWXRFUVNFeWhUc2pHTDJMaUpNSmUxMUpWZ3RNNWtIb3lfWkxUdVc5RFUzYzN0Y2pSenVlek1wdmNib0NyWjZhVFphb0FxbG1xZ3VqWEpMRmlQTGowUHczMFF4aXBLQW1qaTgtOUtuRkFwMF9fX19RWWk5VEt4M3hEdDFsYWFQeU05WUJNZTZUWGJ2NjJkOGVwUmZjbm51VUJDRkxCTk1pZTg4OXhtN05lTlFUX1FMYkp5STBDRk5INU4tN2lkVlRfUVNjSXdoMTV1VEl6UFRrNjVNOThpT2kzRW16UmZHLXUzV0VSNTdBR3JI?oc=5",
+      "published_at": "2026-12-13T00:22:34+08:00",
+      "summary": "馬公市漁隆路（興港北街至興港南街段）預計115年12月14日起至12月26日施工道路封閉請民眾即早改道通行 澎湖e傳媒",
+      "query": "澎湖",
+      "fetched_at": "2026-12-13T17:45:44+08:00",
+      "extra": {
+        "domain": "phnes.net"
+      },
+      "topics": [
+        "交通運輸"
+      ],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false,
+      "expires_at": "2026-12-26"
+    },
+    {
+      "id": "48ac9a1763fbae5a",
+      "source_type": "news",
+      "source_name": "澎湖日報",
+      "title": "海天佛剎130人彩繪燈籠迎新春 親子攜手實踐三好傳遞祝福",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5FcDlkOU14M2xVdEhCM2xrbzZEdXl5cTRnSkE2NnRFMFBWMXIzWXpXVXRxV2daSUhleVgzNUpGWkVLSXVQcVNEYW5aUzlZajVnOVFFYnM0Y2RhWkRzNmc?oc=5",
+      "published_at": "2026-12-13T07:02:14+08:00",
+      "summary": "海天佛剎130人彩繪燈籠迎新春 親子攜手實踐三好傳遞祝福 澎湖日報",
+      "query": "澎湖",
+      "fetched_at": "2026-12-13T17:45:44+08:00",
+      "extra": {
+        "domain": "penghudaily.blogspot.com"
+      },
+      "topics": [],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "ef44187defcd1b34",
+      "source_type": "news",
+      "source_name": "澎湖日報",
+      "title": "馬幼舉辦2026聖誕星光歡樂同樂會 親師生齊聚共享節慶喜悅",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB4NkJTTS1yZExyZ2lGQ2dlZEp5NlktMmpOUTFvRi0xampYT2lMdjQyTllvdTRhN19ydHRjN0tiTWg5QVRmb2pwVFR2bkVWQTVVNHhmdE1sanFxbkZfUTA0?oc=5",
+      "published_at": "2026-12-13T07:02:14+08:00",
+      "summary": "馬幼舉辦2026聖誕星光歡樂同樂會 親師生齊聚共享節慶喜悅 澎湖日報",
+      "query": "澎湖",
+      "fetched_at": "2026-12-13T17:45:44+08:00",
+      "extra": {
+        "domain": "penghudaily.blogspot.com"
+      },
+      "topics": [
+        "節慶活動"
+      ],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "e6e6208dfc8bae09",
+      "source_type": "news",
+      "source_name": "澎湖日報",
+      "title": "培育人才、留住人心! 菊島護理三院攜手，打造永續照護新力量",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE00eldCX1l4SzZDc3E2OUFac0tqclhBNWZRZF9JUFQxdE9KZTZMVzFjWlJYN1ZOOHdkLXdkemFaMnA4WkVnSWRoRF9MZjEtZFZqNHpVQXR4b1g3TmNITVhySEc1SG5fSWloRXc?oc=5",
+      "published_at": "2026-12-13T07:02:14+08:00",
+      "summary": "培育人才、留住人心! 菊島護理三院攜手，打造永續照護新力量 澎湖日報",
+      "query": "澎湖",
+      "fetched_at": "2026-12-13T17:45:44+08:00",
+      "extra": {
+        "domain": "penghudaily.blogspot.com"
+      },
+      "topics": [],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "1f97ca520b65a592",
+      "source_type": "news",
+      "source_name": "澎湖日報",
+      "title": "湖西警實施金融機構防搶演練 強化警銀合作守護財產安全",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5rY2VvZ0txZDFjd05CLWpxWk14QVg0b3JwSzVHUkNHck5OeHY3NGJhaDJGTU5IT3lwcEZ3VFM2ck81cXFqOVdkM3I4WnBmc2prN0JONXdtVnA0aFNaUWlqd1ZqWl9YM3dsRTlV?oc=5",
+      "published_at": "2026-12-13T07:04:43+08:00",
+      "summary": "湖西警實施金融機構防搶演練 強化警銀合作守護財產安全 澎湖日報",
+      "query": "澎湖",
+      "fetched_at": "2026-12-13T17:45:44+08:00",
+      "extra": {
+        "domain": "penghudaily.blogspot.com"
+      },
+      "topics": [],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "6062b72c75083051",
+      "source_type": "news",
+      "source_name": "澎湖日報",
+      "title": "赤馬社區關懷據點第四季慶生 自助餐飄香長者共享幸福時光",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9HTERUWkRUdk1RSGJKbE5WSVpjeDZUNGh1bnktZXN4VmZka1BGYkFraFQ0REY2TFBIRmxKdEx1ZXRzeFp1VWxhamhLTmFObTFrZm56R2NqU0tKbU5rLU1RQm5qMDNuaTB2dm1R?oc=5",
+      "published_at": "2026-12-13T07:09:43+08:00",
+      "summary": "赤馬社區關懷據點第四季慶生 自助餐飄香長者共享幸福時光 澎湖日報",
+      "query": "澎湖",
+      "fetched_at": "2026-12-13T17:45:44+08:00",
+      "extra": {
+        "domain": "penghudaily.blogspot.com"
+      },
+      "topics": [],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "7a6a4f7d04bbef45",
+      "source_type": "news",
+      "source_name": "澎湖日報",
+      "title": "凌晨麥當勞街頭暴力! 互瞄一眼4打2",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBDVTBwcDFCOS1XZDRreExvczY2N3dSSUI5eDA0TEJ0dTlsSG5MYmE2enA2U19NNmlxWXJvcXBjYmYzcWVfdS02QW1mVERDelVaNW10QUNVYkhGaTVf?oc=5",
+      "published_at": "2026-12-13T07:10:32+08:00",
+      "summary": "凌晨麥當勞街頭暴力! 互瞄一眼4打2 澎湖日報",
+      "query": "澎湖",
+      "fetched_at": "2026-12-13T17:45:44+08:00",
+      "extra": {
+        "domain": "penghudaily.blogspot.com"
+      },
+      "topics": [],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "a6d45c12c088cbb2",
+      "source_type": "news",
+      "source_name": "澎湖日報",
+      "title": "舊家具重獲新生命 澎湖再生工坊家具拍賣推廣資源循環",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1UblIyU3pvT2xPY0JEVjZsdjVVUTZ4dnc2ZzgwZjhEMWNBTTAzMjlqaDdPNEtTc1RSODhZNFFlckVJb2xuWkt3NmtpVElkVm1sR0d2aWgwWThNM1h1Vkl6M3l6SXpwOV9Dcm80?oc=5",
+      "published_at": "2026-12-13T07:10:32+08:00",
+      "summary": "舊家具重獲新生命 澎湖再生工坊家具拍賣推廣資源循環 澎湖日報",
+      "query": "澎湖",
+      "fetched_at": "2026-12-13T17:45:44+08:00",
+      "extra": {
+        "domain": "penghudaily.blogspot.com"
+      },
+      "topics": [],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "1445ebc5f382f5a5",
+      "source_type": "news",
+      "source_name": "澎湖日報",
+      "title": "白沙鄉推動本土語言傳承 「祖孫闖關趣」促進世代共學",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5VVjBRb3k1VVhELVE1WWlRUUt4YUZxQVJvaGs3bjJ1N0R0TnhNRWNoVDE0Nk53NXB1TFd0U25BUTcwMmM3TEtRT2ZOTWJXQVdzZmlwblVqR0FKMXRZeElwVU00NU9DQ2lDcjY0?oc=5",
+      "published_at": "2026-12-13T07:10:32+08:00",
+      "summary": "白沙鄉推動本土語言傳承 「祖孫闖關趣」促進世代共學 澎湖日報",
+      "query": "澎湖",
+      "fetched_at": "2026-12-13T17:45:44+08:00",
+      "extra": {
+        "domain": "penghudaily.blogspot.com"
+      },
+      "topics": [],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "62d7baa1d463e652",
+      "source_type": "news",
+      "source_name": "澎湖日報",
+      "title": "地板滾球串聯澎湖社區 首屆聯誼賽促進跨世代交",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5hUkFTdzZiYlUxU3hmWXIyRm1WV1VGTXI3bHQ1Rmt5aWtVUTBXWVZPSzJXei1Zd3NUalBrTkZxdjhEM3VqRkdLTlVqY3dEOHJoUXZJazVFMFdMNi0zWUEzMDhxdEdYZnlQV3gw?oc=5",
+      "published_at": "2026-12-13T07:12:16+08:00",
+      "summary": "地板滾球串聯澎湖社區 首屆聯誼賽促進跨世代交 澎湖日報",
+      "query": "澎湖",
+      "fetched_at": "2026-12-13T17:45:44+08:00",
+      "extra": {
+        "domain": "penghudaily.blogspot.com"
+      },
+      "topics": [],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "2cafab09b1b6193a",
+      "source_type": "news",
+      "source_name": "澎湖日報",
+      "title": "撿到COACH皮夾竟私吞、澎湖男遭判罰8,000元",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9tM29MZC1Mb3hzVU5uOFZrTzUxZlNXSHJ3U2xYNmRCVm1qRmdHWnU3b2U5U19YTC1lWEZ4Q2RHeHNvVFNnZWZFWE5CN0xJMGVtQUFxTUJOT3F0cVlBa2pGQnMwTHphdw?oc=5",
+      "published_at": "2026-12-13T07:12:16+08:00",
+      "summary": "撿到COACH皮夾竟私吞、澎湖男遭判罰8,000元 澎湖日報",
+      "query": "澎湖",
+      "fetched_at": "2026-12-13T17:45:44+08:00",
+      "extra": {
+        "domain": "penghudaily.blogspot.com"
+      },
+      "topics": [],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "a37b981c8d3c7223",
+      "source_type": "news",
+      "source_name": "澎湖日報",
+      "title": "澎湖囝仔跨海AI 澎湖海事勇奪全國第 2 名「人氣獎」",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9SWEVwOWlEeU84aUh1cGpaaGRFdnUyS3hPc05QR3FwZG9jd2hPcUJaUkVod1g2RHlRcXd0bVZOVUVBMHZMYzZKSllmeXV6bFZsd1QteG1USWVZQWN4M1Yw?oc=5",
+      "published_at": "2026-12-13T07:16:11+08:00",
+      "summary": "澎湖囝仔跨海AI 澎湖海事勇奪全國第 2 名「人氣獎」 澎湖日報",
+      "query": "澎湖",
+      "fetched_at": "2026-12-13T17:45:44+08:00",
+      "extra": {
+        "domain": "penghudaily.blogspot.com"
+      },
+      "topics": [],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "d8c7fff714561afd",
+      "source_type": "news",
+      "source_name": "品傳媒",
+      "title": "2027春節連假2月4日起 高鐵1月5日預售 離島機票與澎湖輪已開訂",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1MVnF5RXFaUlkyVWtReDZDTkhVXzg2amVYeUZnMlFCcE1OYkxjMXdSZHVwMnlxM1B1LXNBU2k5dmxmOUt4V1FQU2dHdWlUOHM?oc=5",
+      "published_at": "2026-12-13T11:40:36+08:00",
+      "summary": "2027春節連假2月4日起 高鐵1月5日預售 離島機票與澎湖輪已開訂 品傳媒",
+      "query": "澎湖",
+      "fetched_at": "2026-12-13T17:45:44+08:00",
+      "extra": {
+        "domain": "pinnews.com.tw"
+      },
+      "topics": [
+        "節慶活動"
+      ],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "38c08ae6f287cf4f",
+      "source_type": "video",
+      "source_name": "東森新聞 CH51",
+      "title": "澎湖馬公2方人馬互瞄變大亂鬥 4打2全被逮@newsebc",
+      "url": "https://www.youtube.com/watch?v=P3gqlPShFp0",
+      "published_at": "2026-12-13T12:45:23+08:00",
+      "summary": "",
+      "query": "馬公",
+      "fetched_at": "2026-12-13T17:45:35+08:00",
+      "extra": {
+        "video_id": "P3gqlPShFp0",
+        "views_text": "觀看次數：208次",
+        "published_text": "5 小時前",
+        "length": "1:00",
+        "duration": 60,
+        "views": 208
+      },
+      "topics": [],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": true
+    }
+  ]
+}
