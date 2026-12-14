@@ -1,10 +1,12 @@
 {
   "date": "2026-12-14",
   "coverage": "live",
-  "generated_at": "2026-12-14T18:24:13+08:00",
+  "generated_at": "2026-12-14T22:45:54+08:00",
   "counts": {
     "gov": 2,
-    "news": 36
+    "news": 40,
+    "social": 1,
+    "video": 1
   },
   "items": [
     {
@@ -16,7 +18,7 @@
       "published_at": "2026-12-14T00:00:00+08:00",
       "summary": "",
       "query": "最新消息",
-      "fetched_at": "2026-12-14T18:11:08+08:00",
+      "fetched_at": "2026-12-14T22:32:28+08:00",
       "extra": {
         "agency": "澎湖國家風景區管理處"
       },
@@ -37,7 +39,7 @@
       "published_at": "2026-12-14T00:25:22+08:00",
       "summary": "-藝術家跨海駐地創作 陳秀娟以畫筆描繪澎湖人文風景 金門日報",
       "query": "澎湖",
-      "fetched_at": "2026-12-14T18:10:47+08:00",
+      "fetched_at": "2026-12-14T22:31:56+08:00",
       "extra": {
         "domain": "kmdn.gov.tw"
       },
@@ -54,7 +56,7 @@
       "published_at": "2026-12-14T00:30:43+08:00",
       "summary": "《澎湖縣青溪新文藝學會115年會員聯展》12月18日至11月28日於文馨畫廊展出 澎湖e傳媒",
       "query": "澎湖",
-      "fetched_at": "2026-12-14T18:10:47+08:00",
+      "fetched_at": "2026-12-14T22:31:56+08:00",
       "extra": {
         "domain": "phnes.net"
       },
@@ -102,6 +104,44 @@
       "evergreen": false
     },
     {
+      "id": "bacb6bb48422162e",
+      "source_type": "news",
+      "source_name": "Yahoo新聞",
+      "title": "陳振中：擦亮澎湖這顆海上珍珠",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQcFhrWFJyZVhIVk14c3pucmJwNGt6ZFNmVlhncG9oYUNVczdSQ0dKSVE4YURMTXdpYzVaZG9xdUZ1aVFlSm50dV9jZmlQeEdEOHZvbnBkNVFBaWNxTHFJZkp5SXFRZUlTendzTE5fbEhPcTVCOTNxbTExbVVCMzAwLXYybXpTQmtHZ1ZrVDdGa3BmeTRGNFl3SWV1bFhscFI5OEdqeE95bVRVTXVCQ2s3cmJJaDBfSFJaYUU0MjdQVUxKb1dMdDNweTJrMVJPWDdXNVotRFBxdVJfeXhIOWJDMHRfLW9zZXpDZ2V1NHFHTDE?oc=5",
+      "published_at": "2026-12-14T04:10:00+08:00",
+      "summary": "陳振中：擦亮澎湖這顆海上珍珠 Yahoo新聞",
+      "query": "澎湖",
+      "fetched_at": "2026-12-14T22:31:56+08:00",
+      "extra": {
+        "domain": "tw.news.yahoo.com"
+      },
+      "topics": [
+        "海上活動"
+      ],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "e33cacfa75b975e1",
+      "source_type": "news",
+      "source_name": "中時新聞網",
+      "title": "澎湖囝仔 從村幹事拚到縣長",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBHZjVTeG0xRnJtQVhaSkpROUxUNXFFV25NSWxJMWx4cndCNW9SbXV6d2dDOXU0ekYtVFJPaC01S1FoeURLNmcyS0xoZ0Q2azZtNlhPZktfMFF5WXBHcnNhd1RBX0Q3UHJ4ekpV?oc=5",
+      "published_at": "2026-12-14T04:10:00+08:00",
+      "summary": "澎湖囝仔 從村幹事拚到縣長 中時新聞網",
+      "query": "澎湖",
+      "fetched_at": "2026-12-14T22:31:56+08:00",
+      "extra": {
+        "domain": "chinatimes.com"
+      },
+      "topics": [
+        "地方治理"
+      ],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
       "id": "07ba2673520f37be",
       "source_type": "news",
       "source_name": "中國時報- 翻爆",
@@ -110,7 +150,7 @@
       "published_at": "2026-12-14T05:51:46+08:00",
       "summary": "新科縣長陳振中：擦亮澎湖這顆珍珠 中國時報- 翻爆",
       "query": "澎湖",
-      "fetched_at": "2026-12-14T18:10:47+08:00",
+      "fetched_at": "2026-12-14T22:31:56+08:00",
       "extra": {
         "domain": "reader.turnnewsapp.com"
       },
@@ -129,7 +169,7 @@
       "published_at": "2026-12-14T07:02:00+08:00",
       "summary": "【本報訊】縣民朋友期待已久的好消息來了！澎湖縣立游泳池經整修改善後，已完成相關作業，訂於115年12月16日（星期三）正式恢復營運！ 歡迎熱愛游泳的鄉親朋友相約前來，一起享受游泳樂趣 營運日期：115年12月16日（星期三） 營運時間：0600~0830、1330~1630、1730~2000 隱私權保護政策 新聞授權規範 Copyright © 澎湖日報 All rights reserved. Designed by 澎湖日報 & 瑋瑜有限公司",
       "query": "rss",
-      "fetched_at": "2026-12-14T18:11:04+08:00",
+      "fetched_at": "2026-12-14T22:32:23+08:00",
       "extra": {
         "domain": "penghudaily.blogspot.com"
       },
@@ -146,7 +186,7 @@
       "published_at": "2026-12-14T07:04:00+08:00",
       "summary": "【本報訊】為提升民眾查詢遙控無人機相關資訊之便利性，交通部民用航空局已完成遙控無人機專區改版，澎湖縣政府歡迎有無人機操作及活動需求之民眾多加利用，並落實飛航安全相關規定。 新版專區依使用者需求，整合「新手村須知」、「法規重點」、「測驗報名」、「法人活動」及「政令宣導／其他」等五大導覽分類，透過簡明易懂的資訊呈現方式，協助民眾快速掌握無人機操作規範、相關法規及申請程序。 澎湖縣政府表示，本縣具有豐富的自然景觀及觀光資源，近年無人機廣泛應用於觀光攝影及各類活動，惟考量本縣機場、軍事設施及相關飛航管制區域，提醒民眾於操作無人機前，務必確認活動區域及相關飛航限制，並依規定辦理相關申請作業，以維護飛航及公共安全。 縣府將持續配合交通部民用航空局推動無人機飛航安全及相關法規宣導，提醒民眾合法操作、安全飛行，共同營造安全、友善的無人機使用環境。相關資訊請至交通部民用航空局「無人機專區」（https://",
       "query": "rss",
-      "fetched_at": "2026-12-14T18:11:04+08:00",
+      "fetched_at": "2026-12-14T22:32:23+08:00",
       "extra": {
         "domain": "penghudaily.blogspot.com"
       },
@@ -165,7 +205,7 @@
       "published_at": "2026-12-14T07:08:00+08:00",
       "summary": "【記者嚴光澎報導】為關懷榮民（眷），澎湖縣榮服處特別辦理「寒冬送暖」活動，分別由處長余熙明、副處長林玉彩、總幹事廖誠和、輔導員及社區服務組長，親自前往轄區內生活較需協助的榮民（眷）家中，致贈關懷物資白米，並向長輩們問安問好，祝福平安健康，順心如意，讓榮民（眷）在歲末寒冬中感受到滿滿暖意。 此次寒冬送暖活動所發放的白米，是由澎湖海天佛剎及社團法人中華熱心發展協會熱心捐贈，透過民間公益團體的愛心挹注，讓關懷化為實際行動，將物資送至有需要的榮民（眷）手中。訪視過程中，余熙明處長及同仁親切與榮民（眷）話家常，詳細關心近期生活、健康及家庭照顧情形，傾聽其生活需求，並適時提供相關服務資訊與協助，讓服務對象感受到榮服處持續陪伴、不間斷的關懷。 余熙明處長致詞表示，榮民前輩過去為國家奉獻青春與心力，榮服處有責任持續關心其生活需求，尤其在歲末年終之際，更希望透過實際訪視與物資致贈，讓有需要的榮民（眷）感受到",
       "query": "rss",
-      "fetched_at": "2026-12-14T18:11:04+08:00",
+      "fetched_at": "2026-12-14T22:32:23+08:00",
       "extra": {
         "domain": "penghudaily.blogspot.com"
       },
@@ -182,7 +222,7 @@
       "published_at": "2026-12-14T07:10:00+08:00",
       "summary": "【記者莊惠惠報導】台版《我們的藍調時光》自12月3日於Netflix上架後，引起劇迷熱烈討論，劇中澎湖的海岸風光、漁村聚落及市場日常，也成為許多觀眾關注的焦點。澎湖縣政府結合今年「2026 Like澎湖・幸福慢旅」秋冬旅遊專案，推薦民眾利用澎湖好行北環、湖西及澎南3條觀光路線，搭配全縣公車免費優惠，走訪戲劇取景地及周邊特色景點，不必自行開車，也能輕鬆安排一趟影視主題旅行。 縣府表示，劇中由周渝民、張鈞甯演出的海邊場景，取景於西嶼鄉外垵三仙塔，旅客可搭乘澎湖好行「媽宮北環線」前往，從高處眺望外垵漁港及海岸風光，並順遊跨海大橋、大菓葉玄武岩、二崁傳統聚落及通梁古榕，欣賞澎湖獨特的地質景觀與聚落文化。除了重溫劇中場景，也能透過隨車導覽解說，深入認識西嶼的歷史及漁村生活。 喜愛劇中海岸風景的旅客，也可搭乘「媽宮澎南線」走訪山水沙灘，沿途探索風櫃洞、水產種苗繁殖場及鎖港子午塔；或選擇「媽宮湖西線」，",
       "query": "rss",
-      "fetched_at": "2026-12-14T18:11:04+08:00",
+      "fetched_at": "2026-12-14T22:32:23+08:00",
       "extra": {
         "domain": "penghudaily.blogspot.com"
       },
@@ -201,7 +241,7 @@
       "published_at": "2026-12-14T07:10:21+08:00",
       "summary": "澎湖休憩園區共融式遊戲場暫停開放公告 澎湖日報",
       "query": "澎湖",
-      "fetched_at": "2026-12-14T18:10:47+08:00",
+      "fetched_at": "2026-12-14T22:31:56+08:00",
       "extra": {
         "domain": "penghudaily.blogspot.com"
       },
@@ -220,7 +260,7 @@
       "published_at": "2026-12-14T07:10:21+08:00",
       "summary": "澎湖縣自行車協會 黃春絲續任第13屆理事長 澎湖日報",
       "query": "澎湖",
-      "fetched_at": "2026-12-14T18:10:47+08:00",
+      "fetched_at": "2026-12-14T22:31:56+08:00",
       "extra": {
         "domain": "penghudaily.blogspot.com"
       },
@@ -237,7 +277,7 @@
       "published_at": "2026-12-14T07:10:21+08:00",
       "summary": "《澎湖縣青溪新文藝學會115年會員聯展》12/18文馨畫廊展出 澎湖日報",
       "query": "澎湖",
-      "fetched_at": "2026-12-14T18:10:47+08:00",
+      "fetched_at": "2026-12-14T22:31:56+08:00",
       "extra": {
         "domain": "penghudaily.blogspot.com"
       },
@@ -254,7 +294,7 @@
       "published_at": "2026-12-14T07:10:21+08:00",
       "summary": "115年度役男徵兵檢查完成 246人應檢、208人到檢 澎湖日報",
       "query": "澎湖",
-      "fetched_at": "2026-12-14T18:10:47+08:00",
+      "fetched_at": "2026-12-14T22:31:56+08:00",
       "extra": {
         "domain": "penghudaily.blogspot.com"
       },
@@ -271,7 +311,7 @@
       "published_at": "2026-12-14T07:10:21+08:00",
       "summary": "西衛尖山腳海岸打造「幸福轉運站」兼具人文意象與自然生態的濱海新亮點 澎湖日報",
       "query": "澎湖",
-      "fetched_at": "2026-12-14T18:10:47+08:00",
+      "fetched_at": "2026-12-14T22:31:56+08:00",
       "extra": {
         "domain": "penghudaily.blogspot.com"
       },
@@ -290,7 +330,7 @@
       "published_at": "2026-12-14T07:15:00+08:00",
       "summary": "【記者莊惠惠報導】隨著聖誕佳節腳步逼近，歡樂氣氛越來越濃，湖西鄉公所將於12月19日（星期六）晚間6點，於公所二樓禮堂舉辦「鄉逢聖誕晚會」，邀請大朋友、小朋友一起來參加聖誕派對，在歡笑與祝福中，共度溫馨又歡樂的聖誕夜！ 湖西鄉公所表示，今年規劃主題有親子走秀、聖誕小禮物分享、聖誕打卡區等精彩活動，由鄉幼的小朋友們會和家人一起精心打扮，穿上充滿聖誕氣息的創意裝扮，化身最閃亮的聖誕主角，在舞台上展現親子間的默契與歡樂！同時鄉公所也準備聖誕小禮物，讓小朋友在歡樂的聖誕夜裡，收下一份暖心祝福，把滿滿的幸福與喜悅帶回家！ 湖西鄉公所歡迎大小朋友一起來湖西過聖誕，讓這個冬夜充滿歡笑與幸福！ 隱私權保護政策 新聞授權規範 Copyright © 澎湖日報 All rights reserved. Designed by 澎湖日報 & 瑋瑜有限公司",
       "query": "rss",
-      "fetched_at": "2026-12-14T18:11:04+08:00",
+      "fetched_at": "2026-12-14T22:32:23+08:00",
       "extra": {
         "domain": "penghudaily.blogspot.com"
       },
@@ -307,7 +347,7 @@
       "published_at": "2026-12-14T07:15:21+08:00",
       "summary": "年末大出清 幸福小站「二手市集」19日登場 全商品買一送一 澎湖日報",
       "query": "澎湖",
-      "fetched_at": "2026-12-14T18:10:47+08:00",
+      "fetched_at": "2026-12-14T22:31:56+08:00",
       "extra": {
         "domain": "penghudaily.blogspot.com"
       },
@@ -326,7 +366,7 @@
       "published_at": "2026-12-14T07:18:00+08:00",
       "summary": "【記者莊惠惠報導】科技鷹眼出擊，守護澎湖海洋資源再添利器！澎湖縣政府農漁局為強化海洋資源保育及打擊非法漁撈，115年度首度導入無人機科技輔助查緝，結合高倍率望遠鏡頭、熱成像設備、探照燈及空中喊話器等科技裝備，從空中加強岸際、潮間帶及周邊海域巡查，提升違規行為查緝效率與蒐證品質。 農漁局長陳高樑表示，傳統海域巡查容易受到地形、視線及環境條件限制，透過無人機輔助，可擴大巡查範圍，掌握岸際及潮間帶狀況，並利用空拍影像蒐集相關事證，搭配空中喊話設備即時宣導與制止違規行為，讓查緝工作更加全面。 今年導入無人機科技執法後，已展現具體成果，透過空拍巡查及蒐證，成功查獲澎湖歷年最大宗盜採馬糞海膽案件，查獲馬糞海膽164顆，顯示科技設備能有效補強傳統巡查量能，為海洋保育及非法採捕查緝提供有力支援。 陳高樑強調，澎湖海域擁有豐富的海洋生態與珍貴漁業資源，馬糞海膽等海洋生物更是自然生態的重要一環，非法採捕不僅影",
       "query": "rss",
-      "fetched_at": "2026-12-14T18:11:04+08:00",
+      "fetched_at": "2026-12-14T22:32:23+08:00",
       "extra": {
         "domain": "penghudaily.blogspot.com"
       },
@@ -346,7 +386,7 @@
       "published_at": "2026-12-14T07:20:21+08:00",
       "summary": "獎不停! 澎湖海事適性教學成果亮眼 獲教育部技高電機電子群績優殊榮 澎湖日報",
       "query": "澎湖",
-      "fetched_at": "2026-12-14T18:10:47+08:00",
+      "fetched_at": "2026-12-14T22:31:56+08:00",
       "extra": {
         "domain": "penghudaily.blogspot.com"
       },
@@ -363,7 +403,7 @@
       "published_at": "2026-12-14T07:20:21+08:00",
       "summary": "白沙國中足球小將征戰嘉義 為夢想全力以赴! 澎湖日報",
       "query": "澎湖",
-      "fetched_at": "2026-12-14T18:10:47+08:00",
+      "fetched_at": "2026-12-14T22:31:56+08:00",
       "extra": {
         "domain": "penghudaily.blogspot.com"
       },
@@ -380,7 +420,7 @@
       "published_at": "2026-12-14T07:20:21+08:00",
       "summary": "當選後服務腳步不停歇! 家康團隊陪伴長輩樂活健康 澎湖日報",
       "query": "澎湖",
-      "fetched_at": "2026-12-14T18:10:47+08:00",
+      "fetched_at": "2026-12-14T22:31:56+08:00",
       "extra": {
         "domain": "penghudaily.blogspot.com"
       },
@@ -399,7 +439,7 @@
       "published_at": "2026-12-14T07:25:00+08:00",
       "summary": "西嶼鄉長李添進，同額競選連任鄉長，將選票補助款全部捐贈西嶼國中小學生當紅包，照顧地方子弟，不言可喻。 李添進同額競選的得票數為3423票，法定補助款每票30元，總共10萬2690元。 統計西嶼國中小學生人數有215人，以每人發給500元計算，總共10萬7500元。自己再貼個幾千元，學生將可在寒假之前領到紅包。 政治人物願意將選舉補助款全部捐給地方，特別是當作莘莘學子的獎勵金，可說是前所未見，李添進可能算是第一人。 正常情況是，很多政治人物會想盡辦法，選前取得大筆政治獻金，充當選舉經費及私房錢，當選後再設法貪污。從來沒聽說過，選後連法定補助款都捨得吐出來的例子。 西嶼地方很小，每個人的行為舉止等各種風評，都逃不過鄉親的法眼。而李添進不僅當了四屆縣議員，同時也是現任鄉長。這次競選連任，同額競選，顯然深孚眾望。 為了感念鄉親支持與厚愛，他這次將選舉補助款統統捐給地方學子，而且選舉政見還相當踏實具",
       "query": "rss",
-      "fetched_at": "2026-12-14T18:11:04+08:00",
+      "fetched_at": "2026-12-14T22:32:23+08:00",
       "extra": {
         "domain": "penghudaily.blogspot.com"
       },
@@ -416,7 +456,7 @@
       "published_at": "2026-12-14T07:55:21+08:00",
       "summary": "台南聖嶽壇與澎湖馬公城隍廟因緣相聚 情誼長存 澎湖日報",
       "query": "澎湖",
-      "fetched_at": "2026-12-14T18:10:47+08:00",
+      "fetched_at": "2026-12-14T22:31:56+08:00",
       "extra": {
         "domain": "penghudaily.blogspot.com"
       },
@@ -433,7 +473,7 @@
       "published_at": "2026-12-14T07:55:21+08:00",
       "summary": "澎湖漁船白腹魚大豐收 引發澎、金兩地漁民糾紛 澎湖日報",
       "query": "澎湖",
-      "fetched_at": "2026-12-14T18:10:47+08:00",
+      "fetched_at": "2026-12-14T22:31:56+08:00",
       "extra": {
         "domain": "penghudaily.blogspot.com"
       },
@@ -452,7 +492,7 @@
       "published_at": "2026-12-14T07:55:21+08:00",
       "summary": "歐中慨關懷望安弱勢 捐助5千元拋磚引玉盼各界伸援手 澎湖日報",
       "query": "澎湖",
-      "fetched_at": "2026-12-14T18:10:47+08:00",
+      "fetched_at": "2026-12-14T22:31:56+08:00",
       "extra": {
         "domain": "penghudaily.blogspot.com"
       },
@@ -469,7 +509,7 @@
       "published_at": "2026-12-14T08:00:00+08:00",
       "summary": "澎湖縣116年上半年役男申請服一般替代役12月15日上午9時起開放線上申請 蕃新聞",
       "query": "澎湖",
-      "fetched_at": "2026-12-14T18:10:47+08:00",
+      "fetched_at": "2026-12-14T22:31:56+08:00",
       "extra": {
         "domain": "n.yam.com"
       },
@@ -488,7 +528,7 @@
       "published_at": "2026-12-14T10:19:42+08:00",
       "summary": "歲末傳遞感恩 澎湖縣府肯定育兒指導及家庭支持服務夥伴！ 澎湖e傳媒",
       "query": "澎湖",
-      "fetched_at": "2026-12-14T18:10:47+08:00",
+      "fetched_at": "2026-12-14T22:31:56+08:00",
       "extra": {
         "domain": "phnes.net"
       },
@@ -507,7 +547,7 @@
       "published_at": "2026-12-14T10:19:42+08:00",
       "summary": "澎管處「116年度赤崁及吉貝碼頭船席位出租案」第2次公告出租！ 澎湖e傳媒",
       "query": "澎湖",
-      "fetched_at": "2026-12-14T18:10:47+08:00",
+      "fetched_at": "2026-12-14T22:31:56+08:00",
       "extra": {
         "domain": "phnes.net"
       },
@@ -528,13 +568,30 @@
       "published_at": "2026-12-14T10:20:07+08:00",
       "summary": "116年上半年役男申請服一般替代役12月15日上午9時起開放線上申請 澎湖e傳媒",
       "query": "澎湖縣政府",
-      "fetched_at": "2026-12-14T18:10:50+08:00",
+      "fetched_at": "2026-12-14T22:31:59+08:00",
       "extra": {
         "domain": "phnes.net"
       },
       "topics": [
         "政策補助"
       ],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "9cf7cf34a36edcac",
+      "source_type": "news",
+      "source_name": "ETtoday星光雲",
+      "title": "周渝民冒雨爬阿里山！台版《藍調時光》澎湖取景「辛苦幕後」曝光",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1vRXE4RmwtbVZ0RDVpNF8yZ2l1WUFYeWpabDBhLWUyVjhNdThQVWVXUnVaNGNXV3V0WkhWVU51LXhKRGRYbUNXZ3h6T3RoZ9IBTEFVX3lxTE42RTkweTJNMHQ1a0tzZmI4a1FaM3M1ajhnUUtKUDB4c09zc0x4b3cxX1lYSUlETXpaajBqSURldndjajBsNzB2N1I2MWE?oc=5",
+      "published_at": "2026-12-14T12:03:00+08:00",
+      "summary": "周渝民冒雨爬阿里山！台版《藍調時光》澎湖取景「辛苦幕後」曝光 ETtoday星光雲",
+      "query": "澎湖",
+      "fetched_at": "2026-12-14T22:31:56+08:00",
+      "extra": {
+        "domain": "star.ettoday.net"
+      },
+      "topics": [],
       "topics_ver": "2026-12-04.v2",
       "evergreen": false
     },
@@ -547,7 +604,7 @@
       "published_at": "2026-12-14T12:14:10+08:00",
       "summary": "澎湖縣政府本屆最後一次主管會報 分享文化資產保存計畫 自由時報",
       "query": "澎湖",
-      "fetched_at": "2026-12-14T18:10:47+08:00",
+      "fetched_at": "2026-12-14T22:31:56+08:00",
       "extra": {
         "domain": "news.ltn.com.tw"
       },
@@ -566,7 +623,7 @@
       "published_at": "2026-12-14T12:17:00+08:00",
       "summary": "澎湖醫院榮獲ACP綠色通道「自主領航獎」 讓生命自主不受離島限制 自由健康網",
       "query": "澎湖",
-      "fetched_at": "2026-12-14T18:10:47+08:00",
+      "fetched_at": "2026-12-14T22:31:56+08:00",
       "extra": {
         "domain": "health.ltn.com.tw"
       },
@@ -585,6 +642,23 @@
       "query": "cna",
       "fetched_at": "2026-12-14T18:11:03+08:00",
       "extra": {},
+      "topics": [],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "bc31544a2e6e4161",
+      "source_type": "news",
+      "source_name": "太報 TaiSounds",
+      "title": "21分制謝幕！BWF推15分新制大馬公開賽登場韓媒憂女單安洗瑩優勢不再| 羽球",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1UdGs4dnJESUd3WTlWZjhaSXBib3JRSG11TVRvVVBpQnBXMGxvYy1ZVVBNLW83Z3FySDNxaWxhb2k0LU9XVGVYSHBDWTI4Z3VmT1BuVnRQSV90ZHNIbUE?oc=5",
+      "published_at": "2026-12-14T14:33:34+08:00",
+      "summary": "21分制謝幕！BWF推15分新制大馬公開賽登場韓媒憂女單安洗瑩優勢不再| 羽球 太報 TaiSounds",
+      "query": "馬公",
+      "fetched_at": "2026-12-14T22:31:57+08:00",
+      "extra": {
+        "domain": "taisounds.com"
+      },
       "topics": [],
       "topics_ver": "2026-12-04.v2",
       "evergreen": false
@@ -617,30 +691,13 @@
       "published_at": "2026-12-14T14:51:31+08:00",
       "summary": "澎湖116年上半年役男線上申請一般替代役12月15日開放 蕃新聞",
       "query": "澎湖",
-      "fetched_at": "2026-12-14T18:10:47+08:00",
+      "fetched_at": "2026-12-14T22:31:56+08:00",
       "extra": {
         "domain": "n.yam.com"
       },
       "topics": [
         "政策補助"
       ],
-      "topics_ver": "2026-12-04.v2",
-      "evergreen": false
-    },
-    {
-      "id": "9cf7cf34a36edcac",
-      "source_type": "news",
-      "source_name": "ETtoday星光雲",
-      "title": "周渝民冒雨爬阿里山！台版《藍調時光》澎湖取景「辛苦幕後」曝光",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1vRXE4RmwtbVZ0RDVpNF8yZ2l1WUFYeWpabDBhLWUyVjhNdThQVWVXUnVaNGNXV3V0WkhWVU51LXhKRGRYbUNXZ3h6T3RoZ9IBTEFVX3lxTE42RTkweTJNMHQ1a0tzZmI4a1FaM3M1ajhnUUtKUDB4c09zc0x4b3cxX1lYSUlETXpaajBqSURldndjajBsNzB2N1I2MWE?oc=5",
-      "published_at": "2026-12-14T15:20:00+08:00",
-      "summary": "周渝民冒雨爬阿里山！台版《藍調時光》澎湖取景「辛苦幕後」曝光 ETtoday星光雲",
-      "query": "澎湖",
-      "fetched_at": "2026-12-14T18:10:47+08:00",
-      "extra": {
-        "domain": "star.ettoday.net"
-      },
-      "topics": [],
       "topics_ver": "2026-12-04.v2",
       "evergreen": false
     },
@@ -653,7 +710,7 @@
       "published_at": "2026-12-14T16:49:36+08:00",
       "summary": "澎湖馬公市家用廚餘機補助 12/15開放登記 自由時報",
       "query": "澎湖",
-      "fetched_at": "2026-12-14T18:10:47+08:00",
+      "fetched_at": "2026-12-14T22:31:56+08:00",
       "extra": {
         "domain": "news.ltn.com.tw"
       },
@@ -672,7 +729,7 @@
       "published_at": "2026-12-14T16:59:21+08:00",
       "summary": "澎湖馬公市家用廚餘機補助12/15開放登記- 股市爆料同學會 CMoney",
       "query": "澎湖",
-      "fetched_at": "2026-12-14T18:10:47+08:00",
+      "fetched_at": "2026-12-14T22:31:56+08:00",
       "extra": {
         "domain": "cmoney.tw"
       },
@@ -691,7 +748,7 @@
       "published_at": "2026-12-14T18:03:43+08:00",
       "summary": "澎湖縣政府舉辦115年育兒指導暨家庭支持服務歲末感恩活動 蕃新聞",
       "query": "澎湖",
-      "fetched_at": "2026-12-14T18:10:47+08:00",
+      "fetched_at": "2026-12-14T22:31:56+08:00",
       "extra": {
         "domain": "n.yam.com"
       },
@@ -700,6 +757,66 @@
       ],
       "topics_ver": "2026-12-04.v2",
       "evergreen": false
+    },
+    {
+      "id": "390d8b5bc4e9b83a",
+      "source_type": "news",
+      "source_name": "LIFE 生活網",
+      "title": "澎湖白沙警結合冬至活動宣導反詐 邀鄉親115年12月11日線上收看微電影",
+      "url": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxNUm9iS3NEUjFaS0xfQXZ0NDhsTVBDaHZUZVZvZ1l2LXI3YXdqc0pBc2FuajZlLW9TcVlWT25zZFQtTnA4YVpua0p4NU1RaFlQYVNROVduSU42akVqM2Q0MHgzX0E3ZEJITWtwMXNESmJ2WU1QYmtHbU9KbWhpLVNpQnY3dWtyMEp5ZDV1U3pOc1I0aUdpOGZMaDNJTHRPdmFfaE1fM0xSZUo4eHJldjVFejJCSlE3clZlYU8yZzY4cnhWby1yOFJESmdBWjh0OVdxSVlyX3BkXzlBcXRienZLdEpaWlZPbFpyek5GQVQybFlnaXRqcU95ZnQ5VzNyWWkydHdOc1h3UFNJMU0yMmRjRW5ZQmR2SjRlaF82OU0xX2FMRWV1Z2FGdmdOVi1xNVRwNlBaU2xlR05oUEg1M3RhX3hyY1ZOS3hzVXpuXzNuSFlsaTlwdXNpcmRn?oc=5",
+      "published_at": "2026-12-14T20:03:27+08:00",
+      "summary": "澎湖白沙警結合冬至活動宣導反詐 邀鄉親115年12月11日線上收看微電影 LIFE 生活網",
+      "query": "澎湖 活動",
+      "fetched_at": "2026-12-14T22:32:01+08:00",
+      "extra": {
+        "domain": "life.tw"
+      },
+      "topics": [],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "c88457fe5df8d860",
+      "source_type": "social",
+      "source_name": "Facebook",
+      "title": "【 #陸上強風特報 】 東北風明顯偏強，14日晚上至15日晚上新北市、桃園市、新竹市、新竹縣、苗栗縣、臺中市、彰化縣、雲林縣、嘉義縣、臺南市、屏東縣、臺東縣(含蘭嶼、綠島)、澎湖縣、連江縣局部地區有平均風6級以上或陣風8級以上發生的機率(黃色燈號)，請注意。 黃色燈號：注意！在戶外請小心因強風造成路樹、不堅固建築或定置物(如鐵皮屋、貨櫃及電線桿等)脫落或掉落；戶外工作者請注意安全；加強牢固戶外物品；行車減速慢行，留意大眾運輸延誤訊息。 有效時間：2026/12/15 23:00:00 陸上強風區域 【黃色燈號】 新北市、桃園市、新竹市、新竹縣、苗栗縣、臺中市、彰化縣、雲林縣、嘉義縣、臺南市、屏東縣、臺東縣、澎湖縣、連江縣。 陸上強風特報產品說明文件(pdf)： https://gov.tw/D8p 📣 更多資訊詳見本署官網 👉 https://www.cwa.gov.tw/ 更新時間：2026/12/14 22:24:33",
+      "url": "https://news.google.com/rss/articles/CBMi7AdBVV95cUxNdEd4dnRNenowSlpEbjhoOWdDM0VGSnVpQUJtZnlkSGlIWGc0Zy1yS3JWdWlwTmdaNjdack1tZ1dPNmhjY09XSjd5QWlqQkNpbFFFa1hwVmxaUGxWZ21pOGVqblNIYkxfMkQ1SkhEZlZRS2NpYVBldFkwX0s3b1BOMnhndFVJOFJSYnpNT2tjQTdOM243TEVEYWJkYXlQTkU0c0NITVUwbFgzOWlsaUFRdmRCbmxycGNGcjVVU25ybDNZXzBrMUMyRV9GNFRJc29FSVEtQ1RGeWo5V1dibWVScmJhWnpYeGl2Z2I0OFBMWFM5YU1OcDIxTlZKYUx0azZSSUZyN3BEZERwendKb0pCR1BVYkEzV2tDclU5bHh3SDFXYlc1RGF3cDVlNTBwRDlCOEl4TnVWejdiSldWZ3poQTBTTElGYlpsclZLWVROeEtrUlBpdXNNTVEycVI4OS1QSVdfb2x4OFdWOHBVSnNpZHdaVVZTQWVVWjk3U2FZQ0ZSX0Y0NF9XYl9ja2k3VjZYdHpiVl8tT0p3RkdkUklxc1Q2ZlRocV8wVk54MXJRSWtHX0dtV1NZdlhwYmFHbWx5SzdCMTVheG04X09TZDVTSmZVNjc0ck5HSE5KN2g5Zm10MkJUT2dGRHpEQnpQSVNHaDNwVXgxYkp6TTlUelMycnNERmRuNmtER0lrQzdfbnNFbUphWmZIVEVzaFktOFdkLXNpcmd2MVc5cXFEVWRMYm5mcnFLSjNpUERYSEl1am81SGZFel8zN2YxZ0l0b1E0blNtNVIxTmtnTEx4Sm14UWpjT0ltQ1hlR1ZUdDNhZ0E5SEtSSjhXa2pOQUVRc1FuamtXNC10VmhPZjB5Q05Fekd6TUZvZDZIbzJHNU5JajhMRWgxM0Y0Z0VQOWJvRWZ5Z2hDdGFWUUZhanoycDNvaXpMYmtEdnBjcWN2bGtJcDR0WE5LNERWb180WVFsUE5UWHh2WUxkQ2NXNjkyT21sODVUNDQ2NlRpMElScHNKWFVVWmhWNk1jaGk2MzBCdW5aS09pUHBXRUQ3VmowVFJ4Y0ZhX1R4SmpwSEN2RDl2X0hMMHB5bVg0TFM2NkphSllHcEZZQi1EeTdNOGJOXy1XMHRUUjdaU193WTlLV0dtT0lMQjhUUXltM0dHbGx3ODRpM09va2JvT3BITEdfcV93d3JITmlKUERoS1BnZFZJaDFuQ3lZRWg5YTBSNHdZWnVPYzJSdWc1djdoUUtpN294ZDVVZkRWTzM1b0xSVE1xQ2Vqam5CdHhZV3pPNUJocHZ5Q1Z2akp1Q3ZZZjlxbzQwbkxZSi1zRkFQb3BnYw?oc=5",
+      "published_at": "2026-12-14T22:24:37+08:00",
+      "summary": "【 #陸上強風特報 】 東北風明顯偏強，14日晚上至15日晚上新北市、桃園市、新竹市、新竹縣、苗栗縣、臺中市、彰化縣、雲林縣、嘉義縣、臺南市、屏東縣、臺東縣(含蘭嶼、綠島)、澎湖縣、連江縣局部地區有平均風6級以上或陣風8級以上發生的機率(黃色燈號)，請注意。 黃色燈號：注意！在戶外請小心因強風造成路樹、不堅固建築或定置物(如鐵皮屋、貨櫃及電線桿等)脫落或掉落；戶外工作者請注意安全；加強牢固戶外物品；行車減速慢行，留意大眾運輸延誤訊息。 有效時間：2026/12/15 23:00:00 陸上強風區域 【黃色燈號】 新北市、桃園市、新竹市、新竹縣、苗栗縣、臺中市、彰化縣、雲林縣、嘉義縣、臺南市、屏東縣、臺東縣、澎湖縣、連江縣。 陸上強風特報產品說明文件(pdf)： https://gov.tw/D8p 📣 更多資訊詳見本署官網 👉 https://www.cwa.gov.tw/ 更新時間：20",
+      "query": "澎湖",
+      "fetched_at": "2026-12-14T22:31:56+08:00",
+      "extra": {
+        "domain": "facebook.com"
+      },
+      "topics": [
+        "氣候季節"
+      ],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "15ce3417ef061448",
+      "source_type": "video",
+      "source_name": "ale12781276",
+      "title": "澎湖旅遊",
+      "url": "https://www.youtube.com/watch?v=Wt2-UoQvcrs",
+      "published_at": "2026-12-14T22:16:29+08:00",
+      "summary": "",
+      "query": "澎湖 旅遊",
+      "fetched_at": "2026-12-14T22:31:32+08:00",
+      "extra": {
+        "video_id": "Wt2-UoQvcrs",
+        "views_text": "觀看次數：27次",
+        "published_text": "15 分鐘前",
+        "length": "4:02",
+        "duration": 242,
+        "views": 27
+      },
+      "topics": [
+        "景點地景"
+      ],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": true
     }
   ]
 }
