@@ -1,9 +1,9 @@
 {
   "date": "2026-12-13",
   "coverage": "live",
-  "generated_at": "2026-12-13T21:55:10+08:00",
+  "generated_at": "2026-12-14T18:24:13+08:00",
   "counts": {
-    "news": 22,
+    "news": 29,
     "video": 1
   },
   "items": [
@@ -32,8 +32,8 @@
       "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxOS1FsQnFrdVlHZlkwNHdCRWh5b011X05sMnhXc2o1bnFiOXRMc0VoNjBRWENuMC11RUFoYmc3SU5lckpZQkRVQU91aWgxNXdxUk5iVklZdExSd3pOMDBlby1Bdl9sVnh5RkhnUl9nMEdzQzVWdjJsRXpRZ0pyS3RmSWVHS1dKRTV5V3lFb1hJVFlDbFhmN1JOUkhKTG9nc1RoNV9GbWpPcEw2dWFUaHNhek5GRmxRNlZsRmZBQUMtWnhUTTRpMDJJU0NPQWNFM0hzdjNCQUtUTWprendvaDM0M3ZkZXhyUUJMZTBpQ19GdHI3NkxCN2xlbkdQSWlhQjhsaGlYZVNzWERuMV9pWnN2Q0FoeWNURmpOcDhLUUh0Yw?oc=5",
       "published_at": "2026-12-13T00:05:08+08:00",
       "summary": "臉書購物別亂點 望安警教長者識破網拍詐騙 澎湖e傳媒",
-      "query": "澎湖",
-      "fetched_at": "2026-12-13T21:37:51+08:00",
+      "query": "望安",
+      "fetched_at": "2026-12-14T18:11:00+08:00",
       "extra": {
         "domain": "phnes.net"
       },
@@ -152,6 +152,57 @@
       "evergreen": false
     },
     {
+      "id": "41424dbacb2f6874",
+      "source_type": "news",
+      "source_name": "澎湖日報",
+      "title": "白沙鄉推動本土語言傳承 「祖孫闖關趣」促進世代共學",
+      "url": "https://penghudaily.blogspot.com/2026/12/blog-post_595.html",
+      "published_at": "2026-12-13T07:06:00+08:00",
+      "summary": "【記者張小瑜報導】為推廣本土語言、促進跨世代交流，白沙鄉立圖書館配合「115年教育部本土語言推廣計畫」，12日上午在赤崁活動中心舉辦「祖孫闖關趣」活動，透過趣味闖關、傳統童玩及在地文化介紹，邀請祖孫與親子共同參與，讓長輩與孩子在遊戲互動中自然開口說閩南語，感受本土語言的趣味與魅力。 活動在志工熱情帶動唱跳中揭開序幕，現場氣氛熱鬧歡樂。主辦單位精心規劃多項特色關卡，其中「白沙好物大聲公」帶領參與者認識澎湖農特產，以及硓𥑮石、大目船等在地特色文物，讓大小朋友在闖關過程中認識家鄉文化，增進對地方歷史與生活特色的了解。 此外，活動也安排舞獅打鼓、踩高蹺等古早童玩挑戰，讓孩子體驗傳統民俗遊戲，也讓長輩重溫兒時記憶。祖孫攜手闖關、彼此合作，在歡笑與互動中學習閩南語、重溫古早囡仔歌，讓母語不再只是課堂上的學習內容，而是融入日常生活的自然交流。 白沙鄉長宋萬富表示，語言是文化傳承的重要根基，期盼透過寓教於",
+      "query": "rss",
+      "fetched_at": "2026-12-14T18:11:04+08:00",
+      "extra": {
+        "domain": "penghudaily.blogspot.com"
+      },
+      "topics": [],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "df0d6712f0eceb63",
+      "source_type": "news",
+      "source_name": "澎湖日報",
+      "title": "赤馬社區關懷據點第四季慶生 自助餐飄香長者共享幸福時光",
+      "url": "https://penghudaily.blogspot.com/2026/12/blog-post_919.html",
+      "published_at": "2026-12-13T07:07:00+08:00",
+      "summary": "【記者莊惠惠報導】西嶼鄉赤馬社區關懷據點12日舉辦第四季慶生活動，邀請社區長輩及鄉親齊聚一堂，透過溫馨慶生與豐盛自助餐（Buffet），讓大家在享用美食、話家常的歡樂氣氛中，共同為壽星獻上生日祝福，感受社區大家庭的溫暖與幸福。 活動現場準備豐盛餐點，讓長輩們享用美食之餘，也有機會與鄰里朋友交流互動，分享生活點滴。大家相聚用餐、彼此祝福，現場氣氛熱絡，充分展現社區關懷據點促進長者交流、增進鄰里情誼的服務精神。 西嶼鄉長李添進特別感謝赤馬社區全體志工，肯定大家長期投入社區服務、不求回報的奉獻精神。他表示，因為有志工們的熱心參與，讓社區關懷據點不只是長輩日常相聚的場所，更成為傳遞關懷、促進交流及分享幸福的重要空間。 一場活動能夠順利舉辦，背後少不了志工夥伴的辛勤付出。從前期籌備、餐點準備到活動現場服務，志工們分工合作、細心照料每個環節，以熱情與行動陪伴長輩，讓每位參與者都能感受到貼心關懷。 與會",
+      "query": "rss",
+      "fetched_at": "2026-12-14T18:11:04+08:00",
+      "extra": {
+        "domain": "penghudaily.blogspot.com"
+      },
+      "topics": [],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "cbc6337df1279d35",
+      "source_type": "news",
+      "source_name": "澎湖日報",
+      "title": "凌晨麥當勞街頭暴力! 互瞄一眼4打2",
+      "url": "https://penghudaily.blogspot.com/2026/12/42.html",
+      "published_at": "2026-12-13T07:08:00+08:00",
+      "summary": "【記者鄭家瑜報導】澎湖最熱鬧的中正商圈12日凌晨不平靜，8大行業聚集的麥當勞大樓，2派酒客準備離去時，只因相互瞄一眼爆發口角衝突，進而上演全武行，4打2當街追逐，1人受傷送醫。馬公警分局據報，出動快打部隊控制場面，陸續將6名涉案嫌疑人查緝到案。 馬公警分局調查指出，凌晨獲報，馬公市中正路發生疑似聚眾鬥毆案件，立即啟動快打機制，會同偵查隊迅速控制現場。經查，雙方因口角引發肢體衝突，造成1名男子受傷送醫，無生命危險。警方迅速掌握涉案人員身分，將涉案人員全數查緝到案，全案依法從嚴究辦。 據了解，參加圍毆大亂鬥共有6人，分為4人、2人兩派人馬，雙方並不認識，只因互看不順眼，先是爆發口角衝突，進而演變成大亂鬥全武行，引發鄰近住戶及過往人車側目報警。 馬公分局強調，警方對街頭暴力及聚眾鬥毆行為絕對零容忍，凡破壞社會秩序、危害民眾安全者，必定強勢執法、依法嚴辦，絕不寬貸！ ▲馬公街頭大亂鬥，警方將6人查",
+      "query": "rss",
+      "fetched_at": "2026-12-14T18:11:04+08:00",
+      "extra": {
+        "domain": "penghudaily.blogspot.com"
+      },
+      "topics": [],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
       "id": "6062b72c75083051",
       "source_type": "news",
       "source_name": "澎湖日報",
@@ -161,6 +212,23 @@
       "summary": "赤馬社區關懷據點第四季慶生 自助餐飄香長者共享幸福時光 澎湖日報",
       "query": "澎湖",
       "fetched_at": "2026-12-13T21:37:51+08:00",
+      "extra": {
+        "domain": "penghudaily.blogspot.com"
+      },
+      "topics": [],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "452b3aa27855ea58",
+      "source_type": "news",
+      "source_name": "澎湖日報",
+      "title": "撿到COACH皮夾竟私吞、澎湖男遭判罰8,000元",
+      "url": "https://penghudaily.blogspot.com/2026/12/coach8000.html",
+      "published_at": "2026-12-13T07:10:00+08:00",
+      "summary": "【記者李復源報導】澎湖日前發生一起侵占遺失物案件！黃姓男子經過馬公市某路段時，發現地上有一個COACH黑色皮夾，竟起貪念將皮夾據為己有，不僅取走裡面的1,900元現金，還將失主的身分證、駕照、健保卡及信用卡等證件丟進公共廁所水溝。 怎料，失主皮夾內竟有一個AirTag定位追蹤器，事後並透過定位器成功找到黃男並報警處理，澎湖地方法院審理後，依侵占遺失物罪判處黃男罰金8,000元。 據了解，黃男於115年8月27日下午，徒步行經馬公市某路段時，發現徐姓民眾遺失在地上的COACH黑色皮夾，皮夾內有現金1,900元及身分證、汽車駕照、機車駕照、健保卡、信用卡各1張。 黃男拾獲皮夾後，並未交由警方處理，反而直接將皮夾帶離現場，隨即取出裡面的1,900元現金，再將黑色皮夾藏放於手提包內，其他證件丟棄在馬公某處公廁旁的水溝內。 徐姓失主發現皮夾遺失後，立即利用皮夾內的AirTag定位器追蹤位置，進而找到",
+      "query": "rss",
+      "fetched_at": "2026-12-14T18:11:04+08:00",
       "extra": {
         "domain": "penghudaily.blogspot.com"
       },
@@ -228,7 +296,7 @@
       "published_at": "2026-12-13T07:12:16+08:00",
       "summary": "地板滾球串聯澎湖社區 首屆聯誼賽促進跨世代交 澎湖日報",
       "query": "澎湖",
-      "fetched_at": "2026-12-13T21:37:51+08:00",
+      "fetched_at": "2026-12-14T18:10:47+08:00",
       "extra": {
         "domain": "penghudaily.blogspot.com"
       },
@@ -262,7 +330,7 @@
       "published_at": "2026-12-13T07:16:11+08:00",
       "summary": "澎湖囝仔跨海AI 澎湖海事勇奪全國第 2 名「人氣獎」 澎湖日報",
       "query": "澎湖",
-      "fetched_at": "2026-12-13T21:37:51+08:00",
+      "fetched_at": "2026-12-14T18:10:47+08:00",
       "extra": {
         "domain": "penghudaily.blogspot.com"
       },
@@ -290,6 +358,25 @@
       "evergreen": false
     },
     {
+      "id": "70fb311cd82540cb",
+      "source_type": "news",
+      "source_name": "蕃新聞",
+      "title": "2027春節連假2月4日起 高鐵1月5日預售 離島機票與澎湖輪已開訂",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1QbzVJRUpWeDRBcXVkQl9pYVF5V09RaXBVTGlnYlMzSGRzNEZJLWhpckV2VVRXREJYOEQ1cm4wRk1CZVRDYUNtaTRnaUE0SElBdEE?oc=5",
+      "published_at": "2026-12-13T11:40:36+08:00",
+      "summary": "2027春節連假2月4日起 高鐵1月5日預售 離島機票與澎湖輪已開訂 蕃新聞",
+      "query": "澎湖 航班",
+      "fetched_at": "2026-12-14T18:10:55+08:00",
+      "extra": {
+        "domain": "n.yam.com"
+      },
+      "topics": [
+        "節慶活動"
+      ],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
       "id": "897b8459996640c2",
       "source_type": "news",
       "source_name": "華視新聞網",
@@ -298,7 +385,7 @@
       "published_at": "2026-12-13T18:50:00+08:00",
       "summary": "觀光署搭上台劇話題推澎湖宣傳片放送美景- 綜合 華視新聞網",
       "query": "澎湖",
-      "fetched_at": "2026-12-13T21:37:51+08:00",
+      "fetched_at": "2026-12-14T18:10:47+08:00",
       "extra": {
         "domain": "news.cts.com.tw"
       },
@@ -331,10 +418,10 @@
       "source_name": "華視新聞",
       "title": "觀光署搭上台劇話題 推澎湖宣傳片放送美景",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9BaVd4ZXdCUUtuYm41T1VRTzB0RXptYW13TEpzVDJybERZNnNNb3lPS2ZtZ0FRLWd6cHJiTWJqeXB4eFV0c1JLS2xBeWlOdXdzbmtiekNB?oc=5",
-      "published_at": "2026-12-13T19:09:56+08:00",
+      "published_at": "2026-12-13T19:27:37+08:00",
       "summary": "觀光署搭上台劇話題 推澎湖宣傳片放送美景 | 華視新聞 LINE TODAY",
       "query": "澎湖",
-      "fetched_at": "2026-12-13T21:37:51+08:00",
+      "fetched_at": "2026-12-14T18:10:47+08:00",
       "extra": {
         "domain": "today.line.me",
         "aggregator": "LINE TODAY",
@@ -355,7 +442,7 @@
       "published_at": "2026-12-13T19:29:52+08:00",
       "summary": "澎湖漁船白腹魚大豐收 引發澎湖、金門兩地漁民糾紛 自由時報",
       "query": "澎湖",
-      "fetched_at": "2026-12-13T21:37:51+08:00",
+      "fetched_at": "2026-12-14T18:10:47+08:00",
       "extra": {
         "domain": "news.ltn.com.tw"
       },
@@ -374,13 +461,32 @@
       "published_at": "2026-12-13T19:49:11+08:00",
       "summary": "澎湖漁船白腹魚大豐收引發澎湖、金門兩地漁民糾紛- 股市爆料同學會 CMoney",
       "query": "澎湖",
-      "fetched_at": "2026-12-13T21:37:51+08:00",
+      "fetched_at": "2026-12-14T18:10:47+08:00",
       "extra": {
         "domain": "cmoney.tw"
       },
       "topics": [
         "海上活動"
       ],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "2b748648b4ffb09b",
+      "source_type": "news",
+      "source_name": "鏡新聞",
+      "title": "酒後看一眼「氣炸」 街頭上演「拳武行」1／澎湖鬧區爆全武行 疑「互看不順眼」追逐4打2",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9kdmRhbjZnTmZOUjNrNEd3c05PSjVWbzVCMnZtNGU0OHBPRHUtemFBWHdaa3lNaTQ1VXh4c21kNmM1ZUIxOHNjWUFSU3V6NGI2UzZUN0NB?oc=5",
+      "published_at": "2026-12-13T19:54:18+08:00",
+      "summary": "酒後看一眼「氣炸」 街頭上演「拳武行」1／澎湖鬧區爆全武行 疑「互看不順眼」追逐4打2 | 鏡新聞 LINE TODAY",
+      "query": "澎湖",
+      "fetched_at": "2026-12-14T18:10:47+08:00",
+      "extra": {
+        "domain": "today.line.me",
+        "aggregator": "LINE TODAY",
+        "outlet": "鏡新聞"
+      },
+      "topics": [],
       "topics_ver": "2026-12-04.v2",
       "evergreen": false
     },
@@ -393,9 +499,26 @@
       "published_at": "2026-12-13T20:56:48+08:00",
       "summary": "悲傷的豐收！澎湖近百噸大船，到金門漁場搶魚，留下「幽靈漁網」，誰來守護近岸漁場？ 上下游",
       "query": "澎湖",
-      "fetched_at": "2026-12-13T21:37:51+08:00",
+      "fetched_at": "2026-12-14T18:10:47+08:00",
       "extra": {
         "domain": "newsmarket.com.tw"
+      },
+      "topics": [],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "cd2ef809c2ddb9e8",
+      "source_type": "news",
+      "source_name": "澎湖e傳媒",
+      "title": "澎湖縣青溪新文藝學會115年會員聯展",
+      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQR0c0X2s4VjQ0dDFodnE3OFAxaEtBamw2UEFqNjMzWS1FeEZrWWlWeW5JUG9RNno1WkpxTmdvei1yYUJkZVdCSDNIRzRXQ2hUYkM0R2E5OFE4cGxDdzRWN282ejNRU205emlwQjJXSkVpWmF5VVNtZFIySl9aMzlaeVRWdnBFOE15ZE1ZdGdDRG1SMGpfU3RBdDNQRVA1ZXYtNzk3LTBGR0NKeTc1eGRtWjNzMTdpdmozQk4tNUdRbHpnVmRLYlJ1enJMMXVWRE9GSUhBV0dYUWhyQ0dYcm1EbHBLX3JEMUlaNGxhajhZUmRxdjdwc05LdUYxRQ?oc=5",
+      "published_at": "2026-12-13T22:27:59+08:00",
+      "summary": "澎湖縣青溪新文藝學會115年會員聯展 澎湖e傳媒",
+      "query": "澎湖縣政府",
+      "fetched_at": "2026-12-14T18:10:50+08:00",
+      "extra": {
+        "domain": "phnes.net"
       },
       "topics": [],
       "topics_ver": "2026-12-04.v2",
