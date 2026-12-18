@@ -1,0 +1,440 @@
+{
+  "date": "2026-12-18",
+  "coverage": "live",
+  "generated_at": "2026-12-18T10:00:13+08:00",
+  "counts": {
+    "news": 22,
+    "social": 2
+  },
+  "items": [
+    {
+      "id": "71cb6213acda0b95",
+      "source_type": "news",
+      "source_name": "UDN",
+      "title": "陳振中縣府首波名單公布 澎湖小內閣藏棒球國手",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1uTVZfeEg2Um9RbDZZLVFLRlFJRnJTZHlVUFRDWlhTXzN4dDRVVm9zdVNFdEx4Vmt4M0FYWUdhVi12a0xHOFZsS1N1N3BrT1AzQUtF0gFYQVVfeXFMT01MVzBVMlQtTS1yNmtwc1Ytc21SS01qaVhGcVY2andKRXlnSGpsZXJxUWlpOGhldGtFUnBLclZ1ZzJjWFF3YnZUbVVyZlhtNk1PZ21WZDQ1Yw?oc=5",
+      "published_at": "2026-12-18T00:00:00+08:00",
+      "summary": "陳振中縣府首波名單公布 澎湖小內閣藏棒球國手 UDN",
+      "query": "澎湖",
+      "fetched_at": "2026-12-18T09:42:30+08:00",
+      "extra": {
+        "domain": "udn.com"
+      },
+      "topics": [
+        "政策補助"
+      ],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "5eb71d692abf2900",
+      "source_type": "news",
+      "source_name": "澎湖e傳媒",
+      "title": "刑事局破獲外籍車手集團 溯源瓦解犯罪機車供應網絡",
+      "url": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxOWDR6ZElfVEMxNmFSckphN2tYVzZ6dDZySDFrWk1YV01HMWszZDQzTG9JMDFWZUQxZGZvVlhGcklVV2RCeGc3bkVhRkh4SURVbWtuSjJLM3ZvTDdxNzcwUUJ3MXdWaVhFZzBLdmNnY1hEcWhYUUEzYVR1U2xHZlFPbEZjQ3hTMEdMRE9GWFVQWjMtcGRiMjc4SlA3M01uMTQ3N0JuRkIyV3FyVC1kMHd0VG1ZemtQb0JOTDlCTFowdWxVYkFZTXRldGhvYXd4Mjh3NERyNTdyS1NoQXhITDZEWlhtcGRzdV9TMkpHWmttOGVORUllTVhidmhSWnFJXzZwNmVJMUhqQzl0dmdlOWs2a0NuZ3JlNXZnQ29rVERtZzY5UmdfTTZDOC16dU5JVFJaS0dyaENxaG5qNnBfc3F6UjBUYw?oc=5",
+      "published_at": "2026-12-18T00:04:54+08:00",
+      "summary": "刑事局破獲外籍車手集團 溯源瓦解犯罪機車供應網絡 澎湖e傳媒",
+      "query": "澎湖",
+      "fetched_at": "2026-12-18T09:42:30+08:00",
+      "extra": {
+        "domain": "phnes.net"
+      },
+      "topics": [],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "7e9e37d6c99e118f",
+      "source_type": "news",
+      "source_name": "澎湖e傳媒",
+      "title": "竹灣警社區宣導高齡交安與換照新制",
+      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOemVKTGVRV0ZWNkVHVzgyX0FTT0doam9qOXZEU2xfMjY4Qm90VTdoQzg4R2JtaXV2aUhhazMyUnAzTExEVUJBT29RemlFTnNmQndaVXhwNVJPU3RjZ05QUDd2NGlVZGhnQ0RoVFZ2R3lBOHhzcUpHWjVHeEpQYVlicnl5OURZYUQ5bTFFcDIwTXJOdnFTTFhfM2Y4YURiUG84YmpRV3FxMzFRZk1CeUVfOVM0UTN6YkgxZmZqLW03czE5ZDFtdDdUNzI2Z1lidTNqRG9UTzZhZHBLR0xYeUlKSHFEYWtHSmd6MERrVmt1M1ZsSzZmX0FvRjhB?oc=5",
+      "published_at": "2026-12-18T00:04:54+08:00",
+      "summary": "竹灣警社區宣導高齡交安與換照新制 澎湖e傳媒",
+      "query": "澎湖",
+      "fetched_at": "2026-12-18T09:42:30+08:00",
+      "extra": {
+        "domain": "phnes.net"
+      },
+      "topics": [],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "701d36406fd9247e",
+      "source_type": "news",
+      "source_name": "澎湖日報",
+      "title": "分析自來水碳排程度分析自來水 第一海淡廠輔導落實永續水資源與氣候行動",
+      "url": "https://penghudaily.blogspot.com/2026/12/blog-post_589.html",
+      "published_at": "2026-12-18T03:30:34+08:00",
+      "summary": "【本報訊】澎湖縣四面環海、降雨量少，水龍頭流出清澈自來水，大多數仰賴海水淡化廠將鹹澀海水轉化而來。然而，海水淡化耗費大量電力驅動高壓設備，碳排放不容小覷。為呼應我國2050淨零排放目標，實踐地方永續發展，環保局特別前往「馬公第一海水淡化廠」現場輔導，協助廠區建立溫室氣體盤查機制，從供水源頭替菊島把關碳排量，讓永續理念落實在每一滴民生用水中。 經由系統化數據蒐集與計算，把廠區在生產自來水過程中的主要排源與量進行分析，了解究竟花費多少電、耗費多少燃料，精準換算成二氧化碳當量。唯有先看清楚「碳排在哪裡、排放多少」，才能對症下藥，找出最耗能環節與優化可行性，是邁向淨零轉型澎湖有密不可分關係，海淡廠維繫離島民生與觀光命脈關鍵基礎設施，更是未來推動低碳轉型重要場域。 輔導行動呼應SDG6永續水資源及SDG13氣候行動，公、私部門跨單位協力，展現離島基礎設施兼顧穩定供水與環境永續的決心。 環保局也提醒鄉",
+      "query": "rss",
+      "fetched_at": "2026-12-18T09:42:46+08:00",
+      "extra": {
+        "domain": "penghudaily.blogspot.com"
+      },
+      "topics": [],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "0b317f39b59c5492",
+      "source_type": "news",
+      "source_name": "中時新聞網",
+      "title": "澎湖 陳振中公布縣府人事 花火節照辦",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5NbHFEUnZpaGlwWE1DSXB1ZWhZNVlvRDhXSTRtWDF4eVNVSGphdnlZNUJleE5RZi1XQVg5bzcyVkpFMjVfNnFEdFhKWXVBVk53N1Z0NFdORG4tMEgzZ2oxVjM4VWRRSF9YMzVJ?oc=5",
+      "published_at": "2026-12-18T04:10:00+08:00",
+      "summary": "澎湖 陳振中公布縣府人事 花火節照辦 中時新聞網",
+      "query": "澎湖",
+      "fetched_at": "2026-12-18T09:42:30+08:00",
+      "extra": {
+        "domain": "chinatimes.com"
+      },
+      "topics": [
+        "節慶活動",
+        "政策補助"
+      ],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "3b0e3868b8642d30",
+      "source_type": "news",
+      "source_name": "ETtoday星光雲",
+      "title": "獨／鍾欣凌《藍調》澎湖腔神還原 在地腔入魂關鍵曝光",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFAzUVNRc2E3RHdHYjVXVkZ4c19ZdVh5OUdvcHcwTzZVSmdoUDBNNU0zR0JDWjhQSVdteHktX1Q0RTNMclN6dUZkOVlSYjRRUdIBTEFVX3lxTE1GOWRVamxQdjRESmxtTkFsUm9RUDJ1SmxncFNYNE5uOE05OExRRUdraU5wY3RQOGdMMjFrQUxwSFdQNFgxQkR2NnZXZ3E?oc=5",
+      "published_at": "2026-12-18T07:00:00+08:00",
+      "summary": "獨／鍾欣凌《藍調》澎湖腔神還原 在地腔入魂關鍵曝光 ETtoday星光雲",
+      "query": "澎湖",
+      "fetched_at": "2026-12-18T09:42:30+08:00",
+      "extra": {
+        "domain": "star.ettoday.net"
+      },
+      "topics": [],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "d02557c0fc6c1a6d",
+      "source_type": "news",
+      "source_name": "澎湖日報",
+      "title": "銀髮族平安指南！防詐不交驗證碼、行車依規定轉彎",
+      "url": "https://penghudaily.blogspot.com/2026/12/blog-post_18.html",
+      "published_at": "2026-12-18T07:00:00+08:00",
+      "summary": "【本報訊】 為提升社區長者防詐意識及交通安全觀念，馬公分局沙港派出所員警日前深入社區，利用社區集會時機向長輩進行犯罪預防及交通安全宣導，提醒長者提高警覺，守護自身財產與行車安全。警方特別提醒，「驗證碼」及「收款碼」均涉及個人身分驗證及金融交易，切勿隨意提供或傳送給陌生人，以免遭詐騙集團利用，造成財產損失，甚至淪為詐騙工具。 交通安全方面，警方提醒，縣道204線與縣道201線岔路口新增興仁圓環科技執法設備，駕駛人行經該路段應遵守交通號誌及標線，避免闖紅燈、超速等違規行為；轉彎時應提早依規定駛入內、外側車道，並依號誌指示行駛，確保行車安全。馬公分局表示，防詐及交通安全都需要從日常生活做起，期盼透過持續深入社區宣導，讓長者建立正確識詐觀念及用路習慣，共同營造安全、友善的生活環境。 隱私權保護政策 新聞授權規範 Copyright © 澎湖日報 All rights reserved. Desig",
+      "query": "rss",
+      "fetched_at": "2026-12-18T09:42:46+08:00",
+      "extra": {
+        "domain": "penghudaily.blogspot.com"
+      },
+      "topics": [],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "f1559bbfb79ba27d",
+      "source_type": "news",
+      "source_name": "澎湖日報",
+      "title": "馬公市光榮地區受理第十次土地標售 預計本(115)年12月22日開標作業",
+      "url": "https://penghudaily.blogspot.com/2026/12/1151222.html",
+      "published_at": "2026-12-18T07:01:00+08:00",
+      "summary": "【本報訊】 縣府財政處表示，本次標售之土地為馬公都市計畫之公五、公六地區區段徵收區段徵收範圍內可建築之住宅區用地，坐落民族路、三多路及四維路之交會處，多數面積約45坪至70坪，買賣、建屋皆無需農變建資格，基地多數面臨8米道路、毗鄰2公頃大公園且近市區，周邊還有文光國小、文光國中，商場林立，附近交通網絡、生活機能良好，不管是置產或自住都是很不錯的選擇。 另外，縣府這次標售仍保留貸款機制，以滿足有意入主本開發區的鄉親，歡迎有興趣的鄉親自即日起可至縣府財政處(第三棟一樓)索取投標須知、投標單等相關表件，亦可至縣府區段徵收專區網站（https://www.asia-survey.com.tw/penghu/home.php）下載使用。 縣府財政處提醒，請投標人將投標文件於115年12月22日上午9時前寄達「澎湖郵政第45號信箱」，親送本府恕不受理。 如有投標相關問題，可撥打(06)9274400轉",
+      "query": "rss",
+      "fetched_at": "2026-12-18T09:42:46+08:00",
+      "extra": {
+        "domain": "penghudaily.blogspot.com"
+      },
+      "topics": [],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "9f9ea675ea0fd8d4",
+      "source_type": "news",
+      "source_name": "澎湖日報",
+      "title": "國旅補助活動邁入最後一個月 提醒業者提早送件申請核銷",
+      "url": "https://penghudaily.blogspot.com/2026/12/blog-post_180.html",
+      "published_at": "2026-12-18T07:03:00+08:00",
+      "summary": "【本報訊】 「交通部觀光署115年平日國旅獎助方案」活動延長至115年12月31日或經費用罄為止，澎湖縣政府至今已向中央申請4次補助款，共獲得8750萬元獎助經費，至今本縣旅宿業者已於網站登錄核銷金額約6000萬元，惟實際送紙本文件至本府請款約4400萬元，提醒旅宿業者，活動結束後7日系統將關閉核銷功能，記得要將國旅補助系統產出之核銷紙本送件至縣府側門國旅補助核銷收件處才算正式送件請\\款。此外，仍有業者於國旅補助系統登錄核銷金額但未送件至本府，請業者掌握時效。 隱私權保護政策 新聞授權規範 Copyright © 澎湖日報 All rights reserved. Designed by 澎湖日報 & 瑋瑜有限公司",
+      "query": "rss",
+      "fetched_at": "2026-12-18T09:42:46+08:00",
+      "extra": {
+        "domain": "penghudaily.blogspot.com"
+      },
+      "topics": [
+        "政策補助"
+      ],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "6732c5b43b5cbd29",
+      "source_type": "news",
+      "source_name": "澎湖日報",
+      "title": "新竹市澎湖同鄉會大會 現場嘉賓雲集",
+      "url": "https://penghudaily.blogspot.com/2026/12/blog-post_619.html",
+      "published_at": "2026-12-18T07:05:00+08:00",
+      "summary": "【記者嚴光澎報導】新竹市澎湖同鄉會第十屆第二次會員大會，12月12日在新竹縣竹北市竹北春耕餐廳隆重舉行，由理事長郭龍章主持，現場席開十桌，營造出「鄉 親回家歡聚」的溫暖氣氛，場面熱鬧溫馨。 現場嘉賓雲集，台灣澎湖同鄉總會理事長王順源、台北市澎湖同鄉會理事黃淑蕊、桃園市澎湖同鄉會理事長張春英、宜蘭縣澎湖同鄉會理事長王董麗玉、嘉義市澎湖同鄉會理事長洪彩雲、台南市澎湖同鄉會輔導理事長陳銘揮、高雄市澎湖同鄉會副理事長張庭瑋、屏東縣澎湖同鄉會秘書長王秀麗，以及高雄市西瀛同鄉會與旅台各同鄉會理監事代表等出席者踴躍。 郭龍章理事長致詞表示，新竹市澎湖同鄉會自民國96年9月9日正式核准立案成立以來，歷經顏瑛麟創會會長及陳順泰、賈澎亭、莊志輝、顏義民、鮑炳森、趙美人、洪麗華等歷任理事長與數位先賢熱心率領努力下，會務進展順利，並積極鼓勵年輕鄉親加入同鄉會，展現跨世代傳承的活力；本次大會特別營造鄉親回家歡聚的溫",
+      "query": "rss",
+      "fetched_at": "2026-12-18T09:42:46+08:00",
+      "extra": {
+        "domain": "penghudaily.blogspot.com"
+      },
+      "topics": [],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "f54ed6fb5ec2627a",
+      "source_type": "news",
+      "source_name": "澎湖日報",
+      "title": "超前部署備戰116年汛期 縣府完成全縣水利建造物年度總體檢",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAydnpnVlV1ZVlBSUFKMDFRUTdUT3BLbGhON2VWcU11aWI1aGJNM09ZX0Vqay14MEV6WHVfcENvMDMyYkJabEN6LTR1SnYwRUpqMGkxdTFNYUd6Zy1OVHktYUM2cWVTZF9jMUlESg?oc=5",
+      "published_at": "2026-12-18T07:06:27+08:00",
+      "summary": "超前部署備戰116年汛期 縣府完成全縣水利建造物年度總體檢 澎湖日報",
+      "query": "澎湖",
+      "fetched_at": "2026-12-18T09:42:30+08:00",
+      "extra": {
+        "domain": "penghudaily.blogspot.com"
+      },
+      "topics": [
+        "政策補助"
+      ],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "f292dcc9c2eccbbb",
+      "source_type": "news",
+      "source_name": "澎湖日報",
+      "title": "澎湖城隍廟續辦「贈桃符」活動 歡迎大家踴躍前來索取",
+      "url": "https://penghudaily.blogspot.com/2026/12/blog-post_53.html",
+      "published_at": "2026-12-18T07:10:00+08:00",
+      "summary": "【記者嚴光澎報導】迎接新的一年，祈求平安吉祥、趨吉避凶，財團法人澎湖馬公城隍廟延續傳統民俗文化，特別準備桃符，免費贈送給善信大德，讓大家將平安與祝福帶回家！活動116年1月16日（星期六）上午9點開始在澎湖城隍廟文物館活動，贈送數量300對（送完為止），數量有限，歡迎大家踴躍前來索取！ 歲末迎春送祝福，澎湖馬公城隍廟免費致贈桃符護佑信眾，為弘揚傳統節慶民俗文化並感念十方善信護持，澎湖馬公城隍廟特別準備寓意吉祥、除舊佈新的「桃符」，免費致贈予前來參香的善信大德，期盼讓每位信眾都能將城隍尊神的庇佑與新春祝福帶回家。 「桃符」為傳統春聯的前身，自古以來便承載著驅邪避凶、迎祥納福的美好祈願。馬公城隍廟表示，希望透過贈送桃符的結緣活動，不僅為鄉親與旅客增添年節喜氣，更傳遞對來年風調雨順、闔家平安的深切祝禱。 祈願新的一年：平安順遂、闔家安康、福氣滿滿、萬事吉祥！讓城隍爺的庇佑與祝福，陪伴大家迎接嶄新",
+      "query": "rss",
+      "fetched_at": "2026-12-18T09:42:46+08:00",
+      "extra": {
+        "domain": "penghudaily.blogspot.com"
+      },
+      "topics": [],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "f35dd63b53d0b6f7",
+      "source_type": "news",
+      "source_name": "澎湖日報",
+      "title": "警政走出會議室! 走讀菊島 凝聚守護力量",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE04dWtRUndqcjJLNmlBSVpsMEw3dDVieXBRSWV5cUlPOHMyNWFRc04zNlNRTWo1NWF5Z21Yenl5cEpNcXNjajZpTC1aYzhyQ0VwQmhXTUJTTXVtTHptZzU1eUFfWS1hVm9tVy04?oc=5",
+      "published_at": "2026-12-18T07:11:35+08:00",
+      "summary": "警政走出會議室! 走讀菊島 凝聚守護力量 澎湖日報",
+      "query": "澎湖",
+      "fetched_at": "2026-12-18T09:42:30+08:00",
+      "extra": {
+        "domain": "penghudaily.blogspot.com"
+      },
+      "topics": [],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "f855db8f7b52695e",
+      "source_type": "news",
+      "source_name": "澎湖日報",
+      "title": "澎湖會展活動補助持續徵件中 每案最高補助60萬元!",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE96YXRLc3NGcUhPMERZU0hnSlE5WlNJTjdlbG9oTDYxalh6T1FCTGo4TUlhR3BBd2x3S3hyRW05VFRIVndfSmRGOWxkM1FpZTc4d2lmV19rc182ZWZS?oc=5",
+      "published_at": "2026-12-18T07:11:35+08:00",
+      "summary": "澎湖會展活動補助持續徵件中 每案最高補助60萬元! 澎湖日報",
+      "query": "澎湖",
+      "fetched_at": "2026-12-18T09:42:30+08:00",
+      "extra": {
+        "domain": "penghudaily.blogspot.com"
+      },
+      "topics": [
+        "政策補助"
+      ],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "dd130db9dbc3a63f",
+      "source_type": "news",
+      "source_name": "澎湖日報",
+      "title": "澎湖區漁會辦理無人機駕駛訓練班 強化科技巡護能量 守護海洋資源",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBYQTJWZ3JlMklQa1dSMDRaR3BDa3ZTeVptSEQ3ajNsbUpNX21jQzlxOEl1MGFIdmxlQWVuWDctOG90dFRkNmpQQXRfQmdMaFowSXluMFkwM3JZVVVRUmFpdV9OVTc0RXR1c3lz?oc=5",
+      "published_at": "2026-12-18T07:11:35+08:00",
+      "summary": "澎湖區漁會辦理無人機駕駛訓練班 強化科技巡護能量 守護海洋資源 澎湖日報",
+      "query": "澎湖",
+      "fetched_at": "2026-12-18T09:42:30+08:00",
+      "extra": {
+        "domain": "penghudaily.blogspot.com"
+      },
+      "topics": [],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "52fad01e91961b61",
+      "source_type": "news",
+      "source_name": "澎湖日報",
+      "title": "犯保澎湖分會第八、九屆主任委員交接 蔡惠如交棒葉安然",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9Hc1VvS0NtTmhrM1U4MGdYV1dnX3p6YlNTTTZLSEdYTTVCcDFvMFgxRjR0TlJzQlVWcl9TYUZuRG5pcFdqZ1V0OVlwVEFBWHZYLVI0b2RuUVpBcTdfX0JJejZnWHpQbGpncXRF?oc=5",
+      "published_at": "2026-12-18T07:11:35+08:00",
+      "summary": "犯保澎湖分會第八、九屆主任委員交接 蔡惠如交棒葉安然 澎湖日報",
+      "query": "澎湖",
+      "fetched_at": "2026-12-18T09:42:30+08:00",
+      "extra": {
+        "domain": "penghudaily.blogspot.com"
+      },
+      "topics": [],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "2f5a1fe9baece2cc",
+      "source_type": "news",
+      "source_name": "澎湖日報",
+      "title": "澎南大旗艦攜手共好，邁向永續新篇章!",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBoTVZ0UlRvRzdfZFJWU1RjUVY0YnFVR1FQVmlwellqUjRhQ2otQTl4ZFlnczFaRnhmZklTbHV1ZDR2Ul9hbXFCRVE0eVF0UVRtenpxUTlKY242dUdSTkJhaUt0ZGg3RDdkUHpV?oc=5",
+      "published_at": "2026-12-18T07:11:35+08:00",
+      "summary": "澎南大旗艦攜手共好，邁向永續新篇章! 澎湖日報",
+      "query": "澎湖",
+      "fetched_at": "2026-12-18T09:42:30+08:00",
+      "extra": {
+        "domain": "penghudaily.blogspot.com"
+      },
+      "topics": [],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "9fdbc89243e1dc04",
+      "source_type": "news",
+      "source_name": "澎湖日報",
+      "title": "澎湖福朋喜來登酒店歡慶聖誕迎新年!",
+      "url": "https://penghudaily.blogspot.com/2026/12/blog-post_5220.html",
+      "published_at": "2026-12-18T07:12:00+08:00",
+      "summary": "耶誕市集、星光美食饗宴到霓虹跨年派對邀民眾歡度菊島冬日時光 【本報訊】迎接歲末聖誕與新年到來，澎湖福朋喜來登酒店推出一系列限定節慶活動， 從充滿歡樂氣息的耶誕市集、結合雙餐廳特色的聖誕美食饗宴，到復古霓虹風格的跨年派對，接力打造菊島冬季節慶盛典。活動橫跨 12 月中旬至跨年夜，邀請旅客與在地民眾走進酒店，在美食、音樂與歡笑中感受歲末佳節的溫馨與熱鬧。 首先登場的是 12 月 18 日至 19 日舉辦的「2026 叮叮噹～歡樂迎聖誕」耶誕市集，集結超過 40 個特色攤位，並安排國際樂團現場演出及聖誕人物驚喜互動；12 月 24 日至 27 日推出「閃耀聖誕 星光饗聚」節慶餐飲活動，由宜客樂海港百匯自助餐廳及藍洞咖啡廳．餐酒館聯手呈獻多元聖誕美饌；12 月 31 日則由SWAVE 微浮酒吧舉辦「霓好，微醺迪斯可」2027 跨年派對，以 LIVE 音樂、特色調酒及趣味互動遊戲，陪伴賓客歡樂迎接新",
+      "query": "rss",
+      "fetched_at": "2026-12-18T09:42:46+08:00",
+      "extra": {
+        "domain": "penghudaily.blogspot.com"
+      },
+      "topics": [],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "17e509f4a71e277b",
+      "source_type": "news",
+      "source_name": "澎湖日報",
+      "title": "澎湖海域驚傳走私10萬包私菸!",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE54YXBFX0NhZGo1cXNZdTc1Y0lseWJvcmVfdVpJVVBoVXVJM1JhNUVvTnhhZm11NGNsYzJSMGF6Wm5ybEFnR083djNrdzU1UkdDdks2ZjJ4SG5qUS1ZSVpsZVdvYWtGdGNTT0pJ?oc=5",
+      "published_at": "2026-12-18T07:16:36+08:00",
+      "summary": "澎湖海域驚傳走私10萬包私菸! 澎湖日報",
+      "query": "澎湖",
+      "fetched_at": "2026-12-18T09:42:30+08:00",
+      "extra": {
+        "domain": "penghudaily.blogspot.com"
+      },
+      "topics": [
+        "海上活動"
+      ],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "1719d7591a9e11d2",
+      "source_type": "news",
+      "source_name": "澎湖日報",
+      "title": "湖西鄉西溪村活動中心動土典禮 斥資近2,000萬打造安全友善新地標",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5XcVVObzBJeHY1SXV1S0pwS1IyS2tMZF9GanU4MGNSTl9FdGc2czlEQ0lPVjU2dTVqVWR3MHlhQXQyVlpFV1N3X3ZUSkIyUlh5LU1qSWIwZjctSWV2VGVv?oc=5",
+      "published_at": "2026-12-18T07:16:36+08:00",
+      "summary": "湖西鄉西溪村活動中心動土典禮 斥資近2,000萬打造安全友善新地標 澎湖日報",
+      "query": "澎湖",
+      "fetched_at": "2026-12-18T09:42:30+08:00",
+      "extra": {
+        "domain": "penghudaily.blogspot.com"
+      },
+      "topics": [],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "22a59e9a2b6a7bf7",
+      "source_type": "news",
+      "source_name": "澎湖日報",
+      "title": "陳振中首波內閣出爐 呂永泰任副縣長",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBRdXNZWFI3S19jV052WHZRTndrMVNCRHNFbGUwUzA0SDRabV8teWpwOG5zY1dpMW9sVTRuc2xUZnV6YTJIVzhXM3BtcjhXTkVteUJaRnJaU2NDbThtbTBXQ2V2eFV1OXdxTGc?oc=5",
+      "published_at": "2026-12-18T07:36:36+08:00",
+      "summary": "陳振中首波內閣出爐 呂永泰任副縣長 澎湖日報",
+      "query": "澎湖",
+      "fetched_at": "2026-12-18T09:42:30+08:00",
+      "extra": {
+        "domain": "penghudaily.blogspot.com"
+      },
+      "topics": [
+        "地方治理"
+      ],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "c8f94f99eb3c71b8",
+      "source_type": "news",
+      "source_name": "人間福報電子報",
+      "title": "【時光重逢】心裡那匹不老的白馬——從澎湖花生田到《世紀初戀楊麗花》",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9CZEJlbWRSZko1X0F1NDgxUENaSTFBQ1ZsaGdlYVpVMVowSWltMjdja3JidWRQN3RKRDNHTTNjakVob19xRWNhb1ZNaUZZdXBtOEFOY0l4ZVV2VE4zMHdyRWI2U2duakE?oc=5",
+      "published_at": "2026-12-18T09:13:42+08:00",
+      "summary": "【時光重逢】心裡那匹不老的白馬——從澎湖花生田到《世紀初戀楊麗花》 人間福報電子報",
+      "query": "澎湖",
+      "fetched_at": "2026-12-18T09:42:30+08:00",
+      "extra": {
+        "domain": "merit-times.com.tw"
+      },
+      "topics": [],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "5d9395017ae7e3c3",
+      "source_type": "social",
+      "source_name": "PTT/EatToDie",
+      "title": "[食記] 高雄 花嶼澎湖碳烤-每日澎湖直送爆量鮮蚵",
+      "url": "https://www.ptt.cc/bbs/EatToDie/M.1671352400.A.1F2.html",
+      "published_at": "2026-12-18T00:00:00+08:00",
+      "summary": "",
+      "query": "搜尋",
+      "fetched_at": "2026-12-18T10:00:10+08:00",
+      "extra": {
+        "platform": "ptt",
+        "board": "EatToDie",
+        "author": "vhygdih",
+        "date_precision": "day"
+      },
+      "topics": [],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "bcade5c1df534e38",
+      "source_type": "social",
+      "source_name": "PTT/Kaohsiung",
+      "title": "[食記] 花嶼澎湖碳烤-每日澎湖直送鮮蚵吃到飽",
+      "url": "https://www.ptt.cc/bbs/Kaohsiung/M.1671353015.A.9C0.html",
+      "published_at": "2026-12-18T00:00:00+08:00",
+      "summary": "",
+      "query": "搜尋",
+      "fetched_at": "2026-12-18T10:00:11+08:00",
+      "extra": {
+        "platform": "ptt",
+        "board": "Kaohsiung",
+        "author": "vhygdih",
+        "date_precision": "day"
+      },
+      "topics": [],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    }
+  ]
+}
