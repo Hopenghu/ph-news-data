@@ -1,0 +1,283 @@
+{
+  "date": "2026-12-19",
+  "coverage": "live",
+  "generated_at": "2026-12-19T09:46:09+08:00",
+  "counts": {
+    "news": 15
+  },
+  "items": [
+    {
+      "id": "a24db76e3aa040c9",
+      "source_type": "news",
+      "source_name": "澎湖e傳媒",
+      "title": "澎湖縣政府工務處辦理臺灣職安卡教育訓練 190人踴躍參訓 強化營造業職場安全",
+      "url": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxPaF9JX2wtVXB6QThxU180X1dEUVpoR3dDOEZCUks0clJxZDdVRzMzNW9ydzdEaUNuV0ZOcjZrVGhCb29KbTJTSXMwQzkydTNpcWlLRjhJWVZRaVZ4SE5DRHRJcFUxaGtRbkRXNTVNbFJ1N19UMGl0UnFOZ2RnXzljQU10V0hMTmVZSkpvQl91Vm1wTFJXQzF0aExqMVNoOUlMNGJpZ0N4WEhpX01leVEzZnZYbE1QMlR3Qk1rZDFCaW1jN2lhX0xfZlVzcndiUHhUaUJaU3FCWGlVYTJleVBVbzhWQkdVckhIYVdPTGpOMHJONGNIWm5BcUtWMk9CaUFnYU0xdmY5MU1kOW9lWk5Qb0dqdUNBck5ybmx5cEFYOEJsREtiLXVQaVpJck5pNS1yUkhlaWx0dkFQTm8?oc=5",
+      "published_at": "2026-12-19T00:17:07+08:00",
+      "summary": "澎湖縣政府工務處辦理臺灣職安卡教育訓練 190人踴躍參訓 強化營造業職場安全 澎湖e傳媒",
+      "query": "澎湖",
+      "fetched_at": "2026-12-19T09:37:11+08:00",
+      "extra": {
+        "domain": "phnes.net"
+      },
+      "topics": [
+        "政策補助",
+        "地方治理"
+      ],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "d2faf7879a3a2eb4",
+      "source_type": "news",
+      "source_name": "澎湖e傳媒",
+      "title": "離島消防創新實力獲全國肯定 澎湖消防榮獲鳳凰盃銀獎及優秀獎",
+      "url": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxQcmt6YldSMWVjNGNzLW5PX0s4WUQ1cXVQSkNmMFB5YU93N1o1Ynl2QnhJY1ZrTGxWeVBqaFFuWmhkd1pUaTE0c083MF9vTTV4NkwxV1gySkt4MkZ3NG84Z3VYMkdNVXBMdlBnMUtBLXJudXVXOHBmSURRZDJYMzNHSEZNV0EycGJ4NEk1bGdBck0xTzJtM1U0NGxoUVFTOUpHQnFoelhleXlFOURSa3Z1LV9BaXhzcE1vOGRFeEZ0NDc1U3dWUTZNaVAxREI3dmtYOE9GMm1fSGRnWmxWU0FuRnd1SW9yU19mOFlTVEU4azJLd0VDOGZyMjVtU19TSjBoaXp6YzFvb0NuckRaZ1BWWDY4RjM1MkFlOTc4S3pxR3MwTkI1dU5XVnlOaU5Mb3VsTFhvd3JlSTViaWZJTWNMUml4SQ?oc=5",
+      "published_at": "2026-12-19T00:17:07+08:00",
+      "summary": "離島消防創新實力獲全國肯定 澎湖消防榮獲鳳凰盃銀獎及優秀獎 澎湖e傳媒",
+      "query": "澎湖",
+      "fetched_at": "2026-12-19T09:37:11+08:00",
+      "extra": {
+        "domain": "phnes.net"
+      },
+      "topics": [
+        "地方治理"
+      ],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "f69e03e889d72465",
+      "source_type": "news",
+      "source_name": "澎湖e傳媒",
+      "title": "青青草園政策邁入新階段 持續推動環境綠美化及永續管理",
+      "url": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxNeXRkNlM4Q2lYY0dfNWNnei04NURFbUU1T3hwSnRyZHV1MUR3MzNETEtOSmdUQnBFZXhPUHJnODZzQ0FYNXdobnNwY0M4Vmh1LXhrUkZRVHhpaDNvYUFhdS1UQ2x5ZV9Oa29UX1ZoTFlVMGhCVDFySDJpN2IxbXVMdk1MSk9xeE5MMEtkZk1GMm5OaEZDUXh5Ny02RkU2VjFObHFNTGRkRk8tVTlvb19FY19VeE1kRGw4MmdlRWxUemlySFpCZkU5QWpVbGdPWkpPTi1OX3IzUVR6LUFuT0ItV3paUmo3TXdQWFhBeW9ZODZ2Q0w4ZzUxeXRDdl9QQXhkeWZyVU4zUEI2Nm1lbjU1S0Q4VU1Bck1nWjdHWGo0V2E5UGZIZjNKanVsRXlYY1pKcTRJd184TmVFb2EwN2lFSkNJZw?oc=5",
+      "published_at": "2026-12-19T00:17:07+08:00",
+      "summary": "青青草園政策邁入新階段 持續推動環境綠美化及永續管理 澎湖e傳媒",
+      "query": "澎湖",
+      "fetched_at": "2026-12-19T09:37:11+08:00",
+      "extra": {
+        "domain": "phnes.net"
+      },
+      "topics": [],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "74e9bf21817be1c7",
+      "source_type": "news",
+      "source_name": "澎湖e傳媒",
+      "title": "電盡受困！西嶼警暖心充電遞茶水 守護遊客平安續行",
+      "url": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxQaFZiSmZlek1VS01Hd0R2aXdaRUwwTVB0MGVtcnFLcmpiQkpSbE5rR3duX3NBWWV5QUpZeW9DRUlYTkZNelUyQ3g0czFNVC1jVVFwUlh2LVZMRW5VblNMdXYwQl9IRTdtSTJQZGJ1S1BmSXJSa0p4STZKS2tEaXRJSUtGMTVlQ0xrMFhObVljUW1ETzdSRzFqXy0tZHhobDdhYnVfSkc3ZXVIMzM3aURGdVNXSmtybmFZTkR1NzdtdUU5ZVdaT1l3T09OTDlYSmZkakVoVjAzN09wWTE4Ujl3WVYzdGM1UUFuZXByVjhrOFFiUmtzendhOHdPVXFFOTBDcUM2UnVFNkFyeWVyczA2R3U4bXFmM240Z0pxQ04xR3JaYkI5UHlIcTlPZDNtNTlaS19LaXpRcHJlYWJrUWpZTGZ2VQ?oc=5",
+      "published_at": "2026-12-19T00:17:07+08:00",
+      "summary": "電盡受困！西嶼警暖心充電遞茶水 守護遊客平安續行 澎湖e傳媒",
+      "query": "澎湖",
+      "fetched_at": "2026-12-19T09:37:11+08:00",
+      "extra": {
+        "domain": "phnes.net"
+      },
+      "topics": [
+        "景點地景"
+      ],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "e036ef01124cb1a4",
+      "source_type": "news",
+      "source_name": "澎湖e傳媒",
+      "title": "西嶼警結合淨灘活動推廣防詐宣導 守護環境、民眾安全",
+      "url": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxOb0xzaU1kMGRZLUxSYi1kTl8wRnF5WVY2S253bHBfei1QcHRqNDhIakd2Q0EwNmNYbnp3OHl6cllfY19WSUxFdE9qbTR1SkJZcVdjdDdaWERfODhId2lxRjBPMmhHUGNScjVkTzd0Q3prZ3BSWlQzRWFUYi1nSDRWSHdyWUJUZFlXc2hVc3BiZEtyZ1VrMU1aYXM0dFpRRnQybmtRb0xjanI0T3pUVnI5Ry02Q1RtbEZmZ0lMOVQ4Y0NFTFRZaEFRMUFmZ0tqX210d1E5WkdnMjRJeVV4RDJFTTdURlFQcXJ5SmJQbXBTWDhuaHZyWGxOcXhaRW5PdU05dkRZeUpQQTc2RzNFS3lKa0ZoNDM2YzE0NVZzUi1kbnFLck01MVJGRGlEYTZFU2JFckl0OWFNWG1YSzdxcjBHdERGOA?oc=5",
+      "published_at": "2026-12-19T00:17:07+08:00",
+      "summary": "西嶼警結合淨灘活動推廣防詐宣導 守護環境、民眾安全 澎湖e傳媒",
+      "query": "澎湖",
+      "fetched_at": "2026-12-19T09:37:11+08:00",
+      "extra": {
+        "domain": "phnes.net"
+      },
+      "topics": [],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "63dc043ac858a64b",
+      "source_type": "news",
+      "source_name": "澎湖e傳媒",
+      "title": "冬季運動、飲食都要顧 啟動健康護心行動",
+      "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxQaGRYb1BfSl9jZER2VXhhX0Y4djhKM005WlJwa1h4bXNSdzlwZkZJM2FjSXE4MXJGdlpCdmJQNVBXTXFfRE9BY1hnbi1rUVhrNEQxNEJ6b3ZKWE5GTnRBT1dFbmtkMVdJN1pFUzB3WjMxb1pCc0ZFM0dPdWxicjhCWUlBRnh3R2thWEhjaFI3elhraGNlWFBmMkY0YnhfbzNqaTZDX2VKTWo1MjlmdTlHT29oWjlDb2ZYb3ZlT0ZqWkQ0ejJ4NkcwM3djYUpUcTEwUXlfa01IUFFBUkl4MWF0djZISFp4eGF3RUpLTE1xdDlDZkRkamg4Q1hOYmZWX1hlWjJSQXg3WEFlQ0ZKV2dobldscw?oc=5",
+      "published_at": "2026-12-19T00:22:11+08:00",
+      "summary": "冬季運動、飲食都要顧 啟動健康護心行動 澎湖e傳媒",
+      "query": "澎湖",
+      "fetched_at": "2026-12-19T09:37:11+08:00",
+      "extra": {
+        "domain": "phnes.net"
+      },
+      "topics": [],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "c8f94f99eb3c71b8",
+      "source_type": "news",
+      "source_name": "人間福報電子報",
+      "title": "【時光重逢】心裡那匹不老的白馬——從澎湖花生田到《世紀初戀楊麗花》",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9CZEJlbWRSZko1X0F1NDgxUENaSTFBQ1ZsaGdlYVpVMVowSWltMjdja3JidWRQN3RKRDNHTTNjakVob19xRWNhb1ZNaUZZdXBtOEFOY0l4ZVV2VE4zMHdyRWI2U2duakE?oc=5",
+      "published_at": "2026-12-19T04:20:00+08:00",
+      "summary": "【時光重逢】心裡那匹不老的白馬——從澎湖花生田到《世紀初戀楊麗花》 人間福報電子報",
+      "query": "澎湖",
+      "fetched_at": "2026-12-19T09:37:11+08:00",
+      "extra": {
+        "domain": "merit-times.com.tw"
+      },
+      "topics": [],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "19806dbd7fbfbcab",
+      "source_type": "news",
+      "source_name": "澎湖日報",
+      "title": "「澎湖縣馬公市重光休憩專用區興建營運移轉BOT案」第三次公告招商",
+      "url": "https://penghudaily.blogspot.com/2026/12/bot_01002454563.html",
+      "published_at": "2026-12-19T08:03:56+08:00",
+      "summary": "【本報訊】縣府為持續推動澎湖馬公重光地區開發，帶動本縣觀光活化且提供澎湖縣多元與多樣化休閒遊憩空間，自民國115年3月25日辦理第一次上網公告招商，惟至6月23日止無廠商投件；續於115年7月17日辦理第二次上網公告招商，惟至10月14日止仍無廠商投件。為能引進文化觀光產業至澎湖，並帶動地方發展，縣府自115年11月18日至116年2月15日辦理第三次公告招商，歡迎民間業者踴躍參與。 有興趣之投資人可至財政部推動促參司之促進民間參與公共建設資訊網站（https://ppp.mof.gov.tw/WWW/index.aspx）-公告中案件免費查詢下載公告招商文件及招商基地詳細資料（案號:1150224-004；案名:澎湖縣馬公市重光休憩專用區興建營運移轉(BOT）案)；公告期間:115年11月18日起至116年2月15日止）或洽縣府旅遊處觀光行政科（06-9274400#504）瞭解詳情。 ",
+      "query": "rss",
+      "fetched_at": "2026-12-19T09:37:27+08:00",
+      "extra": {
+        "domain": "penghudaily.blogspot.com"
+      },
+      "topics": [
+        "政策補助"
+      ],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false,
+      "expires_at": "2027-06-23"
+    },
+    {
+      "id": "c0fa64c725719622",
+      "source_type": "news",
+      "source_name": "澎湖日報",
+      "title": "竹灣警社區宣導高齡交安與換照新制",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1mMHlzRGQyLVVMbUt6aFhZQ2RUQ3YxcVV0VnNCeE9HWkJUQ05idVVSWlJsMzhVREx3dlREYl9jYmhfekxvcFF2cnJKWDYxd2JWanRPMllLam9qY3JDNlVXNFZqbHFtdWwwZ0E?oc=5",
+      "published_at": "2026-12-19T08:06:50+08:00",
+      "summary": "竹灣警社區宣導高齡交安與換照新制 澎湖日報",
+      "query": "澎湖",
+      "fetched_at": "2026-12-19T09:37:11+08:00",
+      "extra": {
+        "domain": "penghudaily.blogspot.com"
+      },
+      "topics": [],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "ab15efceb8ef5ff9",
+      "source_type": "news",
+      "source_name": "澎湖日報",
+      "title": "國外買藥限自用 切勿轉售以免觸法",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9RVnZPRG5HZlZremk3MW9HTlIyX0NxdkZLU0kyVElZVFhpQ1NReW91TzlpNDB3TEpQVzBDcFRwTnBiMjREWllBNzAtX3Bnb01KRjFPdE9zLUhRdHJ1aHhMckZFZV9rUkU1aGdr?oc=5",
+      "published_at": "2026-12-19T08:21:50+08:00",
+      "summary": "國外買藥限自用 切勿轉售以免觸法 澎湖日報",
+      "query": "澎湖",
+      "fetched_at": "2026-12-19T09:37:11+08:00",
+      "extra": {
+        "domain": "penghudaily.blogspot.com"
+      },
+      "topics": [],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "5a5ff8e1a6160d33",
+      "source_type": "news",
+      "source_name": "澎湖日報",
+      "title": "陪長輩一起看電影學防詐! 馬公分局深入社區同步直擊《防詐騙微影展》",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1McHlLVy1VYzdGX0ZaMG5lSWFLRkJ2dHduN1ZsaHpVdThrbXBjcFZkcEdSYnN4c3BHakxUWkktSXA1WmlQamhnWWFGNmtXMVdZTkZDaTFPblAyVlpfMk01S0hHdHUzcV9TNm9v?oc=5",
+      "published_at": "2026-12-19T08:26:50+08:00",
+      "summary": "陪長輩一起看電影學防詐! 馬公分局深入社區同步直擊《防詐騙微影展》 澎湖日報",
+      "query": "澎湖",
+      "fetched_at": "2026-12-19T09:37:11+08:00",
+      "extra": {
+        "domain": "penghudaily.blogspot.com"
+      },
+      "topics": [
+        "地方治理"
+      ],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "2ff11d49c3afcbca",
+      "source_type": "news",
+      "source_name": "澎湖日報",
+      "title": "2027 澎湖元宵限時登場 邀旅行同業組團訪古、體驗乞龜",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBjdExmRTZxck5xNzdUdDRSbjlPSmR5NFJtODJaNGNydXlfSWZzbUN0RTJiUnZtUE55NXVaRG5PR0hJNUU3b1NOdHJsWEMydDR2MTBCSXpabVpKSFFYa29V?oc=5",
+      "published_at": "2026-12-19T08:31:50+08:00",
+      "summary": "2027 澎湖元宵限時登場 邀旅行同業組團訪古、體驗乞龜 澎湖日報",
+      "query": "澎湖",
+      "fetched_at": "2026-12-19T09:37:11+08:00",
+      "extra": {
+        "domain": "penghudaily.blogspot.com"
+      },
+      "topics": [
+        "節慶活動"
+      ],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "260cb3f66bfb7f44",
+      "source_type": "news",
+      "source_name": "澎湖日報",
+      "title": "龍門閉鎖陣地參觀動線調整公告",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE80dXIxVjhHZ21KVHhKeGduWTVmR0oxQjIwS2h6N2pZd3hiLXoxU2pvaDljekE1c2NvcFZ1R0k4R0NLeGwzc1hWY2llVDBpZHFhdWFCM0tWQ3lhRVhNZXVJRFJWTjE5WU5YUmVB?oc=5",
+      "published_at": "2026-12-19T08:36:50+08:00",
+      "summary": "龍門閉鎖陣地參觀動線調整公告 澎湖日報",
+      "query": "澎湖",
+      "fetched_at": "2026-12-19T09:37:11+08:00",
+      "extra": {
+        "domain": "penghudaily.blogspot.com"
+      },
+      "topics": [
+        "政策補助"
+      ],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "d8bee314a08be56d",
+      "source_type": "news",
+      "source_name": "澎湖日報",
+      "title": "媽宮獅子會舉辦捐血活動 12月18至19日踴躍前往捐血",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBiNmlidEJab1VFZ2cxLXozQkhmQlFURExKUzNQYzJVeVVwU1ZzVkh1YjdkY01lakxmMUdFVWJ3MXdtdDVhM1hZRFhqWUVBa2ZTZ2dzTVI3NlFRbEotUF9LWWVn?oc=5",
+      "published_at": "2026-12-19T09:11:50+08:00",
+      "summary": "媽宮獅子會舉辦捐血活動 12月18至19日踴躍前往捐血 澎湖日報",
+      "query": "澎湖",
+      "fetched_at": "2026-12-19T09:37:11+08:00",
+      "extra": {
+        "domain": "penghudaily.blogspot.com"
+      },
+      "topics": [],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "8f5e93afa19bb661",
+      "source_type": "news",
+      "source_name": "澎湖日報",
+      "title": "澎湖防災成果獲中央肯定 縣府榮獲強韌臺灣計畫特優",
+      "url": "https://penghudaily.blogspot.com/2026/12/blog-post_376.html",
+      "published_at": "2026-12-19T09:31:55+08:00",
+      "summary": "【本報訊】內政部於18日在高雄車站舉辦「115年災害防救科技韌性成果展」，並結合「強韌臺灣大規模風災震災整備與協作計畫」114年度績優單位及人員頒獎典禮、臺灣民間自主緊急應變隊(T-CERT)誓師大會暨績優隊伍表揚等活動，展現我國災害防救科技發展及各級政府、民間夥伴共同推動防災工作的成果。澎湖縣政府在本次114年度績效管考評核中榮獲績優縣（市）政府「特優」肯定，由澎湖縣政府消防局許文光局長代表受獎。 本次114年度績效管考評核，依各直轄市、縣（市）政府推動強韌臺灣計畫的執行成果進行評核，並區分特優、優等及甲等三個等第。除澎湖縣政府獲評特優外，湖西鄉公所亦獲選績優公所，馬公市朝陽里顏明清里長獲選績優防災士，博凱商行獲選績優企業。從縣府、公所、社區防災人員到民間企業均獲得肯定，展現澎湖長期推動防災工作，逐步建立政府與民間共同參與的防災體系。 此外，本次成果展同步舉辦T-CERT誓師大會暨績優隊",
+      "query": "rss",
+      "fetched_at": "2026-12-19T09:37:27+08:00",
+      "extra": {
+        "domain": "penghudaily.blogspot.com"
+      },
+      "topics": [
+        "政策補助"
+      ],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    }
+  ]
+}
