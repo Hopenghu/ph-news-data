@@ -1,28 +1,28 @@
 {
-  "generated_at": "2026-12-19T13:37:40+08:00",
+  "generated_at": "2026-12-20T09:41:04+08:00",
   "last_run_window": {
-    "start": "2026-12-18",
-    "end": "2026-12-19",
+    "start": "2026-12-19",
+    "end": "2026-12-20",
     "days": 2
   },
   "range": {
     "first": "2026-11-21",
-    "last": "2026-12-19"
+    "last": "2026-12-20"
   },
-  "total": 306,
-  "total_all": 1088,
-  "archived": 782,
+  "total": 279,
+  "total_all": 1113,
+  "archived": 834,
   "by_type": {
     "gov": 78,
-    "video": 44,
-    "news": 179,
+    "video": 48,
+    "news": 149,
     "blog": 2,
-    "social": 3
+    "social": 2
   },
   "by_type_all": {
     "gov": 96,
-    "news": 938,
-    "video": 44,
+    "news": 959,
+    "video": 48,
     "social": 8,
     "blog": 2
   },
@@ -269,9 +269,17 @@
       "coverage": "live"
     },
     "2026-12-19": {
-      "count": 26,
+      "count": 34,
       "counts": {
-        "news": 25,
+        "news": 30,
+        "video": 4
+      },
+      "coverage": "live"
+    },
+    "2026-12-20": {
+      "count": 17,
+      "counts": {
+        "news": 16,
         "video": 1
       },
       "coverage": "live"
@@ -306,6 +314,7 @@
     "2026-12-16.json",
     "2026-12-17.json",
     "2026-12-18.json",
-    "2026-12-19.json"
+    "2026-12-19.json",
+    "2026-12-20.json"
   ]
 }
