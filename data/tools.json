@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-21 10:06",
+ "updated_at": "2026-12-21 14:30",
  "place": "澎湖・馬公",
  "days": [
   {
@@ -7,9 +7,9 @@
    "weekday": "週一",
    "month_day": "12/21",
    "tmax": 18.9,
-   "tmin": 16.1,
-   "pop": 2,
-   "wind": 63.6,
+   "tmin": 16.5,
+   "pop": 8,
+   "wind": 63.2,
    "gust": 83.5,
    "code": 3,
    "text": "陰",
@@ -21,11 +21,11 @@
    "date": "2026-12-22",
    "weekday": "週二",
    "month_day": "12/22",
-   "tmax": 19.7,
-   "tmin": 17.7,
+   "tmax": 19.5,
+   "tmin": 17.4,
    "pop": 2,
-   "wind": 44.9,
-   "gust": 58.3,
+   "wind": 46.3,
+   "gust": 59.8,
    "code": 3,
    "text": "陰",
    "wave": 1.88,
@@ -36,28 +36,28 @@
    "date": "2026-12-23",
    "weekday": "週三",
    "month_day": "12/23",
-   "tmax": 20.4,
-   "tmin": 18.9,
-   "pop": 10,
-   "wind": 34.2,
-   "gust": 44.6,
-   "code": 2,
-   "text": "多雲",
+   "tmax": 20.8,
+   "tmin": 19.0,
+   "pop": 11,
+   "wind": 35.8,
+   "gust": 46.4,
+   "code": 3,
+   "text": "陰",
    "wave": 1.4,
    "period": 5.25,
-   "risk": "海況平穩，適合跳島與水上活動。"
+   "risk": "風浪稍強，搭船易暈、浮潛能見度受影響，行程留點緩衝。"
   },
   {
    "date": "2026-12-24",
    "weekday": "週四",
    "month_day": "12/24",
-   "tmax": 22.1,
-   "tmin": 20.4,
-   "pop": 2,
-   "wind": 38.3,
-   "gust": 50.4,
-   "code": 2,
-   "text": "多雲",
+   "tmax": 22.0,
+   "tmin": 20.2,
+   "pop": 0,
+   "wind": 39.8,
+   "gust": 51.1,
+   "code": 1,
+   "text": "晴時多雲",
    "wave": 1.42,
    "period": 5.15,
    "risk": "風浪稍強，搭船易暈、浮潛能見度受影響，行程留點緩衝。"
@@ -66,13 +66,13 @@
    "date": "2026-12-25",
    "weekday": "週五",
    "month_day": "12/25",
-   "tmax": 21.5,
+   "tmax": 21.4,
    "tmin": 17.4,
-   "pop": 4,
-   "wind": 65.9,
-   "gust": 85.7,
-   "code": 51,
-   "text": "毛毛雨",
+   "pop": 6,
+   "wind": 64.9,
+   "gust": 86.0,
+   "code": 3,
+   "text": "陰",
    "wave": 2.84,
    "period": 6.25,
    "risk": "風浪偏大，船班可能停航，跳島與浮潛建議改期或先問業者。"
@@ -81,11 +81,11 @@
    "date": "2026-12-26",
    "weekday": "週六",
    "month_day": "12/26",
-   "tmax": 18.7,
-   "tmin": 14.5,
+   "tmax": 18.4,
+   "tmin": 14.8,
    "pop": 8,
-   "wind": 73.3,
-   "gust": 97.9,
+   "wind": 72.7,
+   "gust": 96.1,
    "code": 3,
    "text": "陰",
    "wave": 3.5,
@@ -99,8 +99,8 @@
    "tmax": 17.6,
    "tmin": 14.4,
    "pop": 0,
-   "wind": 63.5,
-   "gust": 85.0,
+   "wind": 62.1,
+   "gust": 83.2,
    "code": 1,
    "text": "晴時多雲",
    "wave": 2.86,
@@ -287,14 +287,14 @@
  "air": {
   "ok": false,
   "reason": "TDX 限流或查無航班資料",
-  "updated_at": "12-21 10:05",
+  "updated_at": "12-21 14:29",
   "departures": [],
   "arrivals": []
  },
  "bus": {
   "ok": true,
   "reason": "",
-  "updated_at": "12-21 10:06",
+  "updated_at": "12-21 14:30",
   "routes": [
    {
     "id": "0806",
@@ -316,9 +316,7 @@
       ]
      }
     ],
-    "pdfs": {
-     "0": "https://www.phpto.gov.tw/userfiles/03/files/11-%E7%B4%85%E7%B7%9A01%201%E8%B7%AF%E7%B7%9A.pdf"
-    },
+    "pdfs": {},
     "live": []
    },
    {
@@ -357,15 +355,8 @@
       ]
      }
     ],
-    "pdfs": {
-     "0": "https://www.phpto.gov.tw/userfiles/03/files/3-%E7%B4%85%E7%B7%9A11%E7%83%8F%E5%B4%81%E7%B7%9A(3).pdf"
-    },
-    "live": [
-     {
-      "s": "縣政府站",
-      "m": 1
-     }
-    ]
+    "pdfs": {},
+    "live": []
    },
    {
     "id": "0764",
@@ -399,33 +390,7 @@
       ]
      }
     ],
-    "pdfs": {
-     "0": "https://www.phpto.gov.tw/userfiles/03/files/1-%E7%B4%85%E7%B7%9A12%E5%89%8D%E5%AF%AE%E7%B7%9A.pdf"
-    },
-    "live": [
-     {
-      "s": "石泉下站",
-      "m": 1
-     }
-    ]
-   },
-   {
-    "id": "0761",
-    "name": "13",
-    "dirs": [],
-    "pdfs": {
-     "0": "https://www.phpto.gov.tw/userfiles/03/files/2-%E7%B4%85%E7%B7%9A13%E5%85%89%E8%8F%AF%E7%B7%9A.pdf"
-    },
-    "live": []
-   },
-   {
-    "id": "0758",
-    "name": "21",
-    "dirs": [],
-    "pdfs": {
-     "0": "https://www.phpto.gov.tw/userfiles/03/files/1-%E8%97%8D%E7%B7%9A21(%E9%A6%AC%E5%85%AC%E5%A4%96%E5%9E%B5)1150129.pdf",
-     "1": "https://www.phpto.gov.tw/userfiles/03/files/1-%E8%97%8D%E7%B7%9A21(%E5%A4%96%E5%9E%B5%E9%A6%AC%E5%85%AC).pdf"
-    },
+    "pdfs": {},
     "live": []
    },
    {
@@ -507,16 +472,8 @@
       ]
      }
     ],
-    "pdfs": {
-     "0": "https://www.phpto.gov.tw/userfiles/03/files/2-%E8%97%8D%E7%B7%9A22(%E9%A6%AC%E5%85%AC%E9%80%9A%E6%A2%81)1150129.pdf",
-     "1": "https://www.phpto.gov.tw/userfiles/03/files/2-%E8%97%8D%E7%B7%9A22(%E9%80%9A%E6%A2%81%E9%A6%AC%E5%85%AC).pdf"
-    },
-    "live": [
-     {
-      "s": "北辰市場",
-      "m": 1
-     }
-    ]
+    "pdfs": {},
+    "live": []
    },
    {
     "id": "0766",
@@ -577,14 +534,11 @@
       ]
      }
     ],
-    "pdfs": {
-     "0": "https://www.phpto.gov.tw/userfiles/03/files/3-%E8%97%8D%E7%B7%9A23(%E9%A6%AC%E5%85%AC%E6%B2%99%E6%B8%AF)1150129.pdf",
-     "1": "https://www.phpto.gov.tw/userfiles/03/files/3-%E8%97%8D%E7%B7%9A23(%E6%B2%99%E6%B8%AF-%E9%A6%AC%E5%85%AC)1150129.pdf"
-    },
+    "pdfs": {},
     "live": [
      {
-      "s": "農場站",
-      "m": 1
+      "s": "北辰小郵局",
+      "m": 11
      }
     ]
    },
@@ -615,10 +569,7 @@
       ]
      }
     ],
-    "pdfs": {
-     "0": "https://www.phpto.gov.tw/userfiles/03/files/4-%E8%97%8D%E7%B7%9A25(%E9%A6%AC%E5%85%AC%E2%86%92%E9%80%9A%E6%A2%81%E2%86%92%E5%A4%96%E5%9E%B5)1150129.pdf",
-     "1": "https://www.phpto.gov.tw/userfiles/03/files/4-%E8%97%8D%E7%B7%9A25(%20%E5%A4%96%E5%9E%B5%E2%86%92%E9%80%9A%E6%A2%81%E2%86%92%E9%A6%AC%E5%85%AC)(1).pdf"
-    },
+    "pdfs": {},
     "live": []
    },
    {
@@ -688,33 +639,7 @@
       ]
      }
     ],
-    "pdfs": {
-     "0": "https://www.phpto.gov.tw/userfiles/03/files/1-%E7%B6%A0%E7%B7%9A31%E9%BE%8D%E9%96%80%E7%B7%9A1150622.pdf"
-    },
-    "live": [
-     {
-      "s": "北辰小郵局",
-      "m": 1
-     }
-    ]
-   },
-   {
-    "id": "0767",
-    "name": "32",
-    "dirs": [],
-    "pdfs": {
-     "0": "https://www.phpto.gov.tw/userfiles/03/files/2-%E7%B6%A0%E7%B7%9A32%E5%B0%96%E5%B1%B1%E7%B7%9A1150212(1).pdf"
-    },
-    "live": []
-   },
-   {
-    "id": "0759",
-    "name": "33",
-    "dirs": [],
-    "pdfs": {
-     "0": "https://www.phpto.gov.tw/userfiles/03/files/3-%E7%B6%A0%E7%B7%9A33%E5%8C%97%E5%AF%AE%E7%B7%9A(%E9%A6%AC%E5%85%AC%E5%8C%97%E5%AF%AE).pdf",
-     "1": "https://www.phpto.gov.tw/userfiles/03/files/3-%E7%B6%A0%E7%B7%9A33%E5%8C%97%E5%AF%AE%E7%B7%9A(%E5%8C%97%E5%AF%AE%E9%A6%AC%E5%85%AC).pdf"
-    },
+    "pdfs": {},
     "live": []
    },
    {
@@ -768,16 +693,8 @@
       ]
      }
     ],
-    "pdfs": {
-     "0": "https://www.phpto.gov.tw/userfiles/03/files/4-%E7%B6%A0%E7%B7%9A34%E9%9D%92%E8%9E%BA%E7%B7%9A(%E9%A6%AC%E5%85%AC%E9%9D%92%E8%9E%BA).pdf",
-     "1": "https://www.phpto.gov.tw/userfiles/03/files/4-%E7%B6%A0%E7%B7%9A34%E9%9D%92%E8%9E%BA%E7%B7%9A(%E9%9D%92%E8%9E%BA%E9%A6%AC%E5%85%AC)(3).pdf"
-    },
-    "live": [
-     {
-      "s": "白坑生命紀念館",
-      "m": 1
-     }
-    ]
+    "pdfs": {},
+    "live": []
    },
    {
     "id": "0763",
@@ -814,10 +731,7 @@
       ]
      }
     ],
-    "pdfs": {
-     "0": "https://www.phpto.gov.tw/userfiles/03/files/5-%E7%B6%A0%E7%B7%9A35%E5%A4%AA%E6%AD%A6%E7%B7%9A(%E9%A6%AC%E5%85%AC%E5%A4%AA%E6%AD%A6).pdf",
-     "1": "https://www.phpto.gov.tw/userfiles/03/files/5-%E7%B6%A0%E7%B7%9A35%E5%A4%AA%E6%AD%A6%E7%B7%9A(%E5%A4%AA%E6%AD%A6%E9%A6%AC%E5%85%AC)1140106.pdf"
-    },
+    "pdfs": {},
     "live": []
    },
    {
@@ -943,17 +857,10 @@
       ]
      }
     ],
-    "pdfs": {
-     "0": "https://www.phpto.gov.tw/userfiles/03/files/1-%E9%BB%83%E7%B7%9A51%E9%A2%A8%E6%AB%83%E7%B7%9A(%E9%A6%AC%E5%85%AC%E9%A2%A8%E6%AB%83).pdf",
-     "1": "https://www.phpto.gov.tw/userfiles/03/files/2-%E9%BB%83%E7%B7%9A51%E9%A2%A8%E6%AB%83%E7%B7%9A(%E9%A2%A8%E6%AB%83%E9%A6%AC%E5%85%AC)(6).pdf"
-    },
+    "pdfs": {},
     "live": [
      {
-      "s": "西文新村站",
-      "m": 1
-     },
-     {
-      "s": "北辰市場站",
+      "s": "鎖港站",
       "m": 1
      }
     ]
@@ -1013,10 +920,7 @@
       ]
      }
     ],
-    "pdfs": {
-     "0": "https://www.phpto.gov.tw/userfiles/03/files/1-%E9%BB%83%E7%B7%9A52%E5%B1%B1%E6%B0%B4%E7%B7%9A(%E9%A6%AC%E5%85%AC%E5%B1%B1%E6%B0%B4).pdf",
-     "1": "https://www.phpto.gov.tw/userfiles/03/files/1-%E9%BB%83%E7%B7%9A52%E5%B1%B1%E6%B0%B4%E7%B7%9A(%E5%B1%B1%E6%B0%B4%E9%A6%AC%E5%85%AC)(1).pdf"
-    },
+    "pdfs": {},
     "live": []
    }
   ],
