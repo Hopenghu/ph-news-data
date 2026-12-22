@@ -1,9 +1,10 @@
 {
   "date": "2026-12-21",
   "coverage": "live",
-  "generated_at": "2026-12-21T14:12:40+08:00",
+  "generated_at": "2026-12-22T15:10:01+08:00",
   "counts": {
-    "news": 29
+    "news": 53,
+    "video": 2
   },
   "items": [
     {
@@ -14,8 +15,8 @@
       "url": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxOVjJKbEY0MGlyTmJQaEpUNW1tLTZjdVRTQUtwUHQzZ1c1a2pjb3YwZE1QMWFjNFdJZzhKVFVLUmFLWnF2eERsbExBclRaMzljVDc0c3JNWE9xZUROSFl3MENQS2FYaVowakJ3U3NJRFpaYndjUjhjdERGYWNIVmppMnhMcktSQkNnMVlYcWJzQW13cE9nR1lPSjViU0dpTU1tbWtMMERIcC1EWDduOW1iME1yMERTSF9HcTgxQ29RR1hWb2ZwcjFuSGZDSWJCRHlic3lnX2NwamlkR3ZJTlhuNlF5dk5mWnU3WGxoSkktZGhSUU9CblFkWG81Y3djbXhtaHBvVVh5dXlwVkZGR0ZaZk5lWEtsbjNDRXVXSlZFRC1NaFhUZVBlQ1dIbjNfNS13LWJ3bHRLdFM1dXNRdDNrNGxxUQ?oc=5",
       "published_at": "2026-12-21T00:03:04+08:00",
       "summary": "農變建會勘通過不代表土地變更完成 澎湖縣政府籲民眾留意一年申請期限 澎湖e傳媒",
-      "query": "澎湖",
-      "fetched_at": "2026-12-21T13:54:33+08:00",
+      "query": "澎湖縣政府",
+      "fetched_at": "2026-12-22T14:51:59+08:00",
       "extra": {
         "domain": "phnes.net"
       },
@@ -52,7 +53,7 @@
       "published_at": "2026-12-21T00:03:04+08:00",
       "summary": "地上建物沒有建物權狀 要件符合仍可申報按自用住宅用地稅率課徵土地增值稅 澎湖e傳媒",
       "query": "澎湖",
-      "fetched_at": "2026-12-21T13:54:33+08:00",
+      "fetched_at": "2026-12-22T14:51:56+08:00",
       "extra": {
         "domain": "phnes.net"
       },
@@ -161,7 +162,7 @@
       "published_at": "2026-12-21T07:02:13+08:00",
       "summary": "環保局免費機車排氣定檢報呼哩知 澎湖日報",
       "query": "澎湖",
-      "fetched_at": "2026-12-21T13:54:33+08:00",
+      "fetched_at": "2026-12-22T14:51:56+08:00",
       "extra": {
         "domain": "penghudaily.blogspot.com"
       },
@@ -417,6 +418,25 @@
       "evergreen": false
     },
     {
+      "id": "356d3703a437d0c4",
+      "source_type": "news",
+      "source_name": "澎湖日報",
+      "title": "湖西鄉長者慶生會 80道佳餚與音樂陪伴長者歡度",
+      "url": "https://penghudaily.blogspot.com/2026/12/80_01388436033.html",
+      "published_at": "2026-12-21T07:20:00+08:00",
+      "summary": "【記者莊惠惠報導】歲末年終送暖意，湖西鄉第四季社區照顧關懷據點長者慶生會12月19日溫馨登場！活動在尖山發電廠薩克斯風社悠揚樂聲中揭開序幕，搭配近80道豐盛佳餚，讓長者在音樂與美食陪伴下，齊聚一堂歡度歲末，感受社區滿滿的關懷與祝福。 本次活動由湖西鄉社區發展協會理事長辛武石及湖西村辛天澤共同邀請舉辦，透過季度慶生餐會，提供長者交流聯誼的機會，鼓勵長者走出家門、參與社區活動，在歡聚互動中增進情誼，減少孤立感，讓日常生活多一份陪伴與支持。 社區照顧關懷據點不只是提供長者活動的場所，更是串聯在地資源、建立互助支持網絡的重要平台。藉由健康促進、休閒交流及節慶活動，讓長者持續參與社區生活，也促進居民、志工與各界團體共同投入關懷行動，打造更有溫度的高齡友善環境。 活動當天，新科縣長陳振中、新科鄉長楊昭武、社會處長周柏雅及多位縣議員、鄉民代表、地方人士與學校代表到場祝福，尖山發電廠副廠長謝華昌也帶領志工",
+      "query": "rss",
+      "fetched_at": "2026-12-22T14:52:17+08:00",
+      "extra": {
+        "domain": "penghudaily.blogspot.com"
+      },
+      "topics": [
+        "地方治理"
+      ],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
       "id": "0b85a3e69a9be442",
       "source_type": "news",
       "source_name": "澎湖日報",
@@ -425,7 +445,7 @@
       "published_at": "2026-12-21T07:25:00+08:00",
       "summary": "尋求十連霸的澎湖縣議員陳海山，選前遭收押禁見，仍高票當選連任。海山伯晚年遭逢牢獄之災，實在沒人料想得到。 無論陳海山日後有罪或無罪，勢必歷經一段長時間的煎熬。而且，一輩子一帆風順，居然會因爭議性的賄選案，遭收押禁見。顯然一個人的命運走勢，實在難以捉摸。 七十多歲的陳海山，雖然是七老八十的年紀，卻是澎湖政壇的長青樹。一向有海山伯的暱稱，基層基礎雄厚，似乎沒有人會相信，他必須靠賄選才能當選。 以這次選前遭羈押禁見，無法在外活動來看，他居然還以第三高票當選，充分展現了他的實力，未來的官司可能不是那麼悲觀。 不過，司法有司法的運作，檢調所掌握的所有偵查證據，自非外界所能了解評斷。陳海山只能積極找出有利於自己的證據，還他清白。 陳海山在澎湖政壇這麼久，有異於他人的特點：他經驗老到，勤於問政。每每針對問題重點，全力發揮。 同時，陳海山比較堅守自己的問政領域，不結黨營私，不輕易樹敵。在本身紮實的群眾基礎",
       "query": "rss",
-      "fetched_at": "2026-12-21T13:54:49+08:00",
+      "fetched_at": "2026-12-22T14:52:17+08:00",
       "extra": {
         "domain": "penghudaily.blogspot.com"
       },
@@ -514,13 +534,473 @@
       "published_at": "2026-12-21T12:45:04+08:00",
       "summary": "澎湖特有種小章魚瀕絕！學者耗15年出書揭生態密碼 中時新聞網",
       "query": "澎湖",
-      "fetched_at": "2026-12-21T13:54:33+08:00",
+      "fetched_at": "2026-12-22T14:51:56+08:00",
       "extra": {
         "domain": "chinatimes.com"
       },
       "topics": [],
       "topics_ver": "2026-12-04.v2",
       "evergreen": false
+    },
+    {
+      "id": "ab982d8c0ea16b5a",
+      "source_type": "news",
+      "source_name": "自由時報",
+      "title": "澎湖港2大旅運設施 港務公司：2027年完工",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1LZ3VNQmNmM084TVlaVk1aMVdyWV9TOWxYZ0YxU1lzdEY0dk5XUVJ3ZDREc2tUQWFSMUlLQWNyVklMUHU4T2g4eWRSMkVUNXNjb052NXBBWlNocFRZcjFKdjBZRnDSAWpBVV95cUxQTkxtcG9wOFVLbG54V2xhcnpPXzZ0SG12V05hNFVINE9GcWo1elNmeWx3VHJDcmMzN0FwU0k1QjgyOWF5aTRya1Q1bDgwMDUyaHpDaGZ4MDFQMFJwMU9OS282Q2dtblc5Y2VB?oc=5",
+      "published_at": "2026-12-21T14:10:08+08:00",
+      "summary": "澎湖港2大旅運設施 港務公司：2027年完工 自由時報",
+      "query": "澎湖",
+      "fetched_at": "2026-12-22T14:51:56+08:00",
+      "extra": {
+        "domain": "news.ltn.com.tw"
+      },
+      "topics": [],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "53b3b4512e604c45",
+      "source_type": "news",
+      "source_name": "中央社 CNA",
+      "title": "澎湖章魚族群銳減新書發表盼珍惜海洋資源| 地方",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5wU19rSW1wcnl5MjRidWVtWEFQMjhoVTVyd3ozYUotbmRuQ052c093Vk1kT2UySTRhYUhIaHZIWW9pMHlVYVcyVlZucU1FZDZwWXRFZlIxWlBMY0hzZHc4?oc=5",
+      "published_at": "2026-12-21T14:45:00+08:00",
+      "summary": "澎湖章魚族群銳減新書發表盼珍惜海洋資源| 地方 中央社 CNA",
+      "query": "澎湖",
+      "fetched_at": "2026-12-22T14:51:56+08:00",
+      "extra": {
+        "domain": "cna.com.tw"
+      },
+      "topics": [],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "518c024545c23c80",
+      "source_type": "news",
+      "source_name": "Yahoo新聞",
+      "title": "澎湖章魚生態圖說新書發表（2） (圖)",
+      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPeVdIeE1BLVlBZ3A2TVNDUWNjaVg0RkRDek9hZjBQVXJxcDdYekxaUEV0WlY0LUhydXJxR1phRTgxdjhpUVlmOXJlT19ranNhNW42Y1JDblM2QnYxNGU5ZWxHVlBHTWNqZWw1SU05WEZsSmx1eDNwVVJfaGlnM0FZWm11WlFfSVNwdWFoR21uLVJmUGFqWmg1bnA3NUV4QW1OSVdBVTlhZkJ0NThzajU4SHJfeDZyZUtmWVRES3Q4em9obEVaODhCSERQdzVlOUxLcmtKRHNaWWJuSlJLdHJVVGFYd1JvSHR0MnExSlJPUnpYZU0?oc=5",
+      "published_at": "2026-12-21T15:37:23+08:00",
+      "summary": "澎湖章魚生態圖說新書發表（2） (圖) Yahoo新聞",
+      "query": "澎湖",
+      "fetched_at": "2026-12-22T14:51:56+08:00",
+      "extra": {
+        "domain": "tw.news.yahoo.com"
+      },
+      "topics": [],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "3d685b349743cc25",
+      "source_type": "news",
+      "source_name": "自由軍武頻道",
+      "title": "海巡52艘多功能艇澎湖配置5艘 強化近岸巡防與海上救援",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0xVko1NzZldzRyT0pGMkxjVXpvZHZENmVrSFBKWDhSZ2Q1TDR5cDl1LWprMHlNN0pEdndXb3AyYXVtQVpvRGxjSHl2OWEtNUVPQXozNzdCd0JMZmVEeWthdNIBZkFVX3lxTFA4NWVoWU9YclhmUWdxYl9RclNhanpqOFcxRU84Qk5UeFlLRDVzVlJiWHR0eGV0V01LZ1gxZDFrQlNZRkk0S1lnc094a1JHYjFDUzgwaDVaRkw3THdYcFZQTUdCOC1vUQ?oc=5",
+      "published_at": "2026-12-21T15:46:00+08:00",
+      "summary": "海巡52艘多功能艇澎湖配置5艘 強化近岸巡防與海上救援 自由軍武頻道",
+      "query": "澎湖",
+      "fetched_at": "2026-12-22T14:51:56+08:00",
+      "extra": {
+        "domain": "def.ltn.com.tw"
+      },
+      "topics": [
+        "海上活動"
+      ],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "360ffdaff41a888a",
+      "source_type": "news",
+      "source_name": "Yahoo新聞",
+      "title": "國家海洋研究院出版《菊島望潮：澎湖章魚生態圖說》 澎湖新書發表會",
+      "url": "https://news.google.com/rss/articles/CBMipwNBVV95cUxNelBGYXMtYXlQdWZEZ2Nid052N1dOZ3UwTEFzYWZBcFJGcFJ2dzFKSGtvbWJMOV9FTm9HUFRqZjVZVjF5TVhkN0VnVkk5NkRJQnJOdmxwMHVVSkdjSzQxc0JBTmVJWkpfUG80bnE5aDE1R25aWE9CUmFuZFl2WWw5eFhWNW5rZUhHdHhwajdITlE1Q3NTZUVXUGxlRlZfWEVJWE9iVElLZnF2Q1ZRdGxDbm9VemdwVmpMTVdvclRLdjg1Zjh3Z2UzY1BQS25DU1NRaUotcnlxYzdrY3NHRFZyc1FhekQ3dkNnZ1NZQ2lTRGJhUTBKRmdSYWN6NGlZcnJmSndrS2s3NWFtbnBUclR6RHE5Tl9lb1FnaFRKM2NlYXJmMXFnRWQ3a0VfdUYxaFpONXFxUTR3OG5wS3ppMW5fa3Z6RENtQkNiNTFLOFFxZDdpZ2dDcHQzVE0tSi1FOWYyT3BqcnpGZ3NSSUxlMHd3VmJVZnpZMkxkTzdIdjBxRW9JMTA1Y3JtYVpGSFQxckpuYTdRWmxGTlVvUHlxa3lDenl4RHJhM0k?oc=5",
+      "published_at": "2026-12-21T15:54:19+08:00",
+      "summary": "國家海洋研究院出版《菊島望潮：澎湖章魚生態圖說》 澎湖新書發表會 Yahoo新聞",
+      "query": "澎湖",
+      "fetched_at": "2026-12-22T14:51:56+08:00",
+      "extra": {
+        "domain": "tw.news.yahoo.com"
+      },
+      "topics": [],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "b2f95c7c0453fd3d",
+      "source_type": "news",
+      "source_name": "Yahoo新聞",
+      "title": "台灣航業慶祝成立八十週年慶 「澎湖輪」將規劃導入生質燃油",
+      "url": "https://news.google.com/rss/articles/CBMiggNBVV95cUxNX2VBRElyZWhydi02bmxfenFHcGJ1LTNZUlJ5OHYwU3k4RHR4RklKMEt0VnNvaEtSVTJVQjZtSDUtbWJ6ckYwM3ZYQW10V3lJVzkwSVFGWnhXaWlKMUliWlBxREQ0ajFwWkFsOWZMQ0NJZ3F0ZkgtOEpBVGpSc3ZCemlEQkVfN3RtREp3TnVkRUVWNWpPaWpTQXJ3MS1aWkR5SzBzSXRfZ1FuMXJNTFg1MzdnMDQzZzBCNlpmRzd5b3NCakw5aGtRWEVGNEU2QkthcjVwWExzR2ZUQkpiWS1fQWNTUnctV20waWw0aGtwbHFzMVVnQVNxVGpleW43bGgwTDVLcFVWRy1tSnVOdWhTOFNQdzhTd1BqUC1hSlhZLW51UFVEc29aZHhjdXZ4YnJaSlVMcDJ4dHBCTWZUck45NUtiTGVJM3JqTnZVNkpycDhnbGNnWF9Pa2FnYTAxVUZaMVBGUkY3Y1RJeFcwYnY1NHB4aVA2Mktid2R4LW5kd3FhZw?oc=5",
+      "published_at": "2026-12-21T16:01:04+08:00",
+      "summary": "台灣航業慶祝成立八十週年慶 「澎湖輪」將規劃導入生質燃油 Yahoo新聞",
+      "query": "澎湖",
+      "fetched_at": "2026-12-22T14:51:56+08:00",
+      "extra": {
+        "domain": "tw.news.yahoo.com"
+      },
+      "topics": [],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "98057137c97220c2",
+      "source_type": "news",
+      "source_name": "LIFE 生活網",
+      "title": "澎湖縣演藝廳116年1月16日上演相聲 OPENTIX售票",
+      "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPekg3MVdXM053RXdFRGdxNm5qWnA2ZzFfWGNHV1JpT3Zqalk4OUh3dTI5Nnl1NVp6WmxxOVhLYk5kZk53NGJHNVFlTnpFYUJ2bTF1d2NzVVRSR0tmSl82UFFXcG9yOUpBRG5iTnpvaWxJaDdzVFRpVE5kX1p2RWkwdUgwYVlMRUEzdUJMdnhIb05MeHdIRXBfS25HLWQtRnBVaUh6UG5XeFFRWWZnai1ZUzJDNTF5akU0WDBvM3RVaklnbUhzVmZKUkVEMncwOWtERDFyQ3k1SEtPYm1zRXotNjN5VUZwRUhRdzA4b0FFMXV4cFU2U3NQaG5jd2laUHpOSXMzelVGMXBWalFkVEE?oc=5",
+      "published_at": "2026-12-21T16:07:21+08:00",
+      "summary": "澎湖縣演藝廳116年1月16日上演相聲 OPENTIX售票 LIFE 生活網",
+      "query": "澎湖",
+      "fetched_at": "2026-12-22T14:51:56+08:00",
+      "extra": {
+        "domain": "life.tw"
+      },
+      "topics": [],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "4a0ebbcf53679a50",
+      "source_type": "news",
+      "source_name": "焦點時報",
+      "title": "澎湖20種章魚完整揭密！國海院15年調查成果化為《菊島望潮》新書",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE93d29rTThNdml5NnhFRl9yNlVvY1Z1NFhHck5MQnVTTnYyajlxbjVzelB0YlctdDQxSGtjQjQ0dWZscUZLVEZGSkhyZ0xvQzlFWFBSZHM5Yw?oc=5",
+      "published_at": "2026-12-21T16:11:54+08:00",
+      "summary": "澎湖20種章魚完整揭密！國海院15年調查成果化為《菊島望潮》新書 焦點時報",
+      "query": "澎湖",
+      "fetched_at": "2026-12-22T14:51:56+08:00",
+      "extra": {
+        "domain": "focus.586.com.tw"
+      },
+      "topics": [],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "2d93a73521f27f79",
+      "source_type": "news",
+      "source_name": "大成報",
+      "title": "從餐桌美味到生態保育！《菊島望潮》揭開澎湖20種章魚的海洋祕密",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5Gd2xFT1Y4TWJNS2p5SUZEV0hjaE8xcVRrcDMtMVlmc00wN01zTWVpcWRnMnhiM1lYb2RLUk5ndFFDTGsxOHRPZWl2UjhrM3lSQzU1X2ZHMkl2dXFqWkdfNEc4OVc5VHFmN1FBNGxSS1o?oc=5",
+      "published_at": "2026-12-21T16:14:45+08:00",
+      "summary": "從餐桌美味到生態保育！《菊島望潮》揭開澎湖20種章魚的海洋祕密 大成報",
+      "query": "澎湖",
+      "fetched_at": "2026-12-22T14:51:56+08:00",
+      "extra": {
+        "domain": "greatnews.com.tw"
+      },
+      "topics": [],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "66bc1ca41d7352a7",
+      "source_type": "news",
+      "source_name": "蕃新聞",
+      "title": "澎湖縣政府召開115年度火災鑑定會 14名委員參與",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFAyanJYdUp0TlNTWjZ0OENTUE13anBncThkdmZZRWZBY2xXTXUyLVFFUUlKV1hIQWFNaU1fcm5nWjhBbXFBeFlMX3ZzUVRVZXcxOGc?oc=5",
+      "published_at": "2026-12-21T16:39:19+08:00",
+      "summary": "澎湖縣政府召開115年度火災鑑定會 14名委員參與 蕃新聞",
+      "query": "澎湖",
+      "fetched_at": "2026-12-22T14:51:56+08:00",
+      "extra": {
+        "domain": "n.yam.com"
+      },
+      "topics": [
+        "政策補助"
+      ],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "a359c8f47b945440",
+      "source_type": "news",
+      "source_name": "卡優新聞網",
+      "title": "《澎湖住宿推薦》福容徠旅澎湖，獨享早午餐吃到12點還有免費宵夜任你吃",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9oSENibjE1djNaSDJWLXRZOHBQWHJ2M0JfSnJqWHRuREVHbXIzcUhPRmFDRDVwaE5HWnFaVlRnWEJsbUhkdU1NeFlCM0JybGVSdTJ2NDE3eUJWdW92?oc=5",
+      "published_at": "2026-12-21T17:01:46+08:00",
+      "summary": "《澎湖住宿推薦》福容徠旅澎湖，獨享早午餐吃到12點還有免費宵夜任你吃 卡優新聞網",
+      "query": "澎湖",
+      "fetched_at": "2026-12-22T14:51:56+08:00",
+      "extra": {
+        "domain": "cardu.com.tw"
+      },
+      "topics": [
+        "住宿"
+      ],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "aa22b7317778e5c6",
+      "source_type": "news",
+      "source_name": "蕃新聞",
+      "title": "喜劇團《今夜無法說相聲之大師來了》澎湖縣演藝廳演出 全場笑哏連發 保證笑聲連連",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1OZ2lpd29EMGVLU1BPN1hZbkxCcmdGRHNhZVZRbG1JcERvN1NBcXByQUQtYnRzU24zejZhSnBfbjZXVG5ob0Vxemhja2ZyZXhWM2c?oc=5",
+      "published_at": "2026-12-21T17:11:52+08:00",
+      "summary": "喜劇團《今夜無法說相聲之大師來了》澎湖縣演藝廳演出 全場笑哏連發 保證笑聲連連 蕃新聞",
+      "query": "澎湖",
+      "fetched_at": "2026-12-22T14:51:56+08:00",
+      "extra": {
+        "domain": "n.yam.com"
+      },
+      "topics": [],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "979f1f174854038f",
+      "source_type": "news",
+      "source_name": "蕃新聞",
+      "title": "澎湖成為首個登上UCLG永續報告平台的離島城市",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5tQ3MwelI0bDdnS2xXWGlHajVSLUFlMnlxbGU5UFZycTRicUN6Slc5QVBFS0NobW1JWFV5VmRvNEc5UmFyNTJHQnJORFlhdEhhc1E?oc=5",
+      "published_at": "2026-12-21T17:23:34+08:00",
+      "summary": "澎湖成為首個登上UCLG永續報告平台的離島城市 蕃新聞",
+      "query": "澎湖",
+      "fetched_at": "2026-12-22T14:51:56+08:00",
+      "extra": {
+        "domain": "n.yam.com"
+      },
+      "topics": [],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "2cba61f46057e2dc",
+      "source_type": "news",
+      "source_name": "蕃新聞",
+      "title": "澎湖金門馬祖三縣元旦起相互免費搭公車",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1KMWYtMHY3TWhaZGZfQ1VJUmc2elR4MmZUS1V0a3ZrQWJFd1lTenlJdnFZdDRDa3ZDdEV5cGRXSWpSLTNsTExpVE1OZkl1ZkZsUFE?oc=5",
+      "published_at": "2026-12-21T17:23:36+08:00",
+      "summary": "澎湖金門馬祖三縣元旦起相互免費搭公車 蕃新聞",
+      "query": "澎湖",
+      "fetched_at": "2026-12-22T14:51:56+08:00",
+      "extra": {
+        "domain": "n.yam.com"
+      },
+      "topics": [
+        "交通運輸"
+      ],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "60c57f635dfdd475",
+      "source_type": "news",
+      "source_name": "蕃新聞",
+      "title": "澎湖縣府自115年12月23日起辦理203縣道污水下水道工程縣府提醒用路人行經該路段時應減速慢行",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE55TGNfZ20xOWI1eWdSd2ZQMjZxNjltOFl5elBFOXdFVGZ3aE1vQWxOS3Z3U2lfNGZ0VXJYOFR6SVJxeXFwV1ZPOC1VUEY4SGlWbUE?oc=5",
+      "published_at": "2026-12-21T17:23:49+08:00",
+      "summary": "澎湖縣府自115年12月23日起辦理203縣道污水下水道工程縣府提醒用路人行經該路段時應減速慢行 蕃新聞",
+      "query": "澎湖",
+      "fetched_at": "2026-12-22T14:51:56+08:00",
+      "extra": {
+        "domain": "n.yam.com"
+      },
+      "topics": [
+        "政策補助"
+      ],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "4d0aff73435bdb07",
+      "source_type": "news",
+      "source_name": "Newtalk新聞",
+      "title": "澎湖港大升級！雙旅運設施明年完工 未來通關、免稅與退稅一次搞定",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5TLTEwSnBia01rWV9UN3NQN3kyMmloLU9XUklUMURZQjBMbGFnRl9GSkpFRXlEWEhhWnJXdjlVcFFiYlJqMlJGdW1OZnljc3B3a3BVV3ViQWYyNkk?oc=5",
+      "published_at": "2026-12-21T17:57:36+08:00",
+      "summary": "澎湖港大升級！雙旅運設施明年完工 未來通關、免稅與退稅一次搞定 Newtalk新聞",
+      "query": "澎湖",
+      "fetched_at": "2026-12-22T14:51:56+08:00",
+      "extra": {
+        "domain": "newtalk.tw"
+      },
+      "topics": [],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "8a45d817dde40cd1",
+      "source_type": "news",
+      "source_name": "蕃新聞",
+      "title": "澎湖縣政府呼籲店家勿販售盜版機上盒以免觸法",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5BdU13UEhlRTFmZjdWODBkUUtFSXpUeHU3Wkg2M2JyTXpxbWhiZEdUVG9SRjVkcFRmTkJFZ084ejZaUEtHYjdfcXZvaTBzdE1FVEE?oc=5",
+      "published_at": "2026-12-21T18:06:44+08:00",
+      "summary": "澎湖縣政府呼籲店家勿販售盜版機上盒以免觸法 蕃新聞",
+      "query": "澎湖",
+      "fetched_at": "2026-12-22T14:51:56+08:00",
+      "extra": {
+        "domain": "n.yam.com"
+      },
+      "topics": [
+        "政策補助"
+      ],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "03dad3723161711b",
+      "source_type": "news",
+      "source_name": "澎湖e傳媒",
+      "title": "澎湖縣政府召開115年度火災鑑定會會議",
+      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPUk1jX0p4UVlaYnBQZV8zdUc2b2VoQXlVWVlRMkZvbVdvajZOWjFONTh1NEh5N2ozcHFHbFFGM2FEX3pmZld6OGxWMENyRnpNTHVPOTgwaWFUT0NNbGM5cWoweU8yWk50a3c1NTNWcU56X0RJT08zWnFaTk1nY01lSTVzRzdOaFlubGN0ZE5xZFMtUy1tUjNUNEVhR0l2Wkp6S0d2ekNudWhKU2JDazNhRlhUcUZvcGhHM1VtVEFhNnRhRjQ4dk80UmhIVmJmcEdyS2F3QzRMTURYQUo5OW9iMUxkNnE1TnNhcjJrS3lHY2ZTc1dySDBGVXJlMXpMQQ?oc=5",
+      "published_at": "2026-12-21T18:29:17+08:00",
+      "summary": "澎湖縣政府召開115年度火災鑑定會會議 澎湖e傳媒",
+      "query": "澎湖",
+      "fetched_at": "2026-12-22T14:51:56+08:00",
+      "extra": {
+        "domain": "phnes.net"
+      },
+      "topics": [
+        "政策補助"
+      ],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "2c51a653871ecb3e",
+      "source_type": "news",
+      "source_name": "澎湖e傳媒",
+      "title": "澎湖縣永續報告書登上UCLG旗下「全球地方民主與地方分權觀察站（GOLD）」國際平台",
+      "url": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxORHB0QjlxRXJOdGo5emgxbFhKd0FRRm9VNHRfeTQ0R240bTI5bGdQQ0xkY2xSTEEzcWFVVWMwbUt4YWhrV1ZOR0VSdEtEenE4SkpialQwT3VKXy14U1JCVjlIMlZHbDBPQjlUS200OEhLMmNFWmdfVnF4TXZTMzhCeGFOVEdaX0R1VjdHTEhCMGRWaGJtUVlVT0h5UHRiODlpZXlZSHNzcnZfbjMtckdFT3JhSzhYekVnOGlnd2lna3oydE00SEZpRGoxX3ltOGRBU2R3QzhJbllfc0c4QmNOMlBPVENiUUYzUXEyb0drcGFHMnFodkpWTjNxQXAzeVZRZGJab2M5NVFHQXNYNWdVekdkYVFkckg0dl9mdy1xS05FcDNrbWN4YzVlc2JHWm50dWo0dGZnaUxmUjQ?oc=5",
+      "published_at": "2026-12-21T18:29:17+08:00",
+      "summary": "澎湖縣永續報告書登上UCLG旗下「全球地方民主與地方分權觀察站（GOLD）」國際平台 澎湖e傳媒",
+      "query": "澎湖",
+      "fetched_at": "2026-12-22T14:51:56+08:00",
+      "extra": {
+        "domain": "phnes.net"
+      },
+      "topics": [],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "87a87df516a0a93b",
+      "source_type": "news",
+      "source_name": "勁報",
+      "title": "守護榮民聽力！澎湖榮服處啟動助聽器巡檢",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1PQmt4aXdqdHR6QWxCWTZnZzNkMzFnYldtM3dSQkNjbGd1eTFYUkViOWt1QmlJbWtTenBGWDh5aTBNVktNV0ZYMnFCLWxydW5TVWo1aFJR?oc=5",
+      "published_at": "2026-12-21T18:57:15+08:00",
+      "summary": "守護榮民聽力！澎湖榮服處啟動助聽器巡檢 | 勁報 LINE TODAY",
+      "query": "澎湖",
+      "fetched_at": "2026-12-22T14:51:56+08:00",
+      "extra": {
+        "domain": "today.line.me",
+        "aggregator": "LINE TODAY",
+        "outlet": "勁報"
+      },
+      "topics": [],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "59b08cf6c9d53b16",
+      "source_type": "news",
+      "source_name": "飆進西嶼！ 「廖老大」率隊參加澎湖超跑賽",
+      "title": "討論牆",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBOUXMyMi1haDZYNGxTTmdXYVBaTjdtRlVIS3czUUh5cEtlYmNOSFlXRjZkSnBhMHh4VVlkQ0R6cmVBTVlERlBKNjdRYmV1M2k0MDNfaEw0eDEwOEp3MVJXSXFYRnE?oc=5",
+      "published_at": "2026-12-21T19:40:28+08:00",
+      "summary": "討論牆 | 飆進西嶼！ 「廖老大」率隊參加澎湖超跑賽 LINE TODAY",
+      "query": "西嶼",
+      "fetched_at": "2026-12-22T14:52:15+08:00",
+      "extra": {
+        "domain": "today.line.me",
+        "aggregator": "LINE TODAY",
+        "outlet": "飆進西嶼！ 「廖老大」率隊參加澎湖超跑賽"
+      },
+      "topics": [],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "527e2ff62e69e63d",
+      "source_type": "news",
+      "source_name": "澎湖e傳媒",
+      "title": "湖西分隊為強化救援能力辦理救災機器人操作訓練",
+      "url": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxPTjdxa3pxNE9OY2tyOEpfNFJnVkR5TmhBWjlpc1VKVFBGdWdfVlFSUmZ5ck50d1U0a1RITXFwWW55UFl3cHFmRDhTT3VrczJrR0o4NkstaDdBbjRKWklKYjBZZUFCTk5uVFZEblZYU2VIUDh1U1Z6dncwbGQxRGJsQUJsVWdLdjVzUW5uUlZNY0F3N29oN2poelJtTHNBdGpSNzJkbXhxVk1obGhFWFlGcUZvcXN1ZHhqdExwYVR2MXQzT05pZDI3b19aUnRmSnFNQXRBRGd2Y2R2Uk9od1BIVFViS05BX1hBdmFOai10X3NWVDdjUlk4MXZ4a1BQTEdnMVVSLW1wNTNaWUVaeU9QZ3NYOXFLY3k2bGZtZWxaX3VoTUJWWmE3LVM0VnBtclZHOEJLU2o2cU1pOVZka3dMQ2F3?oc=5",
+      "published_at": "2026-12-21T21:10:04+08:00",
+      "summary": "湖西分隊為強化救援能力辦理救災機器人操作訓練 澎湖e傳媒",
+      "query": "澎湖",
+      "fetched_at": "2026-12-22T14:51:56+08:00",
+      "extra": {
+        "domain": "phnes.net"
+      },
+      "topics": [],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "5a06a5515072c0e8",
+      "source_type": "news",
+      "source_name": "Newtalk新聞",
+      "title": "澎湖旅遊升級？雙旅運設施明年完工後的關鍵改變",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFB1dXlpTldTWkpGRlZpTm5hdl8yWi1jVkMtMjdzVUMyRkZRSjIzTFRnZTJuaENxd1B0bkg4NWNka3R3dHhma3J5T0cyWVA?oc=5",
+      "published_at": "2026-12-21T22:58:53+08:00",
+      "summary": "澎湖旅遊升級？雙旅運設施明年完工後的關鍵改變 Newtalk新聞",
+      "query": "澎湖 旅遊",
+      "fetched_at": "2026-12-22T14:52:00+08:00",
+      "extra": {
+        "domain": "ai.newtalk.tw"
+      },
+      "topics": [
+        "景點地景"
+      ],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "cc6f8e94a394390d",
+      "source_type": "video",
+      "source_name": "亞洲旅遊台 - 官方頻道",
+      "title": "【澎湖漁港拍賣】50年台灣海女現採上桌！澎湖四代漁港拍賣 酸菜石咾魚、手釣款土魠鮮甜爆表｜#廖科溢 #台灣美好時光",
+      "url": "https://www.youtube.com/watch?v=jU7uqEE1yvw",
+      "published_at": "2026-12-21T14:51:34+08:00",
+      "summary": "",
+      "query": "澎湖",
+      "fetched_at": "2026-12-22T14:51:36+08:00",
+      "extra": {
+        "video_id": "jU7uqEE1yvw",
+        "views_text": "觀看次數：8,651次",
+        "published_text": "1 天前",
+        "length": "18:46",
+        "duration": 1126,
+        "views": 8651
+      },
+      "topics": [
+        "海上活動"
+      ],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": true
+    },
+    {
+      "id": "1365e72c6e318b32",
+      "source_type": "video",
+      "source_name": "MASO TV 媽手哥看世界",
+      "title": "澎湖跨海大橋、鯨魚洞、玄武岩、二崁聚落，520元燒烤吃大飽生日大餐～還巧遇同一天壽星！｜MASO TV 澎湖EP03 🇹🇼",
+      "url": "https://www.youtube.com/watch?v=x8ctussBISg",
+      "published_at": "2026-12-21T14:51:34+08:00",
+      "summary": "",
+      "query": "澎湖",
+      "fetched_at": "2026-12-22T14:51:36+08:00",
+      "extra": {
+        "video_id": "x8ctussBISg",
+        "views_text": "觀看次數：479次",
+        "published_text": "1 天前",
+        "length": "27:47",
+        "duration": 1667,
+        "views": 479
+      },
+      "topics": [
+        "交通運輸",
+        "景點地景"
+      ],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": true
     }
   ]
 }
