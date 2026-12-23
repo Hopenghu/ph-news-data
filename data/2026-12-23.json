@@ -1,9 +1,9 @@
 {
   "date": "2026-12-23",
   "coverage": "live",
-  "generated_at": "2026-12-23T11:09:53+08:00",
+  "generated_at": "2026-12-23T14:35:00+08:00",
   "counts": {
-    "news": 29
+    "news": 43
   },
   "items": [
     {
@@ -15,7 +15,7 @@
       "published_at": "2026-12-23T01:03:22+08:00",
       "summary": "冬至搓湯圓樂團圓 望安警深入社區宣導交通安全及防詐騙 澎湖e傳媒",
       "query": "澎湖",
-      "fetched_at": "2026-12-23T10:51:47+08:00",
+      "fetched_at": "2026-12-23T14:16:34+08:00",
       "extra": {
         "domain": "phnes.net"
       },
@@ -34,7 +34,7 @@
       "published_at": "2026-12-23T01:08:22+08:00",
       "summary": "菊島海味賀丁未～「澎湖優鮮」禮盒迎春上市！ 澎湖e傳媒",
       "query": "澎湖",
-      "fetched_at": "2026-12-23T10:51:47+08:00",
+      "fetched_at": "2026-12-23T14:16:34+08:00",
       "extra": {
         "domain": "phnes.net"
       },
@@ -51,7 +51,7 @@
       "published_at": "2026-12-23T01:08:22+08:00",
       "summary": "縣府舉辦115年工業及服務業普查行政作業管理系統及網路填報系統研習會普查各階段作業將於116年2月份展開 澎湖e傳媒",
       "query": "澎湖",
-      "fetched_at": "2026-12-23T10:51:47+08:00",
+      "fetched_at": "2026-12-23T14:16:34+08:00",
       "extra": {
         "domain": "phnes.net"
       },
@@ -70,7 +70,7 @@
       "published_at": "2026-12-23T01:08:22+08:00",
       "summary": "防蚊工作不間斷 本土登革熱疫情持續監測 請民眾主動清除家戶內外孳生源 澎湖e傳媒",
       "query": "澎湖",
-      "fetched_at": "2026-12-23T10:51:47+08:00",
+      "fetched_at": "2026-12-23T14:16:34+08:00",
       "extra": {
         "domain": "phnes.net"
       },
@@ -104,11 +104,30 @@
       "published_at": "2026-12-23T01:08:22+08:00",
       "summary": "冬令送暖傳溫情 通梁警社區宣導反詐與交安 澎湖e傳媒",
       "query": "澎湖",
-      "fetched_at": "2026-12-23T10:51:47+08:00",
+      "fetched_at": "2026-12-23T14:16:34+08:00",
       "extra": {
         "domain": "phnes.net"
       },
       "topics": [],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "33d0144eb5730683",
+      "source_type": "news",
+      "source_name": "澎湖e傳媒",
+      "title": "115年澎湖好行3路線榮獲觀光署評鑑郵輪式推動單位第1名肯定",
+      "url": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxNX3M0ZnpjcnFxUDkyMjh4Q1NtM0h4dVNyMGNSMlVkbmoyLXFvcVdEUjJMdTVHRlROaFh2ZWpSejE1bVpQa01GaWVqYUVkWlhqOVA3Yk92RzlaM0lqYVpvRXZuZmxEQ0JfRzRWd0R4UW9COFJZUWQwcVdwNnBCM1BseVU1a25GeGZ0TVVxcnZ0R1hxSHFmYm5YSXBCWnlDWlFOR1VkSDh2M3ZkUzZTUlVwWVpBWkp6Y3RIQXBKTDNoRTZzVy1OUEJHMExjdUU0bWhtdXFQY1B6ZzMtYUZ1cV9zVkZJWmhpZk16SnlGTHJVR3dhV21Xa3VKdWlsYngyejVkSVFOUUEycFZkc1BXbVliQ3lHNFJUTWQ5ZU9tem1lRU9IZGhoWmU3eVZNSlJ3TG1tQmpDWE0yQ1dxekk?oc=5",
+      "published_at": "2026-12-23T01:08:22+08:00",
+      "summary": "115年澎湖好行3路線榮獲觀光署評鑑郵輪式推動單位第1名肯定 澎湖e傳媒",
+      "query": "澎湖",
+      "fetched_at": "2026-12-23T14:16:34+08:00",
+      "extra": {
+        "domain": "phnes.net"
+      },
+      "topics": [
+        "景點地景"
+      ],
       "topics_ver": "2026-12-04.v2",
       "evergreen": false
     },
@@ -121,7 +140,7 @@
       "published_at": "2026-12-23T07:02:00+08:00",
       "summary": "【本報訊】澎湖縣政府為慶祝中華民國116年元旦，訂於116年1月1日上午8時在縣府廣場舉辦「澎湖各界慶祝中華民國116年元旦升旗典禮暨慢跑活動」，歡迎本縣鄉親、機關、學校、事業單位、社團、部隊等鼓勵所屬員工（生）踴躍報名參加，共襄盛舉。活動當日請各參加人員及單位持單位旗或單位製作紅布標語，於上午7時40分前到達會場（縣府前廣場）。 為營造元旦歡樂氣氛，當日上午7時40分於縣府廣場展開熱烈活動，由山水國民小學學生表演精彩的舞龍舞獅及陸軍澎湖防衛指揮部的戰鼓表演。另活動中也邀請國立馬公高級中學學生演奏國歌及升旗歌並由菊之音管絃樂團及馬公國小音樂班領唱國歌。典禮結束後，接續「全民齊心向前跑」慢跑活動，路線自縣政府-治平路-民族路-介壽路-順承門-中山路-中正路-縣政府解散，歡迎喜愛慢跑民眾一起為自己的健康及祈求菊島興盛共襄盛舉。 縣府社會處表示，為慶祝中華民國116年元旦，營造「薄海歡騰，普天同",
       "query": "rss",
-      "fetched_at": "2026-12-23T10:52:03+08:00",
+      "fetched_at": "2026-12-23T14:16:49+08:00",
       "extra": {
         "domain": "penghudaily.blogspot.com"
       },
@@ -208,13 +227,83 @@
       "published_at": "2026-12-23T07:07:36+08:00",
       "summary": "完成將軍北漁港及水垵漁港漁具倉庫設置 澎湖日報",
       "query": "澎湖",
-      "fetched_at": "2026-12-23T10:51:47+08:00",
+      "fetched_at": "2026-12-23T14:16:34+08:00",
       "extra": {
         "domain": "penghudaily.blogspot.com"
       },
       "topics": [
         "海上活動"
       ],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "3d6df751a7d8d07b",
+      "source_type": "news",
+      "source_name": "澎湖日報",
+      "title": "澎湖優鮮羊年新春禮盒上市 5家在地業者聯手推菊島海味迎新春",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBsSmNXMGRkM2Q4SkFNVXRsaEtzVkhzS1J6NjFiSFNhMFNLeDQ1UDVua1pSRVpsblVrMmJBMDU0WlhLcXpSM3BLUk9FejhmdkRTeFlyQ2NCRUhSNzItMGE5ek9vMDlvWW9PWGZZ?oc=5",
+      "published_at": "2026-12-23T07:07:36+08:00",
+      "summary": "澎湖優鮮羊年新春禮盒上市 5家在地業者聯手推菊島海味迎新春 澎湖日報",
+      "query": "澎湖",
+      "fetched_at": "2026-12-23T14:16:34+08:00",
+      "extra": {
+        "domain": "penghudaily.blogspot.com"
+      },
+      "topics": [],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "44c72092b489b68d",
+      "source_type": "news",
+      "source_name": "澎湖日報",
+      "title": "中正新城站上行公車 12月23日起調整候車位置",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBkN2tUYWJnSHg0Y1ppTTBwQzNtY25QMmtudmNMTU1uZjFWZkNNcEhQWkNBRHlUQ0V4MnB0MWowS3c3Szd1OGNLMmpwcGlUVmtBbGVPMmhCM2toMG1mNW5V?oc=5",
+      "published_at": "2026-12-23T07:07:36+08:00",
+      "summary": "中正新城站上行公車 12月23日起調整候車位置 澎湖日報",
+      "query": "澎湖",
+      "fetched_at": "2026-12-23T14:16:34+08:00",
+      "extra": {
+        "domain": "penghudaily.blogspot.com"
+      },
+      "topics": [
+        "交通運輸"
+      ],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "270472122d856380",
+      "source_type": "news",
+      "source_name": "澎湖日報",
+      "title": "喜劇團《今夜無法說相聲之大師來了》封箱巡演笑料滿點 售票中",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFByZk41TG1aNjltVEFDLTJwd2Y1UGk5MVRpWkZiZzBtc0Y4QVpRRHpaNDdTOXBsQWR4U2VmQnpMZG1KSlk1TUFVVEthbmdxamFrTlJTRnZ4am1mU1lfcmNSbjNDMUZSVWx0Umw0dw?oc=5",
+      "published_at": "2026-12-23T07:07:36+08:00",
+      "summary": "喜劇團《今夜無法說相聲之大師來了》封箱巡演笑料滿點 售票中 澎湖日報",
+      "query": "澎湖",
+      "fetched_at": "2026-12-23T14:16:34+08:00",
+      "extra": {
+        "domain": "penghudaily.blogspot.com"
+      },
+      "topics": [],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "0586aaa4246beb0b",
+      "source_type": "news",
+      "source_name": "澎湖日報",
+      "title": "陳雙全代表全國校友會致贈加菜金 力挺馬公高中男女排球隊出征南區預賽",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9zWXdIY1BTZlVLU2szbkFUN3ljOVZJRFBZZDVmem5qTGFIVzFKbmttSEVOeTJJQ0ZfVFFpX1E3YWJMVVFXWk05eUhVYXlfaUdYMlRqd2cxS2FKdnF2YXh5bUxtdlhpaGg0amlKbg?oc=5",
+      "published_at": "2026-12-23T07:07:36+08:00",
+      "summary": "陳雙全代表全國校友會致贈加菜金 力挺馬公高中男女排球隊出征南區預賽 澎湖日報",
+      "query": "馬公",
+      "fetched_at": "2026-12-23T14:16:35+08:00",
+      "extra": {
+        "domain": "penghudaily.blogspot.com"
+      },
+      "topics": [],
       "topics_ver": "2026-12-04.v2",
       "evergreen": false
     },
@@ -227,7 +316,7 @@
       "published_at": "2026-12-23T07:08:00+08:00",
       "summary": "【記者莊惠惠報導】衛生福利部澎湖醫院長期推動安寧緩和醫療及病人自主權利，落實以病人為中心的全人照護理念，榮獲「115年度安寧緩和推動機構獎勵－推廣績優獎」及「115年度衛生福利部預立醫療照護諮商推廣獎勵計畫－致力推廣感謝狀」雙項肯定，展現醫療團隊深耕離島照護、尊重生命自主的努力與成果。 由衛生福利部指導、財團法人器官捐贈移植登錄及病人自主推廣中心主辦的「點亮生命光譜，圓滿醫護尊榮」115年度聯合頒獎典禮暨分享會，於12月10日在臺北市張榮發基金會國際會議中心舉行，澎湖醫院由林佳慧醫師代表受獎。 澎湖地區受地理環境、人口高齡化及醫療資源等因素影響，末期病人照護更仰賴跨專業團隊合作。澎湖醫院整合醫師、護理師、心理師及社工師等專業人力，提供生理、心理、社會及靈性層面的全人照護，並銜接住院與居家安寧服務，透過症狀控制、舒適照護及心理支持，協助病人在熟悉的環境中獲得適切照顧，維護生命末期的尊嚴與生活",
       "query": "rss",
-      "fetched_at": "2026-12-23T10:52:03+08:00",
+      "fetched_at": "2026-12-23T14:16:49+08:00",
       "extra": {
         "domain": "penghudaily.blogspot.com"
       },
@@ -287,6 +376,23 @@
       "evergreen": false
     },
     {
+      "id": "4b40797b21e7fee8",
+      "source_type": "news",
+      "source_name": "澎湖日報",
+      "title": "啟明教會跨海望安送暖 義剪關懷長者及身心障礙者",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9uX1I3M0JFd0pIZ0RYZzVnaEh1dXNSZUJTV2wxSmhETE5fTUZudlhwQXJ6UGV1Nk5GbEpmaHJUMVVkT0Y2MkR0Z3pIMWk0SFVTdlcyWkR3RllCNGdHOUx5eXdyZng0U0pqS3kw?oc=5",
+      "published_at": "2026-12-23T07:12:36+08:00",
+      "summary": "啟明教會跨海望安送暖 義剪關懷長者及身心障礙者 澎湖日報",
+      "query": "澎湖",
+      "fetched_at": "2026-12-23T14:16:34+08:00",
+      "extra": {
+        "domain": "penghudaily.blogspot.com"
+      },
+      "topics": [],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
       "id": "d874812ee5f7efa5",
       "source_type": "news",
       "source_name": "澎湖日報",
@@ -295,7 +401,7 @@
       "published_at": "2026-12-23T07:13:00+08:00",
       "summary": "【記者鄭家瑜報導】澎湖一年無限暢飛大獎今日揭曉！澎湖縣政府「2026 Like澎湖・幸福慢旅」秋冬旅遊專案，第二期抽獎將於今（23）日公開登場，再抽出5名「一年無限暢飛遊澎湖」幸運得主，兩期合計送出10名飛行年票大獎，另有台澎來回機票、特色旅宿住宿券及澎湖限定幸福大禮包等好禮。 縣府表示，今年首度推出一年無限暢飛抽獎活動，整合航空、旅宿及在地觀光資源，增加秋冬來澎旅遊誘因。第一期已於11月23日抽出5名幸運得主，明日第二期將再抽出5名，讓得主未來一年可依活動規定多次搭乘國內航班往返澎湖，感受不同季節的島嶼風光與在地文化。 除抽獎活動外，縣府也推出免費交通、場館參觀及社區特色小旅行等優惠，邀請旅客走訪傳統市場、農漁村聚落及百年媽宮城，體驗澎湖秋冬的人文風情。 縣府指出，抽獎活動即將進入尾聲，秋冬旅遊優惠仍持續至明年1月31日，包括澎湖好行3條觀光路線、全縣公車及9大場館免費優惠，歡迎民眾把握",
       "query": "rss",
-      "fetched_at": "2026-12-23T10:52:03+08:00",
+      "fetched_at": "2026-12-23T14:16:49+08:00",
       "extra": {
         "domain": "penghudaily.blogspot.com"
       },
@@ -386,13 +492,47 @@
       "published_at": "2026-12-23T07:17:36+08:00",
       "summary": "心疼13子女擠住漏水古厝 希望義工跨海改造空屋送暖 澎湖日報",
       "query": "澎湖",
-      "fetched_at": "2026-12-23T10:51:47+08:00",
+      "fetched_at": "2026-12-23T14:16:34+08:00",
       "extra": {
         "domain": "penghudaily.blogspot.com"
       },
       "topics": [
         "景點地景"
       ],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "5b5c2a74b675ba8d",
+      "source_type": "news",
+      "source_name": "澎湖日報",
+      "title": "惠民啟智中心聖誕報佳音 走訪四據點傳遞溫暖祝福",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5UNHdjR0tkcFp6bF9Ick5VNjlDTko3ZVNRYTVkZlJZX1ptSkFpYTFmaEZvaVRrTEw4TGlpNDhlRE5lT0lFNmxoVXlSdk93WDdwNmlxRlpBQV9XNndpY09KMktDV2tEUE11M08w?oc=5",
+      "published_at": "2026-12-23T07:17:36+08:00",
+      "summary": "惠民啟智中心聖誕報佳音 走訪四據點傳遞溫暖祝福 澎湖日報",
+      "query": "澎湖",
+      "fetched_at": "2026-12-23T14:16:34+08:00",
+      "extra": {
+        "domain": "penghudaily.blogspot.com"
+      },
+      "topics": [],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "d36938361d0c2940",
+      "source_type": "news",
+      "source_name": "澎湖日報",
+      "title": "看護系統異常通報 文澳警耐心照料助獨居老翁返家",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBqVzZwVGFnWldFNkZIZi1HZEZFdkJ6cWVNN1lDeWRoRmdmYkdOa3ZjMm9jam5EdWpGTTJmaUpDOFAtYmwxUWo0NTZxSEVELS1NUHdHTVhMWTJQeVZhMk1LSEVfWXlESW9tQUVF?oc=5",
+      "published_at": "2026-12-23T07:17:36+08:00",
+      "summary": "看護系統異常通報 文澳警耐心照料助獨居老翁返家 澎湖日報",
+      "query": "澎湖",
+      "fetched_at": "2026-12-23T14:16:34+08:00",
+      "extra": {
+        "domain": "penghudaily.blogspot.com"
+      },
+      "topics": [],
       "topics_ver": "2026-12-04.v2",
       "evergreen": false
     },
@@ -405,7 +545,7 @@
       "published_at": "2026-12-23T07:19:00+08:00",
       "summary": "【記者鄭家瑜報導】澎湖縣政府警察局婦幼警察隊警務員邱家莉，長期投入婦幼安全工作，憑藉專業表現與優異勤務成果，榮獲內政部警政署「全國婦幼安全工作績優員警」殊榮，並於12月21日警政署署務會報中，由署長張榮興親自頒發獎狀，公開表揚其工作貢獻。 邱家莉自民國100年起服務於婦幼警察隊，至今深耕婦幼安全工作逾14年，長期負責婦幼安全業務及相關案件偵辦，累積豐富實務經驗。114年度，她圓滿執行轄內家庭暴力案件通報512件、高危機個案28件及保護令執行94件等管制工作，並實際參與偵破多起家庭暴力、性侵害及性影像等重大案件，展現專業辦案能力與積極任事的態度，獲警政署肯定。 澎湖縣政府警察局長林樹國對邱家莉獲獎表達恭賀與嘉勉，肯定她長期堅守婦幼安全工作崗位的付出，也期許全體同仁持續提升婦幼案件處理的同理心與敏感度，強化跨網絡通報及協調機制，提供被害人即時、充分的保護與完整的權益保障，共同營造安全、友善的生",
       "query": "rss",
-      "fetched_at": "2026-12-23T10:52:03+08:00",
+      "fetched_at": "2026-12-23T14:16:49+08:00",
       "extra": {
         "domain": "penghudaily.blogspot.com"
       },
@@ -442,13 +582,50 @@
       "published_at": "2026-12-23T07:22:36+08:00",
       "summary": "澎湖縣道203線港子段自小客車翻覆 消防破壞車體救出受困駕駛(內有影片) 澎湖日報",
       "query": "澎湖",
-      "fetched_at": "2026-12-23T10:51:47+08:00",
+      "fetched_at": "2026-12-23T14:16:34+08:00",
       "extra": {
         "domain": "penghudaily.blogspot.com"
       },
       "topics": [
         "地方治理"
       ],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "40ca7eee30faa398",
+      "source_type": "news",
+      "source_name": "澎湖日報",
+      "title": "澎湖好行獲觀光署雙重肯定 縣府奪第1、車船處摘優等",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB1RER0UU5SdWN3M1RfOXp6V053dy1iQTR1UHBuQ2xxYzdOMVVObE1fU016S3FuWkpCbTczeTgyY3BCWU5BYjBOeElqWDZiYW9GeS1uWjJTeFM3bFNYamt4dHlWN3pQODJIUWc?oc=5",
+      "published_at": "2026-12-23T07:22:36+08:00",
+      "summary": "澎湖好行獲觀光署雙重肯定 縣府奪第1、車船處摘優等 澎湖日報",
+      "query": "澎湖",
+      "fetched_at": "2026-12-23T14:16:34+08:00",
+      "extra": {
+        "domain": "penghudaily.blogspot.com"
+      },
+      "topics": [
+        "政策補助",
+        "景點地景"
+      ],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "7b49f7111f61a128",
+      "source_type": "news",
+      "source_name": "澎湖日報",
+      "title": "海軍馬支部冬至赴城隍廟參香祈福 深化軍民交流情誼",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8xdlkyb1dZTUlDTnNiLTNsV1dUbGU4aFFJTXpXbzZZNUpPWmdMSHJYTDhqYVJnTkQtS1Y1blZocDRCb3BHaVJ1OHNDemZwbzBXaWdKZkZ4NWxFTFMyUXpjU3lHQjJrc0NOQVgw?oc=5",
+      "published_at": "2026-12-23T07:27:36+08:00",
+      "summary": "海軍馬支部冬至赴城隍廟參香祈福 深化軍民交流情誼 澎湖日報",
+      "query": "澎湖",
+      "fetched_at": "2026-12-23T14:16:34+08:00",
+      "extra": {
+        "domain": "penghudaily.blogspot.com"
+      },
+      "topics": [],
       "topics_ver": "2026-12-04.v2",
       "evergreen": false
     },
@@ -461,11 +638,66 @@
       "published_at": "2026-12-23T07:42:36+08:00",
       "summary": "無腳本實戰驗證防災能力 澎湖空難演習勇奪災防金鐸獎 澎湖日報",
       "query": "澎湖",
-      "fetched_at": "2026-12-23T10:51:47+08:00",
+      "fetched_at": "2026-12-23T14:16:34+08:00",
       "extra": {
         "domain": "penghudaily.blogspot.com"
       },
       "topics": [],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "2c044cb9085aa6a6",
+      "source_type": "news",
+      "source_name": "澎湖日報",
+      "title": "苗栗近20名國高中校長跨海訪澎科大 實地了解離島技職教育特色",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBENGc2QlZlY2tlOFNfSkc2ck11bExCRkFyUG1fVEVYVE9tVDB3MUZPd0FvVzIzNFlFVDBUV3BheGZ6TjVZYkFHR2tFRDF1cEtTdTRiYU5VMmZHZGFJ?oc=5",
+      "published_at": "2026-12-23T07:42:36+08:00",
+      "summary": "苗栗近20名國高中校長跨海訪澎科大 實地了解離島技職教育特色 澎湖日報",
+      "query": "澎湖",
+      "fetched_at": "2026-12-23T14:16:34+08:00",
+      "extra": {
+        "domain": "penghudaily.blogspot.com"
+      },
+      "topics": [],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "f396847b8e80252e",
+      "source_type": "news",
+      "source_name": "澎湖日報",
+      "title": "游泳池更衣淋浴空間引民眾疑慮 教育處啟動改善措施",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE10WDVQQ2tkSC14YXA4UU05VnVTejRtVDlZUmFJOFdQMDRJakhjdkd3UnhvNWJmU1pRMW56aXR0aFVScDFyXzViaEN3dkRzdkFnaTJxbEdJR1RpaU9OMkdvNXluUG9rQ0VRVFBZ?oc=5",
+      "published_at": "2026-12-23T07:42:36+08:00",
+      "summary": "游泳池更衣淋浴空間引民眾疑慮 教育處啟動改善措施 澎湖日報",
+      "query": "澎湖",
+      "fetched_at": "2026-12-23T14:16:34+08:00",
+      "extra": {
+        "domain": "penghudaily.blogspot.com"
+      },
+      "topics": [
+        "地方治理"
+      ],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "f915c242c63b3cf6",
+      "source_type": "news",
+      "source_name": "澎湖日報",
+      "title": "肝癌復發急需45萬元移植費 新科議員、村長拋磚引玉盼各界伸援",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9wT3YyS3d4bXJhOF83ZzdOemtKem54TzdLUG12enU3bkVhVFBxTjNSeTVUM2N2bzRwR3B6NzlzUnE3TzRVTEtNbDBRLTYzYnBNUGRaQzdoald4eWda?oc=5",
+      "published_at": "2026-12-23T07:42:36+08:00",
+      "summary": "肝癌復發急需45萬元移植費 新科議員、村長拋磚引玉盼各界伸援 澎湖日報",
+      "query": "澎湖",
+      "fetched_at": "2026-12-23T14:16:34+08:00",
+      "extra": {
+        "domain": "penghudaily.blogspot.com"
+      },
+      "topics": [
+        "地方治理"
+      ],
       "topics_ver": "2026-12-04.v2",
       "evergreen": false
     },
@@ -495,7 +727,7 @@
       "published_at": "2026-12-23T08:51:11+08:00",
       "summary": "澎湖導入HSEEP空難演習獲肯定 榮獲行政院災防金鐸獎「卓越規劃團隊」 觀傳媒",
       "query": "澎湖",
-      "fetched_at": "2026-12-23T10:51:47+08:00",
+      "fetched_at": "2026-12-23T14:16:34+08:00",
       "extra": {
         "domain": "watchmedia01.com"
       },
@@ -512,13 +744,30 @@
       "published_at": "2026-12-23T10:00:09+08:00",
       "summary": "澎湖縣政府獲行政院災防金鐸獎表彰卓越規劃團隊 蕃新聞",
       "query": "澎湖",
-      "fetched_at": "2026-12-23T10:51:47+08:00",
+      "fetched_at": "2026-12-23T14:16:34+08:00",
       "extra": {
         "domain": "n.yam.com"
       },
       "topics": [
         "政策補助"
       ],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "6775e31487d84b9c",
+      "source_type": "news",
+      "source_name": "澎湖e傳媒",
+      "title": "澎湖導入「演習規劃與評估機制（HSEEP）」獲肯定 榮獲行政院災防金鐸獎「卓越規劃團隊」",
+      "url": "https://news.google.com/rss/articles/CBMivgJBVV95cUxNclpxSkljRmo5ZWJPWUJNa2lISUs3WjVlaE9neDRVOFpXU1RGQV8taVFLNEE3UXVBWXlHZFo4VFp2VVpadDBQUWdRdmpfVlpPcHZtRDB5TjdEV2RFNWdBRF9ycWJrME1vUGhzYm4yaERBc0ZmcHB4aHYtcnVDSW5wbEMxLUJkUjdra2ozd0VMNUo0dUM1bjlIZzNZQkplc05LUnhwWkoybXd5bjlvRi02RC02SHlJY1lYYmRXcDJNOFpzYk11OFl6RndlVk5Eb1JTVTg1Z1Y2R3ZGRmdqaUktMDhDT1Bybl8zb0RHMmxIUjZJWV82UUZfR21hMEZIUkJRMkloamlDZ2RmX2Q2N05GZDU2bE5MNC1hLWpqMTdwUFhLNlh2U0lxTnB6Z1VYUlB5d0FJeXdiOHNYS1p2YUE?oc=5",
+      "published_at": "2026-12-23T11:29:15+08:00",
+      "summary": "澎湖導入「演習規劃與評估機制（HSEEP）」獲肯定 榮獲行政院災防金鐸獎「卓越規劃團隊」 澎湖e傳媒",
+      "query": "澎湖",
+      "fetched_at": "2026-12-23T14:16:34+08:00",
+      "extra": {
+        "domain": "phnes.net"
+      },
+      "topics": [],
       "topics_ver": "2026-12-04.v2",
       "evergreen": false
     }
