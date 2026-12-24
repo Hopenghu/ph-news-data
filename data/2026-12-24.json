@@ -1,11 +1,30 @@
 {
   "date": "2026-12-24",
   "coverage": "live",
-  "generated_at": "2026-12-24T11:12:47+08:00",
+  "generated_at": "2026-12-24T14:42:14+08:00",
   "counts": {
-    "news": 15
+    "news": 30
   },
   "items": [
+    {
+      "id": "8d2454c6e1ccd0ed",
+      "source_type": "news",
+      "source_name": "澎湖e傳媒",
+      "title": "澎湖縣環保局115年12月第5週免費機車排氣檢測服務",
+      "url": "https://news.google.com/rss/articles/CBMisgJBVV95cUxOVHJlaXp2ZzZ0UzRmZkZVVXVKRVNhcVhwRTdYTFlBX3ZWT3JfaGY5UWlzOGllRTEydXBYUlBMS19YYmJ5ZkM2YllGTzlCN0ZKeE5Mc3hyNERuS2hjRktkbUJVM1JvVWpSeG1qZDF4c2RHU1Fyd3VWeWV1RF9UMjZGSlpLWk5heGdjYTYya09haW9yamExVU8wb09KYXdtMmhCVWtVY1FOcFFCbzMwOF83Q3NhUkJPOXkyRTJTb2NrUkNwcEZONUk0VjR6OE80RXlqZXdsc2dsY01RdjA5ZVlYSW0yT1NXdDBBZWtjNmlzaVUzWDFhamtVSTAwUzU2TnBRZEZ6bm5BenZ2eWNEa2VZN1RKVXIyWV9VSmZvYW5Nd0FhVlluay05bmp4OWJGUE01OWc?oc=5",
+      "published_at": "2026-12-24T00:02:00+08:00",
+      "summary": "澎湖縣環保局115年12月第5週免費機車排氣檢測服務 澎湖e傳媒",
+      "query": "澎湖",
+      "fetched_at": "2026-12-24T14:24:09+08:00",
+      "extra": {
+        "domain": "phnes.net"
+      },
+      "topics": [
+        "地方治理"
+      ],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
     {
       "id": "1fbed9da56f9b1b7",
       "source_type": "news",
@@ -15,7 +34,7 @@
       "published_at": "2026-12-24T00:07:01+08:00",
       "summary": "澎湖縣政府完成將軍北漁港及水垵漁港漁具倉庫設置 便於漁民整理漁具 以提升漁港環境整潔 澎湖e傳媒",
       "query": "澎湖",
-      "fetched_at": "2026-12-24T10:54:43+08:00",
+      "fetched_at": "2026-12-24T14:24:09+08:00",
       "extra": {
         "domain": "phnes.net"
       },
@@ -35,7 +54,7 @@
       "published_at": "2026-12-24T00:07:01+08:00",
       "summary": "老翁就醫後遲未返家 光明警積極協尋助家屬安心 澎湖e傳媒",
       "query": "澎湖",
-      "fetched_at": "2026-12-24T10:54:43+08:00",
+      "fetched_at": "2026-12-24T14:24:09+08:00",
       "extra": {
         "domain": "phnes.net"
       },
@@ -52,7 +71,7 @@
       "published_at": "2026-12-24T06:15:01+08:00",
       "summary": "澎湖丁香魚鎘限量放寬 0.05調至0.15毫克 中華新聞雲／中華日報",
       "query": "澎湖",
-      "fetched_at": "2026-12-24T10:54:43+08:00",
+      "fetched_at": "2026-12-24T14:24:09+08:00",
       "extra": {
         "domain": "cdns.com.tw"
       },
@@ -69,7 +88,7 @@
       "published_at": "2026-12-24T07:45:16+08:00",
       "summary": "花火節25週年竟越辦越複雜？澎湖觀光規劃引爆質疑！民眾批旅遊處缺乏長遠思維：陳美齡掌舵多年，觀光轉型成果在哪裡？ 台灣新聞雲",
       "query": "澎湖",
-      "fetched_at": "2026-12-24T10:54:43+08:00",
+      "fetched_at": "2026-12-24T14:24:09+08:00",
       "extra": {
         "domain": "886.news"
       },
@@ -89,7 +108,7 @@
       "published_at": "2026-12-24T09:00:30+08:00",
       "summary": "台版《藍調時光》夯觀光署助攻澎湖冬遊- 瘋台灣 觸mii",
       "query": "澎湖",
-      "fetched_at": "2026-12-24T10:54:43+08:00",
+      "fetched_at": "2026-12-24T14:24:09+08:00",
       "extra": {
         "domain": "truemii.chinatimes.com"
       },
@@ -108,7 +127,7 @@
       "published_at": "2026-12-24T09:16:00+08:00",
       "summary": "澎湖花火節25周年改制掀論戰 18場日程交接前夕公布誰拍板？ 工商時報",
       "query": "澎湖",
-      "fetched_at": "2026-12-24T10:54:43+08:00",
+      "fetched_at": "2026-12-24T14:24:09+08:00",
       "extra": {
         "domain": "ctee.com.tw"
       },
@@ -127,7 +146,7 @@
       "published_at": "2026-12-24T09:50:54+08:00",
       "summary": "澎湖縣政府新團隊將上任 明年花火節25週年擬「質精量減」 自由時報",
       "query": "澎湖",
-      "fetched_at": "2026-12-24T10:54:43+08:00",
+      "fetched_at": "2026-12-24T14:24:09+08:00",
       "extra": {
         "domain": "news.ltn.com.tw"
       },
@@ -147,7 +166,7 @@
       "published_at": "2026-12-24T09:56:45+08:00",
       "summary": "澎湖縣政府團隊畢業典禮 副縣長林皆興等5政務官卸任 自由時報",
       "query": "澎湖",
-      "fetched_at": "2026-12-24T10:54:43+08:00",
+      "fetched_at": "2026-12-24T14:24:09+08:00",
       "extra": {
         "domain": "news.ltn.com.tw"
       },
@@ -167,7 +186,7 @@
       "published_at": "2026-12-24T10:18:26+08:00",
       "summary": "【本報訊】澎湖縣政府稅務局表示，民眾因買賣、贈與等方式取得房屋所有權，於申報契稅時一併填寫「契稅申報書附聯」，即可同步完成房屋稅自住住家用稅率之申請。 稅務局進一步說明，自住住家用房屋係指個人所有之住家用房屋，須同時符合無出租或供營業情形、供本人、配偶或直系親屬實際居住使用並於該屋辦竣戶籍登記，以及本人、配偶及未成年子女全國合計3戶以內等要件。民眾取得房屋後如供自住使用，於申報契稅時一併填寫附聯，並於完成移轉登記後將戶籍遷入，稅務局將主動審核，符合規定者即可適用自住住家用稅率課徵房屋稅。 稅務局提醒民眾，若申報契稅時，因尚不符自住要件而未填寫附聯，仍應於房屋稅開徵40日前（即每年3月22日前，遇假日順延）辦竣戶籍登記並向稅務局申報，當期始得適用自住住家用稅率；逾期申報者，則自申報之次期開始適用。 民眾如有任何減免稅捐問題，請撥該局免費服務電話：0800-692000 或撥該局電話06-92",
       "query": "rss",
-      "fetched_at": "2026-12-24T10:54:59+08:00",
+      "fetched_at": "2026-12-24T14:24:24+08:00",
       "extra": {
         "domain": "penghudaily.blogspot.com"
       },
@@ -187,7 +206,7 @@
       "published_at": "2026-12-24T10:24:10+08:00",
       "summary": "【本報訊】環保局為服務偏遠地區車主，以移動式定檢車定期巡迴各鄉里，提供免費機車排氣檢測服務，歡迎鄉親騎著您的愛車來檢驗，共同維護澎湖空氣清新。 環保局移動式定檢車115年12月第5週將巡迴以下各村里辦理機車排氣免費檢測。 檢測服務時間:上午時間09:00~11:00；下午時間14:30~16:30 115/12/28 (一)上午-湖西加油站 115/12/28 (一)下午-湖西加油站 115/12/29 (二)上午-赤馬活動中心 115/12/29 (二)下午-竹灣活動中心 隱私權保護政策 新聞授權規範 Copyright © 澎湖日報 All rights reserved. Designed by 澎湖日報 & 瑋瑜有限公司",
       "query": "rss",
-      "fetched_at": "2026-12-24T10:54:59+08:00",
+      "fetched_at": "2026-12-24T14:24:24+08:00",
       "extra": {
         "domain": "penghudaily.blogspot.com"
       },
@@ -207,7 +226,7 @@
       "published_at": "2026-12-24T10:28:00+08:00",
       "summary": "2027澎湖花火節18場日期公布 首度聯名馴龍高手、侏羅紀世界 ETtoday旅遊雲",
       "query": "澎湖",
-      "fetched_at": "2026-12-24T10:54:43+08:00",
+      "fetched_at": "2026-12-24T14:24:09+08:00",
       "extra": {
         "domain": "travel.ettoday.net"
       },
@@ -226,7 +245,7 @@
       "published_at": "2026-12-24T10:28:21+08:00",
       "summary": "【本報訊】澎湖再啟動空中醫療後送機制！澎湖縣衛生局於12月23日協調直升機後送一名60多歲男性患者，因疑似細菌性腦膜炎，經三軍總醫院澎湖分院醫療團隊妥適處置後，透過衛生福利部空轉後送遠距醫療會診平台啟動後送機制，轉送童綜合醫院接受進一步治療。 衛生局表示，患者經三總澎湖分院醫療團隊初步評估與處置後，考量病情需要進一步醫療照護，透過空轉後送遠距醫療會診平台進行醫療聯繫及轉診安排，順利啟動直升機後送作業，爭取後續治療時效。 澎湖縣衛生局局長陳淑娟強調，澎湖離島醫療資源相對不足，民眾若發生重症或重大緊急傷病狀況，空中轉診能有效爭取黃金救援時間。衛生局將持續優化緊急醫療資源與運輸機制，確保民眾在第一時間獲得完善醫療照護。 隱私權保護政策 新聞授權規範 Copyright © 澎湖日報 All rights reserved. Designed by 澎湖日報 & 瑋瑜有限公司",
       "query": "rss",
-      "fetched_at": "2026-12-24T10:54:59+08:00",
+      "fetched_at": "2026-12-24T14:24:24+08:00",
       "extra": {
         "domain": "penghudaily.blogspot.com"
       },
@@ -243,7 +262,7 @@
       "published_at": "2026-12-24T10:28:33+08:00",
       "summary": "《115年度澎湖縣樹石盆景研究協會會員聯展》26日中興畫廊展出 澎湖日報",
       "query": "澎湖",
-      "fetched_at": "2026-12-24T10:54:43+08:00",
+      "fetched_at": "2026-12-24T14:24:09+08:00",
       "extra": {
         "domain": "penghudaily.blogspot.com"
       },
@@ -260,7 +279,7 @@
       "published_at": "2026-12-24T10:30:50+08:00",
       "summary": "【本報訊】迎接2027羊年，澎湖以「羊起風帆」迎新年！澎湖縣政府將於115年12月31日晚間7時至116年1月1日凌晨0時30分，在縣府廣場舉辦「菊島羊起風帆・跨海迎向2027」跨年晚會，以羊年生肖意象結合澎湖海洋文化，象徵乘風破浪、揚帆啟航。現場集結24組表演團體及演出者輪番登台，從音樂、舞蹈到樂團演奏接力登場，並以午夜跨年倒數掀起活動高潮，邀請鄉親、返鄉遊子及全國旅客齊聚菊島，歡喜迎接嶄新羊年。 今年活動主題融入羊年生肖特色與海洋城市意象，主視覺結合玄武岩、跨海大橋、燈塔、沙灘、海洋及風帆等澎湖代表性元素，透過風帆乘風前行的意象，傳達迎向未來、開創新局的祝福，也展現澎湖獨特的自然景觀與地方文化。 跨年晚會最大亮點為24組表演團隊接力演出，節目涵蓋流行音樂、樂團演奏、創意舞蹈、合唱、國際標準舞、有氧舞蹈及薩克斯風等多元形式。演出陣容包括洪韋立、啟陽藝術舞團、Dream Ark夢想方舟藝能",
       "query": "rss",
-      "fetched_at": "2026-12-24T10:54:59+08:00",
+      "fetched_at": "2026-12-24T14:24:24+08:00",
       "extra": {
         "domain": "penghudaily.blogspot.com"
       },
@@ -279,11 +298,266 @@
       "published_at": "2026-12-24T10:37:43+08:00",
       "summary": "海天佛剎舉辦「一日禪」 慧思法師引領大眾體驗生活禪 澎湖日報",
       "query": "澎湖",
-      "fetched_at": "2026-12-24T10:54:43+08:00",
+      "fetched_at": "2026-12-24T14:24:09+08:00",
       "extra": {
         "domain": "penghudaily.blogspot.com"
       },
       "topics": [],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "e79614e7e346bbd5",
+      "source_type": "news",
+      "source_name": "澎湖日報",
+      "title": "馬公長老教會設教140週年 平安夜邀鄉親走進百年教堂見證歷史",
+      "url": "https://penghudaily.blogspot.com/2026/12/140.html",
+      "published_at": "2026-12-24T11:21:09+08:00",
+      "summary": "【記者嚴光澎報導】馬公基督長老教會今年迎來設教140週年，這座創立於1886年的澎湖最古老教堂，走過一世紀又四十年的歲月，見證菊島基督信仰的發展與地方社會變遷。為慶祝這個重要歷史里程碑，教會特別於今（24）日聖誕平安夜晚間7時至9時舉辦「在澎湖最古老的教堂，遇見最初的聖誕」活動，邀請鄉親走進百年教堂，在歷史與信仰交會中感受聖誕祝福。 活動以「聖誕人物默想祈願」為主題，每15分鐘一梯次入場，民眾可選擇聖經中的聖誕人物祝福卡，並在聖歌與靜默中撰寫明信片，寫下對自己、家人、朋友及這片土地的祝福，再投入馬槽旁的投遞處，完成祈願後即可兌換茶點券，透過簡單而溫馨的儀式，感受聖誕節的平安與盼望。 現場另安排兒童聖誕裝飾手作體驗，限額80名；國際基甸會高雄特區澎湖支會也將贈送聖經給參與民眾，並準備澎湖在地美食緝馬灣月亮蝦餅、黑妞巧克力糕等茶點，讓大小朋友共享節慶氣氛。 教會表示，設教140週年不只是歷史數",
+      "query": "rss",
+      "fetched_at": "2026-12-24T14:24:24+08:00",
+      "extra": {
+        "domain": "penghudaily.blogspot.com"
+      },
+      "topics": [],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "0d3b92ffcf3f3c5f",
+      "source_type": "news",
+      "source_name": "澎湖日報",
+      "title": "搭專車遊澎湖元宵 8梯次走訪廟宇、古厝再送祈福好禮",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9CNm1VZjR5ampadGZyRzdyOFh4TmRNRFc3b3JlRHNwdF9LMlBPdDV6SU9MT1VPeVRkWGNXanZyNzEwNDdrMnF6OG9NWmplVjI1aU50WjNkWUloalE?oc=5",
+      "published_at": "2026-12-24T11:23:38+08:00",
+      "summary": "搭專車遊澎湖元宵 8梯次走訪廟宇、古厝再送祈福好禮 澎湖日報",
+      "query": "澎湖",
+      "fetched_at": "2026-12-24T14:24:09+08:00",
+      "extra": {
+        "domain": "penghudaily.blogspot.com"
+      },
+      "topics": [
+        "節慶活動",
+        "景點地景"
+      ],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "f450613182c0f88d",
+      "source_type": "news",
+      "source_name": "澎湖日報",
+      "title": "澎湖馬公慈安堂舉辦保運保平安法會 祈求消災解厄迎新年",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1pM0NGWGpLOWoyN0JvcDZfLVA3WE1OanpDaXRITTlhZlRSb080X3FkQ1UwNVYzUDM0TGE5dGhFalE0WmhvMXZBSDVKOWNGNFZIZDUzdWk5S3ZBR3JDVUd2NWhNdUVHal9rT0M4?oc=5",
+      "published_at": "2026-12-24T11:23:38+08:00",
+      "summary": "澎湖馬公慈安堂舉辦保運保平安法會 祈求消災解厄迎新年 澎湖日報",
+      "query": "澎湖",
+      "fetched_at": "2026-12-24T14:24:09+08:00",
+      "extra": {
+        "domain": "penghudaily.blogspot.com"
+      },
+      "topics": [],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "89a6e144feec2f59",
+      "source_type": "news",
+      "source_name": "澎湖日報",
+      "title": "天使齊聚縣府 歌舞歡慶聖誕佳節",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1nQVF4OS14NWVQSGhnMkcySzlhOTlmaDlZdEliRWp4ajRwdEdTU0pkMWUwR2Uzb3hsU0p5aXhpc1N6ZVpKSllNeUE0Nm02N0J5YUFuZkVUTFc5WW9yX2lwMlpnNmVndnAtMy1N?oc=5",
+      "published_at": "2026-12-24T11:27:43+08:00",
+      "summary": "天使齊聚縣府 歌舞歡慶聖誕佳節 澎湖日報",
+      "query": "澎湖",
+      "fetched_at": "2026-12-24T14:24:09+08:00",
+      "extra": {
+        "domain": "penghudaily.blogspot.com"
+      },
+      "topics": [
+        "政策補助"
+      ],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "2256323a061fa7e3",
+      "source_type": "news",
+      "source_name": "澎湖日報",
+      "title": "西吉嶼淨灘紀錄片正式上線 直擊無人島海廢清運行動",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1DN1lqTW5rX3NJd2V2WW5nQy13R3VHLUdDS1p4cDVyS19uQ1ozRm9NcHhSNi1Bb214U1Q4V0IyRGNSMjh3djVrb1pYaEwtZzZYRGFqM2liTWRyNXpIUi1kYlJZWVlTTTFFZmc?oc=5",
+      "published_at": "2026-12-24T11:27:43+08:00",
+      "summary": "西吉嶼淨灘紀錄片正式上線 直擊無人島海廢清運行動 澎湖日報",
+      "query": "澎湖",
+      "fetched_at": "2026-12-24T14:24:09+08:00",
+      "extra": {
+        "domain": "penghudaily.blogspot.com"
+      },
+      "topics": [],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "1f0a662217b8412e",
+      "source_type": "news",
+      "source_name": "澎湖日報",
+      "title": "西嶼幼兒園聖誕親子運動會 李添進、蔡建習化身聖誕老公公送驚喜",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBkcVFSZ05oXzhPSFNIcHp0M0lvNWdBU1B6U0I0Z2pNenRjNndlTWNReVBPMDZoaVRBWk1Vd2llT01MRGItY1BpeGV5aktpOFZ4UXJWNDJMODdhbWdKTDk5Qm9FVVV0aENLbGc?oc=5",
+      "published_at": "2026-12-24T11:27:43+08:00",
+      "summary": "西嶼幼兒園聖誕親子運動會 李添進、蔡建習化身聖誕老公公送驚喜 澎湖日報",
+      "query": "澎湖",
+      "fetched_at": "2026-12-24T14:24:09+08:00",
+      "extra": {
+        "domain": "penghudaily.blogspot.com"
+      },
+      "topics": [],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "7658489eb351941f",
+      "source_type": "news",
+      "source_name": "澎湖日報",
+      "title": "惠民啟智中心聖誕報佳音 學員歌聲律動暖心傳祝福",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5hTTRYQ05uN3dVVUtIRGxDWHBFbXE1Y1dVM09ydGpDUkVlVDNiNjVHc0Z0MUM4ZnM2WXRGeXJLblFXY0N0djZLb1RKOHFsUlJVX052ZGtXNGNaUmdRekJLOXh2Q2t3NGVGemZReA?oc=5",
+      "published_at": "2026-12-24T11:33:34+08:00",
+      "summary": "惠民啟智中心聖誕報佳音 學員歌聲律動暖心傳祝福 澎湖日報",
+      "query": "澎湖",
+      "fetched_at": "2026-12-24T14:24:09+08:00",
+      "extra": {
+        "domain": "penghudaily.blogspot.com"
+      },
+      "topics": [],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "6c87121ffa938d5e",
+      "source_type": "news",
+      "source_name": "澎湖日報",
+      "title": "曾文水庫馬拉松澎湖三將聯手報捷 歐羽欣勇奪銀牌、兩男將雙獲第四",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBmZl9RbzJHMVN0cWxaaGduR0twd2ZaOElqbWFiS2EwNnFjVmJ5V2NJYVpXakloZ3hYZGJqNnZOa0RLaktqR1F6X2FoMHBZZVRnYWdmOGhkRjlWNEhfZWZEQzZRdkNPcTlFXzRJ?oc=5",
+      "published_at": "2026-12-24T11:33:35+08:00",
+      "summary": "曾文水庫馬拉松澎湖三將聯手報捷 歐羽欣勇奪銀牌、兩男將雙獲第四 澎湖日報",
+      "query": "澎湖",
+      "fetched_at": "2026-12-24T14:24:09+08:00",
+      "extra": {
+        "domain": "penghudaily.blogspot.com"
+      },
+      "topics": [
+        "節慶活動"
+      ],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "f7f01ed913d5f49d",
+      "source_type": "news",
+      "source_name": "澎湖日報",
+      "title": "三總澎湖分院歲末送暖 胡曉峯率主管逐科室致贈聖誕禮",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5Ud2hZVk00dWozNVhNQmdrMVRqclN5djAweVZQNEdLTzBib0lubkxPV0FNLXlKRmdHQ0lIbFNIdDIzWG53SllPd1BBVFEwUThkN2JIYm14SG11QmtGdWxkNUtUdFRCRzZyS2c?oc=5",
+      "published_at": "2026-12-24T11:37:43+08:00",
+      "summary": "三總澎湖分院歲末送暖 胡曉峯率主管逐科室致贈聖誕禮 澎湖日報",
+      "query": "澎湖",
+      "fetched_at": "2026-12-24T14:24:09+08:00",
+      "extra": {
+        "domain": "penghudaily.blogspot.com"
+      },
+      "topics": [],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "3354cbdfcf1ef156",
+      "source_type": "news",
+      "source_name": "澎湖日報",
+      "title": "陳光復縣長25日卸任 縣府頒「功在澎湖」金牌感謝首長四年付出",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5MR25UUUtHa0cxLU5RS0tvLUhYRmN3WGt2TE15RTlQY3p1RkRoQUlrd01hZmpZalF0dUoxRGVlSVZpRHk4OXRZaDZ4cnNxX2ttYklPbXIzaXdmQjZD?oc=5",
+      "published_at": "2026-12-24T11:37:43+08:00",
+      "summary": "陳光復縣長25日卸任 縣府頒「功在澎湖」金牌感謝首長四年付出 澎湖日報",
+      "query": "澎湖",
+      "fetched_at": "2026-12-24T14:24:09+08:00",
+      "extra": {
+        "domain": "penghudaily.blogspot.com"
+      },
+      "topics": [
+        "政策補助",
+        "地方治理"
+      ],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "088921e710225607",
+      "source_type": "news",
+      "source_name": "澎湖日報",
+      "title": "一年無限暢飛澎湖第二波抽獎揭曉 5名幸運得主出爐、92項好禮送旅客",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE40UVlRa0dyWXZoZ3FJM2EtdDcxQ0ttRlRHUUhVTnBuZml1RUNNQk9Oenl3UlhBMkdjNUlIRWt4Q3Vuc3hDZ25EOE4wT2doR1dqajhDOGpVaFVLTU5oRFE?oc=5",
+      "published_at": "2026-12-24T11:38:18+08:00",
+      "summary": "一年無限暢飛澎湖第二波抽獎揭曉 5名幸運得主出爐、92項好禮送旅客 澎湖日報",
+      "query": "澎湖",
+      "fetched_at": "2026-12-24T14:24:09+08:00",
+      "extra": {
+        "domain": "penghudaily.blogspot.com"
+      },
+      "topics": [],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "7e6269e30bd81e1e",
+      "source_type": "news",
+      "source_name": "澎湖日報",
+      "title": "惠民啟智中心師生聖誕報佳音 走訪議會及幼兒園傳遞祝福",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1BaUd0V1U5SGNLUDFSSUcwb2lCRHg5S0xFOGNTTGNRbkhnYjV3Rm5LZzhVNW9lQTQ4ZWdGYm55UEdvcGZxQU5FZGFyOGJ1VXU0X2U5c3JXcndTamZRSkRsdUFzMEdOcTB1bWFz?oc=5",
+      "published_at": "2026-12-24T11:42:43+08:00",
+      "summary": "惠民啟智中心師生聖誕報佳音 走訪議會及幼兒園傳遞祝福 澎湖日報",
+      "query": "澎湖",
+      "fetched_at": "2026-12-24T14:24:09+08:00",
+      "extra": {
+        "domain": "penghudaily.blogspot.com"
+      },
+      "topics": [
+        "地方治理"
+      ],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "1f0529fec85a63c8",
+      "source_type": "news",
+      "source_name": "PChome Online 新聞",
+      "title": "澎湖馬祖來金門搭公車別忘帶身分證！離島交通大串聯 116年元旦起相互免費搭公車",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPdExXVjc1cnAyNThkSXl4a043TG1JNGtGTzZESDVEN01ZdnBkZ21uZWFyeXdKNGl3MkgtS0NVZjRKV1hxZUd3YWpqWWI3N1RJOGFxRjBnS0Q4aFJ5SENJSTBMZ2d1Zzl4Nk1feUlUcm9yWGtxM2JZQjRaLXg2UEJ6NXI4VV9WdDlTMFVYcldFS3FsVWs?oc=5",
+      "published_at": "2026-12-24T12:03:14+08:00",
+      "summary": "澎湖馬祖來金門搭公車別忘帶身分證！離島交通大串聯 116年元旦起相互免費搭公車 PChome Online 新聞",
+      "query": "澎湖",
+      "fetched_at": "2026-12-24T14:24:09+08:00",
+      "extra": {
+        "domain": "news.pchome.com.tw"
+      },
+      "topics": [
+        "交通運輸"
+      ],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "fc4f9226f2976403",
+      "source_type": "news",
+      "source_name": "中央社 CNA",
+      "title": "與環球3大品牌聯名2027澎湖國際海上花火節5/3升空| 生活",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE4tMWFTM292VlFjMnJjSXMyclg0eTU1My1WTl9kVVZIdVdFci1JSmg2aUxkcFNYZm5sYXpXOHAySUplaG5QVmpvdEctR1VDbUVNMkNTU1VqWnIyNFQyYzNF?oc=5",
+      "published_at": "2026-12-24T13:21:00+08:00",
+      "summary": "與環球3大品牌聯名2027澎湖國際海上花火節5/3升空| 生活 中央社 CNA",
+      "query": "澎湖",
+      "fetched_at": "2026-12-24T14:24:09+08:00",
+      "extra": {
+        "domain": "cna.com.tw"
+      },
+      "topics": [
+        "節慶活動",
+        "海上活動"
+      ],
       "topics_ver": "2026-12-04.v2",
       "evergreen": false
     }
