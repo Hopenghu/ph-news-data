@@ -1,9 +1,9 @@
 {
   "date": "2026-12-24",
   "coverage": "live",
-  "generated_at": "2026-12-24T14:42:14+08:00",
+  "generated_at": "2026-12-25T11:03:13+08:00",
   "counts": {
-    "news": 30
+    "news": 55
   },
   "items": [
     {
@@ -33,8 +33,8 @@
       "url": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxNX2VPX3BZbzdGYW9rRUppMEtlSWZMRm4yMlVYYVFmdWdPaUdWXzc3dWJXdEJxeUY4U3Yyb0JOamg4WHhyV0F2RjdQcGk3cm9PWlZqMERHb3o2NVBCek1US045b3Y4TEVaQXZ5U2F3THYzMTRvdmVCZ1ktbUE2VWhoU3J2amJmRW1HNXMxS2xQY0F4eW9YcUhqTk5vVU9UZzdsRkNEN3lBMmJYZ2VDSXZxalU0OFdfbG53NzgwXzNhX09GR3plMlpKU21udS1qNmRKTVp1a0hmWldXemV6TUF3LTJUSUNVOG81azBKSGszaUdBbF9JcjJUaFFjenFpc0pWR3hBVzZlT0FJRFhVZXpSTEFhMEtpNTBKbzFUQmRrU3ljQWd6VWg5clhFR25QNGN5UDhBazVoQWIzMDZucHhhZkdR?oc=5",
       "published_at": "2026-12-24T00:07:01+08:00",
       "summary": "澎湖縣政府完成將軍北漁港及水垵漁港漁具倉庫設置 便於漁民整理漁具 以提升漁港環境整潔 澎湖e傳媒",
-      "query": "澎湖",
-      "fetched_at": "2026-12-24T14:24:09+08:00",
+      "query": "澎湖縣政府",
+      "fetched_at": "2026-12-25T10:45:12+08:00",
       "extra": {
         "domain": "phnes.net"
       },
@@ -57,6 +57,23 @@
       "fetched_at": "2026-12-24T14:24:09+08:00",
       "extra": {
         "domain": "phnes.net"
+      },
+      "topics": [],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "e8696299dfc26dc0",
+      "source_type": "news",
+      "source_name": "Yahoo新聞",
+      "title": "澎湖丁香魚鎘限量放寬 0.05調至0.15毫克",
+      "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPejlpQ2hkUnc3R2ZEN0cwWjZWTHhOS3NMM1VZX0dEUVk4NjFERlNQV0hpRndSLTdudGs5U1lLNFp4RF8wT3c1U25velhCTTFuY2hNTEVXWkk5T3MxOW9reEVYX1gzRy1FVGhqeUtEV2s5YWJVTzh5c2NManVSeVFFdXgwWUs4b0tZaEp3d1BBcVBMZGxVODhtRUNPcU51UU9qYjlZODBud3NnTGNxNDRtZUpZTFR1M0JQejVCVkxrUEVDbkNuVHFzdk1zdHdhTXdzUDVDLWp1MWxrYVJJYkFnanh5QTg1RXE2QWdtdWxDaHhfZ0dRd0t5NnVfaGJYNm56cUpoTW1wRQ?oc=5",
+      "published_at": "2026-12-24T06:00:49+08:00",
+      "summary": "澎湖丁香魚鎘限量放寬 0.05調至0.15毫克 Yahoo新聞",
+      "query": "澎湖",
+      "fetched_at": "2026-12-25T10:45:09+08:00",
+      "extra": {
+        "domain": "tw.news.yahoo.com"
       },
       "topics": [],
       "topics_ver": "2026-12-04.v2",
@@ -88,7 +105,7 @@
       "published_at": "2026-12-24T07:45:16+08:00",
       "summary": "花火節25週年竟越辦越複雜？澎湖觀光規劃引爆質疑！民眾批旅遊處缺乏長遠思維：陳美齡掌舵多年，觀光轉型成果在哪裡？ 台灣新聞雲",
       "query": "澎湖",
-      "fetched_at": "2026-12-24T14:24:09+08:00",
+      "fetched_at": "2026-12-25T10:45:09+08:00",
       "extra": {
         "domain": "886.news"
       },
@@ -108,7 +125,7 @@
       "published_at": "2026-12-24T09:00:30+08:00",
       "summary": "台版《藍調時光》夯觀光署助攻澎湖冬遊- 瘋台灣 觸mii",
       "query": "澎湖",
-      "fetched_at": "2026-12-24T14:24:09+08:00",
+      "fetched_at": "2026-12-25T10:45:09+08:00",
       "extra": {
         "domain": "truemii.chinatimes.com"
       },
@@ -138,6 +155,25 @@
       "evergreen": false
     },
     {
+      "id": "8143cc0012bfdca8",
+      "source_type": "news",
+      "source_name": "中時新聞網",
+      "title": "澎湖花火節25周年改制掀論戰 18場日程交接前夕公布誰拍板？",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBjUXhPdUpjN1pJZ25RV05WYTcwWlh2bU8teXU1MVloME5IME81WDF0b0xyZDVGMGZiRVJxa2lOMl9DVUJOVVFsWExnR3FsWWoydVNMRVlGcFQxRjlKUmwxWGVQZVdlb3BWY05DQk9n?oc=5",
+      "published_at": "2026-12-24T09:16:33+08:00",
+      "summary": "澎湖花火節25周年改制掀論戰 18場日程交接前夕公布誰拍板？ 中時新聞網",
+      "query": "澎湖",
+      "fetched_at": "2026-12-25T10:45:09+08:00",
+      "extra": {
+        "domain": "chinatimes.com"
+      },
+      "topics": [
+        "節慶活動"
+      ],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
       "id": "fb5a73a1b3750a03",
       "source_type": "news",
       "source_name": "自由時報",
@@ -146,7 +182,7 @@
       "published_at": "2026-12-24T09:50:54+08:00",
       "summary": "澎湖縣政府新團隊將上任 明年花火節25週年擬「質精量減」 自由時報",
       "query": "澎湖",
-      "fetched_at": "2026-12-24T14:24:09+08:00",
+      "fetched_at": "2026-12-25T10:45:09+08:00",
       "extra": {
         "domain": "news.ltn.com.tw"
       },
@@ -169,6 +205,28 @@
       "fetched_at": "2026-12-24T14:24:09+08:00",
       "extra": {
         "domain": "news.ltn.com.tw"
+      },
+      "topics": [
+        "政策補助",
+        "地方治理"
+      ],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "58cad4bf1a147e64",
+      "source_type": "news",
+      "source_name": "自由電子報",
+      "title": "澎湖縣政府團隊畢業典禮 副縣長林皆興等5政務官卸任",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5fcWxCeUEwcWlwVlQ0dm5QRVJDYTdpUjBNNEFNbzByaWRNeElhMW5CcVlNbU9hczJpZFRqS0w2NllOWVRudWVteFdhbGZjZXYzTVBQTEdR?oc=5",
+      "published_at": "2026-12-24T10:12:40+08:00",
+      "summary": "澎湖縣政府團隊畢業典禮 副縣長林皆興等5政務官卸任 | 自由電子報 LINE TODAY",
+      "query": "澎湖",
+      "fetched_at": "2026-12-25T10:45:09+08:00",
+      "extra": {
+        "domain": "today.line.me",
+        "aggregator": "LINE TODAY",
+        "outlet": "自由電子報"
       },
       "topics": [
         "政策補助",
@@ -224,9 +282,9 @@
       "title": "2027澎湖花火節18場日期公布 首度聯名馴龍高手、侏羅紀世界",
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE01ektuMThscVJZc2tpUTJ3THpNV1FpN3VnamtPWDVEQ2xLand5cGluZWhacmJTRkNtWUw0dFJ5U1N3SlJEQjMyQXpQUVl2Mm93UGlmcVFhSzF2UdIBT0FVX3lxTE1tTWhPZVc5TkFsTzMwZTY0MW5GcWlPYWVvU05PcDBZcnJKbE04amR6ZzJKTFhIUE9mUlAxNTRXM1pjU1VNdjVhY1lhR2VvQkE?oc=5",
       "published_at": "2026-12-24T10:28:00+08:00",
-      "summary": "2027澎湖花火節18場日期公布 首度聯名馴龍高手、侏羅紀世界 ETtoday旅遊雲",
+      "summary": "2027澎湖花火節18場日期公布 首度聯名馴龍高手、侏羅紀世界 ETtoday旅遊雲 2027澎湖國際海上花火節迎 25週年！首度推出「菊島奇遇記」18場花火日程公布 Yahoo新聞 快筆記！2027澎湖花火節5／3登場 同框環球3大IP《馴龍高手》《侏羅紀》18場日期出爐一次看 UDN",
       "query": "澎湖",
-      "fetched_at": "2026-12-24T14:24:09+08:00",
+      "fetched_at": "2026-12-25T10:45:09+08:00",
       "extra": {
         "domain": "travel.ettoday.net"
       },
@@ -254,23 +312,6 @@
       "evergreen": false
     },
     {
-      "id": "8c60b91e00c6a894",
-      "source_type": "news",
-      "source_name": "澎湖日報",
-      "title": "《115年度澎湖縣樹石盆景研究協會會員聯展》26日中興畫廊展出",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5IZGhQd2JhQ2V1dGRQRFIzOHZWc0h1eGNJT01QM01CYVd4cllZMFZjTFZ3bEFmQVFHTzAySEpIcjJvZUhQSkNySjkxaEl5dUpDdjNSRWxfeHgzS0RqQy1DTQ?oc=5",
-      "published_at": "2026-12-24T10:28:33+08:00",
-      "summary": "《115年度澎湖縣樹石盆景研究協會會員聯展》26日中興畫廊展出 澎湖日報",
-      "query": "澎湖",
-      "fetched_at": "2026-12-24T14:24:09+08:00",
-      "extra": {
-        "domain": "penghudaily.blogspot.com"
-      },
-      "topics": [],
-      "topics_ver": "2026-12-04.v2",
-      "evergreen": false
-    },
-    {
       "id": "0e687c684084fe81",
       "source_type": "news",
       "source_name": "澎湖日報",
@@ -290,6 +331,23 @@
       "evergreen": false
     },
     {
+      "id": "8c60b91e00c6a894",
+      "source_type": "news",
+      "source_name": "澎湖日報",
+      "title": "《115年度澎湖縣樹石盆景研究協會會員聯展》26日中興畫廊展出",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5IZGhQd2JhQ2V1dGRQRFIzOHZWc0h1eGNJT01QM01CYVd4cllZMFZjTFZ3bEFmQVFHTzAySEpIcjJvZUhQSkNySjkxaEl5dUpDdjNSRWxfeHgzS0RqQy1DTQ?oc=5",
+      "published_at": "2026-12-24T10:36:58+08:00",
+      "summary": "《115年度澎湖縣樹石盆景研究協會會員聯展》26日中興畫廊展出 澎湖日報",
+      "query": "澎湖",
+      "fetched_at": "2026-12-25T10:45:09+08:00",
+      "extra": {
+        "domain": "penghudaily.blogspot.com"
+      },
+      "topics": [],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
       "id": "cee3d506aa41eaf0",
       "source_type": "news",
       "source_name": "澎湖日報",
@@ -297,8 +355,8 @@
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1CYWdVdWxzc2dsT3d0RWRsN2kwM3FzN18wNkM4MnBaQkJFR0EtQXZJM05jaXVkWjk5YWtVZnFKbzl0QkpjZ1c0RXljMVJKaFlqZmxIRE1fUDdLLVBFT1RJbmdWN0J5b3Z1blpV?oc=5",
       "published_at": "2026-12-24T10:37:43+08:00",
       "summary": "海天佛剎舉辦「一日禪」 慧思法師引領大眾體驗生活禪 澎湖日報",
-      "query": "澎湖",
-      "fetched_at": "2026-12-24T14:24:09+08:00",
+      "query": "澎湖縣政府",
+      "fetched_at": "2026-12-25T10:45:12+08:00",
       "extra": {
         "domain": "penghudaily.blogspot.com"
       },
@@ -324,37 +382,19 @@
       "evergreen": false
     },
     {
-      "id": "0d3b92ffcf3f3c5f",
+      "id": "ceacddc744388a46",
       "source_type": "news",
-      "source_name": "澎湖日報",
-      "title": "搭專車遊澎湖元宵 8梯次走訪廟宇、古厝再送祈福好禮",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9CNm1VZjR5ampadGZyRzdyOFh4TmRNRFc3b3JlRHNwdF9LMlBPdDV6SU9MT1VPeVRkWGNXanZyNzEwNDdrMnF6OG9NWmplVjI1aU50WjNkWUloalE?oc=5",
-      "published_at": "2026-12-24T11:23:38+08:00",
-      "summary": "搭專車遊澎湖元宵 8梯次走訪廟宇、古厝再送祈福好禮 澎湖日報",
-      "query": "澎湖",
-      "fetched_at": "2026-12-24T14:24:09+08:00",
+      "source_name": "澎湖縣政府團隊畢業典禮 副縣長林皆興等5政務官卸任",
+      "title": "討論牆",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5RSEgyVEdMbXZ6b1VtUWFuV1VXdFFZdE90clh1ZWt6dXY2NHRJN0RCZXBUYzZQcHpzZE5ZYWhBTHlrY0tmdy1mVHJUb3FFS2xLZGRSelI0d0NkMWxBdjY2Y0c4WW0?oc=5",
+      "published_at": "2026-12-24T11:26:55+08:00",
+      "summary": "討論牆 | 澎湖縣政府團隊畢業典禮 副縣長林皆興等5政務官卸任 LINE TODAY",
+      "query": "澎湖縣政府",
+      "fetched_at": "2026-12-25T10:45:12+08:00",
       "extra": {
-        "domain": "penghudaily.blogspot.com"
-      },
-      "topics": [
-        "節慶活動",
-        "景點地景"
-      ],
-      "topics_ver": "2026-12-04.v2",
-      "evergreen": false
-    },
-    {
-      "id": "f450613182c0f88d",
-      "source_type": "news",
-      "source_name": "澎湖日報",
-      "title": "澎湖馬公慈安堂舉辦保運保平安法會 祈求消災解厄迎新年",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1pM0NGWGpLOWoyN0JvcDZfLVA3WE1OanpDaXRITTlhZlRSb080X3FkQ1UwNVYzUDM0TGE5dGhFalE0WmhvMXZBSDVKOWNGNFZIZDUzdWk5S3ZBR3JDVUd2NWhNdUVHal9rT0M4?oc=5",
-      "published_at": "2026-12-24T11:23:38+08:00",
-      "summary": "澎湖馬公慈安堂舉辦保運保平安法會 祈求消災解厄迎新年 澎湖日報",
-      "query": "澎湖",
-      "fetched_at": "2026-12-24T14:24:09+08:00",
-      "extra": {
-        "domain": "penghudaily.blogspot.com"
+        "domain": "today.line.me",
+        "aggregator": "LINE TODAY",
+        "outlet": "澎湖縣政府團隊畢業典禮 副縣長林皆興等5政務官卸任"
       },
       "topics": [],
       "topics_ver": "2026-12-04.v2",
@@ -369,7 +409,7 @@
       "published_at": "2026-12-24T11:27:43+08:00",
       "summary": "天使齊聚縣府 歌舞歡慶聖誕佳節 澎湖日報",
       "query": "澎湖",
-      "fetched_at": "2026-12-24T14:24:09+08:00",
+      "fetched_at": "2026-12-25T10:45:09+08:00",
       "extra": {
         "domain": "penghudaily.blogspot.com"
       },
@@ -387,8 +427,8 @@
       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1DN1lqTW5rX3NJd2V2WW5nQy13R3VHLUdDS1p4cDVyS19uQ1ozRm9NcHhSNi1Bb214U1Q4V0IyRGNSMjh3djVrb1pYaEwtZzZYRGFqM2liTWRyNXpIUi1kYlJZWVlTTTFFZmc?oc=5",
       "published_at": "2026-12-24T11:27:43+08:00",
       "summary": "西吉嶼淨灘紀錄片正式上線 直擊無人島海廢清運行動 澎湖日報",
-      "query": "澎湖",
-      "fetched_at": "2026-12-24T14:24:09+08:00",
+      "query": "澎湖縣政府",
+      "fetched_at": "2026-12-25T10:45:12+08:00",
       "extra": {
         "domain": "penghudaily.blogspot.com"
       },
@@ -404,8 +444,8 @@
       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBkcVFSZ05oXzhPSFNIcHp0M0lvNWdBU1B6U0I0Z2pNenRjNndlTWNReVBPMDZoaVRBWk1Vd2llT01MRGItY1BpeGV5aktpOFZ4UXJWNDJMODdhbWdKTDk5Qm9FVVV0aENLbGc?oc=5",
       "published_at": "2026-12-24T11:27:43+08:00",
       "summary": "西嶼幼兒園聖誕親子運動會 李添進、蔡建習化身聖誕老公公送驚喜 澎湖日報",
-      "query": "澎湖",
-      "fetched_at": "2026-12-24T14:24:09+08:00",
+      "query": "澎湖縣政府",
+      "fetched_at": "2026-12-25T10:45:12+08:00",
       "extra": {
         "domain": "penghudaily.blogspot.com"
       },
@@ -414,38 +454,39 @@
       "evergreen": false
     },
     {
-      "id": "7658489eb351941f",
+      "id": "0d3b92ffcf3f3c5f",
       "source_type": "news",
       "source_name": "澎湖日報",
-      "title": "惠民啟智中心聖誕報佳音 學員歌聲律動暖心傳祝福",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5hTTRYQ05uN3dVVUtIRGxDWHBFbXE1Y1dVM09ydGpDUkVlVDNiNjVHc0Z0MUM4ZnM2WXRGeXJLblFXY0N0djZLb1RKOHFsUlJVX052ZGtXNGNaUmdRekJLOXh2Q2t3NGVGemZReA?oc=5",
-      "published_at": "2026-12-24T11:33:34+08:00",
-      "summary": "惠民啟智中心聖誕報佳音 學員歌聲律動暖心傳祝福 澎湖日報",
+      "title": "搭專車遊澎湖元宵 8梯次走訪廟宇、古厝再送祈福好禮",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9CNm1VZjR5ampadGZyRzdyOFh4TmRNRFc3b3JlRHNwdF9LMlBPdDV6SU9MT1VPeVRkWGNXanZyNzEwNDdrMnF6OG9NWmplVjI1aU50WjNkWUloalE?oc=5",
+      "published_at": "2026-12-24T11:32:43+08:00",
+      "summary": "搭專車遊澎湖元宵 8梯次走訪廟宇、古厝再送祈福好禮 澎湖日報",
       "query": "澎湖",
-      "fetched_at": "2026-12-24T14:24:09+08:00",
-      "extra": {
-        "domain": "penghudaily.blogspot.com"
-      },
-      "topics": [],
-      "topics_ver": "2026-12-04.v2",
-      "evergreen": false
-    },
-    {
-      "id": "6c87121ffa938d5e",
-      "source_type": "news",
-      "source_name": "澎湖日報",
-      "title": "曾文水庫馬拉松澎湖三將聯手報捷 歐羽欣勇奪銀牌、兩男將雙獲第四",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBmZl9RbzJHMVN0cWxaaGduR0twd2ZaOElqbWFiS2EwNnFjVmJ5V2NJYVpXakloZ3hYZGJqNnZOa0RLaktqR1F6X2FoMHBZZVRnYWdmOGhkRjlWNEhfZWZEQzZRdkNPcTlFXzRJ?oc=5",
-      "published_at": "2026-12-24T11:33:35+08:00",
-      "summary": "曾文水庫馬拉松澎湖三將聯手報捷 歐羽欣勇奪銀牌、兩男將雙獲第四 澎湖日報",
-      "query": "澎湖",
-      "fetched_at": "2026-12-24T14:24:09+08:00",
+      "fetched_at": "2026-12-25T10:45:09+08:00",
       "extra": {
         "domain": "penghudaily.blogspot.com"
       },
       "topics": [
-        "節慶活動"
+        "節慶活動",
+        "景點地景"
       ],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "f450613182c0f88d",
+      "source_type": "news",
+      "source_name": "澎湖日報",
+      "title": "澎湖馬公慈安堂舉辦保運保平安法會 祈求消災解厄迎新年",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1pM0NGWGpLOWoyN0JvcDZfLVA3WE1OanpDaXRITTlhZlRSb080X3FkQ1UwNVYzUDM0TGE5dGhFalE0WmhvMXZBSDVKOWNGNFZIZDUzdWk5S3ZBR3JDVUd2NWhNdUVHal9rT0M4?oc=5",
+      "published_at": "2026-12-24T11:32:43+08:00",
+      "summary": "澎湖馬公慈安堂舉辦保運保平安法會 祈求消災解厄迎新年 澎湖日報",
+      "query": "澎湖",
+      "fetched_at": "2026-12-25T10:45:09+08:00",
+      "extra": {
+        "domain": "penghudaily.blogspot.com"
+      },
+      "topics": [],
       "topics_ver": "2026-12-04.v2",
       "evergreen": false
     },
@@ -458,7 +499,7 @@
       "published_at": "2026-12-24T11:37:43+08:00",
       "summary": "三總澎湖分院歲末送暖 胡曉峯率主管逐科室致贈聖誕禮 澎湖日報",
       "query": "澎湖",
-      "fetched_at": "2026-12-24T14:24:09+08:00",
+      "fetched_at": "2026-12-25T10:45:09+08:00",
       "extra": {
         "domain": "penghudaily.blogspot.com"
       },
@@ -475,7 +516,7 @@
       "published_at": "2026-12-24T11:37:43+08:00",
       "summary": "陳光復縣長25日卸任 縣府頒「功在澎湖」金牌感謝首長四年付出 澎湖日報",
       "query": "澎湖",
-      "fetched_at": "2026-12-24T14:24:09+08:00",
+      "fetched_at": "2026-12-25T10:45:09+08:00",
       "extra": {
         "domain": "penghudaily.blogspot.com"
       },
@@ -487,15 +528,51 @@
       "evergreen": false
     },
     {
+      "id": "7658489eb351941f",
+      "source_type": "news",
+      "source_name": "澎湖日報",
+      "title": "惠民啟智中心聖誕報佳音 學員歌聲律動暖心傳祝福",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5hTTRYQ05uN3dVVUtIRGxDWHBFbXE1Y1dVM09ydGpDUkVlVDNiNjVHc0Z0MUM4ZnM2WXRGeXJLblFXY0N0djZLb1RKOHFsUlJVX052ZGtXNGNaUmdRekJLOXh2Q2t3NGVGemZReA?oc=5",
+      "published_at": "2026-12-24T11:38:37+08:00",
+      "summary": "惠民啟智中心聖誕報佳音 學員歌聲律動暖心傳祝福 澎湖日報",
+      "query": "澎湖縣政府",
+      "fetched_at": "2026-12-25T10:45:12+08:00",
+      "extra": {
+        "domain": "penghudaily.blogspot.com"
+      },
+      "topics": [],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "6c87121ffa938d5e",
+      "source_type": "news",
+      "source_name": "澎湖日報",
+      "title": "曾文水庫馬拉松澎湖三將聯手報捷 歐羽欣勇奪銀牌、兩男將雙獲第四",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBmZl9RbzJHMVN0cWxaaGduR0twd2ZaOElqbWFiS2EwNnFjVmJ5V2NJYVpXakloZ3hYZGJqNnZOa0RLaktqR1F6X2FoMHBZZVRnYWdmOGhkRjlWNEhfZWZEQzZRdkNPcTlFXzRJ?oc=5",
+      "published_at": "2026-12-24T11:38:37+08:00",
+      "summary": "曾文水庫馬拉松澎湖三將聯手報捷 歐羽欣勇奪銀牌、兩男將雙獲第四 澎湖日報",
+      "query": "澎湖",
+      "fetched_at": "2026-12-25T10:45:09+08:00",
+      "extra": {
+        "domain": "penghudaily.blogspot.com"
+      },
+      "topics": [
+        "節慶活動"
+      ],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
       "id": "088921e710225607",
       "source_type": "news",
       "source_name": "澎湖日報",
       "title": "一年無限暢飛澎湖第二波抽獎揭曉 5名幸運得主出爐、92項好禮送旅客",
       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE40UVlRa0dyWXZoZ3FJM2EtdDcxQ0ttRlRHUUhVTnBuZml1RUNNQk9Oenl3UlhBMkdjNUlIRWt4Q3Vuc3hDZ25EOE4wT2doR1dqajhDOGpVaFVLTU5oRFE?oc=5",
-      "published_at": "2026-12-24T11:38:18+08:00",
+      "published_at": "2026-12-24T11:38:37+08:00",
       "summary": "一年無限暢飛澎湖第二波抽獎揭曉 5名幸運得主出爐、92項好禮送旅客 澎湖日報",
       "query": "澎湖",
-      "fetched_at": "2026-12-24T14:24:09+08:00",
+      "fetched_at": "2026-12-25T10:45:09+08:00",
       "extra": {
         "domain": "penghudaily.blogspot.com"
       },
@@ -511,8 +588,8 @@
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1BaUd0V1U5SGNLUDFSSUcwb2lCRHg5S0xFOGNTTGNRbkhnYjV3Rm5LZzhVNW9lQTQ4ZWdGYm55UEdvcGZxQU5FZGFyOGJ1VXU0X2U5c3JXcndTamZRSkRsdUFzMEdOcTB1bWFz?oc=5",
       "published_at": "2026-12-24T11:42:43+08:00",
       "summary": "惠民啟智中心師生聖誕報佳音 走訪議會及幼兒園傳遞祝福 澎湖日報",
-      "query": "澎湖",
-      "fetched_at": "2026-12-24T14:24:09+08:00",
+      "query": "澎湖縣政府",
+      "fetched_at": "2026-12-25T10:45:12+08:00",
       "extra": {
         "domain": "penghudaily.blogspot.com"
       },
@@ -542,6 +619,25 @@
       "evergreen": false
     },
     {
+      "id": "4135c074e1101715",
+      "source_type": "news",
+      "source_name": "Yahoo新聞",
+      "title": "澎湖馬祖來金門搭公車別忘帶身分證！離島交通大串聯 116年元旦起相互免費搭公車",
+      "url": "https://news.google.com/rss/articles/CBMi8gNBVV95cUxOU1ZKOS1TQVVqVTdhY3JMMVNWemdWODB6T1hyckVtNzhpSldidl9PenpCTTMzN1lya09MOEdMV3pHbXN1ZXltSU5hMEdYLWdLZFVUM3hQVXpSRVlOWUdnTkhqR3ZoRlJ3V1RDZ041a2liZk5zdThjcWlacHBtMWlIZEhyTmV1cmNCaVdYaEQyT1czTWEzQnNEMXV5TWZhRlFGMVNhbGRUVkVNLU12dGlQd21wYlZOb1RGSXNqMlFIQ0xwZFVRWFh5NlRKZ3lOX0Vhc1ZVY1hTRG9yelcxNTl1R3dmRXhrU1hoMENkZTFUU0VwOW94aXpwc1BjeEFxMnJKUUk2dGNYcVFhVDJNMW1Id3Z4NThBT2oyeUFDSTZDbHZGbENTd0t6YVp6UFBBejNzUTF0cFIxcUxtTXQ3VHVvWkdTZU1RQ2tINzNQOUFIdHo2NktkaEpFRGUwQWFocTFDUjd3MzhLNlV4VDBFUUxHM1RhVUFRSEJKX184M0dlMlQzQkdqZVBYQ1poLVpDb1FKSGFVNXkybjZEemVmQmZoOE1ha291ZGhnc1hWOFBYeFRqQlNFdTZYZ3BzOVhCTlQwVkQtZmZVeHZhTEFQUW5udWFRMm94OUFOWVBWLWozQ3pTQmZMR0s4WVM4OUcwQ2ZGX0E?oc=5",
+      "published_at": "2026-12-24T12:19:25+08:00",
+      "summary": "澎湖馬祖來金門搭公車別忘帶身分證！離島交通大串聯 116年元旦起相互免費搭公車 Yahoo新聞",
+      "query": "澎湖",
+      "fetched_at": "2026-12-25T10:45:09+08:00",
+      "extra": {
+        "domain": "tw.news.yahoo.com"
+      },
+      "topics": [
+        "交通運輸"
+      ],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
       "id": "fc4f9226f2976403",
       "source_type": "news",
       "source_name": "中央社 CNA",
@@ -557,6 +653,373 @@
       "topics": [
         "節慶活動",
         "海上活動"
+      ],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "cc7f0b69b1b9e69b",
+      "source_type": "news",
+      "source_name": "自由時報",
+      "title": "與環球3大品牌聯名 2027澎湖國際海上花火節5/3升空",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBMQWtsemxWcWVRVTV1OGRJbWY3SVpOUFNiUUxPblBab2pjWHMzV291Tnc0ZlNpYXh1Qy1IY085b1pHQnQ5YmZPdlZjNDJMc0JFeGc1eFlFc09CUkVTOE5NTUJoTGR1dGRm0gFuQVVfeXFMUFhuakZ3OVU0cUpDd0FFYnhYeDVXOUFnaWFsVEFlelNZOXloY2RJOGQ5b0dCb1pmS045VmFHa0Q0OUlhdGJ2VXo1YTdDRE1Mal9XUEdVZk42ZmtqWHIzYmQwTmFCNnd2YVdxdUl0NUE?oc=5",
+      "published_at": "2026-12-24T13:30:05+08:00",
+      "summary": "與環球3大品牌聯名 2027澎湖國際海上花火節5/3升空 自由時報",
+      "query": "澎湖",
+      "fetched_at": "2026-12-25T10:45:09+08:00",
+      "extra": {
+        "domain": "news.ltn.com.tw"
+      },
+      "topics": [
+        "節慶活動",
+        "海上活動"
+      ],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "31551d889ba3db2c",
+      "source_type": "news",
+      "source_name": "澎湖日報",
+      "title": "澎湖新任縣長、議員及基層民代12月25日宣誓就職 四場典禮接力登場",
+      "url": "https://penghudaily.blogspot.com/2026/12/1225_0400951162.html",
+      "published_at": "2026-12-24T14:38:56+08:00",
+      "summary": "【記者莊惠惠報導】澎湖地方自治將於12月25日迎來新里程碑！新任縣長、縣議員、五鄉一市首長、村（里）長及鄉市民代表，將於當天依序舉行宣誓就職、交接及選舉典禮，從上午8時縣長就職揭開序幕，接續上午10時縣議員就職及正、副議長選舉，下午2時各鄉市首長與村（里）長就職，最後於下午3時舉行鄉市民代表就職及正、副主席選舉，四場典禮接力登場，歡迎鄉親到場觀禮，共同見證澎湖地方自治新局。 12月25日四場典禮時間軸如下： 上午8時 第20屆縣長宣誓就職暨交接典禮 地點：澎湖縣演藝廳 由行政院核派教育部長鄭英耀擔任主持人、監誓及監交人，新任縣長陳振中正式宣誓就職。 上午10時 第21屆縣議員宣誓就職暨正、副議長選舉 地點：澎湖縣議會議事廳 新任縣議員宣誓就職後，隨即進行正、副議長選舉及宣誓就職。 下午2時 五鄉一市首長、村（里）長宣誓就職暨交接典禮 地點：各鄉市公所統籌辦理，分別為馬公市公所3樓大禮堂、湖",
+      "query": "rss",
+      "fetched_at": "2026-12-25T10:45:25+08:00",
+      "extra": {
+        "domain": "penghudaily.blogspot.com"
+      },
+      "topics": [
+        "地方治理"
+      ],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "d1ce92818bee0289",
+      "source_type": "news",
+      "source_name": "澎湖日報",
+      "title": "女童生父另有其人! 三總DNA鑑定揭露真相",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE02WjVsZF90SXRiUVliT2txaURmLTU3Vlp6UWY1cnZGNk9rSmVDZzVBMTA0bnJNWGE4cTB2aXpTRWVzV1RyOTU3bk5mRlNuZGxXdi1yQVVZM3h4aG5hQWc?oc=5",
+      "published_at": "2026-12-24T14:42:43+08:00",
+      "summary": "女童生父另有其人! 三總DNA鑑定揭露真相 澎湖日報",
+      "query": "澎湖",
+      "fetched_at": "2026-12-25T10:45:09+08:00",
+      "extra": {
+        "domain": "penghudaily.blogspot.com"
+      },
+      "topics": [],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "9789773c8eda2053",
+      "source_type": "news",
+      "source_name": "自由時報",
+      "title": "朴子配天宮樸仔媽慈善會攜手「雅芳麵包店」贈馬公市幼小朋友600份蛋糕",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBnMm5aVGlaTGRxbUF4WDRLdGNWNzBLOGswNzNSSjY5QjlNeWRRN1N1cnVpZ3BjbjhIeHRmX21FVldJYThscnBQUzh4TFdyMS1pNUREdnd4WUw0dXlMZWgySjl4SEPSAWpBVV95cUxOVUxsSFE1ZHhrQUYxVm1hU1lRdVpuMHA3Qi01QkdnWk5YODM5SnJYNVUwUkNlaWxoMEFFTlNfS1hrR0VvRFFENGlyR0hnUXRESFUzdTJlVWFTaDVucEVBa3dGc3hLLVFodXJR?oc=5",
+      "published_at": "2026-12-24T14:48:14+08:00",
+      "summary": "朴子配天宮樸仔媽慈善會攜手「雅芳麵包店」贈馬公市幼小朋友600份蛋糕 自由時報",
+      "query": "馬公",
+      "fetched_at": "2026-12-25T10:45:10+08:00",
+      "extra": {
+        "domain": "news.ltn.com.tw"
+      },
+      "topics": [],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "5adeb3bcc2c3f0c9",
+      "source_type": "news",
+      "source_name": "澎湖日報",
+      "title": "澎湖醫院榮獲高屏澎心電圖判讀獎 逾九成案件2分鐘內完成判讀",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBhbGN3MVd2N0Zob3B0WkpvVzhOS1lCNlRNOTRtS1pSUEd4M25xQWxNTlotcVlOb0tHYlBGSG5sdm9ZMUZvY0xfTzZRRHBScmFkRnRreTZGNHZoV0tQYXpYTV9CY2pNdGNhR0E?oc=5",
+      "published_at": "2026-12-24T14:51:23+08:00",
+      "summary": "澎湖醫院榮獲高屏澎心電圖判讀獎 逾九成案件2分鐘內完成判讀 澎湖日報",
+      "query": "澎湖",
+      "fetched_at": "2026-12-25T10:45:09+08:00",
+      "extra": {
+        "domain": "penghudaily.blogspot.com"
+      },
+      "topics": [],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "a14c9f7caaf2dd81",
+      "source_type": "news",
+      "source_name": "澎湖日報",
+      "title": "澎科大觀休系勇奪全國自釀啤酒賽雙料季軍 釀造、盲飲雙項獲獎",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBkanpTS2RwWXAxRXRCcURMRzVjVmZvdjJHZ21Dbldob1pYQTcyalZXUmtjWEkzR0tUdWJJSVVPWHBjYVdZNmxOblRoSlhfVk1lWmN6Wm5oUDA0LXhEWTdXMGswcXV5VFNwVHc?oc=5",
+      "published_at": "2026-12-24T14:51:23+08:00",
+      "summary": "澎科大觀休系勇奪全國自釀啤酒賽雙料季軍 釀造、盲飲雙項獲獎 澎湖日報",
+      "query": "澎湖縣政府",
+      "fetched_at": "2026-12-25T10:45:12+08:00",
+      "extra": {
+        "domain": "penghudaily.blogspot.com"
+      },
+      "topics": [],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "0427ea21ae45a635",
+      "source_type": "news",
+      "source_name": "澎湖日報",
+      "title": "丁香魚鎘限量新制正式上路 澎湖漁業多年產銷困境獲解套",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1tMERJSkMwZE4tQkxycGZYQmI3QTB4el9IZ2puRVlWSzIzU1IxcEc1SEtHbjF1UGZaVUZjd0tGTWpQd2c0eElhb2Z3bVRqTl9PanliRFBoSGhYZF9mMWRHVF9qT1l0MlBWUEJV?oc=5",
+      "published_at": "2026-12-24T14:52:43+08:00",
+      "summary": "丁香魚鎘限量新制正式上路 澎湖漁業多年產銷困境獲解套 澎湖日報",
+      "query": "澎湖",
+      "fetched_at": "2026-12-25T10:45:09+08:00",
+      "extra": {
+        "domain": "penghudaily.blogspot.com"
+      },
+      "topics": [
+        "海上活動"
+      ],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "ddb3d8ccc3ce1059",
+      "source_type": "news",
+      "source_name": "澎湖日報",
+      "title": "澎203縣道4公里遍布黃色小蟲! 農漁局確認:銀合歡木蝨對人無害(內有影片)",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBGb0llZ0g2VGZDc3ppcGNKekVfdVU3cmZENDFTcTZocjZRVllEVzNFMmpKWHlrU2RFNm1NUnROeDdfTGllcDNGYlpmRm5CZmpfUXdvaDRWQ3ZDS1gtWWtz?oc=5",
+      "published_at": "2026-12-24T14:52:43+08:00",
+      "summary": "澎203縣道4公里遍布黃色小蟲! 農漁局確認:銀合歡木蝨對人無害(內有影片) 澎湖日報",
+      "query": "澎湖",
+      "fetched_at": "2026-12-25T10:45:09+08:00",
+      "extra": {
+        "domain": "penghudaily.blogspot.com"
+      },
+      "topics": [],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "4fa137ebaf43e229",
+      "source_type": "news",
+      "source_name": "澎湖日報",
+      "title": "澎湖花火節迎25週年! 首度攜手環球影業三大電影聯名 5月登場",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9UY1N1NnBxS2dOU2xwcHc3X0VyMVBpUUZia2lmLXV0R3N0S25SVjZDU2oxNzZpZTNMdnFyMVJSWEQtcGpPZURwNWFYdlNTRFdTX0pNUGFRWUpBR3dXM1dn?oc=5",
+      "published_at": "2026-12-24T14:57:43+08:00",
+      "summary": "澎湖花火節迎25週年! 首度攜手環球影業三大電影聯名 5月登場 澎湖日報",
+      "query": "澎湖",
+      "fetched_at": "2026-12-25T10:45:09+08:00",
+      "extra": {
+        "domain": "penghudaily.blogspot.com"
+      },
+      "topics": [
+        "節慶活動"
+      ],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "23438e48a5108b10",
+      "source_type": "news",
+      "source_name": "蕃新聞",
+      "title": "澎湖文化局所屬館舍12月25日閉館一日 行憲紀念日暫停開放",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5YdUVMQXhwbWpXM2tPWjg2Mmc1WXpqcEoyRWJVVTNTaVJtM2JTWlZ2RDRLaG83akZOaTJTSjJib3d6REoydUtPVjZtZmh3RVdFZ2c?oc=5",
+      "published_at": "2026-12-24T15:41:21+08:00",
+      "summary": "澎湖文化局所屬館舍12月25日閉館一日 行憲紀念日暫停開放 蕃新聞",
+      "query": "澎湖",
+      "fetched_at": "2026-12-25T10:45:09+08:00",
+      "extra": {
+        "domain": "n.yam.com"
+      },
+      "topics": [
+        "地方治理"
+      ],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "ce2683ada4c1f1dc",
+      "source_type": "news",
+      "source_name": "自由時報",
+      "title": "澎湖明年228連假機位 12月28日上午10時開放訂位",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1LMDhiQkl6Z094SzFSQTI1SmQ3TGY2dDZjU1h2WEJIMW9TOC1ac2hWMksxM2pycEJmb19ZU2dXRXpKMUNfVHMxdnc5WG9OVTVRLXJ1UnJVcGZqX0F6dWRhZnd4QWrSAWpBVV95cUxOYVBadnV0NUExUlVEbDgzYXM1SGVSako5dDg5THhaX1p2MXlVcUYyTjAzMEI5R3hvQ1BDNEZGNWVYNEVaTnc2V21qbTJ5NFVjWjNjZjFOZnRQdlhxcllNMjVlT1ZsdHh0dzVB?oc=5",
+      "published_at": "2026-12-24T15:58:16+08:00",
+      "summary": "澎湖明年228連假機位 12月28日上午10時開放訂位 自由時報",
+      "query": "澎湖",
+      "fetched_at": "2026-12-25T10:45:09+08:00",
+      "extra": {
+        "domain": "news.ltn.com.tw"
+      },
+      "topics": [
+        "交通運輸"
+      ],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "f662096aa694df0f",
+      "source_type": "news",
+      "source_name": "自由時報",
+      "title": "國民黨澎湖議員許國政倒戈！當藍凱元搭檔 參選議長副議長",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9uOG15OEFVOWpKV0RaUnQxS1prZWhaRmo1ZlI4a0ZhUWstanNmdTRqaHZoOWRIblN0WlI4RG1BRnMxQjRFQUJnU3p1VklyRUxSTkhCWEVXVXpfUFlrTW5jQm1tTjRMWFdpMUHSAW9BVV95cUxQTFVkTUxNVE9zWmNRaG1aaUR4dmFFUHYtcXpXQy1yNnBwS1U4cVNMWGxzYThCaWtyZVBwSjdEUUVIVUVVbWEzLVFRNUVXVFp1TWk5Z1Z1NE1BRkFQbXA4UnNkQXhBcGpGcEZOTlpabWc?oc=5",
+      "published_at": "2026-12-24T16:47:06+08:00",
+      "summary": "國民黨澎湖議員許國政倒戈！當藍凱元搭檔 參選議長副議長 自由時報",
+      "query": "澎湖",
+      "fetched_at": "2026-12-25T10:45:09+08:00",
+      "extra": {
+        "domain": "news.ltn.com.tw"
+      },
+      "topics": [
+        "地方治理"
+      ],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "55b9d7d1b900db22",
+      "source_type": "news",
+      "source_name": "澎湖e傳媒",
+      "title": "文光國小師生參訪「光榮水資源回收中心」!",
+      "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxPb3JYWVdYbjE1RkpvNUVQdkkwNldKcF8tWFN4WmZoS3Uza2VReTJGVlR2T2NnRkVwM3RqMWFTMlZ2VFBqZFRNTWt4dVpWaUJac3I3V2E0LVpvNVJHbW1lQld0WWRfbmZ6SEJRTTN5Z1ZVZzhYdjltcUtYSVNyQ2E0RzFxV1MtMzhrZkdrVHR3b1NOYVRxU3NWYXJ2TG91bjVGRlhiZU5kRGg1Zml0NXVQb3FNODJRanlxMW5KYWQ5UjRzN2Nzd2k2X1FObkZLakVZaTJDcVd6cm03a1pCN0tCclJDLW5oVTVUdVFQSmo5emxGNTd0aGRrT3BhV2xuREdwNmNNYVNpNHlDZjJvUFA4Uk82MkZTSVd1UUpWeVJn?oc=5",
+      "published_at": "2026-12-24T17:15:16+08:00",
+      "summary": "文光國小師生參訪「光榮水資源回收中心」! 澎湖e傳媒",
+      "query": "澎湖",
+      "fetched_at": "2026-12-25T10:45:09+08:00",
+      "extra": {
+        "domain": "phnes.net"
+      },
+      "topics": [],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "92724fbdb3c77967",
+      "source_type": "news",
+      "source_name": "自由時報",
+      "title": "西嶼鄉代表李家萱 卸任前夕訪西嶼6校",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE85NnFrRVhpaER5T25iMlRNcG81VzgzbE52TUVwdkcwb1hxc25MZVZVWmp1cVAtVEFWcUVldVdNc3hXcjA2eEpRYS1sR2RqUEVzaGNBcm9NVVZYWmV2eG5JWEhGcXJnbjBjc0HSAW9BVV95cUxNaFZndjI0akROdlZRNGNqTEJmRXBYbXdtdjF3V0o1dlI5TFBqT3doMjRNN3k4V3hNeVUzdF82N3QtcTlSMnhpX3NwUWtkZG4zVFlZblJnbXAtZjkxdHVHT3pCMm5rdmFoai0xSUVPR0E?oc=5",
+      "published_at": "2026-12-24T17:41:35+08:00",
+      "summary": "西嶼鄉代表李家萱 卸任前夕訪西嶼6校 自由時報",
+      "query": "西嶼",
+      "fetched_at": "2026-12-25T10:45:23+08:00",
+      "extra": {
+        "domain": "news.ltn.com.tw"
+      },
+      "topics": [],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "99d5eb853795ee8f",
+      "source_type": "news",
+      "source_name": "澎湖e傳媒",
+      "title": "115年澎湖縣長、各鄉市長、村里長暨各級民意代表宣誓就職典禮 12月25日隆重登場",
+      "url": "https://news.google.com/rss/articles/CBMiugJBVV95cUxQbjdXMDFLX09hTjY1WmRCM3Z2QndlbTl3S0s0RkZZVVB4UjNqaHVrREhHZlRyZ19EcW96dl9RQU90b1Ffem5HeVZtYzdRRXN4U1RudWhBemt6RHhSN3ZXaHJlY1FwaFJMZGI2eFFfVTVsUHlkdG04NFByRTh0WVNXcUpJZVQtN0NxWUxrc0xTaWxQLUZ4eHQ1M3VINVlJcWFQTzBkbG02SmkwSFBlb1AtclRMNkRuVFRjS3cxTHVaenhkMDhXSzBKWjN6eDhFS2ZXWGQ1VTFYajVFY25tOUQ3bFMwNzdNNm1ZNHF2TkdtTUFWWXdxRVpjOTlRbFMzM0FldU4tN2QyZ1g2Rk4yMUNyXzlkTmZPOEVYM1lCb2pCcWZhV2QxUkZzR2xtUm10QTFZakpMbzJ2SlhEUQ?oc=5",
+      "published_at": "2026-12-24T17:45:38+08:00",
+      "summary": "115年澎湖縣長、各鄉市長、村里長暨各級民意代表宣誓就職典禮 12月25日隆重登場 澎湖e傳媒",
+      "query": "澎湖",
+      "fetched_at": "2026-12-25T10:45:09+08:00",
+      "extra": {
+        "domain": "phnes.net"
+      },
+      "topics": [
+        "地方治理"
+      ],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "844f1c87ed095a45",
+      "source_type": "news",
+      "source_name": "中時新聞網",
+      "title": "澎湖藍僅2席還分裂 許國政轉搭無黨籍藍凱元選正副議長",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9JS0laT2M5VVJTZFh4cTB1YXpwT1ZqTGlFTmo3N0VEOENacGpCWUtndUh2clI0MktaXzZRSUotMDBMSlRHaktjQ2xiRF9sMmJ5aGMtcTdWUnprTlZWLXJBRjBtNUtTSUxad2ZrRmZR?oc=5",
+      "published_at": "2026-12-24T18:41:29+08:00",
+      "summary": "澎湖藍僅2席還分裂 許國政轉搭無黨籍藍凱元選正副議長 中時新聞網",
+      "query": "澎湖",
+      "fetched_at": "2026-12-25T10:45:09+08:00",
+      "extra": {
+        "domain": "chinatimes.com"
+      },
+      "topics": [
+        "地方治理"
+      ],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "e018967c8efb77a4",
+      "source_type": "news",
+      "source_name": "蕃新聞",
+      "title": "澎湖光榮水資源回收中心取水口完工 即日起開放民眾取用",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB0UHlNdE05cTVkUDFGODJBN29qMUtLV2N3c0FnejktVm10Zi1pSkdpWW5hZEFRbGk2SHJkY0FpRTNXVVgyZVNmUmdlTU9KbE1EWkE?oc=5",
+      "published_at": "2026-12-24T19:38:05+08:00",
+      "summary": "澎湖光榮水資源回收中心取水口完工 即日起開放民眾取用 蕃新聞",
+      "query": "澎湖",
+      "fetched_at": "2026-12-25T10:45:09+08:00",
+      "extra": {
+        "domain": "n.yam.com"
+      },
+      "topics": [],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "188c7ed4599357b2",
+      "source_type": "news",
+      "source_name": "蕃新聞",
+      "title": "澎湖國際海上花火節迎25週年 首度集結三大影視品牌、18場展演",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9HUTJOdS1ZYktLWjBQN1NXZlBGaUxyendTQjRzU19pNmR4TFB6SkR6cWdIT1JrSlZuR1NmVFBVZjI1T3h3MjhkdzhFQmZVMEVQTWc?oc=5",
+      "published_at": "2026-12-24T19:38:10+08:00",
+      "summary": "澎湖國際海上花火節迎25週年 首度集結三大影視品牌、18場展演 蕃新聞",
+      "query": "澎湖",
+      "fetched_at": "2026-12-25T10:45:09+08:00",
+      "extra": {
+        "domain": "n.yam.com"
+      },
+      "topics": [
+        "節慶活動",
+        "海上活動"
+      ],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "0b19c3039fe97fbd",
+      "source_type": "news",
+      "source_name": "LIFE 生活網",
+      "title": "澎湖2027國際海上花火節5月3日登場 首度攜手環球影業推出三大品牌聯名",
+      "url": "https://news.google.com/rss/articles/CBMi5AJBVV95cUxObUJ5NklSdVVodG9SWElpZG9RZ1JCOGZtRzhQUWN2RV9vRllrUjFVZ2UtQXJTcXJWY1ZBVGxZNkpMaWdrQzdMUGExaGpjMEdyOGtsYXNTNUhTZ29NcnN0ajhwYVhUNmZta0I1SGYwNGdZOE8wdlFYTndIUV91a1Nack9lV0huVlFuWWlGWFdzREdUVTJrUTZmM2EwLW9IZlJ1bzh1QWFBUVBDSmhxTTlxdG9uVUV2SHczMGd6dGl5cTA0TmhhUTZMZG42NGZjOGVtVmdoNXQ5cFBVaHYwdGV6ZkQyZHZRSm1hNXYtOGF6MTJDU1UyQlFUNXNoeHpuQVo1a2luWldaRUJEOTloX19oVldQN0JJN0NURWM3MFBZblNDdFFuOExXQ1JyX3hhRnh4SlFmZXNhSXJHTFJQdmMyWVZkTlF0UG5Kd2llVjlrVGF5LXZHdEtYMlpScWpXbkthUzNfVg?oc=5",
+      "published_at": "2026-12-24T20:03:21+08:00",
+      "summary": "澎湖2027國際海上花火節5月3日登場 首度攜手環球影業推出三大品牌聯名 LIFE 生活網",
+      "query": "澎湖",
+      "fetched_at": "2026-12-25T10:45:09+08:00",
+      "extra": {
+        "domain": "life.tw"
+      },
+      "topics": [
+        "節慶活動",
+        "海上活動"
+      ],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "b6cee87ccb6122bb",
+      "source_type": "news",
+      "source_name": "波新聞",
+      "title": "國民黨澎湖縣黨部：議長選舉正式提名陳毓仁 違反黨紀最重開除黨籍",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFA4VWxfOWlwQjJzM1kyaEFvV1doNkZZN3hjWlo1aUxhNHNrTVRWWXFOLTJqaFhTei1ucFBUWkY3SG1CYjNicnJpVjV5Smx2YzVwbW8weDd6WVJPX0ViU2Vmc3M0TQ?oc=5",
+      "published_at": "2026-12-24T23:28:57+08:00",
+      "summary": "國民黨澎湖縣黨部：議長選舉正式提名陳毓仁 違反黨紀最重開除黨籍 波新聞",
+      "query": "澎湖",
+      "fetched_at": "2026-12-25T10:45:09+08:00",
+      "extra": {
+        "domain": "bo6s.com.tw"
+      },
+      "topics": [
+        "地方治理"
       ],
       "topics_ver": "2026-12-04.v2",
       "evergreen": false
