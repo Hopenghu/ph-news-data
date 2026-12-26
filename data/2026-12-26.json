@@ -1,0 +1,486 @@
+{
+  "date": "2026-12-26",
+  "coverage": "live",
+  "generated_at": "2026-12-26T10:54:25+08:00",
+  "counts": {
+    "news": 26
+  },
+  "items": [
+    {
+      "id": "789da776a4718186",
+      "source_type": "news",
+      "source_name": "UDN",
+      "title": "藍跑票翻盤 澎湖丟議長、竹市副議長飲恨",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBpd0gtYm5tUTJMVFBsYV9XdE1RZzZsbnRWSzc1UkF4UXlZOUt5c1ZSMHlqSWF5VmJPV3VFYlRmTzcxQUxaN0FscmVwcHZ3RnBHVV9kNkFR0gFWQVVfeXFMTktQYjNDbTNVanRNS0NCUDBVU01sTWhKLW9xQTlFYkRIanlKcG9PM1R5X1ZZSzUzUGgxLVZqNU44VDBLT0xfcExyZ1NLQW5BNzJRc3FiTUE?oc=5",
+      "published_at": "2026-12-26T00:00:00+08:00",
+      "summary": "藍跑票翻盤 澎湖丟議長、竹市副議長飲恨 UDN",
+      "query": "澎湖",
+      "fetched_at": "2026-12-26T10:36:27+08:00",
+      "extra": {
+        "domain": "udn.com"
+      },
+      "topics": [
+        "地方治理"
+      ],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "36947563329568d3",
+      "source_type": "news",
+      "source_name": "澎湖e傳媒",
+      "title": "房東看過來！3月22日前申報出租達標 輕鬆享有優惠房屋稅率",
+      "url": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxNTkczQWd0Q2NjN0VkQUFHNEFsT3g1andjMGxWQXA0eDBfSzREUWl6X3JsWlR0UHY0RXRKTVkzRTRDZXNsaDVUZi1Kay1KS01qS0ptdFR4WW1vWjlKMXBZZ0V2SGJkRmpoSkpGMXcwdmZhUnRmOHpEdWltdGZTeDE2VVRSWS1jU0VpSWJSQVVXWmU4RHFHV0dXNWpqOGd0anptejdXNUl5aXZqYXVqd3BsWUtHRm8zN05tT2g0MnJYS19uVjFwS2xucjQ2WDRVTk5QRGVGMEMxc202b2MzbG5ITmVBRlA3Z1hjTkd4UmpIYVVDdDRhVVhmb0h6S3FqeEpoY3lXdUdtVjlzM1RCMFRiMURONnk2WVNRTVNMMGFpYzd5NVFEZU42YmlQQXlyX1Z3SDAydlN5eDgtUVk?oc=5",
+      "published_at": "2026-12-26T00:01:47+08:00",
+      "summary": "房東看過來！3月22日前申報出租達標 輕鬆享有優惠房屋稅率 澎湖e傳媒",
+      "query": "澎湖",
+      "fetched_at": "2026-12-26T10:36:27+08:00",
+      "extra": {
+        "domain": "phnes.net"
+      },
+      "topics": [
+        "政策補助"
+      ],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false,
+      "expires_at": "2027-03-22"
+    },
+    {
+      "id": "5e406f6581602897",
+      "source_type": "news",
+      "source_name": "澎湖e傳媒",
+      "title": "糖果藏毒！檢警關聯手偵破跨境走私毒品海洛因、依托咪酯集團案",
+      "url": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxQU3MtcXRHdUFlc3htS3NOZDRWUVBoclQwNmlXNTdwOVdOUFBrenNTdWt4NEVlYk1WbmdWb3NYV2kyN2FPWGpta0ZXcWZiQXkwMVdmQkZZMnE2ZXJZT3JjdEtVczdRbnBoWG4wY0lnSGZyZDIzejlIcm5mNUxCOWpFc0lqYWZoR1ZzTG9zTmRobTFXdTV5NkJnVGZQNW9iTXdFWjZCUTdPLTg3Tm5VanhXdmp5WmVNXzQybmoteGgwR2ozczhoZ20zODl0YUhIVnZqdkx3eW9CZVY2WW5IVlRqT2J6bm9pV0RBNU85SXNMZWxHWGJndUVDZ05wRDhBTGs3blY2M2tsR05XYkhUR0VTZHgzY2hLcTQxSmtyT0RhTHdOTE85SnBYMFVKaTdwdG1aVEc5TnpVRGJMLTBSOU1CZWZB?oc=5",
+      "published_at": "2026-12-26T00:01:47+08:00",
+      "summary": "糖果藏毒！檢警關聯手偵破跨境走私毒品海洛因、依托咪酯集團案 澎湖e傳媒",
+      "query": "澎湖",
+      "fetched_at": "2026-12-26T10:36:27+08:00",
+      "extra": {
+        "domain": "phnes.net"
+      },
+      "topics": [
+        "地方治理"
+      ],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "d2235e2c4f953a86",
+      "source_type": "news",
+      "source_name": "澎湖e傳媒",
+      "title": "下班機車突拋錨 沙港警及時救援助工人平安返家",
+      "url": "https://news.google.com/rss/articles/CBMitwJBVV95cUxObVB4OFBuVFlMd255b2hla0NrbUVmbmw2VjR5MXRPN1F6bTlvU1lYQUtsTC1kdUdqSjdIRU5OdGJLYnhEb2dJZFFPVm84cFFUQlJ1R3lGWVh5VFNPTGMxWkpmeGF4R0FQXzJRQ2F5djBfREJIb0ljQUU5Zml6ZHQtN0E2aG9ZbFhHMW9YTXpLaEd3V2RFNUtDcXpzM0M2bEk3ZExkcWgwVEM0bHdHN3dfekdoN2RYZDQzRXR2RUE4ZEJ0ZXNVQ0xKY1VndF9GVzRza2NuMTd6UmVqUkduV3l3ZTJxRWNVeGt6QzJ3ZFRzODVKZG0xV3RBRkNHdmw4TnpLRjU3TkJaZVQ2RFpib3cwME5HNlRqUDV2bVNPdktQekNXV3h1ZDB3cGFTOWdVeXQxWV9tVG4tWQ?oc=5",
+      "published_at": "2026-12-26T00:47:09+08:00",
+      "summary": "下班機車突拋錨 沙港警及時救援助工人平安返家 澎湖e傳媒",
+      "query": "澎湖",
+      "fetched_at": "2026-12-26T10:36:27+08:00",
+      "extra": {
+        "domain": "phnes.net"
+      },
+      "topics": [
+        "交通運輸"
+      ],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "7b008fae673194a7",
+      "source_type": "news",
+      "source_name": "中時新聞網",
+      "title": "倒戈翻盤 澎湖正副議長寶座易主",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE16SUgyUllRelBBZnJpR09BMWtVRktDYTdZdUNZTGdzRGR1VHgtc3ZBcWZ5bmxYUHZOQWlmdXROZHpDNUt2NmNjSjdfVTJaQjRiZVA0dmVSZ1JnV1IxMHpmdTVnNm93YUdxZDlz?oc=5",
+      "published_at": "2026-12-26T04:10:00+08:00",
+      "summary": "倒戈翻盤 澎湖正副議長寶座易主 中時新聞網",
+      "query": "澎湖",
+      "fetched_at": "2026-12-26T10:36:27+08:00",
+      "extra": {
+        "domain": "chinatimes.com"
+      },
+      "topics": [
+        "地方治理"
+      ],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "415ae90893a036be",
+      "source_type": "news",
+      "source_name": "自由時報",
+      "title": "綠地變藍天 陳振中︰打造繁榮澎湖",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE05NTlfdDhEVUs2cUxtUjVvQzRrNUgyWXAwcWt6WXA5MDNUSTVvcms5eWQ5SVVlX1NTM25IQ2tWemJsSGxmSVFVS0ZXN2MwVG14Uzh5T01VRW8wYmvSAWBBVV95cUxPYmxSZWp2SS10SERsaEhhREVfSVZEWVJUSzFhSmZwOFpGY2RMSHRWVC1rZDkzU2dfelluM2JlU196ZzVSaDFSM19uOTk2N2poWldQcFByNG1FMWJkTV90RFI?oc=5",
+      "published_at": "2026-12-26T05:30:00+08:00",
+      "summary": "綠地變藍天 陳振中︰打造繁榮澎湖 自由時報 就任澎湖縣長 陳振中喊務實、效率、有感：不讓鄉親求助無門 UDN 澎湖五鄉一市鄉市長宣誓就職 代表會主席、副主席出爐 Yahoo新聞",
+      "query": "澎湖",
+      "fetched_at": "2026-12-26T10:36:27+08:00",
+      "extra": {
+        "domain": "news.ltn.com.tw"
+      },
+      "topics": [],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "1772b6011507fc98",
+      "source_type": "news",
+      "source_name": "蕃新聞",
+      "title": "12/26天氣與星座運勢｜台中、彰化、澎湖局部防11級以上陣風！牡羊可能有約、天蠍有望獲推薦",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1reHd2N0l4Wmx5SGtULVBERmNWNkFzem16SHdTOV9xQTAtdHV1eU9DQWlQUENBRXBuR1JxaVB0Zk93U3kzUHk3MmpTcUxBZzNjZVE?oc=5",
+      "published_at": "2026-12-26T07:00:00+08:00",
+      "summary": "12/26天氣與星座運勢｜台中、彰化、澎湖局部防11級以上陣風！牡羊可能有約、天蠍有望獲推薦 蕃新聞",
+      "query": "澎湖",
+      "fetched_at": "2026-12-26T10:36:27+08:00",
+      "extra": {
+        "domain": "n.yam.com"
+      },
+      "topics": [],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "fe9bb0f10ce4fac2",
+      "source_type": "news",
+      "source_name": "澎湖日報",
+      "title": "湖西成功村老宅 硓𥑮石牆訴說海島歲月",
+      "url": "https://penghudaily.blogspot.com/2026/12/blog-post_26.html",
+      "published_at": "2026-12-26T07:00:00+08:00",
+      "summary": "【記者黃瓊蕙報導】​走進湖西鄉成功村，靜靜佇立的老房子不只是斑駁的舊建築，更像是土地留下的立體日記，記錄著時間的重量。這些歷經風霜的古厝，沒有刻意修繕的精緻，反而在歲月洗禮下顯得靜謐動人。 ​ 抬頭望去，傳統閩南式古厝擁有優雅的馬背曲線與層層紅瓦，簷下鑲嵌著黃綠相間的復古花磚，牆面上講究的「囍」字窗花，訴說著當年屋主對家的重視與審美。然而，這份精緻卻建立在澎湖最粗獷、堅韌的硓𥑮石牆體之上。經過數十年鹹風與烈日的吹拂，外層灰泥剝落，露出最真實的肌理，展現出海島建築獨有的剛柔並濟。 ​ 轉個彎，一旁二層樓高的洗石子欄杆、幾何紋飾與拱門結構，則刻畫出聚落從傳統三合院逐步融入西洋式樣的時代軌跡。即便牆面爬滿黑褐色的水痕與歲月裂紋，仍掩不住當年落成時的氣派與講究。 ​ 藍灰色木門、硓𥑮石拱門與自然攀附的藤蔓相映成趣，石砌長椅靜立在防風林旁，為老聚落增添一份寧靜。這些老宅或許已不復往日熱鬧，但每一道牆",
+      "query": "rss",
+      "fetched_at": "2026-12-26T10:36:43+08:00",
+      "extra": {
+        "domain": "penghudaily.blogspot.com"
+      },
+      "topics": [],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "cd3f4e52942a4309",
+      "source_type": "news",
+      "source_name": "澎湖日報",
+      "title": "教育部長鄭英耀返鄉與地方交流 馬公城隍廟分享家鄉文化保存成果",
+      "url": "https://penghudaily.blogspot.com/2026/12/blog-post_984.html",
+      "published_at": "2026-12-26T07:02:00+08:00",
+      "summary": "【記者嚴光澎報導】教育部長鄭英耀返鄉，與澎湖地方人士交流家鄉發展！鄭英耀日前蒞臨財團法人澎湖馬公城隍廟參香祈福，由董事長顏嘉弘偕同董監事接待，雙方就澎湖教育發展、地方建設及宗教文化保存等議題交流。顏嘉弘也把握難得機會，向部長介紹城隍廟歷史沿革、傳統建築特色及珍貴彩繪藝術，展現澎湖深厚的歷史文化底蘊。 顏嘉弘表示，鄭英耀部長是澎湖引以為傲的傑出子弟，長期關心家鄉發展，對於地方教育事務及軟硬體設施提升，也給予許多支持與協助。此次返鄉蒞臨城隍廟，不僅是宗教參香祈福，更是地方交流的重要機會，期盼透過面對面互動，讓中央持續關注澎湖在教育、文化及地方建設上的發展需求。 參訪過程中，顏嘉弘詳細介紹馬公城隍廟的建築格局與歷史特色。城隍廟建築面積約723.68平方公尺，採面闊五開間、縱深二進式合院格局，融合拜殿、川亭抱廈及正殿空間，並保留腰鼓梭柱、吊筒、龍飾栱頭等傳統建築工藝，展現澎湖地方匠師的精湛技藝。 ",
+      "query": "rss",
+      "fetched_at": "2026-12-26T10:36:43+08:00",
+      "extra": {
+        "domain": "penghudaily.blogspot.com"
+      },
+      "topics": [],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "615439558750895c",
+      "source_type": "news",
+      "source_name": "澎湖日報",
+      "title": "馬公天主教堂平安夜舉辦聖誕感恩彌撒 多國教友齊聚歡慶佳節",
+      "url": "https://penghudaily.blogspot.com/2026/12/blog-post_2436.html",
+      "published_at": "2026-12-26T07:03:00+08:00",
+      "summary": "【記者嚴光澎報導】馬公天主教堂24日晚間舉辦2026年聖誕節慶祝活動暨聖誕感恩彌撒，由阮光榮神父、黎國聖神父帶領，歐松林議員、逢增美會長及教友共同參與，現場還有原住民姐妹、菲律賓及越南教友齊聚，在祈禱與歡慶中迎接聖誕節，展現多元文化交融的信仰情誼。 活動晚間7時展開聖誕守夜祈禱，播放「耶穌誕生的故事」影片，晚間8時10分舉行聖誕感恩彌撒，由阮光榮神父、黎國聖神父主持，透過祈禱與聖歌傳遞平安祝福。 晚會安排聖誕歌曲、二胡及樂器演奏等才藝表演，並舉辦摸彩活動。教友扮成聖誕老公公報佳音、分送糖果，讓大小朋友共享節日喜悅，現場氣氛溫馨熱鬧。 阮光榮神父也向大家送上新年祝福，期盼新的一年平安順心。活動在歡樂與祝福中圓滿落幕，透過歲末相聚凝聚教友情誼，也讓不同族群共同感受聖誕節的平安與喜樂。 ▲馬公天主教堂摸彩，由歐松林（左一，12月25日新議員）、阮光榮神父（中）與摸彩五位合影。（嚴光澎攝） ▲馬公",
+      "query": "rss",
+      "fetched_at": "2026-12-26T10:36:43+08:00",
+      "extra": {
+        "domain": "penghudaily.blogspot.com"
+      },
+      "topics": [],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "4daa80a9f2f82507",
+      "source_type": "news",
+      "source_name": "澎湖日報",
+      "title": "吉原高校蒞馬公高中交流的行程進入尾聲!",
+      "url": "https://penghudaily.blogspot.com/2026/12/blog-post_108.html",
+      "published_at": "2026-12-26T07:31:33+08:00",
+      "summary": "【記者嚴光澎報導】國立馬公高中石仲哲校長、家長會蕭軒凱會長等昨日到機場歡送日本的交流團吉原高校，日本吉原高校的學生跟我們馬公高中的學生一直依依不捨，含淚揮別～十分感謝這一次接待家庭的每一位家長，細心的照顧讓日本的孩子留下滿滿的感動與回憶！ 馬公高中106年1月與吉原高校簽訂的姐妹校約定，轉眼將屆10年，彼此的友誼並沒有隨著時間而淡化，反而越陳越香濃；看著每次機場日本孩子與寄宿家庭送別的不捨，我總選擇遠遠的默默的祝福著。縱使某人只是生命中短暫的過客，凡走過也必留痕跡；期待明年底到吉原，依舊能夠看到永遠的老朋友。 12月22日至12月25日，馬公高中接待姊妹校「日本靜岡縣立吉原高等學校」來訪，吉原高校師生22人展開為期四天三夜的國際教育交流活動。馬公高中石仲哲校長、家長會蕭軒凱會長、家長會所有的委員及顧問們的支持，讓馬公高中這次的接待行程能夠順利而且圓滿！明（116）年，換馬公高中的孩子去日本",
+      "query": "rss",
+      "fetched_at": "2026-12-26T10:36:43+08:00",
+      "extra": {
+        "domain": "penghudaily.blogspot.com"
+      },
+      "topics": [],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false,
+      "expires_at": "2026-12-25"
+    },
+    {
+      "id": "2a86b14ddc6f16bb",
+      "source_type": "news",
+      "source_name": "澎湖日報",
+      "title": "湖西警友站長蔡文夏捐贈多功能傳真複合機 助力基層警政設備更新",
+      "url": "https://penghudaily.blogspot.com/2026/12/blog-post_221.html",
+      "published_at": "2026-12-26T07:51:07+08:00",
+      "summary": "【記者鄭家瑜報導】湖西警友站長蔡文夏熱心支持基層警政工作，特別捐贈全新多功能傳真複合機1台給馬公分局湖西分駐所，捐贈儀式於日前在所內舉行，由湖西分駐所所長顏金泉代表受贈，感謝蔡文夏慷慨解囊，以實際行動改善基層辦公設備，為員警日常行政作業提供更完善的支援。 湖西分駐所原有設備因使用年限較久，功能逐漸老化，蔡文夏得知所內需求後，立即購置整合列印、影印、掃描及傳真功能的全新複合機，希望透過設備汰舊換新，提升文件處理效率，減輕員警文書作業負擔，讓各項公務推動更加順暢。 受贈後，湖西分駐所表示，這份支持不僅是辦公設備的補充，更展現地方警友對基層警政工作的關心與肯定。新設備投入使用後，將有助於日常公文處理及行政業務運作，讓員警能更有效率地完成各項勤務支援工作。 馬公分局表示，各警友站長長期熱心公益、支持警政，是基層員警的重要後盾，感謝蔡文夏此次慷慨捐贈。未來將妥善運用受贈設備，持續做好治安維護、交通疏",
+      "query": "rss",
+      "fetched_at": "2026-12-26T10:36:43+08:00",
+      "extra": {
+        "domain": "penghudaily.blogspot.com"
+      },
+      "topics": [],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "5d47a2229d884314",
+      "source_type": "news",
+      "source_name": "澎湖日報",
+      "title": "吳良添就任第20屆鄉長! 宣誓與村長並肩守護鄉親幸福",
+      "url": "https://penghudaily.blogspot.com/2026/12/20_0129084040.html",
+      "published_at": "2026-12-26T07:53:20+08:00",
+      "summary": "【記者李復源報導】白沙鄉昨（25）日迎來地方自治的重要時刻，鄉公所下午2時於三樓大禮堂舉行「第20屆鄉長暨第23屆村長就職典禮」，新任鄉長吳良添與各村村長正式宣誓就職，在議員宋昀芝與各界貴賓 及鄉親的見證下，攜手為白沙鄉開啟嶄新的四年。 典禮在監誓人陳高樑參議及監交人財政處薛月蓮科長、主計處林啟元科長見證下隆重展開，鄉長吳良添與各村村長依序完成宣誓儀式，現場氣氛莊嚴且溫馨，不僅象徵新任團隊正式接棒，也代表著白沙鄉服務與責任的延續。 吳良添致詞時表示，感謝鄉親一路以來的支持與信任，這份榮譽背後承載著鄉親的期待，也是一份責無旁貸的使命。未來四年，將秉持「傾聽民意、腳踏實地、用心做事」的理念，與村長、代表會及公所團隊攜手合作，認真聆聽每一份心聲，努力解決地方問題，將鄉親的期待化為實際行動。 談到未來施政方向，吳良添表示，將持續強化地方基礎建設，積極推動農漁產業發展，關懷長者、弱勢及婦幼需求，改善",
+      "query": "rss",
+      "fetched_at": "2026-12-26T10:36:43+08:00",
+      "extra": {
+        "domain": "penghudaily.blogspot.com"
+      },
+      "topics": [
+        "地方治理"
+      ],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "e0421f854491e204",
+      "source_type": "news",
+      "source_name": "澎湖日報",
+      "title": "湖西鄉新任鄉長、村長宣誓就職 攜手開創地方新篇章",
+      "url": "https://penghudaily.blogspot.com/2026/12/blog-post_964.html",
+      "published_at": "2026-12-26T07:54:58+08:00",
+      "summary": "【記者黃瓊蕙報導】湖西鄉第20屆鄉長及第23屆村長宣誓就職典禮，於昨（25）日下午，在湖西鄉公所二樓禮堂舉行，由澎湖縣政府派任人事處長黃俊容擔任監誓人暨主持人、財政處處長呂政聰及主計處處長李登俊擔任監交人，協助典禮圓滿完成就職及交接程序。湖西鄉新任鄉長楊昭武及22位村長共同宣誓就職、就任，正式接下地方服務的責任與使命，象徵湖西鄉地方自治邁入嶄新階段。 自前湖西鄉長、現任縣長陳振中手中接下印信的新任鄉長楊昭武表示，感謝鄉親的支持與肯定，未來將秉持服務熱忱，傾聽民意、掌握地方需求，並與各村村長及各界共同努力，持續推動基礎建設、生活環境改善及各項公共服務，讓鄉政工作穩健向前，為湖西鄉創造更優質的生活環境。 地方自治的推動，有賴鄉公所及各村村長共同合作。新任團隊的就位，不僅代表職務的交接，更是地方責任的承擔。期盼未來鄉長與各村村長攜手合作，凝聚地方共識，以鄉親福祉為出發點，將每一份期待化為實際行動",
+      "query": "rss",
+      "fetched_at": "2026-12-26T10:36:43+08:00",
+      "extra": {
+        "domain": "penghudaily.blogspot.com"
+      },
+      "topics": [
+        "地方治理"
+      ],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "0588b5434afc326d",
+      "source_type": "news",
+      "source_name": "澎湖日報",
+      "title": "李添進連任鄉長! 攜手連任代表會正副主席共同打造幸福宜居西嶼",
+      "url": "https://penghudaily.blogspot.com/2026/12/blog-post_539.html",
+      "published_at": "2026-12-26T07:56:19+08:00",
+      "summary": "【記者李復源報導】西嶼鄉政再出發！西嶼鄉公所昨（25）日下午2時於竹灣活動中心隆重舉行「第20屆鄉長暨第23屆村長就職典禮」，連任鄉長李添進正式宣誓就職，並由稅務局長林宏城頒發當選印信，各界貴賓及鄉親到場祝賀，共同見證西嶼鄉地方自治的重要時刻。 典禮由監誓人稅務局長林宏城，以及監交人主計處科長許惠菁、財政處科長許慧卿共同見證，在現場貴賓與鄉親的祝福下，李添進正式接下新一屆鄉長重任，展開未來四年的服務工作。 李添進致詞時表示，感謝鄉親一路以來的支持與信任，這份肯定也是一份責任與使命。未來，一定會勇於承擔責任，積極為西嶼鄉親爭取各項福利，全力推動地方建設與發展，努力把西嶼鄉打造成最幸福、最宜居的鄉市，讓每位鄉親都能感受到地方進步與施政成果。 隨後，李添進逐一頒發第23屆村長當選證書，期許未來四年大家能夠攜手合作，充分發揮地方服務精神，成為鄉公所與村民之間重要的溝通橋梁，深入了解各村需求，共同為",
+      "query": "rss",
+      "fetched_at": "2026-12-26T10:36:43+08:00",
+      "extra": {
+        "domain": "penghudaily.blogspot.com"
+      },
+      "topics": [
+        "地方治理"
+      ],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "12ed831eba1f27cb",
+      "source_type": "news",
+      "source_name": "澎湖日報",
+      "title": "還清9,416萬元債務! 黃健忠連任馬公市長就職 幸福巴士啟動兌現政見",
+      "url": "https://penghudaily.blogspot.com/2026/12/9416.html",
+      "published_at": "2026-12-26T08:06:54+08:00",
+      "summary": "【記者莊惠惠報導】馬公市政交接邁入新階段！澎湖縣馬公市第13屆市長宣誓就職交接暨第23屆里長就任典禮，25日在市公所3樓大禮堂舉行，連任市長黃健忠在澎湖縣政府參議陳韻如監誓，以及陳韋成、吳小雅監交下接過印信，正式展開第二任期。 另一項焦點，是黃健忠親自為市公所籌備推動的「幸福巴士」開門、起鑰，透過象徵性啟動儀式，宣告專責接駁澎南長者往返市區醫院的就醫專車計畫邁入新階段，展現就職後積極落實政見的決心。 黃健忠致詞表示，四年前接任市長時，馬公市面臨9,416萬元債務，經過四年團隊努力與財政紀律管理，如今已達成零負債目標。他強調：「四年前我接下的是9,416萬元的債務，今天我交出的是零負債的市庫；第二任期，馬公要正式進入『不靠舉債搞建設』的新階段。」未來將在維持財政健全的前提下，持續推動城市建設與公共服務，讓市政發展更具永續性。 回顧第一任期施政成果，黃健忠指出，市公所透過活動與特色觀光打造城市",
+      "query": "rss",
+      "fetched_at": "2026-12-26T10:36:43+08:00",
+      "extra": {
+        "domain": "penghudaily.blogspot.com"
+      },
+      "topics": [
+        "地方治理"
+      ],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "5372ffb7c6e8838f",
+      "source_type": "news",
+      "source_name": "澎湖日報",
+      "title": "澎湖五鄉一市 代表會主席、副主席出爐",
+      "url": "https://penghudaily.blogspot.com/2026/12/blog-post_479.html",
+      "published_at": "2026-12-26T08:08:40+08:00",
+      "summary": "【記者莊惠惠報導】澎湖縣各鄉市第23屆(馬公市第13屆)民代表會主席、副主席（25）日正式宣誓就職，馬公市代表會新一屆12位代表昨天下午宣誓就職，並立即選舉主席及副主席。 歐銀花在主席選舉，拿到9票連任主席。譚蘭芬、薛淑娟及呂蕙羽各拿自己投的1票。陳永澎在副主席選舉，也拿到同樣的9票，譚蘭芬、薛淑娟及呂蕙羽也各拿自己投的1票。 馬公市代會主席歐銀花（連任）、副主席陳永澎。湖西鄉代會主席高春梨、副主席林清鑫，各以11票當選正副主席。白沙鄉代會主席許龍聰、副主席涂憲鐘。西嶼鄉代會主席蔡建習（連任）、副主席陳金女（連任）。望安鄉代會主席陳淑娟、副主席曾雅麗。七美鄉代會主席張訓五、副主席葉志雄。 ▲馬公市第13屆市民代表會成員。（莊惠惠攝） ▲馬公市第13屆市代表主席歐銀花、副主席陳永澎宣誓就職。（莊惠惠攝） 隱私權保護政策 新聞授權規範 Copyright © 澎湖日報 All rights r",
+      "query": "rss",
+      "fetched_at": "2026-12-26T10:36:43+08:00",
+      "extra": {
+        "domain": "penghudaily.blogspot.com"
+      },
+      "topics": [
+        "地方治理"
+      ],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "993458a96026c944",
+      "source_type": "news",
+      "source_name": "澎湖日報",
+      "title": "女性參政寫下地方自治新頁 望安迎來全女性領導陣容",
+      "url": "https://penghudaily.blogspot.com/2026/12/blog-post_624.html",
+      "published_at": "2026-12-26T08:09:55+08:00",
+      "summary": "【記者莊惠惠報導】望安鄉女性參政寫下地方自治新頁！隨著新任鄉長蔡月嬌宣誓就職，加上鄉民代表會正、副主席及縣議員均由女性出任，望安地方政壇首度呈現全女性領導陣容，從行政首長到民意代表，展現女性參與地方公共事務的新氣象。 蔡月嬌曾任澎湖區漁會總幹事，任職期間屆齡退休後投入望安鄉長選舉，首度參選即順利當選。望安上一次由女性擔任鄉長，已是30多年前彭娟娟任內，如今再度迎來女性鄉長，為地方自治增添新篇章。 今年望安不僅由女性出任鄉長，縣議員及鄉民代表會正、副主席也全由女性擔任，形成地方少見的女性領導陣容。對於代表會正、副主席同樣由女性出任，蔡月嬌表示樂觀其成，期待未來行政與民意機關能有更多交流與合作。 地方鄉親表示，這次選舉結果象徵望安女性參與公共事務邁入新的階段，也期待女性領導者能凝聚共識，攜手推動地方建設與各項政策，讓望安迎向新的發展。 ▲望安鄉長蔡月嬌宣誓就職。（民眾提供） ▲望安鄉第23屆村",
+      "query": "rss",
+      "fetched_at": "2026-12-26T10:36:43+08:00",
+      "extra": {
+        "domain": "penghudaily.blogspot.com"
+      },
+      "topics": [],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "05e58828f4dbe3ca",
+      "source_type": "news",
+      "source_name": "澎湖日報",
+      "title": "夏建成就任七美鄉長 28年地方服務經驗化為施政承諾",
+      "url": "https://penghudaily.blogspot.com/2026/12/28_01936573863.html",
+      "published_at": "2026-12-26T08:11:35+08:00",
+      "summary": "【記者莊惠惠報導】「用心在地，因為愛；幸福七美，責任在。」澎湖縣七美鄉長夏建成25日正式宣誓就職，從公所行政工作、連任三屆鄉民代表，到今年投入鄉長選舉順利當選，累積28年地方服務經驗。隨著身分轉換，夏建成也提出未來施政核心理念，期盼將多年基層服務經驗轉化為具體行動，為七美地方發展開創新局。 夏建成表示，過去28年從行政工作到民意代表，始終以服務鄉親為出發點，這次當選鄉長，不只是職務上的轉換，更是對七美未來發展承擔新的責任。未來將秉持「用心在地，因為愛；幸福七美，責任在」的理念，傾聽地方需求，持續推動各項建設與公共服務。 針對未來施政，夏建成提出12項施政方向，涵蓋地方建設、交通、生態保育、社會福利、教育、文化及行政服務等面向，期望透過整體規劃與逐步推動，回應不同族群及各地居民的實際需求，讓七美在生活環境、公共設施及地方發展上持續改善。 夏建成指出，七美的發展需要長期投入與地方共同參與，未來",
+      "query": "rss",
+      "fetched_at": "2026-12-26T10:36:43+08:00",
+      "extra": {
+        "domain": "penghudaily.blogspot.com"
+      },
+      "topics": [
+        "地方治理"
+      ],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "64acada1a5aaaa10",
+      "source_type": "news",
+      "source_name": "澎湖日報",
+      "title": "藍家議長傳承再添一人 藍凱元首輪當選圓家族多年期待",
+      "url": "https://penghudaily.blogspot.com/2026/12/blog-post_714.html",
+      "published_at": "2026-12-26T08:13:14+08:00",
+      "summary": "【記者莊惠惠報導】澎湖縣議會議長選舉結果揭曉，藍家與議長職務的淵源再添新篇章！百世多麗集團大當家藍俊昇全程坐在議會旁聽席，關注議長選舉進程，當侄子藍凱元在第一輪投票中順利取得議長寶座時，藍俊昇難掩喜悅，露出欣慰神情。從父親藍丁貴曾任議長，到哥哥藍俊逸多次角逐，再到侄子藍凱元成功當選，藍家多年來與議長職務的連結，終於迎來新的結果。 藍家在澎湖地方政壇具有一定歷史淵源，藍俊昇的父親藍丁貴過去曾擔任澎湖縣議會議長，之後家族成員也持續參與地方公共事務。藍俊昇的哥哥藍俊逸曾數度挑戰議長職務，卻始終與議長寶座擦身而過，這份期待也延續到下一代。 此次藍凱元投入議長選舉，經過議員投票，在第一輪即取得勝利，正式接下議會領導重任。藍俊昇特別到場旁聽，全程關注投票結果，當選舉結果確定後，喜悅之情溢於言表，也見證了藍家議長傳承脈絡中的重要時刻。 從藍丁貴擔任議長，到藍凱元接下新一屆議長職務，藍家跨越世代與澎湖議會",
+      "query": "rss",
+      "fetched_at": "2026-12-26T10:36:43+08:00",
+      "extra": {
+        "domain": "penghudaily.blogspot.com"
+      },
+      "topics": [
+        "地方治理"
+      ],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "2bd26f7820538e60",
+      "source_type": "news",
+      "source_name": "澎湖日報",
+      "title": "新任議長藍凱元宣示就職 強調未來四年是澎湖脱胎換骨關鍵時刻",
+      "url": "https://penghudaily.blogspot.com/2026/12/blog-post_505.html",
+      "published_at": "2026-12-26T08:14:04+08:00",
+      "summary": "【記者鄭家瑜報導】澎湖縣議會第21屆新任議長藍凱元，25日完成就職，並致詞感謝各位同仁支持舆愛護，賦與他與許國政擔任澎湖縣議會第21屆議長、副議長職務，內心深感榮幸，並深切體認議議政運作乃地方政治之聚焦與主軸所在,攸關地方發展與再造，而議會之議事採合議制審理案件：對於本居議員有14位是連任，4位是新血輪加入為民服務之行列。議員們皆來自本縣5鄉1市的菁英人選，見證五合一地方公職人員之選舉，也顯示民意代表推動公共政策皆應以主流民意為依歸。 他強調，未來四年，澎湖必須向下紮根向上提昇，強化競爭力超越其他縣市，走出自己的生路，未來四年也是澎湖脱胎換骨，澎湖向前行的關鍵時刻，本縣擁有絕佳天然環境，也擁有發展國際級觀光實力與條件；雖然本縣許多地方的軟硬體建設均不如台灣本島，在促進觀光產業蓬勃發展與提昇地方經濟等，有賴本會發揮監督與制衡的功能。 他主持議政之任內，必著力議政革新、提昇議事效率，「心中無藍",
+      "query": "rss",
+      "fetched_at": "2026-12-26T10:36:43+08:00",
+      "extra": {
+        "domain": "penghudaily.blogspot.com"
+      },
+      "topics": [
+        "地方治理"
+      ],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "5010a7a78ed88385",
+      "source_type": "news",
+      "source_name": "澎湖日報",
+      "title": "陳振中新團隊正式就位 醫療、交通列四年優先施政方向",
+      "url": "https://penghudaily.blogspot.com/2026/12/blog-post_2028.html",
+      "published_at": "2026-12-26T08:16:08+08:00",
+      "summary": "【記者莊惠惠報導】澎湖縣政府新任機關首長正式就位！澎湖縣政府25日上午於澎湖福朋喜來登酒店舉行「澎湖縣第20屆縣長就職記者會」，由新任縣長陳振中主持機關首長聯合布達宣誓典禮，正式任命環境保護局長王鏘魁、農漁局長陳晶卉、文化局長洪棟霖及公共車船管理處長馬金足等4位新任首長，宣告縣府新團隊正式成形。陳振中並公布未來四年施政方向，將以醫療與交通為優先，兼顧民生福利及觀光發展，期盼將團隊新布局轉化為具體施政成果。 陳振中表示，此次4位新任機關首長均由縣府內部事務官陞任，希望藉此打通內部升遷管道，讓具備專業能力、認真負責的基層公務人員有更多發展機會。他指出，自己一路從基層走來，深知公務體系同仁的付出與期待，希望建立公平的拔擢機制，讓同仁相信只要用心做好工作，就有機會獲得肯定。 對於新任首長及縣府團隊，陳振中期許各單位發揮專業、各司其職，並感謝原任局處長過去的辛勞與貢獻。他強調，政府存在的目的就是「為",
+      "query": "rss",
+      "fetched_at": "2026-12-26T10:36:43+08:00",
+      "extra": {
+        "domain": "penghudaily.blogspot.com"
+      },
+      "topics": [
+        "地方治理"
+      ],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "4b28dc82eed2774b",
+      "source_type": "news",
+      "source_name": "澎湖日報",
+      "title": "澎湖議員宣誓就職 藍凱元 許國政拿下正副議長",
+      "url": "https://penghudaily.blogspot.com/2026/12/blog-post_878.html",
+      "published_at": "2026-12-26T08:18:57+08:00",
+      "summary": "【記者鄭家瑜報導】澎湖縣議會第21屆議員25日宣誓就職並舉行議長選舉，18名議員出席完成宣誓就職並記名投票，無黨籍藍凱元一舉拿下11票過半當選議長，副議長選舉第一輪陳毓仁高於許國政一票，但2人皆未過半，第二輪投票2名議員改投，成為翻轉選舉關鍵，最終由許國政多一票當選副議長。 就職典禮上午10時登場，由議員互推呂黃春金擔任主持人，第21屆議員當選19人，因無黨籍陳海山因案羈押未出席宣誓，其餘18人皆出席完成宣誓就職。根據《宣誓條例》及內政部函釋，最遲須於議會成立大會後第2次定期會結束前完成宣誓；若屆期仍無法完成，則依法視同缺額。 隨後正副議長選舉，由陳佩真、許育愷及顏家康3人擔任監票員，為求過程嚴謹，議會規定議事堂內禁止攜帶手機。 議長選舉，藍凱元獲得夏晨榮、蔡清續、宋昀芝、許月里、吳政杰、許育愷、蘇陳綉色、歐松林、陳偉澄、藍凱元、許國政等11張選票；其中關鍵過半第十票，正好是藍凱元投給自己",
+      "query": "rss",
+      "fetched_at": "2026-12-26T10:36:43+08:00",
+      "extra": {
+        "domain": "penghudaily.blogspot.com"
+      },
+      "topics": [
+        "地方治理"
+      ],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "67acf668ce713672",
+      "source_type": "news",
+      "source_name": "澎湖日報",
+      "title": "陳振中就任澎湖縣長 提出「務實、效率、有感」治理理念",
+      "url": "https://penghudaily.blogspot.com/2026/12/blog-post_618.html",
+      "published_at": "2026-12-26T08:25:00+08:00",
+      "summary": "【記者莊惠惠報導】澎湖縣第20屆縣長宣誓就職典禮25日上午於文化局演藝廳舉行，由教育部長鄭英耀擔任監誓人。陳振中宣讀就職誓詞，並從代理縣長林皆興手中接過縣府印信，正式接掌澎湖縣政。 陳振中表示，今天懷著感恩的心情宣誓就職，這份託付承載著鄉親對未來四年的期待，更是一份必須全力以赴的責任。他感謝鄉親的肯定與支持，以及歷任縣長與縣府團隊多年來為澎湖發展奠定的基礎，並誠摯祝福陳光復縣長早日康復。 陳振中指出，身為澎湖子弟，最牽掛的是鄉親生活中的實際需求。未來將帶領縣府團隊走進每一個村里、踏上每一座島嶼，親自傾聽民意、掌握地方需求，秉持「有問題，我們面對；有困難，我們解決」的態度，讓縣府及各級行政機關真正發揮為民服務的功能。 面對未來四年施政挑戰，陳振中認為，澎湖仍有許多需要持續改善的地方，縣府團隊必須保持積極態度，不以現有成果自滿，而是從民眾最關切的問題著手，逐步提升生活品質與地方發展條件。 陳振",
+      "query": "rss",
+      "fetched_at": "2026-12-26T10:36:43+08:00",
+      "extra": {
+        "domain": "penghudaily.blogspot.com"
+      },
+      "topics": [
+        "地方治理"
+      ],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "9c96761901b15173",
+      "source_type": "news",
+      "source_name": "教育部全球資訊網",
+      "title": "教育家人物典範 澎湖縣馬公國中章世然 用英語和國樂為澎湖孩子搭舞臺",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBaVFF6bWFKaXpWSlNpQWhlRFhWaFFvRFdEaUpiVWZzcTZvZVJEVDRwSUxuVjhFNWk0WkxiSWN4cUN4LUplWGxFYllTQjNDbGZSdGFKYkFFR1lOMEtmaVBPM2xxOXdiY0l0T2Fod3psVUN0emk4MlVOMVl3dVVZSUk?oc=5",
+      "published_at": "2026-12-26T08:38:46+08:00",
+      "summary": "教育家人物典範 澎湖縣馬公國中章世然 用英語和國樂為澎湖孩子搭舞臺 教育部全球資訊網",
+      "query": "澎湖",
+      "fetched_at": "2026-12-26T10:36:27+08:00",
+      "extra": {
+        "domain": "edu.tw"
+      },
+      "topics": [],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "c913ee9ee20162be",
+      "source_type": "news",
+      "source_name": "LIFE 生活網",
+      "title": "暈船讓他走上讀書路！章世然返鄉澎湖任教 教英語、帶領國樂團成全國常勝軍",
+      "url": "https://news.google.com/rss/articles/CBMijwNBVV95cUxQMUxQUEVkaVNMVGNQSF8zUGw1NGNrT1JuZlFqczhETWhzZ1lCT2xnWXNPR2JIRmpNeE1vR2hiU2JXZjgwcS13akVwR1B3S1lORjVUdWxCQmJoUXFoTHR1amZFNkNlYnB5N1F6cEpmd29KeUpVWW5VR2hIdHM3bWZqTXNTYTdiUkxIZ0tWQXBaRVlvLXVUVnE5LUIxRG8zdm5CcnBDQWZXMFRIbTNBTkVOWl9wZU1qOElfY3N1R2p3c0ZNdnFyYzlmUGxJWjIxa19OSkF0aUk1bHd1Z1RxVVE3ZERucXRDSmlfQkFvMjdSVTlUQmxBaFlrRDVybU5RX2ZPbkJuTk1acnYyMDZtbnMzakNpaUJXS1RoMFhFRG9oaHhIeGhUR0ZSVGV3WlM4WkdocUZxWnZYT2lDUUp6UEt3WDBrQ2poejdLclBWUGMwcEtFVmVuaG5JLUFaWTJJcE5Xc0ZuQl8zQlJ1TXdMc296cjVfSXFMUDFaUDM4bExEWkQ5VEt5d2VXN19KMkhHbHc?oc=5",
+      "published_at": "2026-12-26T09:48:00+08:00",
+      "summary": "暈船讓他走上讀書路！章世然返鄉澎湖任教 教英語、帶領國樂團成全國常勝軍 LIFE 生活網",
+      "query": "澎湖",
+      "fetched_at": "2026-12-26T10:36:27+08:00",
+      "extra": {
+        "domain": "life.tw"
+      },
+      "topics": [],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    }
+  ]
+}
