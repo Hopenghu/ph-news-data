@@ -1,9 +1,10 @@
 {
   "date": "2026-12-27",
   "coverage": "live",
-  "generated_at": "2026-12-27T10:10:08+08:00",
+  "generated_at": "2026-12-28T10:39:18+08:00",
   "counts": {
-    "news": 14
+    "news": 51,
+    "video": 8
   },
   "items": [
     {
@@ -39,6 +40,23 @@
       "topics": [
         "政策補助"
       ],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "d221b9106ce82729",
+      "source_type": "news",
+      "source_name": "三立新聞",
+      "title": "馬公罕見白腹魚 每公斤8888元天價標售",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1XS1JKUDhwcEdZLV9tSjlQT0tKWkZOSzV6MmhPamZNRExmeHBhNVdMU1o4YnRwc3VIWDU0TUtOWk1jUDJwR09J0gFLQVVfeXFMTlVkaGl5TlM0NWhLWUF3R3JxN0ZFbWlrRDIxMWxYaGh3ZzJmcnl2czJsNmFJeHFxNm1WTDM5LS1RNm0yNWdFb2pSa0dR?oc=5",
+      "published_at": "2026-12-27T01:49:30+08:00",
+      "summary": "馬公罕見白腹魚 每公斤8888元天價標售 三立新聞",
+      "query": "馬公",
+      "fetched_at": "2026-12-28T10:21:21+08:00",
+      "extra": {
+        "domain": "setn.com"
+      },
+      "topics": [],
       "topics_ver": "2026-12-04.v2",
       "evergreen": false
     },
@@ -99,6 +117,23 @@
       "evergreen": false
     },
     {
+      "id": "4497b3e89c0f01d3",
+      "source_type": "news",
+      "source_name": "澎湖日報",
+      "title": "澎湖馬公城隍廟平安米1月8日亮相 點燈祈福免費結緣",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE81X21aMFpDYzhtTHRhcUNtMVZELWtTekFIRUlVcDJDMDZhUkE0cVV5LUpaSF8tbWszb2o1QWhTVG9Td2lQWE9mVnNTemRrLVZ6eGVtQk9UUXZ6RU1M?oc=5",
+      "published_at": "2026-12-27T07:02:54+08:00",
+      "summary": "澎湖馬公城隍廟平安米1月8日亮相 點燈祈福免費結緣 澎湖日報",
+      "query": "澎湖",
+      "fetched_at": "2026-12-28T10:21:14+08:00",
+      "extra": {
+        "domain": "penghudaily.blogspot.com"
+      },
+      "topics": [],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
       "id": "a159f608cf8b96e9",
       "source_type": "news",
       "source_name": "澎湖日報",
@@ -133,6 +168,59 @@
       "evergreen": false
     },
     {
+      "id": "0ee6eda77a8df2f7",
+      "source_type": "news",
+      "source_name": "澎湖日報",
+      "title": "16℃寒流不減溫情 志工陪伴感恩養護中心長者歡唱(內含影片)",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBaNTJVbml0bHdxaVdBWVFUQzRTZ0VhbG1FRzhPVW9HZ2pQWm8yalJUTHdTOHhUVDB2QldpbHRnMTU1Mm5GZ2E1VWNLcnJIV2hsaHBLOGNNOWZIcDNu?oc=5",
+      "published_at": "2026-12-27T07:07:54+08:00",
+      "summary": "16℃寒流不減溫情 志工陪伴感恩養護中心長者歡唱(內含影片) 澎湖日報",
+      "query": "澎湖",
+      "fetched_at": "2026-12-28T10:21:14+08:00",
+      "extra": {
+        "domain": "penghudaily.blogspot.com"
+      },
+      "topics": [
+        "氣候季節"
+      ],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "5da38feacb23545a",
+      "source_type": "news",
+      "source_name": "澎湖日報",
+      "title": "東垵警攜手金融機構、超商強化防詐 築牢望安離島安全網",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB3WmhUQTdFQmhFcGFxSEExOTlIanYteG1GM09NbDhSUHlNaUphVzk2NmZGeFNPb3FJQUswMkNidFRWcDlqOC0tdEU2aWIwN0FPMEUyWUlmYTFNV0FUQUhfNUV0MGxjSU1QVUN3?oc=5",
+      "published_at": "2026-12-27T07:07:54+08:00",
+      "summary": "東垵警攜手金融機構、超商強化防詐 築牢望安離島安全網 澎湖日報",
+      "query": "澎湖",
+      "fetched_at": "2026-12-28T10:21:14+08:00",
+      "extra": {
+        "domain": "penghudaily.blogspot.com"
+      },
+      "topics": [],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "7eb2dc11f468f4d6",
+      "source_type": "news",
+      "source_name": "澎湖日報",
+      "title": "文光國中師生赴樂朋家園服務學習 青春歌舞傳遞關懷與聖誕祝福",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9JWGNfbG1Vbm5YRDlaSk90d2RPMjlrSGkySkFaX0dQaHNNbFhiNEUzcWFpV193YjNhSXBLTnk0ZzlzcFROYWNaQTBaeDJ1a0doOEt1T1RsS2x2b1VMR3RjNEZlU0JCeTNtdUhj?oc=5",
+      "published_at": "2026-12-27T07:07:54+08:00",
+      "summary": "文光國中師生赴樂朋家園服務學習 青春歌舞傳遞關懷與聖誕祝福 澎湖日報",
+      "query": "澎湖縣政府",
+      "fetched_at": "2026-12-28T10:21:22+08:00",
+      "extra": {
+        "domain": "penghudaily.blogspot.com"
+      },
+      "topics": [],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
       "id": "9e87c05d09af564b",
       "source_type": "news",
       "source_name": "澎湖日報",
@@ -141,7 +229,7 @@
       "published_at": "2026-12-27T07:08:00+08:00",
       "summary": "【記者嚴光澎報導】歲末年終迎新送福，慈濟澎湖區26日在澎湖靜思堂舉辦年度「社區歲末祝福感恩會」，邀請花蓮靜思精舍師父遠道而來，帶領地方志工及社區民眾回顧一年來的善行足跡，並透過點燈祈禱，祈願新的一年平安吉祥、社會祥和。師父也代表證嚴法師致贈福慧紅包，將上人的祝福送到鄉親手中，現場洋溢感恩與溫馨氣氛。 活動於上午8時30分至下午4時30分舉行，縣長陳振中、社會處長莊華州、朝陽里長顏明清及地方社區民眾共同參與。儘管東北季風吹拂，仍不減民眾參與熱情，現場場場座無虛席，大家虔誠點燈祈福，在歲末時節為自己、家人及社會祈求平安，也將善念化為新一年的祝福。 歲末祝福是慈濟每年重要的感恩活動，透過年度善行回顧，讓參與者看見志工一年來投入慈善、關懷與服務的點滴，並以感恩心珍惜彼此付出。活動中，花蓮靜思精舍師父帶領大眾祈禱，傳遞證嚴法師對大眾的關懷與祝福，期盼人人心存善念、廣結善緣，讓愛與善持續在社會中流動。",
       "query": "rss",
-      "fetched_at": "2026-12-27T09:52:23+08:00",
+      "fetched_at": "2026-12-28T10:21:36+08:00",
       "extra": {
         "domain": "penghudaily.blogspot.com"
       },
@@ -158,7 +246,7 @@
       "published_at": "2026-12-27T07:09:00+08:00",
       "summary": "【本報訊】環境部宣布，自2027年1月1日起延長老舊車輛汰舊換新補助期限4年，至2030年底止，淘汰10年以上老車可依車種申請補助，機車1,000元、小客貨車2,000元、大客貨車3萬元，鼓勵民眾汰換老舊車輛、改善空氣品質。 環境部大氣司長黃偉鳴表示，老舊車輛汰舊換新補助自2023年推動以來，已有超過13萬輛車響應。此次延長補助，並採補助申請與空污減量效益媒合雙軌方式，車主可選擇將減量效益歸屬環境部申請補助，或透過媒合作業轉讓給有需求的環評開發單位，藉此增加汰舊誘因，持續推動運具電動化。 此外，環境部修正的「放流水標準」也將於2027年1月1日起實施，針對晶圓半導體、光電、科學園區污水下水道、製革、印刷電路板、屠宰、電鍍及醫療機構等業別，增訂或加嚴氨氮、總磷、銅、硼及自由有效餘氯等管制項目，以降低水體污染負荷，促進廢污水資源化。 隱私權保護政策 新聞授權規範 Copyright © 澎湖日",
       "query": "rss",
-      "fetched_at": "2026-12-27T09:52:23+08:00",
+      "fetched_at": "2026-12-28T10:21:36+08:00",
       "extra": {
         "domain": "penghudaily.blogspot.com"
       },
@@ -194,7 +282,7 @@
       "published_at": "2026-12-27T07:11:00+08:00",
       "summary": "【記者李復源報導】澎湖日前發生一起離譜廟宇竊盜及毀損案！一名歐姓男子趁湖西鄉某廟宇無人看管之際，竟偷走冰箱內的鮮魚1包、雞蛋2顆及飲料1瓶，總價值340元後逃逸。 據了解，這名歐男於115年8月31日下午4時許，前往湖西鄉某間廟宇，趁著廟內無人看管之際，徒手竊取冰箱內的鮮魚1包、雞蛋2顆及飲料1瓶，總價值約340元。 未料，歐男偷取物品後，竟又基於毀損犯意，拿起其中一顆雞蛋丟向神像，導致神像表面的烤漆塗層破損，廟方管理人員發現異狀後立即報警，警方透過監視器畫面及相關事證，循線查出歐男涉案。 檢方偵辦期間，歐男卻對竊盜及毀損犯行皆矢口否認，辯稱案發當天下雨，自己一直待在家中並未出門。然而，檢察官依據廟方管理人指述、被告女兒證詞及現場監視器畫面等證據，認定歐男犯行明確。 法官考量歐男犯後否認犯行，迄今未與告訴人達成和解或賠償損失，並審酌其犯罪動機、竊財物價值、智識程度及家庭經濟狀況等因素，分別",
       "query": "rss",
-      "fetched_at": "2026-12-27T09:52:23+08:00",
+      "fetched_at": "2026-12-28T10:21:36+08:00",
       "extra": {
         "domain": "penghudaily.blogspot.com"
       },
@@ -211,7 +299,7 @@
       "published_at": "2026-12-27T07:12:00+08:00",
       "summary": "【記者莊惠惠報導】澎湖籍「大進滿8號」漁船今年3月涉嫌在中國海域將政府補助漁船用油出售給中國漁船，遭中國海警查獲扣押，船長及船員分別遭判刑。船長服刑9個月並繳交人民幣10萬元罰金後，26日刑滿獲釋，經金門返抵澎湖，隨即由海巡署澎湖機動查緝隊接手調查，釐清是否涉及盜賣補助漁油及相關刑事責任。 據了解，事件發生於今年3月25日凌晨，大進滿8號在中國海岸線附近海域，涉嫌替3艘中國漁船加油。中國福建省漳州市海警巡邏船透過雷達發現可疑光點後，前往現場查緝，將大進滿8號及相關中國漁船一併查獲。當時船上共有7名船員，其中4名印尼籍漁工遭遣送返國。 至於船上3名澎湖籍人員，船長遭判處9個月徒刑，另2名船員分別遭判處7個月徒刑，並各繳交人民幣5萬元罰金。兩名船員已於10月服刑期滿獲釋返澎，船長則於26日刑滿獲釋。遭查扣的大進滿8號漁船已遭中國沒入，據了解，將依中國相關規定處置。 船長返抵澎湖後，海巡署澎湖機",
       "query": "rss",
-      "fetched_at": "2026-12-27T09:52:23+08:00",
+      "fetched_at": "2026-12-28T10:21:36+08:00",
       "extra": {
         "domain": "penghudaily.blogspot.com"
       },
@@ -219,6 +307,23 @@
         "政策補助",
         "海上活動"
       ],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "4bc60cbdb7d7e293",
+      "source_type": "news",
+      "source_name": "澎湖日報",
+      "title": "老翁看診後遲未返家 光明警循線找到人",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE84aGh0TlkyeUxNVXhFMVl4bm40WXFnUXc3NjZ4bFJCcmt4bkw2c3lkUFg2SFd0cndlZ0F0UUR3SE0xZ05raWNSdmN3MFk2dzQ1ZGIzNmZYQ1lxakVtX2tfSWRfTDBxLVhMRlZPZA?oc=5",
+      "published_at": "2026-12-27T07:12:54+08:00",
+      "summary": "老翁看診後遲未返家 光明警循線找到人 澎湖日報",
+      "query": "澎湖縣政府",
+      "fetched_at": "2026-12-28T10:21:22+08:00",
+      "extra": {
+        "domain": "penghudaily.blogspot.com"
+      },
+      "topics": [],
       "topics_ver": "2026-12-04.v2",
       "evergreen": false
     },
@@ -232,6 +337,23 @@
       "summary": "【記者鄭家瑜報導】馬公分局啟明派出所發揮創意，將局長平日為肯定員警破案辛勞所致贈的「破案茶禮盒」逐一收集、巧妙堆疊，打造一棵別具特色的「破案茶聖誕樹」，讓代表破案榮耀的茶禮盒化身節慶裝飾，為忙碌的警察工作增添溫馨氣息。 為替派出所增添聖誕氛圍，近日特別邀請局長親臨啟明派出所主持聖誕樹點燈儀式。隨著燈光亮起，茶香與燈飾交織出溫暖景象，也象徵過去一年警察同仁打擊犯罪、維護治安的努力與成果，別具意義。 局長藉由點燈活動向第一線員警表達關懷與肯定，感謝同仁全年無休堅守工作崗位，在各項勤務中盡心付出，守護地方治安與民眾安全，也期勉大家持續保持服務熱忱，為鄉親提供更優質的警政服務。 馬公分局表示，「破案茶聖誕樹」不僅是節慶布置，更承載著對員警辛勞的肯定與團隊共同努力的回憶。未來將持續守護轄區治安及交通安全，讓這份溫暖化為執勤動力，並祝福全體鄉親聖誕快樂、新年平安順心。 ▲破案茶點亮聖誕樹，局長親臨啟明",
       "query": "rss",
       "fetched_at": "2026-12-27T09:52:23+08:00",
+      "extra": {
+        "domain": "penghudaily.blogspot.com"
+      },
+      "topics": [],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "e1ef5f3ab5540f62",
+      "source_type": "news",
+      "source_name": "澎湖日報",
+      "title": "破案茶禮盒堆成聖誕樹 局長親臨啟明所點燈慰勉員警",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9HaUtMY2x1eWlnWDFaSnNBVjc5RG1ibnJFQ1VJMHdxbkVULVlSUkUxYlVfZ3pKMTNKXzlCWGUzcHBfanNDRVVtZ1FwR2RoTUlBOEcwdkRhNE01cmprcnpiU0dVdzItUmRmaW5B?oc=5",
+      "published_at": "2026-12-27T07:17:54+08:00",
+      "summary": "破案茶禮盒堆成聖誕樹 局長親臨啟明所點燈慰勉員警 澎湖日報",
+      "query": "澎湖",
+      "fetched_at": "2026-12-28T10:21:14+08:00",
       "extra": {
         "domain": "penghudaily.blogspot.com"
       },
@@ -255,6 +377,743 @@
       "topics": [],
       "topics_ver": "2026-12-04.v2",
       "evergreen": false
+    },
+    {
+      "id": "ffbb567c98c52f62",
+      "source_type": "news",
+      "source_name": "澎湖日報",
+      "title": "回饋母校不只捐款 洪文聰伉儷200萬元打造澎水人才培育計畫",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9icU9rcGF6Tjl1T3hDclJ4N1YzazNLQ2VVaWdqSUFuVGRzZ1JySXZxRzF4bzRVbE1qM09QS1FCWUlsb3NVMGN2Sk1MaHVCTk5XVWV5ZkdSc0ViN2Q1Q1E?oc=5",
+      "published_at": "2026-12-27T07:22:54+08:00",
+      "summary": "回饋母校不只捐款 洪文聰伉儷200萬元打造澎水人才培育計畫 澎湖日報",
+      "query": "澎湖",
+      "fetched_at": "2026-12-28T10:21:14+08:00",
+      "extra": {
+        "domain": "penghudaily.blogspot.com"
+      },
+      "topics": [],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "417bd50c61037dd9",
+      "source_type": "news",
+      "source_name": "公視新聞",
+      "title": "澎湖發現疑中製水下無人載具 海巡署：將送回台北鑑定",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1BVW1HbDNuRjFBYnEyZVBIXy1IaWl5UkhxQTBGSXpic2REcUdwc3BlQmtxRW9MMzJLVFdlcGFhU3NxWTA2ZDVLR2VwTTZyRGs?oc=5",
+      "published_at": "2026-12-27T12:42:00+08:00",
+      "summary": "澎湖發現疑中製水下無人載具 海巡署：將送回台北鑑定 公視新聞 澎湖驚見疑中國水下無人載具 專家：恐頻繁測繪台海海底 Yahoo新聞 中國無人水下航行器 現踨澎湖 自由時報",
+      "query": "澎湖",
+      "fetched_at": "2026-12-28T10:21:14+08:00",
+      "extra": {
+        "domain": "news.pts.org.tw"
+      },
+      "topics": [
+        "海上活動"
+      ],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "1c3664aa44710334",
+      "source_type": "news",
+      "source_name": "自由時報",
+      "title": "獨家》澎湖跨海大橋驚見中國無人船 海巡署吊回處理",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9MMElHaDlqMHFDY0dxR2J2YkF5c0tXOWQ5RENrb2Etdk9KTHp3dTJhcTZiZUtYZ1pKeWRQQklIU2w4UEM2MzVPNlZ2UC1nZXBXVXAwNlBxWTk0TWctZEd5NmlNejMtcUJ3OUHSAW9BVV95cUxPTkJ4R3BrZUI1bWhxVmh3Y3loYTVBXzJYUHg2SjhLLW9VUnhVbnI0YkN3WC1nVmU4WE44MG9mMG1zTXBRd2dFRVN2UjNGLVdDbXdvM2gyVWxlY1hvVW9sNDZzWDFqcy1LQnNFSmlPbzA?oc=5",
+      "published_at": "2026-12-27T12:45:45+08:00",
+      "summary": "獨家》澎湖跨海大橋驚見中國無人船 海巡署吊回處理 自由時報",
+      "query": "澎湖",
+      "fetched_at": "2026-12-28T10:21:14+08:00",
+      "extra": {
+        "domain": "news.ltn.com.tw"
+      },
+      "topics": [
+        "交通運輸",
+        "海上活動"
+      ],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "310cfcfbef062128",
+      "source_type": "news",
+      "source_name": "CMoney",
+      "title": "獨家》澎湖跨海大橋驚見中國無人船海巡署吊回處理- 股市爆料同學會",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE50V0xQNHZpdmtYWE5Hd3lHWWI4dVNwYUlGNkhoLXVzT2tEMU02TUY1dUdibExKWk9uUXhwTEpPdTBGWjZncG8tWjlGUE84Sk44Y0kzczIwTkQ?oc=5",
+      "published_at": "2026-12-27T13:08:56+08:00",
+      "summary": "獨家》澎湖跨海大橋驚見中國無人船海巡署吊回處理- 股市爆料同學會 CMoney",
+      "query": "澎湖",
+      "fetched_at": "2026-12-28T10:21:14+08:00",
+      "extra": {
+        "domain": "cmoney.tw"
+      },
+      "topics": [
+        "交通運輸",
+        "海上活動"
+      ],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "bc4ed66f445c477e",
+      "source_type": "news",
+      "source_name": "自由時報",
+      "title": "菊島海味賀丁未 「澎湖優鮮」新春禮盒上市",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5nX2F6bGlRYnhqTlFIeEhwaHZKTVZRcEV3dVZTeUxWVDV5RTZoaUUyQ0xjX29fX0dRT0duMHppQ01MbVZKMS1tajA0YV9pRW9OaUJzcVZXbVgzaVRfUEJvX2FLM0_SAWpBVV95cUxQZ1gwSlA5eFR0VUdqeHpsRG00ZTVDbDdjcjlxNkpsVzVodFpiWC1TUm1DYnRyamlUX01LNENsbVpfOWkzMkxwWTY2OVNpbG1BaGVraVlTNC1nYVJteU5oOGIxRHhuWHpsaWhn?oc=5",
+      "published_at": "2026-12-27T15:06:30+08:00",
+      "summary": "菊島海味賀丁未 「澎湖優鮮」新春禮盒上市 自由時報",
+      "query": "澎湖",
+      "fetched_at": "2026-12-28T10:21:14+08:00",
+      "extra": {
+        "domain": "news.ltn.com.tw"
+      },
+      "topics": [],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "f52191801e0d4e5c",
+      "source_type": "news",
+      "source_name": "蕃新聞",
+      "title": "澎湖跨海大橋驚見大陸無人船 橘色魚雷狀載具印「西安天和防務」",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB4MUpPcl9CalZnNTFEVThCWGs2eDY0TW5iVFU1SnRBT3JMdkRxU21zRkZmc3JuaGxpWFpkM1Z2T3FMbnk1cDg4U3NpeWhUUkdvR0E?oc=5",
+      "published_at": "2026-12-27T15:42:00+08:00",
+      "summary": "澎湖跨海大橋驚見大陸無人船 橘色魚雷狀載具印「西安天和防務」 蕃新聞",
+      "query": "澎湖",
+      "fetched_at": "2026-12-28T10:21:14+08:00",
+      "extra": {
+        "domain": "n.yam.com"
+      },
+      "topics": [
+        "交通運輸"
+      ],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "4218fbb775cae06d",
+      "source_type": "news",
+      "source_name": "中央社 CNA",
+      "title": "澎湖海域發現疑似中國水下無人載具海巡運回調查| 社會",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9oMF83SlR5Yk0tdnZveXZSU3o5dnRCbzNBYnRBWjk0bUtfME1ZcEQwNGNJOWRyM0V2UjZ2LUQ3SUtOd3ZHNVF2VHNGMk9hVUlYNmxpUDAxb3RSbmFqZWpr?oc=5",
+      "published_at": "2026-12-27T15:51:00+08:00",
+      "summary": "澎湖海域發現疑似中國水下無人載具海巡運回調查| 社會 中央社 CNA",
+      "query": "澎湖",
+      "fetched_at": "2026-12-28T10:21:14+08:00",
+      "extra": {
+        "domain": "cna.com.tw"
+      },
+      "topics": [
+        "海上活動"
+      ],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "e2ea96a6590b96b0",
+      "source_type": "news",
+      "source_name": "Yahoo新聞",
+      "title": "疑似中國水下無人載具現蹤澎湖岸際 (圖)",
+      "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxQeDY0dXdvTXBmMUl4VnlNdVV6cjdnN3pXMEF0SEJEWWNDX3ZuM2Z4NVMyUEJxUlN6eTdRU2FFcTc1SGgwb0hNc2FCRlpJNUU3WVotY1R6YWxiZlR6ZEptMU4yc2RtTGJJTllKS0d0bm16QzlzWU5pQzgyRHhZYU1pQjQxcVhsaTFmb0laLVN4OGJtazhVQlRMX3dULUxNSVBXTmRMR2Q4M29hYnVBTGVYd184REc1NmpPWldIczlaYmE0MmY3NlJibmRWOVBPaEF2QmJwT0U2ZTRZVnJQSWV5N3R4Wm1lWFVzUXVQS01fcFlSNFhpeEVzdldJNkV0bjQtUTdzaExhelJzejhGZUZQTWQ3OXRYV3NydDdjT2hiNzM?oc=5",
+      "published_at": "2026-12-27T15:52:28+08:00",
+      "summary": "疑似中國水下無人載具現蹤澎湖岸際 (圖) Yahoo新聞",
+      "query": "澎湖",
+      "fetched_at": "2026-12-28T10:21:14+08:00",
+      "extra": {
+        "domain": "tw.news.yahoo.com"
+      },
+      "topics": [],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "bc6ef87be43c909c",
+      "source_type": "news",
+      "source_name": "民視新聞網",
+      "title": "抓到了！澎湖驚見「中國水下無人載具」機身印簡體字 軍方介入調查",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0wTHJzVlVNZklSSjZseFNSOUh4ajJBMXd3X0lBNE1leDVMSVAzS2lxYXFvaUNab1VLcVgwMURSU0lEMW1PZlh3RFk3UFZjajdQTXdiUHVrUU9TNmFrcmhfcg?oc=5",
+      "published_at": "2026-12-27T15:56:18+08:00",
+      "summary": "抓到了！澎湖驚見「中國水下無人載具」機身印簡體字 軍方介入調查 民視新聞網",
+      "query": "澎湖",
+      "fetched_at": "2026-12-28T10:21:14+08:00",
+      "extra": {
+        "domain": "ftvnews.com.tw"
+      },
+      "topics": [],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "67d12d39d8cede6d",
+      "source_type": "news",
+      "source_name": "TVBS新聞",
+      "title": "澎湖岸邊赫見「中國水下航行器」外觀似魚雷、印軍工公司名 軍方介入調查",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE96TjBaU1gxRDktRlFfOExDN3RzMk1KbXQ3ZzFpY0Mza3dSUUtIakdablRsaXFvNEVxNkxLMlFQWldHbzJ0anZ1bG1aOXhuTTg?oc=5",
+      "published_at": "2026-12-27T16:05:00+08:00",
+      "summary": "澎湖岸邊赫見「中國水下航行器」外觀似魚雷、印軍工公司名 軍方介入調查 TVBS新聞",
+      "query": "澎湖",
+      "fetched_at": "2026-12-28T10:21:14+08:00",
+      "extra": {
+        "domain": "news.tvbs.com.tw"
+      },
+      "topics": [],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "2af1de4ccd30dbf8",
+      "source_type": "news",
+      "source_name": "太報 TaiSounds",
+      "title": "澎湖發現疑似中國製無人水下航行器海巡：運回調查中| 政治焦點",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1FSTB0MzllX01LaTRUUVhCRlBncmtmalUzdEZMM0hQRjBDZlQ2ZmV4VUxMcEtWTkdHTVNmSnZfbjJYVzVlWmFVbTBaMFBRQmNnOV9XanE4MW5lbnJI?oc=5",
+      "published_at": "2026-12-27T16:21:26+08:00",
+      "summary": "澎湖發現疑似中國製無人水下航行器海巡：運回調查中| 政治焦點 太報 TaiSounds",
+      "query": "澎湖",
+      "fetched_at": "2026-12-28T10:21:14+08:00",
+      "extra": {
+        "domain": "taisounds.com"
+      },
+      "topics": [
+        "海上活動"
+      ],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "050f164579b502f9",
+      "source_type": "news",
+      "source_name": "中時新聞網",
+      "title": "海洋生態殺手變國安功臣？澎湖廢網意外「捕獲」陸無人潛航器",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBPWTZPVW0tZG5nZGhrZ2QyWEgxa3dwR0xGdVF2ejlnanVfY3VUWWdlVjNDcGJwQ3hhWVdWb0tJRlhNRWtfX1p6UmJMQ3BjMzc5dFZURVFEZGFRWXJ2MG9udm91TnJLRXZiNkJ6djlR?oc=5",
+      "published_at": "2026-12-27T16:47:21+08:00",
+      "summary": "海洋生態殺手變國安功臣？澎湖廢網意外「捕獲」陸無人潛航器 中時新聞網",
+      "query": "澎湖",
+      "fetched_at": "2026-12-28T10:21:14+08:00",
+      "extra": {
+        "domain": "chinatimes.com"
+      },
+      "topics": [],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "895c9106990b0292",
+      "source_type": "news",
+      "source_name": "ETtoday新聞雲",
+      "title": "澎湖岸際驚見「中國製水下無人載具」 海巡通報國安軍方運回查驗",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA2Q0pYR2lxeFJGclRkeWFPai1PMlNuSHVTcGJvalZuMGg0dFJURnJ4VDI2UmxNbDVGUjdGZHZ6X2l6eUR5Z09VbWNKQ1NoTVB1c25DalZWODZYTy1IZ1HSAUtBVV95cUxQUW1XdGMwMDRmSFF1SDhjNXZ3WTBMSGg2Wk9pNUtoS3lWbU9FM2ZxLU5QTGg1aFBtWUxqU2h6eFdaMXJpT1F4OE1SbzQ?oc=5",
+      "published_at": "2026-12-27T17:08:00+08:00",
+      "summary": "澎湖岸際驚見「中國製水下無人載具」 海巡通報國安軍方運回查驗 ETtoday新聞雲",
+      "query": "澎湖",
+      "fetched_at": "2026-12-28T10:21:14+08:00",
+      "extra": {
+        "domain": "ettoday.net"
+      },
+      "topics": [
+        "海上活動"
+      ],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "876df0c6b4e3c814",
+      "source_type": "news",
+      "source_name": "中天新聞網",
+      "title": "澎湖漁翁島驚見疑似大陸水下無人載具 海巡署運回調查研析",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9CWU1QeXVadElXRzhjYzVhb3ZZUzRKeVRBSjI4TlBlQkFsZnhENjNrRUVmZnRzYmhxZzJKdjJIS1dSeWo0cDFYellQOVBoY3ROUzZJ?oc=5",
+      "published_at": "2026-12-27T17:31:32+08:00",
+      "summary": "澎湖漁翁島驚見疑似大陸水下無人載具 海巡署運回調查研析 中天新聞網",
+      "query": "澎湖",
+      "fetched_at": "2026-12-28T10:21:14+08:00",
+      "extra": {
+        "domain": "ctinews.com"
+      },
+      "topics": [
+        "海上活動"
+      ],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "9e7dc5b45502f99f",
+      "source_type": "news",
+      "source_name": "中央社 CNA",
+      "title": "澎湖漁民連2天捕獲野生紅蟳 最重逾2斤",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1VUktPdE9MMXEyblpPTHpoUDE2ZzNNWm83Rlo4NGVJMGtRdGZwQ3dHTklfa3JqczhPMzNyek5yVFowdXFKSFVtMnhUVUwyQXYxSDY4U2drMW01aU9vMlpN?oc=5",
+      "published_at": "2026-12-27T17:41:00+08:00",
+      "summary": "澎湖漁民連2天捕獲野生紅蟳 最重逾2斤 中央社 CNA",
+      "query": "澎湖",
+      "fetched_at": "2026-12-28T10:21:14+08:00",
+      "extra": {
+        "domain": "cna.com.tw"
+      },
+      "topics": [
+        "海上活動"
+      ],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "fdf69af14eb678c3",
+      "source_type": "news",
+      "source_name": "知新聞",
+      "title": "澎湖岸際驚現5米橘色魚雷狀載具！印中國「天和防務」簡體字 海巡送國安鑑定",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBQQTgzNmRpRDVUVkxuQXFXaGdyU05wTFQtT0hVYm9uYV90enhJNDg2NmZpQ0lNWWZzTW1sQlJ4cWQwS2JhSTFCakgxV0RkTTZHU3RKczNJdGgwYy1VdzhZQ3NKWU5FckhyalV6UFlkdw?oc=5",
+      "published_at": "2026-12-27T17:44:00+08:00",
+      "summary": "澎湖岸際驚現5米橘色魚雷狀載具！印中國「天和防務」簡體字 海巡送國安鑑定 知新聞",
+      "query": "澎湖",
+      "fetched_at": "2026-12-28T10:21:14+08:00",
+      "extra": {
+        "domain": "knews.com.tw"
+      },
+      "topics": [
+        "海上活動"
+      ],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "2326cde9a9ed8ed7",
+      "source_type": "news",
+      "source_name": "自由時報",
+      "title": "澎湖驚見中國水下無人載具殘骸 學者曝用途、籲採兩做法應對",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1tUHdsOFlvTlpGR0R4MjRPaVN5S1E0TEVJSGRObWFibnQyZFAtbGZmVVlnVU1kU1dMQ0JRamYtd3NIMS1ZaU80ejNYa2xrdVZWWjI0X0lfU2EwWi1HQmdEdDYyLXlzM1kxQ1HSAW9BVV95cUxONTctZ1B0VjUwVjBHNGY3bWtIMzJoRHZUWG9vNS15ZFBOSTcwOUE5Z1NETER3enBxYlp3Y3F4SEFkYUpKVDdUcDRRZURMYTBYYVAzVDJzM01Cdkszc3g0T2YzcEk5MTYyeVVSXzJHdW8?oc=5",
+      "published_at": "2026-12-27T17:45:38+08:00",
+      "summary": "澎湖驚見中國水下無人載具殘骸 學者曝用途、籲採兩做法應對 自由時報",
+      "query": "澎湖",
+      "fetched_at": "2026-12-28T10:21:14+08:00",
+      "extra": {
+        "domain": "news.ltn.com.tw"
+      },
+      "topics": [],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "04cec8afaeeb9608",
+      "source_type": "news",
+      "source_name": "三立新聞",
+      "title": "澎湖驚見「中國水下無人載具」 王定宇示警：恐涉及蒐集情報需提高警覺",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE43WlpXNERxUnliZkVCUVZ4RmtLTURDUU9ueG9KMkRwaXBYZU1JYnBBeXA3Y1ZYZnZoSERhUTE0R00zd01uaUtES9IBTEFVX3lxTFBFTXpDZEd0TXdsQTV0RjFUeGhTT2NwVHRXTDVwc0tlV3h2UVgxZ3Y3dW53RmNhQXc1cXRtRnhTaGxsT0dRZEJjQVNMelk?oc=5",
+      "published_at": "2026-12-27T17:46:00+08:00",
+      "summary": "澎湖驚見「中國水下無人載具」 王定宇示警：恐涉及蒐集情報需提高警覺 三立新聞",
+      "query": "澎湖",
+      "fetched_at": "2026-12-28T10:21:14+08:00",
+      "extra": {
+        "domain": "setn.com"
+      },
+      "topics": [],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "57f9b64c85d6a266",
+      "source_type": "news",
+      "source_name": "Yahoo新聞",
+      "title": "澎湖縣長陳振中兌現承諾 守護鄉親健康、推動觀光新氣象",
+      "url": "https://news.google.com/rss/articles/CBMi9gJBVV95cUxNUkNZQUdnLVJ4Q0tWdzhoVzRNZFMwekJWWlJ4R1ZEMWVZLUs0ZHdmZTM0bmxtcnR4OGxEemxEcHpaR2NBWnMyMzhjTWZQVDF3eFgwNGxadm1EaTAxZ1d0NlZsMk8xaWM2RFZ4S2ZBeVNXcjd3RXBVX1o4MHVSRGNDa21aTG15aTN3QTFtdF9RTXozVDRUWlFLaFRvQUJtY241NVdBZzg5a2FSaWZkZkhEbFNaOHJacnd2LWd5M3liM05oUWU1NEVQYVdmX1BmX0FuZ1lJWEFzZnZIYnRIU2kzakpNNVJGMFY1VmFlQV9wNWhaUHhpdGVLTW9KWXIwRTlkaE8zTng3LVh1V2VOZlFyMkMtWjVtN1h0Zzk2dHRDSW9FandVUGNHNWVrckpCVk9KNEFmWWR6S3V4bFFUVm1XLU5mcGpZNGNQbW9nbXQ0NHFnYlJZb3lKLUVPLXA2WHNrZ3BqbWtRSVlRR1g0ZFJwcVBsd01DZw?oc=5",
+      "published_at": "2026-12-27T17:56:43+08:00",
+      "summary": "澎湖縣長陳振中兌現承諾 守護鄉親健康、推動觀光新氣象 Yahoo新聞",
+      "query": "澎湖",
+      "fetched_at": "2026-12-28T10:21:14+08:00",
+      "extra": {
+        "domain": "tw.news.yahoo.com"
+      },
+      "topics": [
+        "景點地景",
+        "地方治理",
+        "氣候季節"
+      ],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "798cb4a3d0d76017",
+      "source_type": "news",
+      "source_name": "Yahoo新聞",
+      "title": "澎湖驚見中國「魚雷狀」不明載具！機身印西安軍工「天和防務」 通報國安、軍方急運台北調查",
+      "url": "https://news.google.com/rss/articles/CBMi-AJBVV95cUxQUGk4b1k4RnVPbkd2SGpCM1pNRi1WempUSFVRTFlna3drU0hQWGNsZUROZ0VRMzNRX3JoeHR1OGNtRVFRalhGUVR6Z25vZXpfUjRBMEtQN1VidFRlcUxRUlhKT1lXVkVOQVZaajhuNjZtd1JiZ251aTNIRDRrakdyR0N2cDhwbnRwMXlCdWtqSlY4dUZmbU5QbEtkeDRiSzk0ZVI3UHdoQjU3bU5lMzJTUGxRbTdxc3VKREIxWHJvX2g4QnJ1aVRKLS1aU1NOVjZYcmdVbFRUTktmMkF1dWxUOWZnZ3VkTFJacEdrNEhWUjFjc2RGZDR3TlZ0R0J0dWRldGhqSU0yRFNUNkRkSTMtZ1VsUk1qUVRxWmNNTW9nRVFia28yZmNrS2ExUVdaSXBpc0hJRkRuSmVRaFNpZGs4SF96blJjZUxGWVF0TzdwNzdLMXFBVXJkd1lmb3pxQUktWUoyMUdERG9OX1oyRGNmNWxSRFlZRko1?oc=5",
+      "published_at": "2026-12-27T18:08:00+08:00",
+      "summary": "澎湖驚見中國「魚雷狀」不明載具！機身印西安軍工「天和防務」 通報國安、軍方急運台北調查 Yahoo新聞",
+      "query": "澎湖",
+      "fetched_at": "2026-12-28T10:21:14+08:00",
+      "extra": {
+        "domain": "tw.news.yahoo.com"
+      },
+      "topics": [],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "422f37e8f57c924e",
+      "source_type": "news",
+      "source_name": "鏡新聞",
+      "title": "澎湖岸際尋獲「中國軍工科技航行器」 海巡通報國安、軍方介入",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9hTFZoM2Z4d1NUT0VyRGw1b0NOVk54bGF1QlIxWVQ0aFdOeGFEZ1Mxdy1UZVFPTXBFOTZTX1YzWU9rWUQzU1o1ZE12Z1U2MWFQX3c?oc=5",
+      "published_at": "2026-12-27T18:13:00+08:00",
+      "summary": "澎湖岸際尋獲「中國軍工科技航行器」 海巡通報國安、軍方介入 鏡新聞",
+      "query": "澎湖",
+      "fetched_at": "2026-12-28T10:21:14+08:00",
+      "extra": {
+        "domain": "mnews.tw"
+      },
+      "topics": [
+        "海上活動"
+      ],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "0f95a0469648fa67",
+      "source_type": "news",
+      "source_name": "華視新聞網",
+      "title": "澎湖周邊驚見疑中製「水下航行器」 海巡署送鑑定- 綜合",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9FdURINlZFcmdhcjFyU1U2N1hJbmhrVDZyTk84cTVnYmVnenUwM2pxejNZMEhOZWJDdHhXZmU3WlNNZ2JpMjJWcGFvcUcxNEpWMnQwZ1JiblgtQmxyN3JkU1NQNnJVN0JEVktub0JCbzE?oc=5",
+      "published_at": "2026-12-27T18:20:00+08:00",
+      "summary": "澎湖周邊驚見疑中製「水下航行器」 海巡署送鑑定- 綜合 華視新聞網",
+      "query": "澎湖",
+      "fetched_at": "2026-12-28T10:21:14+08:00",
+      "extra": {
+        "domain": "news.cts.com.tw"
+      },
+      "topics": [
+        "海上活動"
+      ],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "542d5e3f8da2cb32",
+      "source_type": "news",
+      "source_name": "Yahoo新聞",
+      "title": "澎湖現「中國魚雷狀載體」、海巡送國安鑑定 王定宇：恐涉情蒐需提高警覺",
+      "url": "https://news.google.com/rss/articles/CBMitANBVV95cUxPeVBCY2Q0VHk3ejFoWlkxc3FBZnhKWW5PcTdkM2JJRjZnVkFPMlI4NjZPOU9ScTA1UXVVOXNKUjFMYkc2RUV5aVlOa2hLM1FmM0NoVUZESlZCa3hmX2ZQU2RfRkxBR0ZrVHBfNWhmclE0UGlMU2ZlNVlTNlpxR0lmNldvRF9LYThweWVDcUdmU216V255YVVDS2RtbUVaVjdkdTh5UFpVQXJNajhtQmlRRXdfUzBXLUhkSHR3NTYwMTNfVDFwQUc3SFF6R041QXdMc2RLY1RPajJlLWZCSEtBdHdVQ1VIYUFmLXg3ZUFVQmRLLVhETmk4eXF4ZkxnVjVQSUNBTjBSZUVmMTFiR0w1QWwxNXpDZzdYUU1KbDdHdjhRS3hxeEdRUWpGLUtETWpra2lFRGF6Qi1LbUhtdVV4ZXN3TzJYWmtPR3FuaVlnR3g0MXBSMWdnbThDaFducURsUXhHYUpzZnZkZW1ReFR5eW9JOHRkbkJrcUJUWl8xUUIwM05JaVUwbkdGMk1pd2dUVzR3ME5GTEd2WWdJV1B0YzByckg1SWItWWRraTh2THJRQ1Mx?oc=5",
+      "published_at": "2026-12-27T18:28:00+08:00",
+      "summary": "澎湖現「中國魚雷狀載體」、海巡送國安鑑定 王定宇：恐涉情蒐需提高警覺 Yahoo新聞",
+      "query": "澎湖",
+      "fetched_at": "2026-12-28T10:21:14+08:00",
+      "extra": {
+        "domain": "tw.news.yahoo.com"
+      },
+      "topics": [
+        "海上活動"
+      ],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "50267a168aee143b",
+      "source_type": "news",
+      "source_name": "蕃新聞",
+      "title": "2027澎湖國際海上花火節5月3日登場 首度聯名環球影業共18場次",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5jTUc1RnAxcTZrNEF2S3B3amFTMEJ4d0J1QTdVNG93RTlTT1VTZmhIVFpoRHhDOXBxZUNNVzRGMERFYkwwWXE3Y1hpdjZtUjBlOUE?oc=5",
+      "published_at": "2026-12-27T18:39:53+08:00",
+      "summary": "2027澎湖國際海上花火節5月3日登場 首度聯名環球影業共18場次 蕃新聞",
+      "query": "澎湖",
+      "fetched_at": "2026-12-28T10:21:14+08:00",
+      "extra": {
+        "domain": "n.yam.com"
+      },
+      "topics": [
+        "節慶活動",
+        "海上活動"
+      ],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "c6102867605d6ee3",
+      "source_type": "news",
+      "source_name": "CMoney",
+      "title": "澎湖漁民連2天捕獲野生大紅蟳 最重逾2斤、體長25公分",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9QYVQxTDdoWjAyMlRWZERvbnptUk5iOHRUa1BBVFRrclF4TVhpUWo1M3VfUGlXOGw5bVNPSnZTUDl6bVNXQ28yY3prcWdULV9RSmV6NmdUNDI?oc=5",
+      "published_at": "2026-12-27T18:53:52+08:00",
+      "summary": "澎湖漁民連2天捕獲野生大紅蟳 最重逾2斤、體長25公分 CMoney",
+      "query": "澎湖",
+      "fetched_at": "2026-12-28T10:21:14+08:00",
+      "extra": {
+        "domain": "cmoney.tw"
+      },
+      "topics": [
+        "海上活動"
+      ],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "55436015b9e8f412",
+      "source_type": "news",
+      "source_name": "警政時報",
+      "title": "海巡金門驅離4艘「中國海警船」 澎湖漁翁島另發現橘色不明載具",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9TQlBWTHB6RTFXYldYRDBTUFIyczhqOV9kdkQyOS0tcWxFdUo4aWpDVEZIaVlueFRIWDh3VE9oUnVnRmpQSFNQYll2QmZtVEZZeUZn?oc=5",
+      "published_at": "2026-12-27T20:36:03+08:00",
+      "summary": "海巡金門驅離4艘「中國海警船」 澎湖漁翁島另發現橘色不明載具 警政時報",
+      "query": "澎湖",
+      "fetched_at": "2026-12-28T10:21:14+08:00",
+      "extra": {
+        "domain": "tcpttw.com"
+      },
+      "topics": [
+        "海上活動"
+      ],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "793b0b5e209823f5",
+      "source_type": "news",
+      "source_name": "愛料理",
+      "title": "暖心澎湖小卷麵線 by 劉小奶",
+      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5adU9VWERqaUNPZHVWbEt5eWdBN0xXNERTZG5TWWF6VS15RXA1QnplUTVxTXh2YUIwejk4Q1NTR2RubWN5ZWc?oc=5",
+      "published_at": "2026-12-27T20:58:49+08:00",
+      "summary": "暖心澎湖小卷麵線 by 劉小奶 愛料理",
+      "query": "澎湖",
+      "fetched_at": "2026-12-28T10:21:14+08:00",
+      "extra": {
+        "domain": "icook.tw"
+      },
+      "topics": [],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "18994cc47726b9f0",
+      "source_type": "news",
+      "source_name": "東森新聞",
+      "title": "中製水下無人載具現澎湖 海巡通報國安查驗",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBmRmRSamF6VmEwSF9KeGp6U3NpWkF3d2VrVE9oTGxwNEt6SjNOQXFHeWh5V2ZmN1MyaWdXa1g1ZjRaa2E2cTM2STlfQUtaYlJPbVBjRnhyNA?oc=5",
+      "published_at": "2026-12-27T22:38:00+08:00",
+      "summary": "中製水下無人載具現澎湖 海巡通報國安查驗 東森新聞",
+      "query": "澎湖",
+      "fetched_at": "2026-12-28T10:21:14+08:00",
+      "extra": {
+        "domain": "news.ebc.net.tw"
+      },
+      "topics": [
+        "海上活動"
+      ],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "2836185a732f1ca1",
+      "source_type": "news",
+      "source_name": "民視新聞網",
+      "title": "澎湖驚見中國無人艇？ 外觀似魚雷、印簡體字",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE4wVFNEQUhvM1ZITDdiRC1WRm01bXV2a0tzeWE3YkZjYlgxenYxRUdHakptODFTQ2dvYkczeFVUTk16OXdPbURIbG5GZU1YNnlELXp5ZVE5RXdRVEtiWTFSZQ?oc=5",
+      "published_at": "2026-12-27T22:58:00+08:00",
+      "summary": "澎湖驚見中國無人艇？ 外觀似魚雷、印簡體字 民視新聞網",
+      "query": "澎湖",
+      "fetched_at": "2026-12-28T10:21:14+08:00",
+      "extra": {
+        "domain": "ftvnews.com.tw"
+      },
+      "topics": [],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "7be59393bea580fb",
+      "source_type": "news",
+      "source_name": "Newtalk新聞",
+      "title": "澎湖驚見疑中國水下無人載具 專家：恐頻繁測繪台海海底",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4yMTQwVEtfM0NSQV9henNsY0FvcTByYlltc1FWbVUzakhueHcwdFhJUWloV2FhYXhZSldfWmhiVG9SUVZYMmxjLTItSVNzQkcwYWE0T253aUVBbTg?oc=5",
+      "published_at": "2026-12-27T23:59:00+08:00",
+      "summary": "澎湖驚見疑中國水下無人載具 專家：恐頻繁測繪台海海底 Newtalk新聞",
+      "query": "澎湖",
+      "fetched_at": "2026-12-28T10:21:14+08:00",
+      "extra": {
+        "domain": "newtalk.tw"
+      },
+      "topics": [],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "d4d310b6bbbd1332",
+      "source_type": "video",
+      "source_name": "Alfred Yang",
+      "title": "馬公美軍招待所Makung Hostel",
+      "url": "https://www.youtube.com/watch?v=zpd5xn_wC78",
+      "published_at": "2026-12-27T10:20:48+08:00",
+      "summary": "",
+      "query": "馬公",
+      "fetched_at": "2026-12-28T10:20:59+08:00",
+      "extra": {
+        "video_id": "zpd5xn_wC78",
+        "views_text": "觀看次數：18次",
+        "published_text": "1 天前",
+        "length": "2:11",
+        "duration": 131,
+        "views": 18
+      },
+      "topics": [],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": true
+    },
+    {
+      "id": "4f5551533e315987",
+      "source_type": "video",
+      "source_name": "民視新聞網 Formosa TV News network",
+      "title": "快新聞／抓到了！澎湖驚見「中國水下無人載具」機身印簡體字 軍方介入調查",
+      "url": "https://www.youtube.com/watch?v=akuTPGYElkw",
+      "published_at": "2026-12-27T16:20:48+08:00",
+      "summary": "",
+      "query": "澎湖",
+      "fetched_at": "2026-12-28T10:20:49+08:00",
+      "extra": {
+        "video_id": "akuTPGYElkw",
+        "views_text": "觀看次數：80,917次",
+        "published_text": "18 小時前",
+        "length": "0:48",
+        "duration": 48,
+        "views": 80917
+      },
+      "topics": [],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": true
+    },
+    {
+      "id": "f8800f24944bc31c",
+      "source_type": "video",
+      "source_name": "民視新聞網 Formosa TV News network",
+      "title": "澎湖驚見中國無人艇？ 外觀似魚雷、印簡體字－民視新聞",
+      "url": "https://www.youtube.com/watch?v=T7-uiwQiL1g",
+      "published_at": "2026-12-27T19:20:48+08:00",
+      "summary": "",
+      "query": "澎湖",
+      "fetched_at": "2026-12-28T10:20:49+08:00",
+      "extra": {
+        "video_id": "T7-uiwQiL1g",
+        "views_text": "觀看次數：6,812次",
+        "published_text": "15 小時前",
+        "length": "1:54",
+        "duration": 114,
+        "views": 6812
+      },
+      "topics": [],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": true
+    },
+    {
+      "id": "e304c7a7c8b94ac5",
+      "source_type": "video",
+      "source_name": "三立新聞LIVE",
+      "title": "中國水下載具現蹤澎湖! 海巡吊回送台北鑑定 中國水下載具現澎湖 王定宇:蒐集聲紋水文?｜三立新聞LIVE",
+      "url": "https://www.youtube.com/watch?v=IQtAoyiPkTI",
+      "published_at": "2026-12-27T19:20:48+08:00",
+      "summary": "",
+      "query": "澎湖",
+      "fetched_at": "2026-12-28T10:20:49+08:00",
+      "extra": {
+        "video_id": "IQtAoyiPkTI",
+        "views_text": "觀看次數：14,891次",
+        "published_text": "15 小時前",
+        "length": "1:49",
+        "duration": 109,
+        "views": 14891
+      },
+      "topics": [
+        "海上活動"
+      ],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": true
+    },
+    {
+      "id": "7dad85f61c575dab",
+      "source_type": "video",
+      "source_name": "三立財經iNEWS",
+      "title": "中國水下載具現澎湖 王定宇:蒐集聲紋水文? 中國水下載具現蹤澎湖! 海巡吊回送台北鑑定 ｜三立財經iNEWS",
+      "url": "https://www.youtube.com/watch?v=jJBatzEj_UE",
+      "published_at": "2026-12-27T19:20:48+08:00",
+      "summary": "",
+      "query": "澎湖",
+      "fetched_at": "2026-12-28T10:20:49+08:00",
+      "extra": {
+        "video_id": "jJBatzEj_UE",
+        "views_text": "觀看次數：5,191次",
+        "published_text": "15 小時前",
+        "length": "1:49",
+        "duration": 109,
+        "views": 5191
+      },
+      "topics": [
+        "海上活動"
+      ],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": true
+    },
+    {
+      "id": "ddb99dfaa63d1436",
+      "source_type": "video",
+      "source_name": "華視新聞 CH52",
+      "title": "澎湖周邊驚見疑中製「水下航行器」 海巡署送鑑定｜華視新聞 20261227 @CtsTw",
+      "url": "https://www.youtube.com/watch?v=8xJXjM5WDRg",
+      "published_at": "2026-12-27T20:20:48+08:00",
+      "summary": "",
+      "query": "澎湖",
+      "fetched_at": "2026-12-28T10:20:49+08:00",
+      "extra": {
+        "video_id": "8xJXjM5WDRg",
+        "views_text": "觀看次數：10,850次",
+        "published_text": "14 小時前",
+        "length": "1:51",
+        "duration": 111,
+        "views": 10850
+      },
+      "topics": [
+        "海上活動"
+      ],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": true
+    },
+    {
+      "id": "d237bde4dd58607e",
+      "source_type": "video",
+      "source_name": "公視新聞網",
+      "title": "澎湖發現疑中製水下無人載具 海巡署：將送回台北鑑定｜20261227 公視晚間新聞",
+      "url": "https://www.youtube.com/watch?v=uHmJcFjkKZ0",
+      "published_at": "2026-12-27T20:20:48+08:00",
+      "summary": "",
+      "query": "澎湖",
+      "fetched_at": "2026-12-28T10:20:49+08:00",
+      "extra": {
+        "video_id": "uHmJcFjkKZ0",
+        "views_text": "觀看次數：6,199次",
+        "published_text": "14 小時前",
+        "length": "2:52",
+        "duration": 172,
+        "views": 6199
+      },
+      "topics": [
+        "海上活動"
+      ],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": true
+    },
+    {
+      "id": "64c01c16657fc065",
+      "source_type": "video",
+      "source_name": "三立新聞網SETN",
+      "title": "中國水下載具現澎湖 王定宇:蒐集聲紋水文? 海上廣播挑釁.水下藏詭異載具 北京多線試探｜三立新聞網 SETN.com",
+      "url": "https://www.youtube.com/watch?v=CGZW0KH3dXk",
+      "published_at": "2026-12-27T20:20:48+08:00",
+      "summary": "",
+      "query": "澎湖",
+      "fetched_at": "2026-12-28T10:20:49+08:00",
+      "extra": {
+        "video_id": "CGZW0KH3dXk",
+        "views_text": "觀看次數：4,050次",
+        "published_text": "14 小時前",
+        "length": "1:49",
+        "duration": 109,
+        "views": 4050
+      },
+      "topics": [
+        "海上活動"
+      ],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": true
     }
   ]
 }

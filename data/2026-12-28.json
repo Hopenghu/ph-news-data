@@ -1,0 +1,405 @@
+{
+  "date": "2026-12-28",
+  "coverage": "live",
+  "generated_at": "2026-12-28T10:39:18+08:00",
+  "counts": {
+    "gov": 1,
+    "news": 19,
+    "social": 2
+  },
+  "items": [
+    {
+      "id": "5383f161a2d21634",
+      "source_type": "gov",
+      "source_name": "馬祖日報",
+      "title": "澎、金、馬公車互惠免費搭乘 元旦起上路",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE52Y1N1eGhXRmIxZGJfSmk1Q1hEU3lVbDZ4a3pkbHRZRTZ0ZlhyUTBPREpEYi1MRFh4aTN1ZGZPWGhJZmtjam01NXdlaHEya1ZiYkZiTG9UVXpjTURMenc?oc=5",
+      "published_at": "2026-12-28T00:01:03+08:00",
+      "summary": "澎、金、馬公車互惠免費搭乘 元旦起上路 馬祖日報",
+      "query": "馬公",
+      "fetched_at": "2026-12-28T10:21:21+08:00",
+      "extra": {
+        "domain": "matsu-news.gov.tw"
+      },
+      "topics": [
+        "交通運輸"
+      ],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": true
+    },
+    {
+      "id": "4e60ebc8005c3c41",
+      "source_type": "news",
+      "source_name": "澎湖e傳媒",
+      "title": "民眾不適倒臥家中 七美暖警即刻伸援",
+      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPOEdzVVhiZ3lSWWJNVWFXSlU3RDBnOEFDWUpCX3h1Snl2UmNwWnJnVGVkcXpjMENWdkZjOGFVYkh1VkIweXB3YVI1UEEtY3VYM0gyMTUxOTB0MmxpY3B2b2JaZkFEeERreTdMOEtxaGhSQW00OXB1QlZsMUtjdlpyRGJTUzJkblpoZVVXbGsxR2Z5WVY0akN5ajdXdUdrckVGZ1hweTVkSXE5MVVhSUhWeTFzdnlvckw0VTFpQ0lrOGVXMU94U19LZjROTzk3OUhGTlBMLXdfWXpiaWxzX2E1WWNtM29GSGpUVUg4OGdtUDBhMWNoZHRPaGhBYw?oc=5",
+      "published_at": "2026-12-28T00:02:46+08:00",
+      "summary": "民眾不適倒臥家中 七美暖警即刻伸援 澎湖e傳媒",
+      "query": "澎湖",
+      "fetched_at": "2026-12-28T10:21:14+08:00",
+      "extra": {
+        "domain": "phnes.net"
+      },
+      "topics": [],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "2d669f33a1be8193",
+      "source_type": "news",
+      "source_name": "澎湖e傳媒",
+      "title": "供營業用房屋變自住 房屋稅要省稅申報關鍵日",
+      "url": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxPNlZHNkZKTFh4MG5MVXI5aTBoODB3ZU9ET0NPU3AtVnhVZS1zSUpYaUkwc3pDYS1BLVhpNnpHU0F3a0xuWm55a0JvS3pVb0FuVnhwMDZ6RkFBSUlnVlZnMTl3dEhLWnlDYXF0ajV0WVRYTkhaNHlsaDlValJNcURWemRpem1QU2pMeXpWYTJFUW9RbGd2aWszZE9OZWVScHNhRTcwSGpGb3RMOTFYWjROUnpRdk9wMWZobExLYnhlZW9mZlNrbUxud3l6ak15TldPN3BmLU9CUmRYYjhzT29rdGxPaHh0cGlFUXRlU212Rmp1WmxhcUlWLU15X0pSazRGdElFN1g5M0dWZGR6NktJakxDT0h0aG90amU2YkxpYkRjYWNyOHRQdk5BOA?oc=5",
+      "published_at": "2026-12-28T00:02:46+08:00",
+      "summary": "供營業用房屋變自住 房屋稅要省稅申報關鍵日 澎湖e傳媒",
+      "query": "澎湖",
+      "fetched_at": "2026-12-28T10:21:14+08:00",
+      "extra": {
+        "domain": "phnes.net"
+      },
+      "topics": [],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "f879fc5e78f17150",
+      "source_type": "news",
+      "source_name": "翻爆",
+      "title": "陸製水下無人載具 擱淺澎湖",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPTFhMWlBxLVpwMDNWaU5BN1R6NGpvMnVGZUU1LVRzZ1pnbEN6RFVDMmJsTy1QOEhIdVhYMm1oZjJaRkRqN1BrU1pZZ0pab3lhMy1yUXdORkxnUFAyMVo4dDVzcHo4X1BnNGpyVkZvMEI1dU1UQ1V5UWVEQ1dhWXI0dHRiNWgxQQ?oc=5",
+      "published_at": "2026-12-28T05:54:29+08:00",
+      "summary": "陸製水下無人載具 擱淺澎湖 翻爆",
+      "query": "澎湖",
+      "fetched_at": "2026-12-28T10:21:14+08:00",
+      "extra": {
+        "domain": "reader.turnnewsapp.com"
+      },
+      "topics": [],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "fd2aa99634349012",
+      "source_type": "news",
+      "source_name": "澎湖日報",
+      "title": "從冬至菜繭到安全守護 白沙警深入後寮宣導交安識詐",
+      "url": "https://penghudaily.blogspot.com/2026/12/blog-post_58.html",
+      "published_at": "2026-12-28T07:02:00+08:00",
+      "summary": "【記者鄭家瑜報導】日前白沙鄉後寮社區舉辦傳統「冬至做菜繭」活動，居民齊聚揉捏包餡，在節慶美食中傳承地方飲食文化，也增進鄰里情誼。白沙分局通梁派出所把握活動機會，派員深入社區進行交通安全及反詐騙宣導，讓民眾在感受冬至節慶氣氛之餘，也能提升安全防護意識。 活動現場，警方以淺顯易懂的方式向居民宣導交通安全觀念，提醒機車騎士務必正確配戴安全帽，行經路口應減速慢行，注意行人及周遭車況；也特別提醒長者與行人穿越道路時提高警覺，確實遵守「停、看、聽」原則，降低交通事故風險。 在反詐騙宣導方面，警方針對近期常見的假冒親友借錢、假投資、網路購物及假冒政府機關等詐騙手法進行說明，提醒民眾接獲不明來電、簡訊或網路訊息時，務必提高警覺，不輕信陌生說詞，也不要任意提供個人資料、金融帳戶資訊或依照指示轉帳。如有疑問，可撥打165反詐騙諮詢專線查證，避免辛苦積蓄遭詐騙。 白沙分局表示，警方除持續維護轄區治安與交通秩序，",
+      "query": "rss",
+      "fetched_at": "2026-12-28T10:21:36+08:00",
+      "extra": {
+        "domain": "penghudaily.blogspot.com"
+      },
+      "topics": [],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "9f1b80b9ef2b4a53",
+      "source_type": "news",
+      "source_name": "澎湖日報",
+      "title": "村長通報男子倒臥家中 七美警消迅速聯手送醫",
+      "url": "https://penghudaily.blogspot.com/2026/12/blog-post_401.html",
+      "published_at": "2026-12-28T07:03:00+08:00",
+      "summary": "【記者鄭家瑜報導】離島警民合作，及時守護居民安全！澎湖縣政府警察局望安分局七美分駐所日前接獲轄區東湖村村長通報，表示村內一名吳姓男子因身體不適倒臥自家客廳，急需協助。警方獲報後立即派員趕赴現場，並聯繫消防救護人員到場支援。 七美分駐所副所長陳柏宏及警員林宥光迅速抵達，確認現場情況後，與消防救護人員共同協助吳男送往七美衛生所就醫。經醫師診治，男子暫無生命危險，警方隨後也通知家屬，讓家人能即時掌握其身體狀況。 此次事件透過村長即時通報、警方迅速應處及消防救護人員協助，讓身體不適的民眾及時獲得醫療照護，也展現離島社區警民合作、守望相助的精神。 望安分局提醒，民眾平時應多留意家中長輩及親友的身體狀況，尤其獨居或有健康需求者，更應適時關懷；如遇突發疾病或緊急事故，應立即撥打119請求救護，警方也將持續提供必要協助，共同守護離島居民生命安全。 ▲七美男子突感不適倒臥客廳，警消接力救援化解危機。 隱私權",
+      "query": "rss",
+      "fetched_at": "2026-12-28T10:21:36+08:00",
+      "extra": {
+        "domain": "penghudaily.blogspot.com"
+      },
+      "topics": [],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "178182b4922cb027",
+      "source_type": "news",
+      "source_name": "澎湖日報",
+      "title": "啟明教會舉辦年終感恩餐會 弟兄姊妹齊迎2027",
+      "url": "https://penghudaily.blogspot.com/2026/12/2027_0600817884.html",
+      "published_at": "2026-12-28T07:04:00+08:00",
+      "summary": "【記者嚴光澎報導】啟明長老教會迎來2026年最後一個主日，12月27日上午舉行主日崇拜，中午並移師馬公三號港（Pier3）B1雲象泰式餐廳舉辦「年終感恩餐會」，牧長與弟兄姊妹齊聚一堂，在溫馨歡樂的氣氛中回顧過去一年的恩典，共同迎接2027年。 當日上午9時50分主日崇拜，由呂崇舜傳道主禮、高振昇執事司禮，講道主題為「回到父家的溫暖」。呂崇舜傳道從親情與信仰角度分享家的意義，指出家是疲憊時安心歇息的避風港，父親的愛往往體現在日常生活的關懷與守候；而在基督信仰中，「父家」象徵天父的接納與慈愛，讓人在生活中重新得著安慰與力量。 當天由敬拜團及聖歌隊獻詩讚美，司琴為高美娟姊妹，透過詩歌傳揚上帝的愛與榮耀，也讓弟兄姊妹在敬拜中感受教會大家庭的溫暖。 主日崇拜結束後，教會接續舉辦年終感恩餐會，弟兄姊妹在佳餚與歡笑聲中交流分享，呂崇舜傳道並感謝一年來投入教會服事的弟兄姊妹，肯定大家的付出與陪伴。 啟明教",
+      "query": "rss",
+      "fetched_at": "2026-12-28T10:21:36+08:00",
+      "extra": {
+        "domain": "penghudaily.blogspot.com"
+      },
+      "topics": [],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "c174d0636901479d",
+      "source_type": "news",
+      "source_name": "澎湖日報",
+      "title": "耕心慈善會改選理監事 胡秀玲領軍推動公益",
+      "url": "https://penghudaily.blogspot.com/2026/12/blog-post_8402.html",
+      "published_at": "2026-12-28T07:06:00+08:00",
+      "summary": "【記者嚴光澎報導】澎湖縣耕心慈善會12月26日晚間於阿東海鮮餐廳舉行第11屆第1次會員大會，除進行會務及年度工作報告，也完成新一屆理監事改選，由胡秀玲當選第11屆理事長，接棒第10屆理事長、副議長許國政，帶領新團隊持續推動公益慈善服務。 許國政表示，耕心慈善會由旅外企業家、台北市澎湖縣同鄉會前理事長陳三家發起，結合一群馬公國中第六屆畢業、創業有成的同窗共同成立，於民國95年4月23日正式成立。創會以來秉持「關懷社會、扶弱濟貧」宗旨，透過會員善款匯聚力量，協助失怙及單親家庭子女，以及有經濟困難的弱勢家庭，減輕生活負擔，讓孩子能安心就學、健康成長。 陳三家表示，第10屆兩年任期內，在許國政理事長及全體理監事協助下，會務推展順利，會員人數也逐年增加。難得的是，一群同窗多年來仍能凝聚共識、持續投入公益，期盼新任理事長胡秀玲帶領第11屆團隊，吸引更多有心人士加入，共同關懷社會弱勢，讓慈善力量持續擴大",
+      "query": "rss",
+      "fetched_at": "2026-12-28T10:21:36+08:00",
+      "extra": {
+        "domain": "penghudaily.blogspot.com"
+      },
+      "topics": [],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "c6723fa9e4f0288f",
+      "source_type": "news",
+      "source_name": "澎湖日報",
+      "title": "吉貝廚房火警後加強防火宣導 消防分隊深入住戶推廣居家安全",
+      "url": "https://penghudaily.blogspot.com/2026/12/blog-post_45.html",
+      "published_at": "2026-12-28T07:08:00+08:00",
+      "summary": "【記者鄭家瑜報導】白沙鄉吉貝村日前發生廚房炊事不慎引發火警，為避免類似事故再次發生，消防局吉貝分隊近日深入受災住戶及周邊民宅，進行災後訪視與關懷，並針對廚房用火安全、住宅用火災警報器裝設等事項加強宣導，提升居民居家防火意識。 吉貝分隊表示，廚房是住宅火災常見的發生場所，烹煮時離開現場、油鍋過熱、瓦斯爐具使用不慎，以及電器設備老舊或電線負載過高，都可能成為火災隱患。訪視期間，消防人員除關心受災住戶復原情形，也向周邊居民說明常見起火原因及預防方式，提醒民眾提高警覺，避免因一時疏忽釀成火災。 針對民眾較容易遇到的油鍋起火情形，消防人員特別說明正確應變方式：應先保持冷靜，關閉爐火及瓦斯開關，再以鍋蓋覆蓋鍋具隔絕空氣，切勿直接潑水，以免火勢擴大；若無法安全控制火勢，應立即撤離至安全處所並撥打119求援。 此外，消防人員也提醒居民定期檢查瓦斯管線是否老化龜裂，避免在爐具周邊堆放易燃物品，並建議住家裝設",
+      "query": "rss",
+      "fetched_at": "2026-12-28T10:21:36+08:00",
+      "extra": {
+        "domain": "penghudaily.blogspot.com"
+      },
+      "topics": [
+        "地方治理",
+        "住宿"
+      ],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "bc69f4a7bf844f6b",
+      "source_type": "news",
+      "source_name": "澎湖日報",
+      "title": "澎湖消防局培訓4名消防替代役 強化離島救災支援量能",
+      "url": "https://penghudaily.blogspot.com/2026/12/4_0139405709.html",
+      "published_at": "2026-12-28T07:09:00+08:00",
+      "summary": "【記者鄭家瑜報導】為提升離島自主防災能力，澎湖縣政府消防局持續爭取消防替代役人力，透過「自訓自用」方式，將役男納入地方防救災支援體系，充實基層協勤量能。內政部分發第278梯次消防替代役男共4名至澎湖服勤，消防局配合地方救災環境及勤務需求，安排專業訓練，從防災觀念、消防技能到緊急救護，協助役男建立基礎實務能力，為離島防救災工作增添助力。 消防局表示，本梯次役男在基礎訓練階段，已接受防災士、初級救護技術員（EMT-1）及民防相關課程。為讓訓練成果銜接實際勤務，消防局特別安排具實務經驗及專業證照的消防人員擔任教官，依據消防現場作業需求規劃課程，透過專業講解、器材操作及情境演練，讓役男熟悉消防勤務特性與現場協作流程。 本次專業訓練採理論與實務並行，課程涵蓋防火防災、民防任務、火災搶救基礎及緊急救護協勤，並安排消防車輛、救災裝備介紹，以及水帶部署、射水操作、移動式幫浦使用等實作項目。透過教官示範及分",
+      "query": "rss",
+      "fetched_at": "2026-12-28T10:21:36+08:00",
+      "extra": {
+        "domain": "penghudaily.blogspot.com"
+      },
+      "topics": [
+        "地方治理"
+      ],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "4533e70824096ac0",
+      "source_type": "news",
+      "source_name": "澎湖日報",
+      "title": "澎湖樹石盆景研究協會會員聯展登場 10年匠心展現自然藝術之美",
+      "url": "https://penghudaily.blogspot.com/2026/12/10_0674716907.html",
+      "published_at": "2026-12-28T07:10:00+08:00",
+      "summary": "【記者莊惠惠報導】《115年度澎湖縣樹石盆景研究協會會員聯展》自12月26日至29日於澎湖縣政府文化局中興畫廊展出，集結會員多年悉心培育的樹石盆景作品，透過不同樹種、枝幹造型及構圖意境，呈現自然生態與園藝藝術交融之美，邀請鄉親把握展期前往欣賞。 澎湖縣樹石盆景研究協會成立於民國73年1月，迄今已有40餘年歷史。多年來歷經各屆理事長及理監事團隊努力耕耘，持續推廣樹石盆景藝術與園藝文化。現任理事長謝永欽也積極推動相關活動，營造兼具自然美感與藝術氣息的交流平台。 本次展出作品皆是會員長年投入心力培育的成果，素材包括羅漢松、象牙樹、李氏櫻桃、臭娘子及木麻黃等。從樹種選材、栽種、整枝、換土到施肥照料，每個環節都需要耐心與時間，部分作品更歷經10年以上培育，才能逐漸形成獨特姿態與層次，展現盆景作品幽雅細膩或雄渾磅礡的不同風貌。 學員表示，樹石盆景並非單純的植物栽培，而是結合自然生長、造型美學與創作者巧",
+      "query": "rss",
+      "fetched_at": "2026-12-28T10:21:36+08:00",
+      "extra": {
+        "domain": "penghudaily.blogspot.com"
+      },
+      "topics": [],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "6f65504bd58858ff",
+      "source_type": "news",
+      "source_name": "澎湖日報",
+      "title": "湖西辛氏宗祠冬至呷祖傳承敬祖文化 發放敬老金關懷長者",
+      "url": "https://penghudaily.blogspot.com/2026/12/blog-post_153.html",
+      "published_at": "2026-12-28T07:11:00+08:00",
+      "summary": "【記者嚴光澎報導】澎湖湖西辛氏宗祠延續冬至祭祖傳統，凝聚宗親情誼，也不忘關懷長輩！財團法人辛氏宗祠於115年冬至歲末舉辦祭祖及「呷祖」（吃頭）聯誼餐會，邀請宗親齊聚湖西社區健康營造中心，共同祭拜祖先、共享傳統美食，並發放敬老金，向年長宗親表達關懷與敬意，延續宗族敬祖、尊老的傳統精神。 辛氏宗祠每年冬至舉辦祭祖與呷祖餐會，是地方重要的宗族文化活動。活動除透過祭祖儀式追思先人、傳承家族精神，也讓不同世代宗親藉由聚餐交流，增進彼此情感。今年並依年齡發放敬老金，75至79歲長者每人新臺幣1,000元，80歲以上每人2,000元，以實際行動關懷長輩，傳達宗祠對年長宗親的重視。 湖西辛氏宗祠的冬至祭祖習俗，最具特色的是落實男女平權。過去傳統祭祖多以男丁報丁為主，辛氏家廟則率先打破性別限制，將新生女孩稱為「報千金」，不論男孩或女孩，都是辛氏家族的一分子，冬至祭祖及後續呷祖餐會皆可共同參與，展現宗族文化隨",
+      "query": "rss",
+      "fetched_at": "2026-12-28T10:21:36+08:00",
+      "extra": {
+        "domain": "penghudaily.blogspot.com"
+      },
+      "topics": [],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "534bb0f46d948e65",
+      "source_type": "news",
+      "source_name": "澎湖日報",
+      "title": "工人下班遇機車故障 沙港警拿出救車電源即時解圍",
+      "url": "https://penghudaily.blogspot.com/2026/12/blog-post_515.html",
+      "published_at": "2026-12-28T07:12:00+08:00",
+      "summary": "【記者鄭家瑜報導】寒風中機車故障，幸有警方及時伸出援手！馬公分局沙港派出所警員李弘智日前巡邏行經轄內澎11線鄉道時，發現一名建築工人徒步牽著機車前行，立即主動上前關心。經了解，劉姓工人剛結束一天工作，準備騎車返家時，因機車電瓶電力不足，導致車輛無法發動，身處異地又不熟悉周邊環境，一時不知如何處理。 劉男表示，自己從臺灣跨海來澎湖工作，對當地環境不熟悉，附近也沒有認識的機車行可以協助道路救援，只能徒步牽車前行。員警考量他已辛勞工作一整天，若繼續推車返家，不僅耗費體力，也可能增加行走道路的安全風險，遂引導他前往沙港派出所尋求協助。 值班員警李淵得知情況後，隨即拿出自用緊急救車啟動電源，協助檢查車況並進行接電救援，讓原本無法發動的機車順利恢復運轉。劉男看到機車重新發動，終於放下心中大石，連忙向員警表達感謝。員警也提醒他儘速檢查並更換老化電瓶，確認車況安全無虞後再上路，讓他得以安心返家休息。 馬公",
+      "query": "rss",
+      "fetched_at": "2026-12-28T10:21:36+08:00",
+      "extra": {
+        "domain": "penghudaily.blogspot.com"
+      },
+      "topics": [],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "4350f74008e68f14",
+      "source_type": "news",
+      "source_name": "澎湖日報",
+      "title": "望安90多歲長者疑心臟疾病 澎湖啟動駐地直升機緊急後送",
+      "url": "https://penghudaily.blogspot.com/2026/12/90.html",
+      "published_at": "2026-12-28T07:13:00+08:00",
+      "summary": "【記者莊惠惠報導】澎湖離島緊急醫療後送機制持續運作！澎湖縣政府衛生局27日啟動駐地直升機後送任務，協助一名90多歲男性患者緊急轉診。患者疑似罹患慢性缺血性心臟病，經望安鄉衛生所醫療團隊初步處置後，透過衛生福利部空中轉診後送遠距醫療會診平台啟動後送機制，轉送至衛生福利部澎湖醫院接受進一步檢查與治療。 衛生局表示，離島地區醫療資源相對有限，遇有高齡長者或重症患者需要進一步診治時，必須仰賴完善的醫療轉診及交通後送機制。此次透過遠距醫療會診平台整合醫療資訊，並啟動駐地直升機後送，協助患者銜接後續醫療照護。 衛生局長陳淑娟表示，澎湖離島醫療資源相對不足，民眾若發生重症或重大緊急傷病，空中轉診能有效爭取黃金救援時間。衛生局將持續優化緊急醫療資源及運輸機制，強化離島醫療照護網絡，確保鄉親在緊急時刻能及時獲得適切醫療服務。 隱私權保護政策 新聞授權規範 Copyright © 澎湖日報 All right",
+      "query": "rss",
+      "fetched_at": "2026-12-28T10:21:36+08:00",
+      "extra": {
+        "domain": "penghudaily.blogspot.com"
+      },
+      "topics": [],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "ec19770d3a585b84",
+      "source_type": "news",
+      "source_name": "澎湖日報",
+      "title": "寒冬送暖傳愛心 耕心慈善會關懷湖西鄉60戶弱勢家庭",
+      "url": "https://penghudaily.blogspot.com/2026/12/60_057879635.html",
+      "published_at": "2026-12-28T07:14:00+08:00",
+      "summary": "【記者嚴光澎報導】湖西鄉60戶中低收入家庭寒冬獲暖！澎湖縣耕心慈善會成立20年來持續投入公益，今（27）日上午分別在湖西鄉湖東社區活動中心及成功社區活動中心舉辦「耕心有愛寒冬送暖」活動，發送全聯禮券及愛心物資，讓60戶弱勢家庭獲得實質協助，也將社會關懷送進需要幫助的家庭。 本次活動以湖西鄉中低收入戶為關懷對象，共計60戶受惠。耕心慈善會透過禮券及生活物資發放，盼協助減輕家庭日常開銷負擔，讓受助家庭在歲末寒冬感受到來自社會的支持與溫暖。 慈善會感謝湖東村、成功村村長及社區理事長熱心協助，提供活動中心作為發放場地，並親自到場協助村民領取禮券及物資，讓愛心物資順利送達受助家庭，活動圓滿完成。 耕心慈善會表示，成立20年來始終秉持關懷弱勢、回饋社會的精神，希望透過持續性的公益行動，讓有需要的家庭獲得及時支持。未來也將結合各界愛心力量，持續推動關懷服務，將溫暖送到更多需要幫助的角落。 ▲澎湖縣耕心慈",
+      "query": "rss",
+      "fetched_at": "2026-12-28T10:21:36+08:00",
+      "extra": {
+        "domain": "penghudaily.blogspot.com"
+      },
+      "topics": [],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "94ab481ea264ad0e",
+      "source_type": "news",
+      "source_name": "澎湖日報",
+      "title": "跨海大橋驚見中國製無人船載具!",
+      "url": "https://penghudaily.blogspot.com/2026/12/blog-post_306.html",
+      "published_at": "2026-12-28T07:15:00+08:00",
+      "summary": "【記者李復源報導】澎湖跨海大橋下方空地，昨（27）日清晨驚見中國製無人船載具！海巡署竹灣安檢所人員執行岸際巡邏勤務時，意外發現一具橘色機身印有中國「天和防務」字樣的無人載具，由於外型特殊加上製造商為中國，吊掛過程引發外界關注。 據了解，這具載具外型呈魚雷狀圓筒設計，採用高辨識度的橘色塗裝，搭配黑色飾帶，尾部類似十字形的垂直穩定翼結構，中段則配置金屬吊掛環及不鏽鋼固定束帶，整體造型與一般海上漂流物明顯不同。 從外觀觀察，載具外殼及尾端已有明顯刮損、掉漆情形，機身並纏繞繩索及海洋廢棄物，初步研判可能受到東北季風及海流影響，遭網具纏繞後失去動力，在澎湖海域漂流，最後擱淺於跨海大橋下方，實際原因仍有待進一步釐清。 由於載具不僅具有特殊的魚雷狀外型，機身還有明確的中國製造商標示，且製造商又涉及軍民兩用電子科技領域，因此格外受到關注。不過，目前僅能從外觀及機身標示辨識製造商，尚無法據此確認載具的實際用",
+      "query": "rss",
+      "fetched_at": "2026-12-28T10:21:36+08:00",
+      "extra": {
+        "domain": "penghudaily.blogspot.com"
+      },
+      "topics": [
+        "交通運輸"
+      ],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "8f0a809cb8c1d546",
+      "source_type": "news",
+      "source_name": "澎湖日報",
+      "title": "寒流來襲不打烊! 馬公市長黃健忠陪市民倒垃圾",
+      "url": "https://penghudaily.blogspot.com/2026/12/blog-post_723.html",
+      "published_at": "2026-12-28T07:16:00+08:00",
+      "summary": "【記者莊惠惠報導】馬公市週日定點垃圾清運服務持續推動，從9月6日試辦4處，10月11日起擴增至7處，提供鄉親假日倒垃圾的便利選擇，也分散週一垃圾清運量。 昨日寒流來襲，馬公市長黃健忠率領志工團隊跟隨垃圾車前往各清運定點，親自向冒著寒風執勤的清潔隊員致意，關心現場勤務情形，並向堅守崗位的同仁表達感謝。看到民眾陸續前來倒垃圾，黃健忠也主動上前協助民眾將垃圾交給清潔隊員，以實際行動陪伴市民完成假日垃圾清運，也向第一線清潔人員致敬。 黃健忠表示，無論天氣冷熱，清潔隊同仁都必須按時出勤，維護市容環境，讓市民擁有乾淨舒適的生活空間，感謝大家的辛勞付出，也肯定志工團隊共同投入，讓週日定點清運服務更加順利。 市公所提醒，民眾務必依照公告時間將垃圾直接交給垃圾車，不要提前堆放，也不要在垃圾車離開後留下垃圾。維護環境整潔需要大家共同配合，期盼市民養成良好倒垃圾習慣，一起守護馬公市的生活環境。 ▲馬公市長黃健忠",
+      "query": "rss",
+      "fetched_at": "2026-12-28T10:21:36+08:00",
+      "extra": {
+        "domain": "penghudaily.blogspot.com"
+      },
+      "topics": [
+        "地方治理",
+        "氣候季節"
+      ],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "dd43ae5e4c13d0be",
+      "source_type": "news",
+      "source_name": "澎湖日報",
+      "title": "希望義工團澎湖送暖不間斷 尖山修老屋、西溪添家具改善生活",
+      "url": "https://penghudaily.blogspot.com/2026/12/blog-post_993.html",
+      "published_at": "2026-12-28T07:20:00+08:00",
+      "summary": "【記者莊惠惠報導】希望義工團跨海來到澎湖，為湖西鄉尖山村陳家修繕殘破古厝，歷經6天努力，讓家中7名未成年子女終於擁有安全、舒適的居住環境。除了來自台灣各地30餘名義工投入協助，東森幼幼慈善基金會、三洋家電、澎湖獅子會、澎湖縣社會扶助關懷協會、源羊肉海產及歐正崴等單位與善心人士也熱情響應，以實際行動為陳家注入溫暖。 幾天相處下來，義工們與孩子逐漸建立情誼，每當孩子上下學經過，總能聽見義工親切地打招呼，讓原本陌生的環境多了溫暖與陪伴。孩子們也對即將入住整理完成的新家充滿期待，並親手繪製感謝圖卡，向所有跨海付出的義工及贊助者表達謝意。 更令人欣慰的是，交屋前夕傳來好消息，陳女士如願找到工作，為家庭經濟帶來新的希望。從居住環境改善到生活逐步重回正軌，這份遲來的祝福，讓陳家迎向嶄新的開始，也為孩子們帶來更多安定與期待。 除了尖山陳家，希望義工團也將關懷延伸至湖西鄉西溪村，主動加碼協助另一戶弱勢家庭。",
+      "query": "rss",
+      "fetched_at": "2026-12-28T10:21:36+08:00",
+      "extra": {
+        "domain": "penghudaily.blogspot.com"
+      },
+      "topics": [],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "2d0eac8d91dc861f",
+      "source_type": "news",
+      "source_name": "壹電視",
+      "title": "機身印簡體字！ 疑「中國水下無人載具」現蹤澎湖 海巡運回調查",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE84a2JJYmlJTVN4Q24tWVNSUmlGUmxlLUhMaXhualZ3dXZ6bzJ5WXI5U0RNYTR0TFd2TUtSc1F3MXNhZ3J6ZXJ6cUoxRXprOFhzRlp5U2pCVDVrZjdpeFl2SklqdzdYZjRHdUZPampoa1l2cnFWOTR3ZU1vUlRZWGM?oc=5",
+      "published_at": "2026-12-28T08:56:04+08:00",
+      "summary": "機身印簡體字！ 疑「中國水下無人載具」現蹤澎湖 海巡運回調查 壹電視",
+      "query": "澎湖",
+      "fetched_at": "2026-12-28T10:21:14+08:00",
+      "extra": {
+        "domain": "nexttv.com.tw"
+      },
+      "topics": [
+        "海上活動"
+      ],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "faf45291a295d109",
+      "source_type": "news",
+      "source_name": "鏡新聞",
+      "title": "澎湖海邊赫見印簡體字水下無人載具 軍方介入調查",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE42SXFuUnZZVkQ4Ynl6aUpDd1VpdlJXQ2hLdmZkOVo1bWg1SFgxWVJINnFpbTRIaG92czRXN2ZXdWFnNk5SY3FINTBjdXJ3LW1mcEpOTTg2S0k?oc=5",
+      "published_at": "2026-12-28T09:30:00+08:00",
+      "summary": "澎湖海邊赫見印簡體字水下無人載具 軍方介入調查 鏡新聞",
+      "query": "澎湖",
+      "fetched_at": "2026-12-28T10:21:14+08:00",
+      "extra": {
+        "domain": "mnews.tw"
+      },
+      "topics": [],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "bd2eeede3a9d7f49",
+      "source_type": "social",
+      "source_name": "PTT/Tainan",
+      "title": "[交易] 合購澎湖阿東花枝丸",
+      "url": "https://www.ptt.cc/bbs/Tainan/M.1735366660.A.BC4.html",
+      "published_at": "2026-12-28T00:00:00+08:00",
+      "summary": "",
+      "query": "搜尋",
+      "fetched_at": "2026-12-28T10:39:16+08:00",
+      "extra": {
+        "platform": "ptt",
+        "board": "Tainan",
+        "author": "sunny036",
+        "date_precision": "day"
+      },
+      "topics": [],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "37d6622467a30f50",
+      "source_type": "social",
+      "source_name": "Facebook",
+      "title": "【 #陸上強風特報 】 東北風偏強，28日晨至28日晚上屏東縣、澎湖縣局部地區有平均風6級以上或陣風8級以上發生的機率(黃色燈號)，請注意。 黃色燈號：注意！在戶外請小心因強風造成路樹、不堅固建築或定置物(如鐵皮屋、貨櫃及電線桿等)脫落或掉落；戶外工作者請注意安全；加強牢固戶外物品；行車減速慢行，留意大眾運輸延誤訊息。 有效時間：2026/12/28 23:00:00 陸上強風區域 【黃色燈號】 屏東縣、澎湖縣。 陸上強風特報產品說明文件(pdf)： https://gov.tw/D8p 📣 更多資訊詳見本署官網 👉 https://www.cwa.gov.tw/ 更新時間：2026/12/28 04:32:22",
+      "url": "https://news.google.com/rss/articles/CBMizgdBVV95cUxPUnhwdW1xQUgyYUNja2dWSm9wc3pLUWtHX0Z3RV8xdTJ3ZjNGWVVsMTUxd1VYRU5vTTJsSENhbFhJTzZzR0YxbUxoUy1XdEZjYjdsZjNBU1JZbWNoT3k0RmljZkdTWm1wb1YzX0VTNVhiRGNfdjE0WFFNQ1dFeFZFTi00VGtmbF9uSGcyV1Ftb29wSWFKSGlqeWlaMkEwRkFzd0dKZlgtUUxTb2k1MXBQM2ZabHFEalZidGhpRGRXRGE4Q1pEOGxXc1BNWVpUNTh5enczMWFtSm0xUXl1aG95Z2dfQjJxcjYwRFBfNnBNdms3NjVjV19RdFBDMWtaWTBfUnZiUjI5dTZuY21XcFdFYWw2V2RZbURsQVlJcnFFRWJ3ZERnOGthSmYwT1hWQlFPdFEtRU9TQWFWeF9GTEw3RXUtZjZpRC0yZ19OVmV4c056RVVpcnM3c0dCc05QcXUycGIxVE1jNmhlcGNJaVo3b1R3SXo0enpYaTFRMGRYbUtGMGgtTHBLaHYwOWZ0azNPQnhCWVpITWV3cUEzMmZiS0s0aFhoeUxyV1B0SWhfV29iZ0xxODNOWXRjVHJaVVdpZWZoMVh5U3RyUXVsUGZQMFYtVGhCazQ5aGU5eFRMdTNsMkNtWXBKZ21lVHUzMlp2eDhlcVpTSzNqLXRBQ0VkWXowNU1xSjg4MXBZejN0bDF3NVlNOU9JWno4SE5YY0ZEZHd1cXQ3bHNVYzYyUHdkYXZLaHYxQWs2M0ViODJ2bHR0SGFWSjVBeVZ4LVFPQWhkN3lSWlB1NWRRY0NPTkVBdWVfb0tFQlFldi1LamxsbDlDOEV1NUtKUDAxNnNUbC0wbFFuQm9jRHRaZWVTemRRTzNpWkJteHVENkthNzJsa0RDZ1RrWTVMQ0RXbFhsdklSUC1fZk9fek1pX3l5dFhXVzRFMUVRcjRnaHUzTjBZUkY1aTRxTkhhT0FFWXVtQWVnS0M2Tm9kNkZiZFZ0M2J6SjJnSTRjVUVIOXhKYk1JSk42YURGT0pzRGRleHJaN3pmY19GMTFoVkltVXpfZy02VWkwRGZFUG5xTzZyYjFvUmxEN1lXQnVIZnRtVUxUZ0g5cm9FSmZjV2pncEE3QklwNlItdU9nZHNQTjBSYzM1LUdOWTJxcTN4d3BzZ3BiM1c2bklWMmx2NUI4NXJGQW1fZlhicFBELWJDNlBFT0FPdlEtaU9LWHlFT0lIUXl1cU1scUVkMEJ2d1pUNlZTaWt0WnVsWnU1ekNhTjFlRWpDSmVxMTZmREpFRGg5VTRsZw?oc=5",
+      "published_at": "2026-12-28T04:32:26+08:00",
+      "summary": "【 #陸上強風特報 】 東北風偏強，28日晨至28日晚上屏東縣、澎湖縣局部地區有平均風6級以上或陣風8級以上發生的機率(黃色燈號)，請注意。 黃色燈號：注意！在戶外請小心因強風造成路樹、不堅固建築或定置物(如鐵皮屋、貨櫃及電線桿等)脫落或掉落；戶外工作者請注意安全；加強牢固戶外物品；行車減速慢行，留意大眾運輸延誤訊息。 有效時間：2026/12/28 23:00:00 陸上強風區域 【黃色燈號】 屏東縣、澎湖縣。 陸上強風特報產品說明文件(pdf)： https://gov.tw/D8p 📣 更多資訊詳見本署官網 👉 https://www.cwa.gov.tw/ 更新時間：2026/12/28 04:32:22 Facebook",
+      "query": "澎湖",
+      "fetched_at": "2026-12-28T10:21:14+08:00",
+      "extra": {
+        "domain": "facebook.com"
+      },
+      "topics": [
+        "氣候季節"
+      ],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    }
+  ]
+}
