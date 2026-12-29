@@ -1,0 +1,286 @@
+{
+  "date": "2026-12-29",
+  "coverage": "live",
+  "generated_at": "2026-12-29T12:37:08+08:00",
+  "counts": {
+    "news": 15
+  },
+  "items": [
+    {
+      "id": "33aac2ac1766ca21",
+      "source_type": "news",
+      "source_name": "澎湖e傳媒",
+      "title": "澎湖縣政府文化局116年公共藝術教育推廣系列活動「藝術與日常的交會–澎湖人的城市散步與慢活節奏」即日起開放報名",
+      "url": "https://news.google.com/rss/articles/CBMiugJBVV95cUxQamhYeVdBeUtvanAyUGlkRzVseklhRndhSVFidzFLUGVoR2YtSkhqVE1ld2tISjRadkNFZ1U3dTdGZHdCWGduTnJCSTU4c1hFNzVINS1QWm5DOTlHYUw4WVh5eEJ6MnozSHZfb2U0MHpyLXU5YVpBdmItNE94U0NOZDM1UmZGQVZkVWxxZEl2ZmZuQ21lX2FiYzFMZEEyNkVYX1I4cEQ0OHRhSmc4ckhqSkRCdTVZSzNxaVV0bkFEdGFmRVNaVXRFYTYyN3VhZEJ2NzBlVEYwbUdHNUVnMThHazZGU0xZYTY4TjRFcmVBX3ZNbkJEN0RpMUFTR0RJc2pGWFY4SG5GSW5ORnNyLV9OTFIxZ1VlamdKSTlneDl0MGhMVGNQNkZ6akpwZG1pN2ZsVERkZXRVYkVLdw?oc=5",
+      "published_at": "2026-12-29T00:06:42+08:00",
+      "summary": "澎湖縣政府文化局116年公共藝術教育推廣系列活動「藝術與日常的交會–澎湖人的城市散步與慢活節奏」即日起開放報名 澎湖e傳媒",
+      "query": "澎湖",
+      "fetched_at": "2026-12-29T12:23:12+08:00",
+      "extra": {
+        "domain": "phnes.net"
+      },
+      "topics": [
+        "節慶活動",
+        "政策補助",
+        "地方治理"
+      ],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "ea51946eee72aefa",
+      "source_type": "news",
+      "source_name": "澎湖e傳媒",
+      "title": "澎南分隊辦理危險物品場所災害搶救演練",
+      "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxNdDhRNkkxMUcxTTF3T205cVdOOUlfVHEwRzliUV9YTXJ3V0ZReDhybHhUNmdMQjJnN09lOUgxVU41eDBMaTQ3cC1ESU5HSlItTlNIRGhtSU9oZXFjMVU0V3E4amRFbjNWejN1MHVXQlhJQ0RKR0xuOTBvQzlqT0dUMnJJTVpsaENFSkpYLUlzaGNhYkhqR1FjMXBVMmxRRmpmNjZUTmhGd0VWdlY1RnpWRG96R3MyU3MwSjdKR1phc2p0bTVldExBLXVfN05jcDQ3blRKUVpILV9kTkFpT3diZjlTT0hxYVJsb3ZDcHJiZ0ZSbnJtQmNwZEJSelY3bkZnVUN0eFR5ejNFZm9tS2JFWFdR?oc=5",
+      "published_at": "2026-12-29T00:06:42+08:00",
+      "summary": "澎南分隊辦理危險物品場所災害搶救演練 澎湖e傳媒",
+      "query": "澎湖",
+      "fetched_at": "2026-12-29T12:23:12+08:00",
+      "extra": {
+        "domain": "phnes.net"
+      },
+      "topics": [],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "0aaaa14d8ed00ebb",
+      "source_type": "news",
+      "source_name": "澎湖e傳媒",
+      "title": "內政部116年1月新實施的重大政策或措施",
+      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNdTBzX3lhenowUFROcUJlYmhoU05ZTFRtMk9GN2pxUTJqQWZmX3hNMHlSNTNBSzRlcS02cDRTOEprdVJRaGpFZkFWSUdtbGpxS0RlbmdLWEpHazI0UjlHbkZmZGZCYWFmSEJTdkpSQnJHcjZDcW0xY1ZXcnNSZnAyTmVaZXJ1eE1LMl9iM2VkbDY5NUNEcExhOWZ1QjlubzRENGZ2RnBHeTlxTU1mYjktNkoxNmtTM0hTN2I2dVdSaWQ1T1dpVURJa1ViaXBfaUNNeWMwVFhYcEt1WFNpdWdRWEZEOUViNVgtamFLc1VOLWdzcm1NcTEzZm9TaDZFTHM?oc=5",
+      "published_at": "2026-12-29T00:06:42+08:00",
+      "summary": "內政部116年1月新實施的重大政策或措施 澎湖e傳媒",
+      "query": "澎湖",
+      "fetched_at": "2026-12-29T12:23:12+08:00",
+      "extra": {
+        "domain": "phnes.net"
+      },
+      "topics": [],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "b1c73e463ce432b6",
+      "source_type": "news",
+      "source_name": "澎湖日報",
+      "title": "房東看過來! 3月22日前申報出租達標 輕鬆享有優惠房屋稅率",
+      "url": "https://penghudaily.blogspot.com/2026/12/322.html",
+      "published_at": "2026-12-29T07:00:00+08:00",
+      "summary": "【本報訊】房屋稅新制2.0規定，房屋除符合自住要件及免稅房屋外，其他非自住用房屋會以全國歸戶方式計算戶數並採全數累進課徵差別稅率，以澎湖縣所規定的其他非自住用房屋稅率為2.6%~4.8%。但如果出租房屋作「住家用」且申報所得達租金標準，可向稅務局申請適用較優惠的稅率，稅率降為1.5%~2.4%，至少省下一半的房屋稅稅金。 稅務局進一步說明出租達標節稅的條件及申辦手續： 一、條件：出租申報租賃所得須達當地一般租金標準。 二、申報期限：於租賃契約期間所屬房屋稅課稅期別開徵40日(即3月22日，遇假日順延)以前，檢附租賃契約書及相關證明文件，向房屋所在地稅捐機關申報。 三、後續申報：於租賃契約期間所屬綜合所得稅/營利事業所得稅課稅年度，向國稅局申報租賃所得。 該局特別提醒房東，嗣後若經查未向國稅局申報租賃所得，或申報之租賃所得未達當地租金標準，將取消適用優惠稅率，改按較高2.6%至4.8%之其他",
+      "query": "rss",
+      "fetched_at": "2026-12-29T12:23:28+08:00",
+      "extra": {
+        "domain": "penghudaily.blogspot.com"
+      },
+      "topics": [
+        "政策補助"
+      ],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false,
+      "expires_at": "2027-03-22"
+    },
+    {
+      "id": "9c3fda8b5e4b5487",
+      "source_type": "news",
+      "source_name": "澎湖日報",
+      "title": "澎湖跨年晚會倒數計時 24組精彩演出打造海島迎新盛宴",
+      "url": "https://penghudaily.blogspot.com/2026/12/24_01917439613.html",
+      "published_at": "2026-12-29T07:03:00+08:00",
+      "summary": "【本報訊】迎接嶄新的2027年，澎湖縣政府將於115年12月31日晚間7時至116年1月1日凌晨0時30分，在縣政府廣場舉辦「菊島羊起風帆・跨海迎向2027」跨年晚會，邀請鄉親、返鄉遊子及全國旅客齊聚澎湖，在音樂、舞蹈與歡樂氛圍中，共同迎接充滿希望的新年。 本次活動融合羊年生肖意象與澎湖海洋文化，象徵乘風破浪、揚帆啟航。活動主視覺結合玄武岩、跨海大橋、燈塔、沙灘、海洋及風帆等在地特色，展現澎湖自然景觀、人文風貌與迎向未來的希望與活力。 今年跨年晚會集結24組表演團體及演出者，內容涵蓋流行音樂、樂團演奏、創意舞蹈、合唱、國際標準舞、有氧舞蹈及薩克斯風等多元藝術演出，充分展現澎湖豐富的藝文能量與地方特色。演出團隊包括洪韋立、啟陽藝術舞團、Dream Ark夢想方舟藝能學園、好娛樂創意舞蹈工作室、海翁合唱協會、弦月樂團、貳樓樂團、好地樂團、游手好弦樂團及多個地方藝文團體等，共同打造兼具文化、藝術",
+      "query": "rss",
+      "fetched_at": "2026-12-29T12:23:28+08:00",
+      "extra": {
+        "domain": "penghudaily.blogspot.com"
+      },
+      "topics": [
+        "節慶活動"
+      ],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "aaa90ec38fa7415b",
+      "source_type": "news",
+      "source_name": "澎湖日報",
+      "title": "歲末年終警民齊聚 啟明警友站餐敘凝聚情誼",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5VY2xqb3dzcGhNSzhYZEFHampKbmZ3MnBndHVTTE9XR1cwdGVWUTBFX2JrSVRJcl96SDgySFZGMTRzZ2FKMG92YjY0MklUbFZMTWlPV0tHVGRaLVo2UG9uTUdBdEkxVk5nLVE?oc=5",
+      "published_at": "2026-12-29T07:03:23+08:00",
+      "summary": "歲末年終警民齊聚 啟明警友站餐敘凝聚情誼 澎湖日報",
+      "query": "澎湖",
+      "fetched_at": "2026-12-29T12:23:12+08:00",
+      "extra": {
+        "domain": "penghudaily.blogspot.com"
+      },
+      "topics": [],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "983a3e6e8623212f",
+      "source_type": "news",
+      "source_name": "澎湖e傳媒",
+      "title": "澎湖山遇見台灣山–鄭美珠繪畫展",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQaEMtb1IwY1BxYk43SDAxdlREaWRKSWE4QzdnZDlTSF9zc3RBTjc1WDNzUVQwTkJfQnFkODhTUC10RVg3T2lrSTcwYUhldzZlbW5Sd1Y0a0JwcEJSZ0todFd1MGlwTHpQUFpjYlQ1U3pJWWtrUTlocTJUZVZCZ3NyNldmTzhfQ0o2Nk5BLUdhdnZVMTFSNldLbERZZnhXbXBnLTBzWjA5MTFKODc5SGhHckg4RThET3FaMzNzRmplVkZRdmpRdEphcjBDdjgxMDJMZjkxMUNlOTBGWDNUbEFtaFBYREFqQ2pQel9oTA?oc=5",
+      "published_at": "2026-12-29T09:20:32+08:00",
+      "summary": "澎湖山遇見台灣山–鄭美珠繪畫展 澎湖e傳媒",
+      "query": "澎湖",
+      "fetched_at": "2026-12-29T12:23:12+08:00",
+      "extra": {
+        "domain": "phnes.net"
+      },
+      "topics": [],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "d9db1b9073ef4fed",
+      "source_type": "news",
+      "source_name": "南部最大聲",
+      "title": "南台灣晨報》高雄12名警官跨年前異動、台南光電弊案一審宣判 澎湖屏東慎防強風",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5PaHdKNFJTZkd3ZS1tY3dTVmd2M3lycXdmNk5QZ2ctamVxTF9CQVZpN2Nmd1BaNGJSbkNzRzBMNGJPNExIYzNPWGQ0X3Y1RTNvODZodDd4a3JRUQ?oc=5",
+      "published_at": "2026-12-29T10:39:00+08:00",
+      "summary": "南台灣晨報》高雄12名警官跨年前異動、台南光電弊案一審宣判 澎湖屏東慎防強風 南部最大聲",
+      "query": "澎湖",
+      "fetched_at": "2026-12-29T12:23:12+08:00",
+      "extra": {
+        "domain": "ssno1.net"
+      },
+      "topics": [
+        "節慶活動",
+        "氣候季節"
+      ],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "78c71c9d48b80355",
+      "source_type": "news",
+      "source_name": "新唐人電視台",
+      "title": "台灣離島澎湖 赫見中國水下載具卡廢漁網",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5JVFRxUDdYcnpzdE1tb0tvZUdjZE11WWVCMFZuaFppRWNTRHZ3dUZwY3lnejh6WEUzNm1pcDBiZFdxWDRWeXpUWFoyMmZ0VGRYVFR5SnJHOGVzdTduc3BMZtIBZkFVX3lxTE95QkdkWmFlQmswdDFKc3JvLUFBclVCMFpZM1dZc1FQejI4czhGVTVfRm5hdzZOZmdyWkdZbmViWG1USEVSMGlvVEQxRF8zNEhKOWRUaXNndC1pSGpDQ3Ayc0x5T0dmdw?oc=5",
+      "published_at": "2026-12-29T11:09:21+08:00",
+      "summary": "台灣離島澎湖 赫見中國水下載具卡廢漁網 新唐人電視台",
+      "query": "澎湖",
+      "fetched_at": "2026-12-29T12:23:12+08:00",
+      "extra": {
+        "domain": "ntdtv.com"
+      },
+      "topics": [],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "6f17006a7682266e",
+      "source_type": "news",
+      "source_name": "UDN",
+      "title": "搬重物竟釀坐骨神經痛 澎湖17歲少女痛到跛行跨海求醫",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBlMzdXRVppSUF1OU5zTmZfcTdTMHduNHpZYUNJcTd1QmROc1JjVnE3WnNfelNoVFlfWjl4ZjJGVTVTaDE5YWFhcVRQNFVYM1Q10gFWQVVfeXFMTXN1X2xRNUg1cUgyajYxalEwMWpHVmxaYkZKaGxHMkJmS3hOM3M4dXNpUVFVbFRoSGVmUmhqOFpPWFpfT1VmcGZ2cGtBemlpTG1YOWhaU3c?oc=5",
+      "published_at": "2026-12-29T11:10:35+08:00",
+      "summary": "搬重物竟釀坐骨神經痛 澎湖17歲少女痛到跛行跨海求醫 UDN",
+      "query": "澎湖",
+      "fetched_at": "2026-12-29T12:23:12+08:00",
+      "extra": {
+        "domain": "udn.com"
+      },
+      "topics": [],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "1336e914fb7f1c68",
+      "source_type": "news",
+      "source_name": "台灣華報",
+      "title": "布袋安檢落實查獲配送澎湖毒包裹 海巡嘉義查緝隊溯源 瓦解以「交貨便」寄送全台販毒鴛鴦檔",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1nNkFIblNUcUVmMmdmYnJubmRZQlZib1FsLWh2T2tGTEpESDJwMVZicFFQY1piNUd2WVR5dUtSVnJRSWt0bWphMFcwSTllX0ZZR3hFcUtZajk0dVpBTnVTamJGZjRsUTBpMFNj?oc=5",
+      "published_at": "2026-12-29T11:15:17+08:00",
+      "summary": "布袋安檢落實查獲配送澎湖毒包裹 海巡嘉義查緝隊溯源 瓦解以「交貨便」寄送全台販毒鴛鴦檔 台灣華報",
+      "query": "澎湖",
+      "fetched_at": "2026-12-29T12:23:12+08:00",
+      "extra": {
+        "domain": "kingtop.com.tw"
+      },
+      "topics": [
+        "地方治理",
+        "海上活動"
+      ],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "2f1b209b73fb4f06",
+      "source_type": "news",
+      "source_name": "中國評論新聞",
+      "title": "陳振中拚澎湖觀光與春節疏運 盼增離島航班",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFAxWTFhclBBT3J6Yi0tTmxGMXFFM2VMckJ3aXc2LTQ2MFVOaEVTUjd4dzZyenhrZFFnTnJzM0RWY1lCejFPRGtrTEY4aEhiMFRMX2tiZHlMdGE5Q01tdDg5aHB3?oc=5",
+      "published_at": "2026-12-29T11:46:38+08:00",
+      "summary": "陳振中拚澎湖觀光與春節疏運 盼增離島航班 中國評論新聞",
+      "query": "澎湖",
+      "fetched_at": "2026-12-29T12:23:12+08:00",
+      "extra": {
+        "domain": "crntt.com"
+      },
+      "topics": [
+        "交通運輸",
+        "節慶活動",
+        "景點地景"
+      ],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "563d5e7cca21bc51",
+      "source_type": "news",
+      "source_name": "澎湖日報",
+      "title": "冬令送暖傳溫情 通梁警社區宣導反詐與交安",
+      "url": "https://penghudaily.blogspot.com/2026/12/blog-post_4264.html",
+      "published_at": "2026-12-29T12:11:21+08:00",
+      "summary": "【本報訊】白沙鄉通梁社區發展協會日前舉辦「暖心不畏寒」傳統米食製作暨分送活動，親手製作湯圓、菜繭等在地美食分送至社區各戶，讓居民在寒冬中感受滿滿人情味。白沙分局通梁派出所亦結合活動到場宣導反詐騙及交通安全觀念，與居民面對面互動，提升社區自我防護力。 警方於活動現場針對高發詐騙手法加強提醒，呼籲民眾慎防假投資、假網拍、假冒親友及各類網路詐騙，切勿輕信來路不明的訊息或點擊不明連結，若遇可疑情形應立即撥打165反詐騙諮詢專線查證，守護自身財產安全。在交通安全方面，員警則提醒鄉親行經路口務必減速慢行、遵守交通號誌並禮讓行人；騎乘機車應戴妥安全帽，切勿酒後駕車，共同維護安全友善的用路環境。 白沙分局表示，警察除全力維護治安與交通秩序外，也持續走入社區參與地方活動，拉近與民眾的距離，讓犯罪預防與交通守法觀念融入日常生活。透過此次冬令送暖活動，不僅傳遞鄰里溫情，更強化居民的防詐與交安意識，期盼警民攜手守",
+      "query": "rss",
+      "fetched_at": "2026-12-29T12:23:28+08:00",
+      "extra": {
+        "domain": "penghudaily.blogspot.com"
+      },
+      "topics": [],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "c99061cabaa8fe64",
+      "source_type": "news",
+      "source_name": "澎湖日報",
+      "title": "旅北澎湖鄉親齊聚台北 同鄉會63年傳承凝聚故鄉情",
+      "url": "https://penghudaily.blogspot.com/2026/12/63.html",
+      "published_at": "2026-12-29T12:15:13+08:00",
+      "summary": "【記者嚴光澎報導】台北市澎湖縣同鄉會日前舉辦115年第28屆第2次會員大會，由理事長許明仁主持，中央、地方及各縣市澎湖同鄉會代表、理監事、顧問與會員齊聚一堂，共敘鄉情，展現旅台澎湖鄉親的凝聚力。 大會於台北市萬華區凱達大飯店舉行，出席貴賓包括行政院南部聯合服務中心副執行長顏子傑、澎湖縣政府行政處長陳晶卉（新農漁局長）、國民黨澎湖縣黨部主委陳雙全、馬公高中校長石仲哲、澎湖海事校長顏嘉禾、澎科大前校長陳正男，以及各地澎湖同鄉會、校友會代表等人，現場交流熱絡。 許明仁表示，接任理事長已滿一年，同鄉會自民國52年成立至今已走過63年，感謝歷任理事長及會員長期付出，也感謝本屆理監事、總幹事與志工夥伴協助推動會務。 他強調，未來將秉持「傳承、創新、服務、團結」理念，延續歷屆良好基礎，持續精進會務，並鼓勵年輕世代參與，讓更多青年認識、了解並熱愛故鄉，延續服務精神與北澎情誼。 會員大會中進行年度會務及監事",
+      "query": "rss",
+      "fetched_at": "2026-12-29T12:23:28+08:00",
+      "extra": {
+        "domain": "penghudaily.blogspot.com"
+      },
+      "topics": [],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "4f3eee57ea668694",
+      "source_type": "news",
+      "source_name": "澎湖日報",
+      "title": "公共藝術走入城市日常 澎湖「城市散步與慢活節奏」報名中",
+      "url": "https://penghudaily.blogspot.com/2026/12/blog-post_7223.html",
+      "published_at": "2026-12-29T12:20:12+08:00",
+      "summary": "【記者張小瑜報導】想用不同視角重新認識馬公市區嗎？澎湖縣政府文化局推出116年公共藝術教育推廣系列活動「藝術與日常的交會——澎湖人的城市散步與慢活節奏」，將於116年1月9日舉辦城市走讀活動，由國立澎湖科技大學陳瑞鴻助理教授帶領民眾從藝術美學出發，走訪馬公市區公共藝術設置場域，探索藝術作品與城市空間、日常生活之間的連結，即日起開放線上報名，全程免費，歡迎年滿18歲民眾踴躍參加。 透過陳瑞鴻助理教授的專業導覽，參與者將從作品的藝術表現、設置理念及周邊環境等角度，認識公共藝術如何融入城市空間，並與地方文化及居民生活產生連結。藉由實地走訪與觀察，讓民眾不只是經過公共藝術作品，更能停下腳步欣賞、理解作品背後的意涵，發現日常生活中隨處可見的美學風景。 文化局表示，公共藝術不僅是城市空間的視覺裝飾，更是連結藝術、環境與生活的重要媒介。希望透過此次走讀活動，讓民眾以不同視角認識澎湖公共藝術，提升公共美學",
+      "query": "rss",
+      "fetched_at": "2026-12-29T12:23:28+08:00",
+      "extra": {
+        "domain": "penghudaily.blogspot.com"
+      },
+      "topics": [
+        "節慶活動"
+      ],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    }
+  ]
+}

@@ -1,111 +1,111 @@
 {
- "updated_at": "2026-12-28 15:29",
+ "updated_at": "2026-12-29 12:54",
  "place": "澎湖・馬公",
  "days": [
-  {
-   "date": "2026-12-28",
-   "weekday": "週一",
-   "month_day": "12/28",
-   "tmax": 18.1,
-   "tmin": 15.6,
-   "pop": 17,
-   "wind": 48.1,
-   "gust": 64.4,
-   "code": 51,
-   "text": "毛毛雨",
-   "wave": 1.76,
-   "period": 5.75,
-   "risk": "風浪偏大，船班可能停航，跳島與浮潛建議改期或先問業者。"
-  },
   {
    "date": "2026-12-29",
    "weekday": "週二",
    "month_day": "12/29",
-   "tmax": 20.3,
-   "tmin": 17.3,
-   "pop": 57,
-   "wind": 41.1,
-   "gust": 54.0,
-   "code": 55,
-   "text": "雨",
-   "wave": 1.36,
-   "period": 5.35,
+   "tmax": 19.9,
+   "tmin": 17.2,
+   "pop": 78,
+   "wind": 45.2,
+   "gust": 59.0,
+   "code": 61,
+   "text": "小雨",
+   "wave": 1.42,
+   "period": 5.5,
    "risk": "風浪稍強，搭船易暈、浮潛能見度受影響，行程留點緩衝。"
   },
   {
    "date": "2026-12-30",
    "weekday": "週三",
    "month_day": "12/30",
-   "tmax": 21.3,
-   "tmin": 18.9,
-   "pop": 23,
-   "wind": 38.0,
-   "gust": 50.0,
+   "tmax": 20.4,
+   "tmin": 18.7,
+   "pop": 13,
+   "wind": 43.1,
+   "gust": 56.9,
    "code": 3,
    "text": "陰",
-   "wave": 1.18,
-   "period": 5.3,
+   "wave": 1.36,
+   "period": 5.55,
    "risk": "風浪稍強，搭船易暈、浮潛能見度受影響，行程留點緩衝。"
   },
   {
    "date": "2026-12-31",
    "weekday": "週四",
    "month_day": "12/31",
-   "tmax": 22.0,
-   "tmin": 20.7,
-   "pop": 10,
-   "wind": 22.3,
+   "tmax": 21.4,
+   "tmin": 19.8,
+   "pop": 0,
+   "wind": 22.0,
    "gust": 30.6,
-   "code": 0,
-   "text": "晴",
-   "wave": 0.58,
-   "period": 5.5,
+   "code": 1,
+   "text": "晴時多雲",
+   "wave": 0.64,
+   "period": 5.35,
    "risk": "海況平穩，適合跳島與水上活動。"
   },
   {
    "date": "2027-01-01",
    "weekday": "週五",
    "month_day": "1/1",
-   "tmax": 22.2,
-   "tmin": 16.8,
-   "pop": 22,
-   "wind": 62.7,
-   "gust": 83.5,
-   "code": 3,
-   "text": "陰",
-   "wave": 2.38,
-   "period": 6.55,
+   "tmax": 21.5,
+   "tmin": 16.4,
+   "pop": 6,
+   "wind": 64.2,
+   "gust": 85.0,
+   "code": 51,
+   "text": "毛毛雨",
+   "wave": 2.34,
+   "period": 6.4,
    "risk": "風浪偏大，船班可能停航，跳島與浮潛建議改期或先問業者。"
   },
   {
    "date": "2027-01-02",
    "weekday": "週六",
    "month_day": "1/2",
-   "tmax": 18.2,
-   "tmin": 16.8,
-   "pop": 24,
-   "wind": 56.6,
-   "gust": 74.5,
-   "code": 2,
-   "text": "多雲",
-   "wave": 2.14,
-   "period": 6.55,
+   "tmax": 17.6,
+   "tmin": 16.5,
+   "pop": 5,
+   "wind": 56.0,
+   "gust": 73.8,
+   "code": 3,
+   "text": "陰",
+   "wave": 2.16,
+   "period": 6.2,
    "risk": "風浪偏大，船班可能停航，跳島與浮潛建議改期或先問業者。"
   },
   {
    "date": "2027-01-03",
    "weekday": "週日",
    "month_day": "1/3",
-   "tmax": 19.2,
-   "tmin": 17.5,
-   "pop": 10,
-   "wind": 46.6,
-   "gust": 65.5,
+   "tmax": 18.6,
+   "tmin": 17.3,
+   "pop": 2,
+   "wind": 46.4,
+   "gust": 63.4,
+   "code": 1,
+   "text": "晴時多雲",
+   "wave": 1.64,
+   "period": 5.65,
+   "risk": "風浪偏大，船班可能停航，跳島與浮潛建議改期或先問業者。"
+  },
+  {
+   "date": "2027-01-04",
+   "weekday": "週一",
+   "month_day": "1/4",
+   "tmax": 20.2,
+   "tmin": 18.5,
+   "pop": 3,
+   "wind": 34.5,
+   "gust": 49.7,
    "code": 3,
    "text": "陰",
-   "wave": 1.8,
-   "period": 5.8,
-   "risk": "風浪偏大，船班可能停航，跳島與浮潛建議改期或先問業者。"
+   "wave": 1.16,
+   "period": 4.85,
+   "risk": "風浪稍強，搭船易暈、浮潛能見度受影響，行程留點緩衝。"
   }
  ],
  "tide": {
@@ -113,32 +113,6 @@
   "reason": "",
   "site": "澎湖縣馬公市",
   "days": [
-   {
-    "date": "2026-12-28",
-    "range": "小潮",
-    "times": [
-     {
-      "time": "01:30",
-      "type": "滿潮",
-      "height": 129
-     },
-     {
-      "time": "07:50",
-      "type": "乾潮",
-      "height": -149
-     },
-     {
-      "time": "14:37",
-      "type": "滿潮",
-      "height": 109
-     },
-     {
-      "time": "20:04",
-      "type": "乾潮",
-      "height": -67
-     }
-    ]
-   },
    {
     "date": "2026-12-29",
     "range": "小潮",
@@ -190,33 +164,35 @@
       "height": -81
      }
     ]
+   },
+   {
+    "date": "2026-12-31",
+    "range": "小潮",
+    "times": [
+     {
+      "time": "04:21",
+      "type": "滿潮",
+      "height": 84
+     },
+     {
+      "time": "10:23",
+      "type": "乾潮",
+      "height": -91
+     },
+     {
+      "time": "16:58",
+      "type": "滿潮",
+      "height": 98
+     },
+     {
+      "time": "23:26",
+      "type": "乾潮",
+      "height": -89
+     }
+    ]
    }
   ],
   "items": [
-   {
-    "date": "2026-12-28",
-    "time": "01:30",
-    "type": "滿潮",
-    "height": 129
-   },
-   {
-    "date": "2026-12-28",
-    "time": "07:50",
-    "type": "乾潮",
-    "height": -149
-   },
-   {
-    "date": "2026-12-28",
-    "time": "14:37",
-    "type": "滿潮",
-    "height": 109
-   },
-   {
-    "date": "2026-12-28",
-    "time": "20:04",
-    "type": "乾潮",
-    "height": -67
-   },
    {
     "date": "2026-12-29",
     "time": "02:21",
@@ -264,6 +240,30 @@
     "time": "22:14",
     "type": "乾潮",
     "height": -81
+   },
+   {
+    "date": "2026-12-31",
+    "time": "04:21",
+    "type": "滿潮",
+    "height": 84
+   },
+   {
+    "date": "2026-12-31",
+    "time": "10:23",
+    "type": "乾潮",
+    "height": -91
+   },
+   {
+    "date": "2026-12-31",
+    "time": "16:58",
+    "type": "滿潮",
+    "height": 98
+   },
+   {
+    "date": "2026-12-31",
+    "time": "23:26",
+    "type": "乾潮",
+    "height": -89
    }
   ]
  },
@@ -287,14 +287,14 @@
  "air": {
   "ok": false,
   "reason": "TDX 限流或查無航班資料",
-  "updated_at": "12-28 15:28",
+  "updated_at": "12-29 12:53",
   "departures": [],
   "arrivals": []
  },
  "bus": {
   "ok": true,
   "reason": "",
-  "updated_at": "12-28 15:28",
+  "updated_at": "12-29 12:53",
   "routes": [
    {
     "id": "0806",
@@ -501,7 +501,12 @@
      "0": "https://www.phpto.gov.tw/userfiles/03/files/2-%E8%97%8D%E7%B7%9A22(%E9%A6%AC%E5%85%AC%E9%80%9A%E6%A2%81)1150129.pdf",
      "1": "https://www.phpto.gov.tw/userfiles/03/files/2-%E8%97%8D%E7%B7%9A22(%E9%80%9A%E6%A2%81%E9%A6%AC%E5%85%AC).pdf"
     },
-    "live": []
+    "live": [
+     {
+      "s": "長岸站",
+      "m": 1
+     }
+    ]
    },
    {
     "id": "0766",
@@ -673,7 +678,7 @@
     },
     "live": [
      {
-      "s": "西文新村站",
+      "s": "陽明路站",
       "m": 1
      }
     ]
@@ -752,7 +757,12 @@
      "0": "https://www.phpto.gov.tw/userfiles/03/files/4-%E7%B6%A0%E7%B7%9A34%E9%9D%92%E8%9E%BA%E7%B7%9A(%E9%A6%AC%E5%85%AC%E9%9D%92%E8%9E%BA).pdf",
      "1": "https://www.phpto.gov.tw/userfiles/03/files/4-%E7%B6%A0%E7%B7%9A34%E9%9D%92%E8%9E%BA%E7%B7%9A(%E9%9D%92%E8%9E%BA%E9%A6%AC%E5%85%AC)(3).pdf"
     },
-    "live": []
+    "live": [
+     {
+      "s": "澎湖機場",
+      "m": 1
+     }
+    ]
    },
    {
     "id": "0763",
@@ -924,7 +934,7 @@
     },
     "live": [
      {
-      "s": "興仁社區活動中心",
+      "s": "風櫃金王殿",
       "m": 1
      }
     ]
