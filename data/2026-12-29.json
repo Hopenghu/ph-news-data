@@ -1,9 +1,9 @@
 {
   "date": "2026-12-29",
   "coverage": "live",
-  "generated_at": "2026-12-30T11:15:58+08:00",
+  "generated_at": "2026-12-30T15:08:06+08:00",
   "counts": {
-    "news": 49,
+    "news": 52,
     "video": 2
   },
   "items": [
@@ -16,7 +16,7 @@
       "published_at": "2026-12-29T00:06:42+08:00",
       "summary": "澎湖縣政府文化局116年公共藝術教育推廣系列活動「藝術與日常的交會–澎湖人的城市散步與慢活節奏」即日起開放報名 澎湖e傳媒",
       "query": "澎湖縣政府",
-      "fetched_at": "2026-12-30T10:57:59+08:00",
+      "fetched_at": "2026-12-30T14:50:06+08:00",
       "extra": {
         "domain": "phnes.net"
       },
@@ -110,7 +110,7 @@
       "published_at": "2026-12-29T07:03:23+08:00",
       "summary": "歲末年終警民齊聚 啟明警友站餐敘凝聚情誼 澎湖日報",
       "query": "澎湖",
-      "fetched_at": "2026-12-30T10:57:56+08:00",
+      "fetched_at": "2026-12-30T14:50:04+08:00",
       "extra": {
         "domain": "penghudaily.blogspot.com"
       },
@@ -127,7 +127,7 @@
       "published_at": "2026-12-29T08:06:11+08:00",
       "summary": "澎湖國家風景區-後寮遊客中心 > 觀光景點 > 交通部觀光署 觀光資訊網",
       "query": "澎湖",
-      "fetched_at": "2026-12-30T10:57:56+08:00",
+      "fetched_at": "2026-12-30T14:50:04+08:00",
       "extra": {
         "domain": "taiwan.net.tw"
       },
@@ -183,7 +183,7 @@
       "published_at": "2026-12-29T11:09:21+08:00",
       "summary": "台灣離島澎湖 赫見中國水下載具卡廢漁網 新唐人電視台",
       "query": "澎湖",
-      "fetched_at": "2026-12-30T10:57:56+08:00",
+      "fetched_at": "2026-12-30T14:50:04+08:00",
       "extra": {
         "domain": "ntdtv.com"
       },
@@ -200,7 +200,7 @@
       "published_at": "2026-12-29T11:10:35+08:00",
       "summary": "搬重物竟釀坐骨神經痛 澎湖17歲少女痛到跛行跨海求醫 UDN",
       "query": "澎湖",
-      "fetched_at": "2026-12-30T10:57:56+08:00",
+      "fetched_at": "2026-12-30T14:50:04+08:00",
       "extra": {
         "domain": "udn.com"
       },
@@ -217,7 +217,7 @@
       "published_at": "2026-12-29T11:46:38+08:00",
       "summary": "陳振中拚澎湖觀光與春節疏運 盼增離島航班 中國評論新聞",
       "query": "澎湖",
-      "fetched_at": "2026-12-30T10:57:56+08:00",
+      "fetched_at": "2026-12-30T14:50:04+08:00",
       "extra": {
         "domain": "crntt.com"
       },
@@ -362,7 +362,7 @@
       "published_at": "2026-12-29T13:19:58+08:00",
       "summary": "【記者莊惠惠報導】澎湖駐地直升機持續執行離島緊急醫療後送任務！28日望安鄉將軍衛生所接獲一名50多歲男性患者，疑似中樞性眩暈，經衛生所醫療團隊初步評估及妥適處置後，透過衛生福利部空中轉診後送遠距醫療會診平台啟動後送機制，順利轉診至衛生福利部澎湖醫院接受進一步檢查與治療。 澎湖縣衛生局表示，離島地區醫療資源及交通條件受限，遇有緊急傷病情況，必須仰賴完善的醫療轉診與空中運輸機制。此次透過遠距醫療會診平台整合衛生所醫療評估及後送資源，協助患者及時轉往適當醫療院所，確保後續醫療照護不中斷。 衛生局長陳淑娟指出，澎湖離島醫療資源相對有限，民眾若發生重症或重大緊急傷病，空中轉診是爭取救援時間的重要方式。衛生局將持續優化緊急醫療資源配置及後送運輸機制，強化離島醫療照護網絡，讓有需要的民眾能及時獲得妥善醫療服務。 隱私權保護政策 新聞授權規範 Copyright © 澎湖日報 All rights res",
       "query": "rss",
-      "fetched_at": "2026-12-30T10:58:12+08:00",
+      "fetched_at": "2026-12-30T14:50:25+08:00",
       "extra": {
         "domain": "penghudaily.blogspot.com"
       },
@@ -379,7 +379,7 @@
       "published_at": "2026-12-29T13:20:37+08:00",
       "summary": "【記者莊惠惠報導】望安鄉獨居弱勢長者生活困境受到關注，善心人士接力伸出援手！日前本報報導望安鄉獨居老人許賜吉先生的生活處境後，勇伯電器行歐中慨獲悉，隨即前往探視並捐助新臺幣5,000元慰助金，盼協助減輕生活負擔。消息也引起旅高鄉親洪進縈董事長關心，慷慨響應捐助6,000元，於28日由歐中慨在望安鄉水垵村長高瑞明及鄉民代表凌宥蓁陪同下，轉交慰助金，為許先生送上溫暖與關懷。 許賜吉現年67歲，父母已相繼離世，目前獨自生活。國小畢業後便前往臺灣從事遠洋漁業工作，50多歲離開漁業後，轉往金門從事粗工，以勞力維持生計。不料約7年前因腦中風，導致行動不便，逐漸失去工作能力，原本依靠勞動維生的生活也因此陷入困境。 許先生列為政府第二款低收入戶，租住在一間老舊房屋，每月租金連同水電費約需4,000元。由於缺乏穩定工作收入，日常生活開銷對他而言是一大負擔，生活處境令人關切。 歐中慨表示，感謝洪進縈董事長得知",
       "query": "rss",
-      "fetched_at": "2026-12-30T10:58:12+08:00",
+      "fetched_at": "2026-12-30T14:50:25+08:00",
       "extra": {
         "domain": "penghudaily.blogspot.com"
       },
@@ -413,7 +413,7 @@
       "published_at": "2026-12-29T13:23:25+08:00",
       "summary": "「在澎湖看見玉山」化為藝術靈感 鄭美珠繪畫展1/8文馨畫廊登場 澎湖日報",
       "query": "澎湖",
-      "fetched_at": "2026-12-30T10:57:56+08:00",
+      "fetched_at": "2026-12-30T14:50:04+08:00",
       "extra": {
         "domain": "penghudaily.blogspot.com"
       },
@@ -429,8 +429,8 @@
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1Fc2tBek42eTd1VTFRTEpJYkZPNFVnajlWWlhqdGExUlJCTVhZZUl2ZnQ1NmlCS0lvOE9sRE43TXpEX0FYc2lfOUI5NWZsdHdyNk1LVUZITC04bm9NMkM3bl9UZmhJZ2VEajBn?oc=5",
       "published_at": "2026-12-29T13:23:25+08:00",
       "summary": "強化危險物品場所應變能力 澎南分隊前進金龍發瓦斯分裝廠辦理搶救演練 澎湖日報",
-      "query": "澎湖",
-      "fetched_at": "2026-12-30T10:57:56+08:00",
+      "query": "澎湖縣政府",
+      "fetched_at": "2026-12-30T14:50:06+08:00",
       "extra": {
         "domain": "penghudaily.blogspot.com"
       },
@@ -447,7 +447,7 @@
       "published_at": "2026-12-29T13:33:25+08:00",
       "summary": "這又何苦呢? 澎湖日報",
       "query": "澎湖",
-      "fetched_at": "2026-12-30T10:57:56+08:00",
+      "fetched_at": "2026-12-30T14:50:04+08:00",
       "extra": {
         "domain": "penghudaily.blogspot.com"
       },
@@ -464,7 +464,7 @@
       "published_at": "2026-12-29T13:33:25+08:00",
       "summary": "黃聰明率退休警協會聲援 莊光大到場呼籲捍衛警察尊嚴(內有影片) 澎湖日報",
       "query": "澎湖縣政府",
-      "fetched_at": "2026-12-30T10:57:59+08:00",
+      "fetched_at": "2026-12-30T14:50:06+08:00",
       "extra": {
         "domain": "penghudaily.blogspot.com"
       },
@@ -481,7 +481,7 @@
       "published_at": "2026-12-29T13:33:25+08:00",
       "summary": "三總澎湖分院深入東衛社區 肺癌防治、長者量六力一次宣導 澎湖日報",
       "query": "澎湖",
-      "fetched_at": "2026-12-30T10:57:56+08:00",
+      "fetched_at": "2026-12-30T14:50:04+08:00",
       "extra": {
         "domain": "penghudaily.blogspot.com"
       },
@@ -524,6 +524,23 @@
       "evergreen": false
     },
     {
+      "id": "e67e202dfbd72f23",
+      "source_type": "news",
+      "source_name": "中時新聞網",
+      "title": "澎湖工務段元旦裁撤熄燈 公路局全國代管業務正式走入歷史",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9NSlVpLXEyQjBId0VQVlNhM0J1THFwRzN6a2U0Mk5fNU9JTEV5cmhaR21tRmszUkpwcHVyYjRtX1VaQ3ctLURmcVpvaHZYRkdoNFdUazFINEJsWExGVHZzYWVOZE51c1VDVXBvRVl3?oc=5",
+      "published_at": "2026-12-29T15:43:02+08:00",
+      "summary": "澎湖工務段元旦裁撤熄燈 公路局全國代管業務正式走入歷史 中時新聞網",
+      "query": "澎湖",
+      "fetched_at": "2026-12-30T14:50:04+08:00",
+      "extra": {
+        "domain": "chinatimes.com"
+      },
+      "topics": [],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
       "id": "786dd684ba23d445",
       "source_type": "news",
       "source_name": "中央社 CNA",
@@ -532,7 +549,7 @@
       "published_at": "2026-12-29T15:47:00+08:00",
       "summary": "公路局養護澎湖縣道116年起澎湖縣政府接手| 地方 中央社 CNA",
       "query": "澎湖",
-      "fetched_at": "2026-12-30T10:57:56+08:00",
+      "fetched_at": "2026-12-30T14:50:04+08:00",
       "extra": {
         "domain": "cna.com.tw"
       },
@@ -551,7 +568,7 @@
       "published_at": "2026-12-29T16:17:01+08:00",
       "summary": "軍事科技｜澎湖岸邊發現中國水下無人載具，機身印著西安天和防務 硬是要學",
       "query": "澎湖",
-      "fetched_at": "2026-12-30T10:57:56+08:00",
+      "fetched_at": "2026-12-30T14:50:04+08:00",
       "extra": {
         "domain": "soft4fun.net"
       },
@@ -568,9 +585,28 @@
       "published_at": "2026-12-29T16:28:57+08:00",
       "summary": "從跨海大橋到5大縣道 澎湖工務段48載元旦正式謝幕 自由時報",
       "query": "澎湖",
-      "fetched_at": "2026-12-30T10:57:56+08:00",
+      "fetched_at": "2026-12-30T14:50:04+08:00",
       "extra": {
         "domain": "news.ltn.com.tw"
+      },
+      "topics": [
+        "交通運輸"
+      ],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "29109106e5855a0e",
+      "source_type": "news",
+      "source_name": "CMoney",
+      "title": "從跨海大橋到5大縣道澎湖工務段48載元旦正式謝幕- 股市爆料同學會",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5EREJoa0oxN3Utd19aZ3JkNGFZWEQ5Q1FQVUc5Y2t4bUtvaldXWXVEOFAzeE5sS0JqVFlHUnNwSS1HUE5WZ0xZbzJPRy05cjNlckxXTkhMYXY?oc=5",
+      "published_at": "2026-12-29T16:47:18+08:00",
+      "summary": "從跨海大橋到5大縣道澎湖工務段48載元旦正式謝幕- 股市爆料同學會 CMoney",
+      "query": "澎湖",
+      "fetched_at": "2026-12-30T14:50:04+08:00",
+      "extra": {
+        "domain": "cmoney.tw"
       },
       "topics": [
         "交通運輸"
@@ -587,7 +623,7 @@
       "published_at": "2026-12-29T16:57:48+08:00",
       "summary": "歲末傳來紅包喜訊 澎湖漁民手釣36公斤大土魠 自由時報",
       "query": "澎湖",
-      "fetched_at": "2026-12-30T10:57:56+08:00",
+      "fetched_at": "2026-12-30T14:50:04+08:00",
       "extra": {
         "domain": "news.ltn.com.tw"
       },
@@ -606,7 +642,7 @@
       "published_at": "2026-12-29T17:12:05+08:00",
       "summary": "馬公北辰市場1/4休市清消 春節初一至初三休市 自由時報",
       "query": "馬公",
-      "fetched_at": "2026-12-30T10:57:57+08:00",
+      "fetched_at": "2026-12-30T14:50:05+08:00",
       "extra": {
         "domain": "news.ltn.com.tw"
       },
@@ -625,7 +661,7 @@
       "published_at": "2026-12-29T17:15:09+08:00",
       "summary": "守護菊島近半世紀 公路局唯一離島工務段熄燈、元旦走入歷史 UDN",
       "query": "澎湖",
-      "fetched_at": "2026-12-30T10:57:56+08:00",
+      "fetched_at": "2026-12-30T14:50:04+08:00",
       "extra": {
         "domain": "udn.com"
       },
@@ -642,7 +678,7 @@
       "published_at": "2026-12-29T17:18:41+08:00",
       "summary": "布袋安檢落實查獲配送澎湖毒包裹 海巡嘉義查緝隊溯源 瓦解以「交貨便」寄送全台販毒鴛鴦檔 台灣華報",
       "query": "澎湖",
-      "fetched_at": "2026-12-30T10:57:56+08:00",
+      "fetched_at": "2026-12-30T14:50:04+08:00",
       "extra": {
         "domain": "kingtop.com.tw"
       },
@@ -662,7 +698,7 @@
       "published_at": "2026-12-29T17:37:44+08:00",
       "summary": "澎湖民眾買晚餐發現機車不見 警方查出相似車輛遭誤騎 蕃新聞",
       "query": "澎湖",
-      "fetched_at": "2026-12-30T10:57:56+08:00",
+      "fetched_at": "2026-12-30T14:50:04+08:00",
       "extra": {
         "domain": "n.yam.com"
       },
@@ -679,7 +715,7 @@
       "published_at": "2026-12-29T17:37:46+08:00",
       "summary": "澎湖民眾搭計程車返家遺失錢包 文澳警調閱監視器循線尋回 蕃新聞",
       "query": "澎湖",
-      "fetched_at": "2026-12-30T10:57:56+08:00",
+      "fetched_at": "2026-12-30T14:50:04+08:00",
       "extra": {
         "domain": "n.yam.com"
       },
@@ -696,7 +732,7 @@
       "published_at": "2026-12-29T17:37:54+08:00",
       "summary": "澎湖種苗場室內培育卵葉鹽草 成功觀察果實形成 蕃新聞",
       "query": "澎湖",
-      "fetched_at": "2026-12-30T10:57:56+08:00",
+      "fetched_at": "2026-12-30T14:50:04+08:00",
       "extra": {
         "domain": "n.yam.com"
       },
@@ -713,7 +749,7 @@
       "published_at": "2026-12-29T17:46:25+08:00",
       "summary": "謝卓燁贊助台北車站廣告 幫助澎湖惠民醫院重建募款 PChome Online 新聞",
       "query": "澎湖",
-      "fetched_at": "2026-12-30T10:57:56+08:00",
+      "fetched_at": "2026-12-30T14:50:04+08:00",
       "extra": {
         "domain": "news.pchome.com.tw"
       },
@@ -730,7 +766,7 @@
       "published_at": "2026-12-29T17:48:26+08:00",
       "summary": "鼎灣社區歲末活動宣導防詐 馬公分局提醒慎防假扣款通知 蕃新聞",
       "query": "馬公",
-      "fetched_at": "2026-12-30T10:57:57+08:00",
+      "fetched_at": "2026-12-30T14:50:05+08:00",
       "extra": {
         "domain": "n.yam.com"
       },
@@ -747,7 +783,7 @@
       "published_at": "2026-12-29T17:48:32+08:00",
       "summary": "澎湖跨年晚會配合道路管制 下行公車12月31日起改以縣府站為終點 蕃新聞",
       "query": "澎湖",
-      "fetched_at": "2026-12-30T10:57:56+08:00",
+      "fetched_at": "2026-12-30T14:50:04+08:00",
       "extra": {
         "domain": "n.yam.com"
       },
@@ -768,7 +804,7 @@
       "published_at": "2026-12-29T17:59:29+08:00",
       "summary": "澎湖機車排氣檢驗站116年1月1日至1月22日暫停服務 蕃新聞",
       "query": "澎湖",
-      "fetched_at": "2026-12-30T10:57:56+08:00",
+      "fetched_at": "2026-12-30T14:50:04+08:00",
       "extra": {
         "domain": "n.yam.com"
       },
@@ -786,7 +822,7 @@
       "published_at": "2026-12-29T18:05:04+08:00",
       "summary": "澎湖跨年晚會12月31日交通管制 下行公車調整終點站 LIFE 生活網",
       "query": "澎湖",
-      "fetched_at": "2026-12-30T10:57:56+08:00",
+      "fetched_at": "2026-12-30T14:50:04+08:00",
       "extra": {
         "domain": "life.tw"
       },
@@ -806,7 +842,7 @@
       "published_at": "2026-12-29T18:28:16+08:00",
       "summary": "本縣啟動直昇機後送 安全執行轉送緊急醫療任務 澎湖e傳媒",
       "query": "澎湖",
-      "fetched_at": "2026-12-30T10:57:56+08:00",
+      "fetched_at": "2026-12-30T14:50:04+08:00",
       "extra": {
         "domain": "phnes.net"
       },
@@ -823,7 +859,7 @@
       "published_at": "2026-12-29T18:28:16+08:00",
       "summary": "2027年1月5日起 放寬全國65歲以上尚未接種流感疫苗之長者接種公費加強型流感疫苗 澎湖e傳媒",
       "query": "澎湖",
-      "fetched_at": "2026-12-30T10:57:56+08:00",
+      "fetched_at": "2026-12-30T14:50:04+08:00",
       "extra": {
         "domain": "phnes.net"
       },
@@ -840,7 +876,7 @@
       "published_at": "2026-12-29T18:33:16+08:00",
       "summary": "配合澎湖跨年晚會 12月31日下行公車調整終點站 澎湖e傳媒",
       "query": "澎湖",
-      "fetched_at": "2026-12-30T10:57:56+08:00",
+      "fetched_at": "2026-12-30T14:50:04+08:00",
       "extra": {
         "domain": "phnes.net"
       },
@@ -877,9 +913,26 @@
       "published_at": "2026-12-29T19:03:24+08:00",
       "summary": "澎湖海草復育技術新進展 水產種苗繁殖場室內苗圃成功培育卵葉鹽草開花結果 創全國首例 澎湖e傳媒",
       "query": "澎湖",
-      "fetched_at": "2026-12-30T10:57:56+08:00",
+      "fetched_at": "2026-12-30T14:50:04+08:00",
       "extra": {
         "domain": "phnes.net"
+      },
+      "topics": [],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "ddb2e210f52b6dbc",
+      "source_type": "news",
+      "source_name": "Yahoo新聞",
+      "title": "國安危機？ 澎湖驚現疑中國製水下潛航器中共宗教統戰升級？ 25大宮廟成新據點國安局將調查｜全球聊天室｜#鏡新聞",
+      "url": "https://news.google.com/rss/articles/CBMiowRBVV95cUxPN3JEb0plcUVLTVNhXzlCX2NDVDJ6a1E1MTg1ME9WbElZODJ3YngtNXFJN0VJRGdWUmdQUmNVWUlMVS1kVng5dGNNTF96SjY0VnJZc3FJdlYtOG42eFp4amxTal9QMTRNYXNvUE5reHJySzdsRHQzNm1vOXNWM3lNWUc1aTllUWkwb2VtYkZTbFpCM2tsMFFPT21JLXlhaFg5S2JQU1MwRElYMjFqZEgzUWdxOHhIZjdOZ21qX2N4TGR4c0o1VzN0SEhRNTg5QXlscE1fNnJIWTV2MXl3S1ZMSVdFSjZraF9TcnE4LWRuTE5YbndrdzRlSHZtS3dJTkZ3ZXFWN3l4WGdOSElLV3N3dURiQ1gzWDQtQjhXOFdCaHkzT2p5d2Vtd2NvU25yc0EyYlF2c2lwUWpUNEc3VlY4c3dDVGF4MDg3QVdfYVNaOUVnRUM5YVJEQk1GT2JlN0U3dlo4UXFrNzB4UlR6dWlXRFZ6NVRhbUl5aTBSWGFnc0lxQi1kTnIyNlotenZqbWh6N1lYOFpXeWJZZi01LWM2OElWdUFEVzZIQXZ0MHhnS1VCcVdGWVNjb0UxTzhrcGVldFlEbzVjVVZYMnNGSXEzU1ZUMm16RHp2ZGRfRlg5bmdwMi1xUDNrTnkyZXZnTzg2ME5SUkhqRmNHMDJHUDBLbERCREF2M0VtT0N5UDFFUU5DWXUxZWNsZG51OEdMb1NSUWlv?oc=5",
+      "published_at": "2026-12-29T21:29:44+08:00",
+      "summary": "國安危機？ 澎湖驚現疑中國製水下潛航器中共宗教統戰升級？ 25大宮廟成新據點國安局將調查｜全球聊天室｜#鏡新聞 Yahoo新聞",
+      "query": "澎湖",
+      "fetched_at": "2026-12-30T14:50:04+08:00",
+      "extra": {
+        "domain": "tw.news.yahoo.com"
       },
       "topics": [],
       "topics_ver": "2026-12-04.v2",
@@ -891,17 +944,17 @@
       "source_name": "釣魚豪簡單",
       "title": "釣魚豪簡單｜澎湖特別企劃 澎湖釣遊 夜釣港內 → 箱網臭肚 民宿住宿介紹・夜釣體驗・箱網垂釣 #推薦 #上熱門 #熱門 #釣り #澎湖 #箱網 #攻略 #詳細介紹",
       "url": "https://www.youtube.com/watch?v=g2SlBM9aogQ",
-      "published_at": "2026-12-29T10:57:34+08:00",
+      "published_at": "2026-12-29T14:49:43+08:00",
       "summary": "",
       "query": "澎湖",
-      "fetched_at": "2026-12-30T10:57:35+08:00",
+      "fetched_at": "2026-12-30T14:49:45+08:00",
       "extra": {
         "video_id": "g2SlBM9aogQ",
-        "views_text": "觀看次數：1,653次",
+        "views_text": "觀看次數：1,721次",
         "published_text": "1 天前",
         "length": "20:00",
         "duration": 1200,
-        "views": 1653
+        "views": 1721
       },
       "topics": [
         "海上活動",
@@ -916,17 +969,17 @@
       "source_name": "台視新聞 TTV NEWS",
       "title": "澎湖13寶媽獨養8孩 志工團體耗7天翻修老屋",
       "url": "https://www.youtube.com/watch?v=vBXcsjosh0E",
-      "published_at": "2026-12-29T10:57:34+08:00",
+      "published_at": "2026-12-29T14:49:43+08:00",
       "summary": "",
       "query": "澎湖",
-      "fetched_at": "2026-12-30T10:57:35+08:00",
+      "fetched_at": "2026-12-30T14:49:45+08:00",
       "extra": {
         "video_id": "vBXcsjosh0E",
-        "views_text": "觀看次數：9,493次",
+        "views_text": "觀看次數：9,646次",
         "published_text": "1 天前",
         "length": "2:04",
         "duration": 124,
-        "views": 9493
+        "views": 9646
       },
       "topics": [],
       "topics_ver": "2026-12-04.v2",
