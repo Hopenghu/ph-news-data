@@ -1,0 +1,366 @@
+{
+  "date": "2026-12-30",
+  "coverage": "live",
+  "generated_at": "2026-12-30T11:15:58+08:00",
+  "counts": {
+    "news": 20
+  },
+  "items": [
+    {
+      "id": "14daeb5bfa1b77e9",
+      "source_type": "news",
+      "source_name": "澎湖e傳媒",
+      "title": "公私協力織起安全網 精進失蹤人口查尋效能",
+      "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxQMVFpUFpXa2pYYjFmNzBwODBuNkRqMWU1LVMtdDM3M1BDd2l1bkpFYmctclEzSV92c3FCd3htYW1lb0RKQ25RR2RSbVlQN2xzNVVUZlVTVTJqWC0yS3pYVVZRVEVIVjFHR01yUEhzTHNzZ1pWQW54cXhpTVBPb250cmZDTjdhak1CMDRiVXpqcERYY1pqM0tHSG9jTHExaTgxQ2sxemY2bUJFWlBJd3ZiTTdrd3l0V0pxODQ2SUtCelZrWURGa1lQekt3c0xkYjVjcTBrTDk2V3VrM09TTFVzR1VyVjdBQWJDd01xR05ZNjlmZTdvaC03YzN0MGZDNzRxWExQWmNVQm54dUVac2pKZl9uREt4d1c2dmJXc0RMaw?oc=5",
+      "published_at": "2026-12-30T00:03:41+08:00",
+      "summary": "公私協力織起安全網 精進失蹤人口查尋效能 澎湖e傳媒",
+      "query": "澎湖",
+      "fetched_at": "2026-12-30T10:57:56+08:00",
+      "extra": {
+        "domain": "phnes.net"
+      },
+      "topics": [],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "53cbf4282011a875",
+      "source_type": "news",
+      "source_name": "澎湖e傳媒",
+      "title": "本縣啟動駐地直昇機後送 安全執行轉送緊急醫療任務",
+      "url": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxPbkI3U2k0ZzFMNUlTSnFLUGgxNlN4Z1VYa0xEbDN4NTNvUURPeUtUc0wyTi1tTkxweTByQmJfUXBDTC1VWkFBTDhYUmpXRXh6bk1mTGhnbHVqeTk5dDZET2lzVjlNYkEyM2NGalVVekNkVnFwTlRLLTFSOFJiSjczNTFmd2pBM016clhodUl1U1Z6SkhuLVRJcGJxLVlKajBpX0dFa2hBRWNEZk12QkNLbWxJNzREU3JxS0RPRTlRc0J4eUNWWTc4aG9Rb0ZmU1g5NmlkYmhObW1vbkh0bTRja3BBRk01QVZldFl3SWlBeE5NeFVoR2IxOWcwN2tXVGJlbGhzM0N0cHhGM3M1S0UtQ0hzZi0xLVZQOXBwSmNKaVM3WE1pOUk1bGJibjNZODB5N0ZmaVhUem9Ldms?oc=5",
+      "published_at": "2026-12-30T00:03:41+08:00",
+      "summary": "本縣啟動駐地直昇機後送 安全執行轉送緊急醫療任務 澎湖e傳媒",
+      "query": "澎湖",
+      "fetched_at": "2026-12-30T10:57:56+08:00",
+      "extra": {
+        "domain": "phnes.net"
+      },
+      "topics": [],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "022626d961f09c80",
+      "source_type": "news",
+      "source_name": "澎湖e傳媒",
+      "title": "環保局機車排氣檢驗116年1月1日至1月22日止暫停服務",
+      "url": "https://news.google.com/rss/articles/CBMitAJBVV95cUxQY2NvVWlIVjF2S2s3aFpzUFA4MDVtZzhPTFIxcG5Qek00UEZiMDFzTnZhZGRTajgza0RLdEFNVUIwNmFGME41ZTBvS2t4MGpPeG9MN3ljaUc0RWVpNms3ZFVXaEtpZkhQSDVyb0ZPTFkwZk54NUZ3N2lwUjlHZDdQbnBmNDE2VmktUl9kVG9FaTNvVlFEX0VWbEM4QWZUZ2lDUHliSlZoZ0Z5S1BDS256anh3NjA3ZTMxMGVCdlVPbzNCZjF1VXh1ekRWNXJ1S0N1ckhjWkR3a2c5WTNUV3k4aU1BbkJaRFhHOHVZLXdfNjZyVWRHMDZ5XzUyeFZSM0I4WjBYaGwzUmtMVGh4NnQ0eHFWcmxlaExOajFGeGU5YWZ3dnc3U29BMTlic3ZTQjlTaDk0Uw?oc=5",
+      "published_at": "2026-12-30T00:03:41+08:00",
+      "summary": "環保局機車排氣檢驗116年1月1日至1月22日止暫停服務 澎湖e傳媒",
+      "query": "澎湖",
+      "fetched_at": "2026-12-30T10:57:56+08:00",
+      "extra": {
+        "domain": "phnes.net"
+      },
+      "topics": [
+        "地方治理"
+      ],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false,
+      "expires_at": "2027-01-22"
+    },
+    {
+      "id": "84e34645841f4236",
+      "source_type": "news",
+      "source_name": "澎湖e傳媒",
+      "title": "望安警攜手望安國中 反毒反詐守護學子交通安全",
+      "url": "https://news.google.com/rss/articles/CBMitwJBVV95cUxPU205WUp0c1ZYMzAxSS0wY2dUOUZHNXBtem1MaEZ0Z3o4amJmV19uczFiNXJGenJqR204bm5tZUFuX0ltc2JHckVBS0l5MUdDM2FvZGx3SnZaTjNtd05nVjlmSlB3MU9SQ2lKZUF1T0ZBV2pXX08tTFVha3hsbjIxcFFHSHQxWDRLcGpGUFNDX1hUVkRmTEFuQ1BzNlNNTmRZdm41N3RLNTRodUtDVGptblBya282MDh6ZUh6clVnajFhZzhuZGN1SnpQRGVxemZudU9rYTRZbEhOX2kzS3NQWHZRb0p2dG1PeVFHcy15WUlZQTZ6ZF9IemNmVk9RZDM2RW5GWGNhUjQwQ0JQclhwMnFqRzB4MEZPc1FuYzRGanExUGJsQUJIODlqRWkydUMtN0xMTWRfUQ?oc=5",
+      "published_at": "2026-12-30T00:03:41+08:00",
+      "summary": "望安警攜手望安國中 反毒反詐守護學子交通安全 澎湖e傳媒",
+      "query": "澎湖",
+      "fetched_at": "2026-12-30T10:57:56+08:00",
+      "extra": {
+        "domain": "phnes.net"
+      },
+      "topics": [],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "d4ef3d52e9ccac0e",
+      "source_type": "news",
+      "source_name": "澎湖e傳媒",
+      "title": "吉貝分隊實施住宅火災災後訪視 宣導加強居家防火安全觀念",
+      "url": "https://news.google.com/rss/articles/CBMiugJBVV95cUxNUHNUbFJwLW9vV3d4RmtteTdQX3FGVGFHUVMxRDA4c18tS0NBazBHeGkzemppazRfbTFSSG9yc1FVQjRwQkd5XzVkak84eTlJZl9qX1BQT1dfNHNTTDF4d3Rpb3RqbGVFS2IxREVhUjFta0xxN29ManloZ0l2SkhhUGw1dXRORTMybDNES2tKRmN6eFBCXzJwSDdRSmRpZXJGQ0kxVUZDLV9KTVZIeUU3T3drdnNrbFJLcUdiSHpkNFdST09pcE1Nd2lIa1h2emZ4SVNNX25jUXBldVZZWGxRbXplbVBsNkhhbU9XcVI1VUgwQ1VCdkVCZE1vMnJ0NjhLS01pVVE4X2NoUlRRelNzT1lsMFhKb3BlbWFteWM5RFYzd1I0Z0RsMjhCa2Y4UTJIOEVyakI2QjUyUQ?oc=5",
+      "published_at": "2026-12-30T00:03:41+08:00",
+      "summary": "吉貝分隊實施住宅火災災後訪視 宣導加強居家防火安全觀念 澎湖e傳媒",
+      "query": "澎湖",
+      "fetched_at": "2026-12-30T10:57:56+08:00",
+      "extra": {
+        "domain": "phnes.net"
+      },
+      "topics": [],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "c46383e0ce42e0ec",
+      "source_type": "news",
+      "source_name": "澎湖e傳媒",
+      "title": "116年度燃氣熱水器遷移或更換補助開始受理",
+      "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxOQlBqYTNCUVBMVXNuaXpMenNOWDcxank2aDVzdktaS0JhQm1QYW9Sa1ZhZDcyZWJzZTVKZlZ3ME5pbEJTWGxmb1RHSjd2VVBRVVdEaFZNUlNhWG5sOWxQNFQxbFRjT1pBMS1xelJQSzZuemlfd2xqY2R4UnFOVHdhUUFUMGVENGVjZXVZLTZSTWdRdEdfZlp0RFhOYnJTMzhYY2JsYmNsMzJqZzZGdU1yS091RkpYa1V5MjhGZWhDZWlGY2pxUzZvcFFKVHdjd09zaFlsb2NDblB1eHgzTnlQT3h2YnpxTmZUeWhEQjhaRWpEci1aYVFJV292SDJkYkNZdWplV2w4VndtRzE2eVdIQnBkd0JkUQ?oc=5",
+      "published_at": "2026-12-30T00:08:41+08:00",
+      "summary": "116年度燃氣熱水器遷移或更換補助開始受理 澎湖e傳媒",
+      "query": "澎湖",
+      "fetched_at": "2026-12-30T10:57:56+08:00",
+      "extra": {
+        "domain": "phnes.net"
+      },
+      "topics": [
+        "政策補助"
+      ],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "585cb51a30046622",
+      "source_type": "news",
+      "source_name": "自由健康網",
+      "title": "搬重物釀坐骨神經痛 澎湖高中生痛到跛行",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9yc3ExX1NRbGhBM1FkUmtXS1NIZjVrLTBwX1FxVVhMZFM5Tk9lbEpyU19zdTlQNmN0ZS1XakJ6S0UxVmRfZ2NsOVdsNmxsbm1NdGtqQy1HbnVuQ0U?oc=5",
+      "published_at": "2026-12-30T05:30:00+08:00",
+      "summary": "搬重物釀坐骨神經痛 澎湖高中生痛到跛行 自由健康網",
+      "query": "澎湖",
+      "fetched_at": "2026-12-30T10:57:56+08:00",
+      "extra": {
+        "domain": "health.ltn.com.tw"
+      },
+      "topics": [],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "da00b47f5a779a88",
+      "source_type": "news",
+      "source_name": "PChome Online 新聞",
+      "title": "跨海修老屋送暖！30多名義工為澎湖7名孩子打造安心的家再助西溪弱勢家庭- 生活新聞",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQY1VrbGtFVlRZZENxeUZiUmRQVVpkbjBaXzlOZXJMR3lQbVlfeURMRHhISjRtNUwtVTRwX2NTQjZxbnVQQm92Rm8wYk9RYjhkcHVmMkpCWjJqdEJId1VWUG5EUTc1ZHdTMEpTTXpYUzV6OUhta0xwVWF5QWhHOE5rNnJPbDVSNzRN?oc=5",
+      "published_at": "2026-12-30T05:45:00+08:00",
+      "summary": "跨海修老屋送暖！30多名義工為澎湖7名孩子打造安心的家再助西溪弱勢家庭- 生活新聞 PChome Online 新聞",
+      "query": "澎湖",
+      "fetched_at": "2026-12-30T10:57:56+08:00",
+      "extra": {
+        "domain": "news.pchome.com.tw"
+      },
+      "topics": [],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "49d734810088b2ba",
+      "source_type": "news",
+      "source_name": "澎湖日報",
+      "title": "公同共有及未辦繼承登記土地申請分單繳納地價稅，仍應負連帶繳稅責任",
+      "url": "https://penghudaily.blogspot.com/2026/12/blog-post_30.html",
+      "published_at": "2026-12-30T07:00:00+08:00",
+      "summary": "【本報訊】民眾高先生詢問公同共有土地已向稅務局申請分單繳納地價稅並按時繳清，會因其他共有人欠稅而遭移送執行嗎？ 澎湖縣政府稅務局表示，民眾常因繼承人間對遺產分配意見不同，導致土地遲未辦理繼承登記，形成公同共有關係。公同共有土地如未設管理人，全體公同共有人均為納稅義務人。即使經核准其應有部分分單繳納，若其中一位共有人未繳清稅款，其他共有人仍可能依法負連帶清償責任而受到追繳。 稅務局說明，為保障已分單繳納共有人權益，辦理欠稅移送行政執行時，會建請行政執行機關優先就未繳納稅款共有人之財產執行；如其名下無財產或執行無效果，仍可能依法對其他負連帶責任之共有人財產執行。 稅務局特別提醒，公同共有土地不論是否已辦理繼承登記，只要仍屬公同共有關係，申請分單繳納地價稅並不代表各自的納稅責任已經切割。民眾如持有未辦繼承登記或公同共有土地，應儘早與其他共有人協調繳納稅款，並妥善處理繼承登記事宜，以免因部分共有人",
+      "query": "rss",
+      "fetched_at": "2026-12-30T10:58:12+08:00",
+      "extra": {
+        "domain": "penghudaily.blogspot.com"
+      },
+      "topics": [
+        "政策補助"
+      ],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "5982d85d3b2f12da",
+      "source_type": "news",
+      "source_name": "澎湖日報",
+      "title": "配合澎湖跨年晚會 12月31日下行公車調整終點站",
+      "url": "https://penghudaily.blogspot.com/2026/12/1231_01920693152.html",
+      "published_at": "2026-12-30T07:01:00+08:00",
+      "summary": "【本報訊】車船處表示，配合2027澎湖跨年晚會活動及縣政府廣場周邊道路交通管制，自115年12月31日（星期四）下午6時30分起，下行公車統一以「縣府站」為終點站。 活動道路管制時間為12月31日下午6時30分至116年1月1日凌晨0時30分止。 請民眾留意公車行駛路線及終點站異動，提前妥善安排行程，造成不便，敬請見諒。 ▲1231下行公車調整終點站。 隱私權保護政策 新聞授權規範 Copyright © 澎湖日報 All rights reserved. Designed by 澎湖日報 & 瑋瑜有限公司",
+      "query": "rss",
+      "fetched_at": "2026-12-30T10:58:12+08:00",
+      "extra": {
+        "domain": "penghudaily.blogspot.com"
+      },
+      "topics": [
+        "交通運輸",
+        "節慶活動"
+      ],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "cd2481d545828f6a",
+      "source_type": "news",
+      "source_name": "TNL The News Lens 關鍵評論網",
+      "title": "馬西大橋該不該蓋？從博弈公投到望將停工，澎湖公共投資必須算清的三本帳",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE4yQ0lzWXhsWVIyMURuUFlWclc2OWtIWGp5RHJBLTR1NURULXRnNUdvNmdpQmNKeTZhZ05VWTZmYkhYODhZZTBJQ05jU05WUkhoNkFxYg?oc=5",
+      "published_at": "2026-12-30T07:58:00+08:00",
+      "summary": "馬西大橋該不該蓋？從博弈公投到望將停工，澎湖公共投資必須算清的三本帳 TNL The News Lens 關鍵評論網",
+      "query": "澎湖",
+      "fetched_at": "2026-12-30T10:57:56+08:00",
+      "extra": {
+        "domain": "thenewslens.com"
+      },
+      "topics": [],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "621bce9154a05690",
+      "source_type": "news",
+      "source_name": "中時新聞網",
+      "title": "澎湖海草復育重大突破！首度人工培育成功開花結果 創全國首例",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE8yQUtldjNvcm43bzFqaGhmYjhIMTZBZFNWb0ZONThtZkwyb3k2T1NSa0VVYmFNVUFra0lOdHl5WXFKQjRVUGZCWGJiMUstakp2aG9NSElPcU5fWFRtV1ZCakFOa0xGOEstUXJ4dnpn?oc=5",
+      "published_at": "2026-12-30T08:37:28+08:00",
+      "summary": "澎湖海草復育重大突破！首度人工培育成功開花結果 創全國首例 中時新聞網",
+      "query": "澎湖",
+      "fetched_at": "2026-12-30T10:57:56+08:00",
+      "extra": {
+        "domain": "chinatimes.com"
+      },
+      "topics": [],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "f7e08cdfdf3cda41",
+      "source_type": "news",
+      "source_name": "蕃新聞",
+      "title": "迎接2027澎湖跨年晚會 馬公分局啟動周邊交管維安",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBKWmRHNTRVVGh3T0pQeUtwZUdDS3Nsb1kxdDFaWHN6Ry1ydVJhX0hxcHozTFJVdVRDSVNxT2EwWllfTnR4VEJoVlhoTGo5SnZYcFE?oc=5",
+      "published_at": "2026-12-30T09:08:39+08:00",
+      "summary": "迎接2027澎湖跨年晚會 馬公分局啟動周邊交管維安 蕃新聞",
+      "query": "澎湖",
+      "fetched_at": "2026-12-30T10:57:56+08:00",
+      "extra": {
+        "domain": "n.yam.com"
+      },
+      "topics": [
+        "節慶活動"
+      ],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "0627a5118fb19ac2",
+      "source_type": "news",
+      "source_name": "澎湖e傳媒",
+      "title": "澎南分隊辦理危險物品場所災害搶救演練",
+      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE94MnB1b2l4Zk82dDNtRllNZmY5SHZ5UFV2dkpRa1d1N0M2VWdfMVhoSHdlY2ttRjY3ZHhRZjExMTNMeHoxdVE?oc=5",
+      "published_at": "2026-12-30T09:14:41+08:00",
+      "summary": "澎南分隊辦理危險物品場所災害搶救演練 澎湖e傳媒",
+      "query": "澎湖",
+      "fetched_at": "2026-12-30T10:57:56+08:00",
+      "extra": {
+        "domain": "phnes.net"
+      },
+      "topics": [],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "a3221e966513fdd8",
+      "source_type": "news",
+      "source_name": "澎湖e傳媒",
+      "title": "《澎湖山遇見台灣山–鄭美珠繪畫展》116年1月8日至1月23日於文馨畫廊展出",
+      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBmc0NMQlY3NnpzV09JSWFNdEhoSkZfNkxUcUFMTGdLZFJ2bWwwdWFmYWxlMFl3eEE0RmNad0hzdmxaRkZfR0E?oc=5",
+      "published_at": "2026-12-30T09:15:19+08:00",
+      "summary": "《澎湖山遇見台灣山–鄭美珠繪畫展》116年1月8日至1月23日於文馨畫廊展出 澎湖e傳媒",
+      "query": "澎湖",
+      "fetched_at": "2026-12-30T10:57:56+08:00",
+      "extra": {
+        "domain": "phnes.net"
+      },
+      "topics": [],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false,
+      "expires_at": "2027-01-23"
+    },
+    {
+      "id": "e5886d3fec36de2f",
+      "source_type": "news",
+      "source_name": "PChome Online 新聞",
+      "title": "2027文化幣元旦上午8點開領！13至22歲可領1,200點 澎湖等80地區加碼至2,400點",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNdG02NGNzX0hmQ1o4R1RmdFdMaTJMbTFEMzJNQXlQdTZZd2p6Ymc0dS0xVy1sMlFJX2JCOGhYT3NQVEVXTFZPbV9kQ2NGVFJCamQ5SGt3UjhJdWwwV2Uzek9HdWNRTjhjTnZvOEpXUzhJUlFnUEtaX2F5WmpkSG5jQkVyZWk2UXNy?oc=5",
+      "published_at": "2026-12-30T09:49:32+08:00",
+      "summary": "2027文化幣元旦上午8點開領！13至22歲可領1,200點 澎湖等80地區加碼至2,400點 PChome Online 新聞",
+      "query": "澎湖",
+      "fetched_at": "2026-12-30T10:57:56+08:00",
+      "extra": {
+        "domain": "news.pchome.com.tw"
+      },
+      "topics": [],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "f5813dbc617668a2",
+      "source_type": "news",
+      "source_name": "LIFE 生活網",
+      "title": "澎湖跨年晚會115年12月31日登場 馬公分局周邊交通管制",
+      "url": "https://news.google.com/rss/articles/CBMizgJBVV95cUxPZm43d2lfd0o3LVF2enNtckVCWlVicXEwWUVMS2laVUlHd1dTUEJ0bWVDb3czQUNBQUFTMmVzc0NOeHFUdFRyZlViWThQN0IyT2pUTXZ4SVVSUXFlckoxZmFydEtFY0s0Mm9oMjVqcnA1MUJzMDNnb1J1b1MyM2VrU1lBbm5ZVm9Ob0psRk96TnM2eE5IWGtPd1YzLTlnakYtcHZldThSeFgtMllWUnFhUGo5VWwzYl9EWXlDQXhyb0k2aHRzRUNsUDMycTdSX0RKX2poaHhIYlh3NUJxZ2Q1eW9acjh0T1dBUURUWjVpb2J5OHFYdnJLOE9ES2h6SmRORlRMTDBwUVRaTmdvMHBUTFRPMzdacDZqOEN6eExRX2RyVmhZcGpuZ1YtVE93RUs4dGI1bTBJT0F3UE5neUREajc1V3RtM0pWMExheGJ3?oc=5",
+      "published_at": "2026-12-30T10:03:17+08:00",
+      "summary": "澎湖跨年晚會115年12月31日登場 馬公分局周邊交通管制 LIFE 生活網",
+      "query": "澎湖",
+      "fetched_at": "2026-12-30T10:57:56+08:00",
+      "extra": {
+        "domain": "life.tw"
+      },
+      "topics": [
+        "交通運輸",
+        "節慶活動"
+      ],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "a2c354ae01b6429f",
+      "source_type": "news",
+      "source_name": "自由時報",
+      "title": "台灣首例 澎湖水產種苗繁殖場成功培育卵葉鹽草",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9VX191SFdHWVExalZFemhxNVR3SlMtTWw4c28wVHE0a1J3YmlnbWtUbmxaR0UxU1hyMWtwMlRxR0FTd19QdzhmM0EwN2FHd2lJQzV2UnlINVktXzkzZGMxQTVYeHbSAWpBVV95cUxOa0FZN0pTQU9QT1gzOWpCZXZ4OXV1ejdhVFN0ZjVvY1pvQ0dwZkZsdk8yUGtFcnNmVWhURmdtZ1hsRm52R1I3c29FVmZNT21WUUREVkNWTnJ2LXBLdTVoZWs4Y01MNHQ4TV9R?oc=5",
+      "published_at": "2026-12-30T10:12:47+08:00",
+      "summary": "台灣首例 澎湖水產種苗繁殖場成功培育卵葉鹽草 自由時報",
+      "query": "澎湖",
+      "fetched_at": "2026-12-30T10:57:56+08:00",
+      "extra": {
+        "domain": "news.ltn.com.tw"
+      },
+      "topics": [],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "75941756ae28200b",
+      "source_type": "news",
+      "source_name": "自由時報",
+      "title": "澎湖男子偷取船上7000元釣竿 遭判刑2個月",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBQVUpvVk42OXRiQmgwNkFMZmJ0MzJUUDVEU3pXendTOHlXeExmNHI4WC1XMGVvNmdjdV9TbmNnMVZUTkhucmJ1WXl0TGRsek9UTkIySUhKUFVmQkhjWVBKTG1FcndmLUpD0gFuQVVfeXFMTTlXQlc4UDExVm95Y0pRTUk4cHRPZEpOV2NwQnhfZGFzdVpzNDRORnZQaTFvQkRYeFRhZXZNSG9xWmdORmpZbzdBRXlOTGtVQ3czdE1LSjBJUFAxNG5sU0VuOUJ6TENYWF9ObV95NVE?oc=5",
+      "published_at": "2026-12-30T10:22:25+08:00",
+      "summary": "澎湖男子偷取船上7000元釣竿 遭判刑2個月 自由時報",
+      "query": "澎湖",
+      "fetched_at": "2026-12-30T10:57:56+08:00",
+      "extra": {
+        "domain": "news.ltn.com.tw"
+      },
+      "topics": [],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "c7f7afbd827bc276",
+      "source_type": "news",
+      "source_name": "CTWANT",
+      "title": "刑事局破黑幫控盤剝皮集團 澎湖退休師、女家管慘虧千萬 | 社會 | CTWANT",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1oTnBsZWFyNHJlcUlYNWIxbWktcE0zbUF4NEoybzJuZ1dhN0RhaEFIMzBZbzN0Zy12NWVqdFNhUDhMelR0eWRJMm80MEVUVHPSAVRBVV95cUxQdmtMcFVMMm1hUjl5RWE3R05NRWJzem0yUkhKM28xQXpsUHVPTXFkWmVkcHNfODhUWldHT3ZKTkVEVXZtSHdxWGswdU1ZRTNTZno1VUo?oc=5",
+      "published_at": "2026-12-30T10:50:14+08:00",
+      "summary": "刑事局破黑幫控盤剝皮集團 澎湖退休師、女家管慘虧千萬 | 社會 | CTWANT CTWANT",
+      "query": "澎湖",
+      "fetched_at": "2026-12-30T10:57:56+08:00",
+      "extra": {
+        "domain": "ctwant.com"
+      },
+      "topics": [],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    }
+  ]
+}
