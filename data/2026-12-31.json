@@ -1,0 +1,192 @@
+{
+  "date": "2026-12-31",
+  "coverage": "live",
+  "generated_at": "2026-12-31T11:18:04+08:00",
+  "counts": {
+    "news": 10
+  },
+  "items": [
+    {
+      "id": "209cc22630bdcca0",
+      "source_type": "news",
+      "source_name": "澎湖e傳媒",
+      "title": "澎湖縣立游泳館年度歲修 116年1月1日起至2月9日暫停對外營業",
+      "url": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxQeW9EOHZHT0NQdktxSlQ3VkRqeVhkR1RGTGtzRGZzUmtQa045akJzYUhDdHRCLWVYd0xTM1ppTzI2X3I2X1otRW5BbjNINzNJSFlnMHo1OVpIRWRRTXpzSVdUTloyRGN0b1RjZGNXU0NoNG5yVVpqa1hiTzQ5TUs4QjhwOHdUWjdWRDdMOG03clNDdHJxNjlyVWkxQXZDT0xYOWZlLWwxMHZqbGtRMzg1VlJPSTRYOGxnMnAxUE1sMnVtamFDVEJmWmQ2TUtSSjRFN0d4cEZrT3c2SWkxSE9pS2JjRUdVS3F0YWhEQm5OR0Y4XzlySFdVeDNEbjlOeWxxVFZyZjJUdHN3Vk9yQkE5eXpReEhTLUluZlpIT1lYWVdSVmphV090eEREbEJrNHpTMkRncmZ2Nmw5X25tQVBZYg?oc=5",
+      "published_at": "2026-12-31T00:05:48+08:00",
+      "summary": "澎湖縣立游泳館年度歲修 116年1月1日起至2月9日暫停對外營業 澎湖e傳媒",
+      "query": "澎湖",
+      "fetched_at": "2026-12-31T10:59:48+08:00",
+      "extra": {
+        "domain": "phnes.net"
+      },
+      "topics": [],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false,
+      "expires_at": "2027-02-09"
+    },
+    {
+      "id": "5160f75c465276dd",
+      "source_type": "news",
+      "source_name": "澎湖e傳媒",
+      "title": "116年春節澎湖航線第二波加班機 1月5日下午6時起開放訂位",
+      "url": "https://news.google.com/rss/articles/CBMivwJBVV95cUxPanI4WVRHV2N4VGJnaURsLUQ3Y3dDTDQ1OXQ4MGhzNXFpSFV4bWxOQThmbVVtSWhQbzh6SGkxRXFKOFNzcGRkbkRiMjhBNWlBMHQzUmQtb1dtSXpTMWRnRkVRd0tXWDNEVGk5dy11eVU5aW1jOThnSUFJX0ctVGhDSVJETi1TVWpBb01tNWNMODRmdU96UERReUxzTkxRUGk0bkpXbUZYRVBZa2J3ZF9vaDNJV3plSnpTNTNJLWY4X2FHcTBLa3J0T252WF9pN3FEWC1mMzNRNGtmVmFIM0hYdnRiVFY1czRMUU9mejhRZzlBcFRkcWF3ekU3Umd4SThxckRNT1hFeVFrU2pNSVNsZzFIU3BwVHlUcGF1MGpGTlpBT0stcEJiRGt4eWVIdGZNSUt5V0ZZVmc4Z3RwWW9n?oc=5",
+      "published_at": "2026-12-31T00:05:48+08:00",
+      "summary": "116年春節澎湖航線第二波加班機 1月5日下午6時起開放訂位 澎湖e傳媒",
+      "query": "澎湖",
+      "fetched_at": "2026-12-31T10:59:48+08:00",
+      "extra": {
+        "domain": "phnes.net"
+      },
+      "topics": [
+        "交通運輸",
+        "節慶活動"
+      ],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "a9b677f786629e77",
+      "source_type": "news",
+      "source_name": "澎湖e傳媒",
+      "title": "本縣啟動駐地直昇機後送 安全執行轉送緊急醫療任務",
+      "url": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxNTTZuNHp0cHcybWJ4STMzM1NiQ25Wb1VPb1phWkEwRUpjQlpOa0JCdVFYc3dwMHk5WFQ1NFM2RllFd3FlUDI5N0duRjFUZXF4Z0xFZXAydGdUei0ySmlvNS1zRlJKTWN3VWdwem1JR1BJT2VRcG8xUmFfTDNZSVlENTJhOHRoRVJveDFLdlV0Vm9VWUN0UDB0QjhfY0pZOGtkaUpDTHV4Q3F2ZUlQN0pfd0RGMkxUVV9qeVhJd0hCLXBOU3pwM1IyeXduZ2J5dEJBNFVNbXRhZWV6NloxM25taTdiYzM3bDhFTVpLd0EtNVFEOGVsZHNFVWxYa3NQYlVESUxmbEdkTnN1WWVTUGhwMlN2RTFJeDBPMXBlZEdDSS11MEJTSjdvX2hSdW1nUTk1ZmRGWmVCZkpGNEE?oc=5",
+      "published_at": "2026-12-31T00:05:48+08:00",
+      "summary": "本縣啟動駐地直昇機後送 安全執行轉送緊急醫療任務 澎湖e傳媒",
+      "query": "澎湖",
+      "fetched_at": "2026-12-31T10:59:48+08:00",
+      "extra": {
+        "domain": "phnes.net"
+      },
+      "topics": [],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "27e546e9c5b40f08",
+      "source_type": "news",
+      "source_name": "中時新聞網",
+      "title": "澎湖 全國首例卵葉鹽草人工繁殖成功",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE95RXZvR0FnancwbkdJN2ZsTUV5SThvVmRJR1Z4UGtNU0QxUUFtSk5yVjgyTWtjZHItVUI4ZkF1UEM4cHVHWm4xQlA0VFpxNVVGOVZqOXl2S1NDRWRMelB3bVZHcVFJT0VnS3Vr?oc=5",
+      "published_at": "2026-12-31T04:10:00+08:00",
+      "summary": "澎湖 全國首例卵葉鹽草人工繁殖成功 中時新聞網",
+      "query": "澎湖",
+      "fetched_at": "2026-12-31T10:59:48+08:00",
+      "extra": {
+        "domain": "chinatimes.com"
+      },
+      "topics": [],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "187569bd9f3f7f5a",
+      "source_type": "news",
+      "source_name": "澎湖日報",
+      "title": "重複繳稅不用驚 自動退稅真貼心",
+      "url": "https://penghudaily.blogspot.com/2026/12/blog-post_31.html",
+      "published_at": "2026-12-31T07:00:00+08:00",
+      "summary": "【本報訊】吳太太怕先生忘記繳納地價稅而申請補單並繳納，没想到先生已經收到稅單並繳納完畢，急忙打電話詢問如何辦理退稅，澎湖縣政府稅務局表示，納稅人如重複繳納稅款，稅務局會主動辦理退稅。 稅務局說明，繳納的稅款經電腦銷帳後，發現重複繳納會主動辦理退稅，免由納稅人提出申請，但如查有欠稅，於退稅前會先抵繳積欠的稅捐。為便捷退稅，納稅人對溢繳稅款也可以申請直撥退稅，稅處會將退稅款項撥入所提供的金融機構或郵局帳戶中，除可節省納稅人領取支票後須到銀行兌領的手續，也可避免支票逾一年未兌領而無法兌現之情事。 稅務局再度提醒納稅人，除有免稅房屋外，房屋有幾棟就有幾張房屋稅單，地價稅是採縣市總歸戶制，土地所有權人在同一縣市不論有幾筆土地，僅有1張稅單，申請補單前請記得再確認避免重複繳納。 隱私權保護政策 新聞授權規範 Copyright © 澎湖日報 All rights reserved. Designed ",
+      "query": "rss",
+      "fetched_at": "2026-12-31T11:00:10+08:00",
+      "extra": {
+        "domain": "penghudaily.blogspot.com"
+      },
+      "topics": [],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "ce9946a54a0674b9",
+      "source_type": "news",
+      "source_name": "澎湖日報",
+      "title": "縣立游泳館年度歲修 暫停對外營業",
+      "url": "https://penghudaily.blogspot.com/2026/12/blog-post_530.html",
+      "published_at": "2026-12-31T07:01:00+08:00",
+      "summary": "【本報訊】縣立游泳館(大城北)，為辦理年度歲修預定自116年1月1日至116年2月9日止，休館暫停對外營業。休館期間將進行全面環境清潔消毒、淋浴間設備維修、機械設備維護保養及水質處理等作業，期能提供民眾更優質的游泳環境，休館期間造成泳客不便，悉請見諒。 隱私權保護政策 新聞授權規範 Copyright © 澎湖日報 All rights reserved. Designed by 澎湖日報 & 瑋瑜有限公司",
+      "query": "rss",
+      "fetched_at": "2026-12-31T11:00:10+08:00",
+      "extra": {
+        "domain": "penghudaily.blogspot.com"
+      },
+      "topics": [],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false,
+      "expires_at": "2027-02-09"
+    },
+    {
+      "id": "e26193452a8c0288",
+      "source_type": "news",
+      "source_name": "澎湖日報",
+      "title": "配合116年元旦升旗典禮暨慢跑活動 1月1日公車改道行駛",
+      "url": "https://penghudaily.blogspot.com/2026/12/116-11.html",
+      "published_at": "2026-12-31T07:02:00+08:00",
+      "summary": "【本報訊】車船處表示，配合116年1月1日（星期五）縣府廣場舉辦元旦升旗典禮暨慢跑活動及周邊道路交通管制，當日下行公車行駛方式調整如下： 上午9時前：下行公車統一以「縣府站」為終點站。 上午9時起：下行公車恢復停靠馬公總站，惟仍不停靠(中正路站、澎湖醫院站及馬公商港站)。 請民眾留意公車行駛路線及停靠站位異動，提前妥善安排行程，造成不便，敬請見諒。 ▲0101元旦升旗暨慢跑活動下行公車調整。 隱私權保護政策 新聞授權規範 Copyright © 澎湖日報 All rights reserved. Designed by 澎湖日報 & 瑋瑜有限公司",
+      "query": "rss",
+      "fetched_at": "2026-12-31T11:00:10+08:00",
+      "extra": {
+        "domain": "penghudaily.blogspot.com"
+      },
+      "topics": [
+        "交通運輸"
+      ],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "d43f7b10a8843d5b",
+      "source_type": "news",
+      "source_name": "澎湖日報",
+      "title": "迎接2027澎湖跨年晚會 馬公分局啟動周邊交管維安",
+      "url": "https://penghudaily.blogspot.com/2026/12/2027_0190026670.html",
+      "published_at": "2026-12-31T07:03:00+08:00",
+      "summary": "【本報訊】115年12月31日（星期四）19時起，澎湖縣政府將於府前廣場舉辦「菊島羊起風帆・跨海迎向2027」澎湖跨年晚會。為維護鄉親人身安全及活動順暢進行，澎湖縣政府警察局馬公分局將於會場周邊實施交通管制與疏導作為，請用路人多加配合。相關交通管制事項如下： 一、活動時間：115年12月31日19時起至116年1月1日0時30分止。 二、交通管制時段及範圍（詳如附圖）： (一)管制時段：自115年12月31日19時起至116年1月1日1時止（視現場人潮與車流狀況彈性調整）。 (二)管制範圍：治平路（警察局前路口以東、忠孝路口／澎湖開拓館以西）及中正路（樹德路口／澎湖縣議會以北）路段。 馬公分局長林彥濬表示，活動期間上述管制範圍將劃設為「行人徒步區」，全面禁止汽、機車通行（含機慢車）。請駕駛朋友提早改道繞行，行經周邊路口時請減速慢行，並遵循現場執勤員警之指揮手勢行進，共同維護交通秩序，讓跨年",
+      "query": "rss",
+      "fetched_at": "2026-12-31T11:00:10+08:00",
+      "extra": {
+        "domain": "penghudaily.blogspot.com"
+      },
+      "topics": [
+        "節慶活動"
+      ],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "a89f5e126a90213f",
+      "source_type": "news",
+      "source_name": "TVBS新聞",
+      "title": "春節離島機票再加開！澎湖、金門共1.3萬座位 1/5開放訂位",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE04Q1AzRzV2OUlPZDZ1MXpzTXBmUzRaRzlKdmpPdldXTzlGQ0xNZGdhUEFvZHRUbnpma2FPbjRyeG9PM29aWTFKeTUzd1dvZw?oc=5",
+      "published_at": "2026-12-31T08:35:00+08:00",
+      "summary": "春節離島機票再加開！澎湖、金門共1.3萬座位 1/5開放訂位 TVBS新聞",
+      "query": "澎湖",
+      "fetched_at": "2026-12-31T10:59:48+08:00",
+      "extra": {
+        "domain": "news.tvbs.com.tw"
+      },
+      "topics": [
+        "交通運輸",
+        "節慶活動"
+      ],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "d5400ac3aeb32328",
+      "source_type": "news",
+      "source_name": "LIFE 生活網",
+      "title": "澎湖興仁圓環科技執法延後 116年3月1日正式啟用",
+      "url": "https://news.google.com/rss/articles/CBMiswJBVV95cUxNMmc0Ulh3Umc5RVZIMENZZTktY1JIaEF0Q3BHR3JKM0U4NTFuSnFkdTVNanQwajJrQ3dEanNwTFdqd3ZFRDZlczdmaHVMTGZhWThUWG9wTEdNdG94cy10T3czT1l4YlZlRnhMRGd0bWpERFZpb09jdDkxZFJJWTNOU0ZMU1RRYWVLWWxNT3Q3SDVVMFlObWY3WlNLQWVZNTdrckwxVVV1RUg3SU5DRUNReUhxYTBNRjlNTnJrWTlOVmtzRVFfSmoyYUZOelRoX2JPN2FNd2U1SXRjSEVEMUM4YVpXLWlELU4tUGY1ZlFlcmJJdTNBcGY3M0RNdG9WS29uLVVCSi1jMEQzdmo1c2pkRW0xZ01hejBTQVZIS0wtLWJ5RUszazNoTm8xUERPemhkNmpZ?oc=5",
+      "published_at": "2026-12-31T10:23:41+08:00",
+      "summary": "澎湖興仁圓環科技執法延後 116年3月1日正式啟用 LIFE 生活網",
+      "query": "澎湖",
+      "fetched_at": "2026-12-31T10:59:48+08:00",
+      "extra": {
+        "domain": "life.tw"
+      },
+      "topics": [],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    }
+  ]
+}
