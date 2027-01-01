@@ -1,9 +1,9 @@
 {
   "date": "2027-01-01",
   "coverage": "live",
-  "generated_at": "2027-01-01T11:22:54+08:00",
+  "generated_at": "2027-01-01T15:29:34+08:00",
   "counts": {
-    "news": 12,
+    "news": 19,
     "social": 1
   },
   "items": [
@@ -16,7 +16,7 @@
       "published_at": "2027-01-01T00:18:00+08:00",
       "summary": "澎湖區漁會拜會陳振中 攜手推動漁業發展、改善漁民作業環境 Yahoo新聞",
       "query": "澎湖",
-      "fetched_at": "2027-01-01T11:08:48+08:00",
+      "fetched_at": "2027-01-01T15:15:38+08:00",
       "extra": {
         "domain": "tw.news.yahoo.com"
       },
@@ -35,7 +35,7 @@
       "published_at": "2027-01-01T01:00:05+08:00",
       "summary": "澎湖跨年晚會卡司「純本土」 市集人潮比廣場人多 自由時報",
       "query": "澎湖",
-      "fetched_at": "2027-01-01T11:08:48+08:00",
+      "fetched_at": "2027-01-01T15:15:38+08:00",
       "extra": {
         "domain": "news.ltn.com.tw"
       },
@@ -55,7 +55,7 @@
       "published_at": "2027-01-01T04:10:00+08:00",
       "summary": "澎湖開先例 藉故事卡認識浪浪 提升認養率 中時新聞網",
       "query": "澎湖",
-      "fetched_at": "2027-01-01T11:08:48+08:00",
+      "fetched_at": "2027-01-01T15:15:38+08:00",
       "extra": {
         "domain": "chinatimes.com"
       },
@@ -72,7 +72,7 @@
       "published_at": "2027-01-01T07:00:00+08:00",
       "summary": "【本報訊】一、車船處交通船116年1月份航班表，業已公布於該處網站，歡迎民眾自行下載。 二、如有異動將隨時公告於候船室及車船處網站最新消息 (https://www.phpto.gov.tw)。 隱私權保護政策 新聞授權規範 Copyright © 澎湖日報 All rights reserved. Designed by 澎湖日報 & 瑋瑜有限公司",
       "query": "rss",
-      "fetched_at": "2027-01-01T11:09:04+08:00",
+      "fetched_at": "2027-01-01T15:15:54+08:00",
       "extra": {
         "domain": "penghudaily.blogspot.com"
       },
@@ -110,7 +110,7 @@
       "published_at": "2027-01-01T07:02:00+08:00",
       "summary": "【本報訊】澎湖縣116年有線電視各項收視費用，日前經澎湖縣政府有線廣播電視費率審議委員會核定澎湖有線電視股份有限公司116年度基本頻道收視費用上限為新臺幣570元，澎湖縣政府行政處呼籲民眾善用多元繳費方式，保障收視權益。 行政處說明，依照有線廣播電視法第44條第2項規定，澎湖縣政府邀集消費者保護團體、法律學者、會計學者、傳播、財經及工程技術等領域專家學者組成費率審議委員會。本次費率審議係依據業者所申報之116年收視費用、系統業者經營環境、網路建設、收視服務品質、服務內容、頻道規畫及財務之合理性，並綜合審酌整體經濟環境、人口密度、城鄉差異情形及客戶服務品質等因素，以及檢視各系統經營者對所屬經營區之承諾事項達成情形、訂戶權益落實、有線電視滿意度調查與年度申訴案件等項進行綜合討論，核定澎湖有線116年收視費用，並自116年1月1日至12月31日實施。 行政處表示，116年度澎湖縣每戶每月基本頻道",
       "query": "rss",
-      "fetched_at": "2027-01-01T11:09:04+08:00",
+      "fetched_at": "2027-01-01T15:15:54+08:00",
       "extra": {
         "domain": "penghudaily.blogspot.com"
       },
@@ -128,11 +128,30 @@
       "published_at": "2027-01-01T07:03:00+08:00",
       "summary": "【本報訊】115年12月31日後送1名20多歲男性，疑似其他急性胰臟炎，經三軍總醫院澎湖分院團隊妥適處置後，透過衛生福利部空轉後送遠距醫療會診平台，啟動後送機制，轉診至高雄長庚紀念醫院接受進一步治療。 澎湖縣衛生局局長陳淑娟強調，澎湖離島醫療資源相對不足，民眾若發生重症或重大緊急傷病狀況，空中轉診能有效爭取黃金救援時間。衛生局將持續優化緊急醫療資源與運輸機制，確保民眾在第一時間獲得完善醫療照護。 隱私權保護政策 新聞授權規範 Copyright © 澎湖日報 All rights reserved. Designed by 澎湖日報 & 瑋瑜有限公司",
       "query": "rss",
-      "fetched_at": "2027-01-01T11:09:04+08:00",
+      "fetched_at": "2027-01-01T15:15:54+08:00",
       "extra": {
         "domain": "penghudaily.blogspot.com"
       },
       "topics": [],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "aefe34033080f35c",
+      "source_type": "news",
+      "source_name": "澎湖日報",
+      "title": "116年1月1日元旦-文化局所屬館設閉館一天",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9tcXBybmhVcDFST1RwMXNYSjZVa19rZDhLTEdvX0txbVZhNDNNRUFmUHF2VUZDd1VjRWRETDdJVWFKbXFRbF83V0t6WHltT0UtdC1iODI2Nmhnd2dxSUV2TQ?oc=5",
+      "published_at": "2027-01-01T07:03:41+08:00",
+      "summary": "116年1月1日元旦-文化局所屬館設閉館一天 澎湖日報",
+      "query": "澎湖",
+      "fetched_at": "2027-01-01T15:15:38+08:00",
+      "extra": {
+        "domain": "penghudaily.blogspot.com"
+      },
+      "topics": [
+        "地方治理"
+      ],
       "topics_ver": "2026-12-04.v2",
       "evergreen": false
     },
@@ -145,7 +164,7 @@
       "published_at": "2027-01-01T07:04:00+08:00",
       "summary": "【本報訊】近年詐騙事件頻傳且手法層出不窮，詐騙集團常利用民眾對政府機關的信任，致其誤信真實性而落入圈套，例如假冒戶政事務所人員來電，表示「有人持您的身分證或委託書來戶政事務所申辦戶政業務(如請領戶籍謄本、辦理戶籍遷徙等案件)，需要您提供相關個人資料核對…」等類似案例，縣府民政處強調，戶政機關不會透過電話語音或簡訊等方式向民眾詢問要求提供個人資料，請鄉親提高警覺，切勿透露個資給不明人士，慎防受騙。 縣府民政處進一步提醒，若鄉親接到不明可疑電話或簡訊，務必遵循「冷靜、查證、報警」的防詐三步驟，切勿依指示操作或回撥詐騙集團提供之電話，尤其不可提供個資、金融帳號及密碼，應撥打165反詐騙專線詢問，並可向本縣戶政機關求證(馬公戶政06-9272370/湖西戶政06-9921054/白沙白政06-9931077/西嶼戶政06-9981331/望安戶政06-9991077/七美戶政06-9971263)",
       "query": "rss",
-      "fetched_at": "2027-01-01T11:09:04+08:00",
+      "fetched_at": "2027-01-01T15:15:54+08:00",
       "extra": {
         "domain": "penghudaily.blogspot.com"
       },
@@ -162,7 +181,7 @@
       "published_at": "2027-01-01T08:03:35+08:00",
       "summary": "澎湖消防工作服116年元旦起換新 全面改穿鐵灰色制服 LIFE 生活網",
       "query": "澎湖",
-      "fetched_at": "2027-01-01T11:08:48+08:00",
+      "fetched_at": "2027-01-01T15:15:38+08:00",
       "extra": {
         "domain": "life.tw"
       },
@@ -201,13 +220,50 @@
       "published_at": "2027-01-01T09:15:07+08:00",
       "summary": "更帥了 澎湖消防局元旦全面換新衫 自由時報",
       "query": "澎湖",
-      "fetched_at": "2027-01-01T11:08:48+08:00",
+      "fetched_at": "2027-01-01T15:15:38+08:00",
       "extra": {
         "domain": "news.ltn.com.tw"
       },
       "topics": [
         "地方治理"
       ],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "6522e0ddb6c353d7",
+      "source_type": "news",
+      "source_name": "Yahoo新聞",
+      "title": "新年新氣象 澎湖府會新雙龍頭出席元旦升旗路跑",
+      "url": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxPalI3dXBqcHgwazVqa2JtMVItamRUbkFBdmNIVnd0akdyZGFNRGs0Q1JMV2M1OHBJSjk2cVZHTVA4QlpBVVVLdm9iTkgyRndOU1FqdGJLakxhd184S0dyUlBYM1FmVTNLYmJzdlF3Sl9aQmFqOEtnT2MxREdHSTU1YUh6WjJSSDZ2S3BSOUY2SW5ZSDctXzhVeVhiZmlkVndFQ0dkcnJhNUF2ZWRUS2JZbVBJYzBLMXlSUzllbDAwTEJsTHVrWWxiaFBJOHE1Q0NaUGFiS1o0dHRHQlc5elVkc0N4VDB4SUJmVTA3Y2syMGtNWU83NDVXT0dDN1dtZmdzQUk0UEhmNXUzU2dhRDI3YWpmSmM4ekhEcGFHQTJjMkVJbDlHeVFPQWdlQnp0dk1fN1pyZU9XZWl5TENMQndWcDlTNk5sNjRMeEwxbDRONGs?oc=5",
+      "published_at": "2027-01-01T09:30:00+08:00",
+      "summary": "新年新氣象 澎湖府會新雙龍頭出席元旦升旗路跑 Yahoo新聞",
+      "query": "澎湖",
+      "fetched_at": "2027-01-01T15:15:38+08:00",
+      "extra": {
+        "domain": "tw.news.yahoo.com"
+      },
+      "topics": [
+        "節慶活動",
+        "氣候季節"
+      ],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "8488471093a1fa6a",
+      "source_type": "news",
+      "source_name": "蕃新聞",
+      "title": "澎湖縣元旦升旗、慢跑 千人齊聚迎新年",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1QSmplZTM0TzcxMGZvT05BdkNaLWlpdENTUkY0bVM0dlVqVEdDanE0RDFHdVBPUkJCVV9uby1kWDl3TnVzb3drdVVObG9YOHB6WUE?oc=5",
+      "published_at": "2027-01-01T10:44:00+08:00",
+      "summary": "澎湖縣元旦升旗、慢跑 千人齊聚迎新年 蕃新聞",
+      "query": "澎湖",
+      "fetched_at": "2027-01-01T15:15:38+08:00",
+      "extra": {
+        "domain": "n.yam.com"
+      },
+      "topics": [],
       "topics_ver": "2026-12-04.v2",
       "evergreen": false
     },
@@ -223,6 +279,81 @@
       "fetched_at": "2027-01-01T11:08:48+08:00",
       "extra": {
         "domain": "enn.tw"
+      },
+      "topics": [],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "d3ca6d333c9011b5",
+      "source_type": "news",
+      "source_name": "蕃新聞",
+      "title": "金馬澎居民元旦起互訪免費搭公車！到澎湖刷縣民卡，馬祖小三通補助年上限3,900元",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5Ua3h2aFpIb1dxenozd0V0TGdjY3lveXNGVmlEVTBhU1RjZlVQTERsbUgzZUhzc2lsOXBnV3I5bm01Z1JXYkxWN2UwYUMwWUJyMFE?oc=5",
+      "published_at": "2027-01-01T11:14:17+08:00",
+      "summary": "金馬澎居民元旦起互訪免費搭公車！到澎湖刷縣民卡，馬祖小三通補助年上限3,900元 蕃新聞",
+      "query": "澎湖",
+      "fetched_at": "2027-01-01T15:15:38+08:00",
+      "extra": {
+        "domain": "n.yam.com"
+      },
+      "topics": [
+        "交通運輸",
+        "政策補助"
+      ],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "3cf0854a883d432e",
+      "source_type": "news",
+      "source_name": "蕃新聞",
+      "title": "「菊島羊起風帆，跨海迎向2027」陳振中與黃健忠陪鄉親跨年倒數 一起迎接2027年",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5FT0dsRWhmUWE4Y3NucEwwbndxYVpWZFZtR0NXN1I5Zmc2OWhwQjVBWVg1RkJtM1VhTTl5ZzFZY2hjdmtVZm5YZkhLNzcxWk9QTGc?oc=5",
+      "published_at": "2027-01-01T13:42:12+08:00",
+      "summary": "「菊島羊起風帆，跨海迎向2027」陳振中與黃健忠陪鄉親跨年倒數 一起迎接2027年 蕃新聞",
+      "query": "澎湖",
+      "fetched_at": "2027-01-01T15:15:38+08:00",
+      "extra": {
+        "domain": "n.yam.com"
+      },
+      "topics": [
+        "節慶活動"
+      ],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "2b0d9f4de765b110",
+      "source_type": "news",
+      "source_name": "蕃新聞",
+      "title": "澎湖消防116年1月1日起換穿鐵灰色工作服 告別沿用近30年的紅制服",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBjc1V3THJJOVZVTC1pYU5oekJLcTB0U1c4VUFqZjNWaHJGZW5oVjZhU2hOWkJfWTVKSGo4cFZacFNvVkNPZkxzZmxNZEk2VV9ZTGc?oc=5",
+      "published_at": "2027-01-01T14:47:21+08:00",
+      "summary": "澎湖消防116年1月1日起換穿鐵灰色工作服 告別沿用近30年的紅制服 蕃新聞",
+      "query": "澎湖",
+      "fetched_at": "2027-01-01T15:15:38+08:00",
+      "extra": {
+        "domain": "n.yam.com"
+      },
+      "topics": [
+        "地方治理"
+      ],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "e9f9430477668f34",
+      "source_type": "news",
+      "source_name": "蕃新聞",
+      "title": "澎湖龍門閉鎖陣地外圍木棧道工程預計116年4月底完工 參觀動線暫時調整敬請旅客注意安全",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0zeVplUUdBdEctVVdJaGtjbXlrandJOWk5RG1RYzFXRHZaWDcwanB1SFkydXNOR202TGFQdG95NlNHZjRENEZGcHE4Q3VQbjExTlE?oc=5",
+      "published_at": "2027-01-01T14:58:26+08:00",
+      "summary": "澎湖龍門閉鎖陣地外圍木棧道工程預計116年4月底完工 參觀動線暫時調整敬請旅客注意安全 蕃新聞",
+      "query": "澎湖",
+      "fetched_at": "2027-01-01T15:15:38+08:00",
+      "extra": {
+        "domain": "n.yam.com"
       },
       "topics": [],
       "topics_ver": "2026-12-04.v2",
