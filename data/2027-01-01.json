@@ -1,0 +1,252 @@
+{
+  "date": "2027-01-01",
+  "coverage": "live",
+  "generated_at": "2027-01-01T11:22:54+08:00",
+  "counts": {
+    "news": 12,
+    "social": 1
+  },
+  "items": [
+    {
+      "id": "c3463b68ee5ef7e2",
+      "source_type": "news",
+      "source_name": "Yahoo新聞",
+      "title": "澎湖區漁會拜會陳振中 攜手推動漁業發展、改善漁民作業環境",
+      "url": "https://news.google.com/rss/articles/CBMijgNBVV95cUxNUUNDSEdkcWc2SmkweFFnZTY0X21NdTVxTFBNbmU3azJlOWJ4eUxaYjNub3duUkc2VkhUaWZGaXVMUzRwRjJJUS1JUVl5ZWVxb255U1c3NF93WEFlem0tdG1JcXpHalNqU283RktYcGhaUDZLblNTZXF2NDdJZER4azdyVzYydU1sT2t3ak1nNldrVW81VUZrVHBzM0M0UmJBb0Z0RFFOSzMweXlUN2RNWENTdWU5YmZaaVVUZV9iQUV2RkVobHk3bC1WSFYwQnN0RHpORE5RVkF0LWVOV0k4dFJVam5YX1ZHZ0d4S3ZwQVl1ZTRZSlFobE1IWUZrVE4wRDdLV0FUM05JcFVhZklyMzN5Z29pczJRUlBidGN0RGNiNzVFd1ZnejhGZFU3eDIwSExGdFdDZWRyN0FWTU9PWEZDd3o4MnVmTTF6dEZsUmxSRTU3X0ZDeFJ5aVFOaEhwVURzVVRWN3BjVHNnemg1UzhYSnVDMzV3OWtTcEd3M2x4Q0x4Y3FJQ0ZQQzRvdw?oc=5",
+      "published_at": "2027-01-01T00:18:00+08:00",
+      "summary": "澎湖區漁會拜會陳振中 攜手推動漁業發展、改善漁民作業環境 Yahoo新聞",
+      "query": "澎湖",
+      "fetched_at": "2027-01-01T11:08:48+08:00",
+      "extra": {
+        "domain": "tw.news.yahoo.com"
+      },
+      "topics": [
+        "海上活動"
+      ],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "5f26bd27d028457a",
+      "source_type": "news",
+      "source_name": "自由時報",
+      "title": "澎湖跨年晚會卡司「純本土」 市集人潮比廣場人多",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBzSVNlV1cwdkNtOFpCb1QzbTNhUjBuaGpjSnBuWGlhWTBleTlKTkgzVmJMZmdnN2dseUUtR0N3emVXSWVQWFpZWFYxempYRmNja3d5QVBKUEdfbDY1YjhNM3o4Yk3SAWpBVV95cUxPQms5Wk5qWnBVREw2S1AteXk3THZHc09BZm1hWkp4akhGUEg5QU84VlgxeGpGR2hTaUxLZFc1dkNfblpreVltUmdPelpPdVVHTl9RVHJneHVpREJROWJJZU80R2NXelBjY3BR?oc=5",
+      "published_at": "2027-01-01T01:00:05+08:00",
+      "summary": "澎湖跨年晚會卡司「純本土」 市集人潮比廣場人多 自由時報",
+      "query": "澎湖",
+      "fetched_at": "2027-01-01T11:08:48+08:00",
+      "extra": {
+        "domain": "news.ltn.com.tw"
+      },
+      "topics": [
+        "節慶活動",
+        "景點地景"
+      ],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "bdebe73bef43407a",
+      "source_type": "news",
+      "source_name": "中時新聞網",
+      "title": "澎湖開先例 藉故事卡認識浪浪 提升認養率",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5SNlA1c09jcDd6dHMxVmpWalhmRVRKTEJIclUtalhQdUVvckdmOEY0YjhhZTdKUjgySFoySDNzYjE4T2hNTUhvZno1YXNvdjMwQ2NiTzRIVHVCZ1pVWEdmM2lpU1VLSzFTRlMw?oc=5",
+      "published_at": "2027-01-01T04:10:00+08:00",
+      "summary": "澎湖開先例 藉故事卡認識浪浪 提升認養率 中時新聞網",
+      "query": "澎湖",
+      "fetched_at": "2027-01-01T11:08:48+08:00",
+      "extra": {
+        "domain": "chinatimes.com"
+      },
+      "topics": [],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "4b2be10d597e4d7e",
+      "source_type": "news",
+      "source_name": "澎湖日報",
+      "title": "車船處交通船116年1份航班表",
+      "url": "https://penghudaily.blogspot.com/2027/01/1161.html",
+      "published_at": "2027-01-01T07:00:00+08:00",
+      "summary": "【本報訊】一、車船處交通船116年1月份航班表，業已公布於該處網站，歡迎民眾自行下載。 二、如有異動將隨時公告於候船室及車船處網站最新消息 (https://www.phpto.gov.tw)。 隱私權保護政策 新聞授權規範 Copyright © 澎湖日報 All rights reserved. Designed by 澎湖日報 & 瑋瑜有限公司",
+      "query": "rss",
+      "fetched_at": "2027-01-01T11:09:04+08:00",
+      "extra": {
+        "domain": "penghudaily.blogspot.com"
+      },
+      "topics": [
+        "交通運輸"
+      ],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "354761399c10b140",
+      "source_type": "news",
+      "source_name": "澎湖日報",
+      "title": "116年1月1日元旦-文化局所屬館設閉館一天",
+      "url": "https://penghudaily.blogspot.com/2027/01/11611.html",
+      "published_at": "2027-01-01T07:01:00+08:00",
+      "summary": "【本報訊】文化局閉館公告，2027年1月1日 (五) 為國定假日 (元旦) ，文化局所屬各館舍閉館一日。 閉館館舍：澎湖縣圖書館、澎南圖書分館、澎湖開拓館、澎湖海洋資源館、澎湖化石館、洪根深美術館、二呆藝館、中興畫廊、文馨畫廊、演藝廳、馬公金龜頭礮臺、西嶼彈藥本庫、第一賓館、篤行十村資訊站。 文化局表示，敬請留意開館時間，造成不便，敬請見諒。值此新年之際，敬祝大家元旦愉快、新年平安順心。 ▲元旦休館海報。 隱私權保護政策 新聞授權規範 Copyright © 澎湖日報 All rights reserved. Designed by 澎湖日報 & 瑋瑜有限公司",
+      "query": "rss",
+      "fetched_at": "2027-01-01T11:09:04+08:00",
+      "extra": {
+        "domain": "penghudaily.blogspot.com"
+      },
+      "topics": [
+        "地方治理"
+      ],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "cc180902201af6a5",
+      "source_type": "news",
+      "source_name": "澎湖日報",
+      "title": "澎湖有線電視116年費率出爐 每戶月費上限570元",
+      "url": "https://penghudaily.blogspot.com/2027/01/116-570.html",
+      "published_at": "2027-01-01T07:02:00+08:00",
+      "summary": "【本報訊】澎湖縣116年有線電視各項收視費用，日前經澎湖縣政府有線廣播電視費率審議委員會核定澎湖有線電視股份有限公司116年度基本頻道收視費用上限為新臺幣570元，澎湖縣政府行政處呼籲民眾善用多元繳費方式，保障收視權益。 行政處說明，依照有線廣播電視法第44條第2項規定，澎湖縣政府邀集消費者保護團體、法律學者、會計學者、傳播、財經及工程技術等領域專家學者組成費率審議委員會。本次費率審議係依據業者所申報之116年收視費用、系統業者經營環境、網路建設、收視服務品質、服務內容、頻道規畫及財務之合理性，並綜合審酌整體經濟環境、人口密度、城鄉差異情形及客戶服務品質等因素，以及檢視各系統經營者對所屬經營區之承諾事項達成情形、訂戶權益落實、有線電視滿意度調查與年度申訴案件等項進行綜合討論，核定澎湖有線116年收視費用，並自116年1月1日至12月31日實施。 行政處表示，116年度澎湖縣每戶每月基本頻道",
+      "query": "rss",
+      "fetched_at": "2027-01-01T11:09:04+08:00",
+      "extra": {
+        "domain": "penghudaily.blogspot.com"
+      },
+      "topics": [],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false,
+      "expires_at": "2027-12-31"
+    },
+    {
+      "id": "84842251c33e4662",
+      "source_type": "news",
+      "source_name": "澎湖日報",
+      "title": "20多歲男子疑急性胰臟炎 後送高雄長庚",
+      "url": "https://penghudaily.blogspot.com/2027/01/20.html",
+      "published_at": "2027-01-01T07:03:00+08:00",
+      "summary": "【本報訊】115年12月31日後送1名20多歲男性，疑似其他急性胰臟炎，經三軍總醫院澎湖分院團隊妥適處置後，透過衛生福利部空轉後送遠距醫療會診平台，啟動後送機制，轉診至高雄長庚紀念醫院接受進一步治療。 澎湖縣衛生局局長陳淑娟強調，澎湖離島醫療資源相對不足，民眾若發生重症或重大緊急傷病狀況，空中轉診能有效爭取黃金救援時間。衛生局將持續優化緊急醫療資源與運輸機制，確保民眾在第一時間獲得完善醫療照護。 隱私權保護政策 新聞授權規範 Copyright © 澎湖日報 All rights reserved. Designed by 澎湖日報 & 瑋瑜有限公司",
+      "query": "rss",
+      "fetched_at": "2027-01-01T11:09:04+08:00",
+      "extra": {
+        "domain": "penghudaily.blogspot.com"
+      },
+      "topics": [],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "9243c1de807bd47a",
+      "source_type": "news",
+      "source_name": "澎湖日報",
+      "title": "戶政機關不會透過電話語音或簡訊向民眾詢問個資 請慎防受騙",
+      "url": "https://penghudaily.blogspot.com/2027/01/blog-post_01.html",
+      "published_at": "2027-01-01T07:04:00+08:00",
+      "summary": "【本報訊】近年詐騙事件頻傳且手法層出不窮，詐騙集團常利用民眾對政府機關的信任，致其誤信真實性而落入圈套，例如假冒戶政事務所人員來電，表示「有人持您的身分證或委託書來戶政事務所申辦戶政業務(如請領戶籍謄本、辦理戶籍遷徙等案件)，需要您提供相關個人資料核對…」等類似案例，縣府民政處強調，戶政機關不會透過電話語音或簡訊等方式向民眾詢問要求提供個人資料，請鄉親提高警覺，切勿透露個資給不明人士，慎防受騙。 縣府民政處進一步提醒，若鄉親接到不明可疑電話或簡訊，務必遵循「冷靜、查證、報警」的防詐三步驟，切勿依指示操作或回撥詐騙集團提供之電話，尤其不可提供個資、金融帳號及密碼，應撥打165反詐騙專線詢問，並可向本縣戶政機關求證(馬公戶政06-9272370/湖西戶政06-9921054/白沙白政06-9931077/西嶼戶政06-9981331/望安戶政06-9991077/七美戶政06-9971263)",
+      "query": "rss",
+      "fetched_at": "2027-01-01T11:09:04+08:00",
+      "extra": {
+        "domain": "penghudaily.blogspot.com"
+      },
+      "topics": [],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "52155e262b1acf24",
+      "source_type": "news",
+      "source_name": "LIFE 生活網",
+      "title": "澎湖消防工作服116年元旦起換新 全面改穿鐵灰色制服",
+      "url": "https://news.google.com/rss/articles/CBMi1AJBVV95cUxQa3A4SUxpb3NWalZsU25UbHRPUnRhWlN1ZzVQV1dBY1BGRVBLdEdIUzloQmxPUG5MUHE5d0ZwOFpjWUtFZXF1a01ObHF3bG9BTTV2RHZpaFJRMnNhMTgzVllneGdTMURiaXFOd1hYdlFmM2pMU3ZOdmZfYXVMdFJtR3hQU2dLM3dISjloWG1BbkhLaS02aFRFOU9relNCOG9Ob2FGUU9PS2R0aUhobUV3c3Y5ZFhLeDdhX21YQXJQcy1qbHY5RHRXX1YwZDRod1pIVFpyLTUyQWxVbm9lckJ1MVhBMFFWdlNIeFQtMERfVUJkYUNQTVJRNEhmOFM0b00xd0dCZlg2RFBDNTlzQWZUZEhBRjhuQTlZRTB2ay1lNnptSHprazVaelNsR1JPLWhnV1ZyS1ZxRFA3NWt5Nk55RzZzSy1JUDdfRVhwMlM4Njl3Z243?oc=5",
+      "published_at": "2027-01-01T08:03:35+08:00",
+      "summary": "澎湖消防工作服116年元旦起換新 全面改穿鐵灰色制服 LIFE 生活網",
+      "query": "澎湖",
+      "fetched_at": "2027-01-01T11:08:48+08:00",
+      "extra": {
+        "domain": "life.tw"
+      },
+      "topics": [
+        "地方治理"
+      ],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "2c8b5141252c4f56",
+      "source_type": "news",
+      "source_name": "自由時報",
+      "title": "新年新氣象 澎湖府會新雙龍頭出席元旦升旗路跑",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE0zSEhMcXlJeUpIdVpfVU9MbnFlQnJ3Z1E5cUhzZjhPT1pBRGQ5Smh4T0RFckNLcW9wa3JLTzNOaTJWdFlpV2kzUDBkOE4zakRDaGNTQ192VFpTMkd6aUp6NzBIVljSAWpBVV95cUxNa0NnaGktVENOanUxcGd3Vm5xOG5NcVdURTJlM1E4UndJS212b19RNGY3YmtSb0R6Mk1zbzVZenA3dFpvOU1YV0hJRHNlWHdVYUN5X0hSUWJ6d3UtZU9wb0o3eE16VlpnQVZn?oc=5",
+      "published_at": "2027-01-01T09:08:58+08:00",
+      "summary": "新年新氣象 澎湖府會新雙龍頭出席元旦升旗路跑 自由時報",
+      "query": "澎湖",
+      "fetched_at": "2027-01-01T11:08:48+08:00",
+      "extra": {
+        "domain": "news.ltn.com.tw"
+      },
+      "topics": [
+        "節慶活動",
+        "氣候季節"
+      ],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "b6f866f6d1790c91",
+      "source_type": "news",
+      "source_name": "自由時報",
+      "title": "更帥了 澎湖消防局元旦全面換新衫",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9lZU1JRC14dW80YTVZVGRLS2dJMlNyVDZ2WF9OZEljbjlDUWZCdmxNUzN5R0gtLVlaVnFJNUdxcHVaQzdUQm9tanpsM0JLRk5jdml5bjRoR1ptaW1sZFRZeU5zREzSAWpBVV95cUxNU1B1WHBETlJPRXRfYThkXzNYY3pBX0l4VHhJNFdDNlVidllxVDJZc3JMRmRteDd6ZERaM3E1endPM0FyV1V0clRKM2NvNDAtdFVfa0g1Q1hhYmw5cUJuMHhpaUdLM1VJT0Jn?oc=5",
+      "published_at": "2027-01-01T09:15:07+08:00",
+      "summary": "更帥了 澎湖消防局元旦全面換新衫 自由時報",
+      "query": "澎湖",
+      "fetched_at": "2027-01-01T11:08:48+08:00",
+      "extra": {
+        "domain": "news.ltn.com.tw"
+      },
+      "topics": [
+        "地方治理"
+      ],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "6997436faa6b9d67",
+      "source_type": "news",
+      "source_name": "ENN台灣電報",
+      "title": "澎湖縣元旦升旗、慢跑 千人齊聚迎新年",
+      "url": "https://news.google.com/rss/articles/CBMiOkFVX3lxTE9fbVNYRWxOWVlWa0Nka0lDUmpkTUt3MzZLR0t3bVpPWjlVWjYzUmFLcjRWeDFxUUpfQnc?oc=5",
+      "published_at": "2027-01-01T11:06:32+08:00",
+      "summary": "澎湖縣元旦升旗、慢跑 千人齊聚迎新年 ENN台灣電報",
+      "query": "澎湖",
+      "fetched_at": "2027-01-01T11:08:48+08:00",
+      "extra": {
+        "domain": "enn.tw"
+      },
+      "topics": [],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    },
+    {
+      "id": "103e081987fd8287",
+      "source_type": "social",
+      "source_name": "Facebook",
+      "title": "【 #陸上強風特報 】 東北風明顯偏強，1日晨至晚上屏東縣局部地區有平均風9級以上或陣風11級以上發生的機率(橙色燈號)，新北市、桃園市、新竹市、新竹縣、苗栗縣、臺中市、彰化縣、雲林縣、嘉義縣、臺南市、宜蘭縣、花蓮縣、臺東縣(含蘭嶼、綠島)、澎湖縣、連江縣局部地區有平均風6級以上或陣風8級以上發生的機率(黃色燈號)，請注意防範。 橙色燈號：警戒！應避免戶外活動，防範路樹、不堅固建築或定置物(如鐵皮屋、貨櫃及電線桿等)因強風毀損倒塌而造成危害。避免行車，若於行車中，請尋找安全地點停車避風；留意大眾運輸停駛(飛)及國道與高架道路降速封閉訊息。 黃色燈號：注意！在戶外請小心因強風造成路樹、不堅固建築或定置物(如鐵皮屋、貨櫃及電線桿等)脫落或掉落；戶外工作者請注意安全；加強牢固戶外物品；行車減速慢行，留意大眾運輸延誤訊息。 有效時間：2027/01/01 23:00:00 陸上強風區域 【橙色燈號】 屏東縣。 【黃色燈號】 新北市、桃園市、新竹市、新竹縣、苗栗縣、臺中市、彰化縣、雲林縣、嘉義縣、臺南市、臺東縣、花蓮縣、宜蘭縣、澎湖縣、連江縣。 陸上強風特報產品說明文件(pdf)： https://gov.tw/D8p 📣 更多資訊詳見本署官網 👉 https://www.cwa.gov.tw/ 更新時間：2027/01/01 06:18:54",
+      "url": "https://news.google.com/rss/articles/CBMi7wdBVV95cUxOUmJsV2o1X0t3UTFyQk5OU01RR0lqdGtSZmpNSUxiY2hxNV9LS1ZCbGhNQTJncGRyWXNodEtPYWx4a01VRXJNNjJBeklLZGxvRXlvYWpfbFdzb1B0aWpXVHpCbXFRME1meWxCMlhHNmM0WWtmM1JmV0R6dDR5WDB5ZDRyWHJ4MlppbmV5MXJ2MmpiMUJobFFmbXpZSEtrbTVoNE96c1BSYnFFcGRuUFFQMUtWNkNQcXk2d2lobms5cDBRa1NCaUl2MG9mQjFOMmt0YWtFTFRxWkhVR1QweG5ZN2QwOUlSSHR3a01veWNrNWJtZFRfaEpmTVZVYlFnenBjZUd1bkE2WDJLdndtaW1YcXZ2ZkNGdDFWZHNYOTd0dm05Yk5ub0MzTjR6LXpLWVdkbmRBS3NiaUlXSjV5UVpnRlI5R2pJaXNkYUZ0YW1OS3FqVzdnT2c3NDJCc05rYjlqMHhiMUNoaXNxODlMN3N5Qmk0RnZqZGwtOExBVTlzZ05wOTg4c05ZVGxBUGd2bEhvVGlxakZXcUJmTmNCSF8yc1VFNWtqVWpQQTJMYTdxblN4bVFyM0JIdzcxcVVBUTNZZXF1d2ViUWtJTi1kUXBKVmF6VmM4ejBjNG5qVTgwY1VNZW9VTnE3eFRfcDZueGhIUmJYdFZTX3ZscUt6Qk9VdU1TSTYzZXZWYloxTmhwWGppSnk2Q00yeXNMZjZKbDJXNWJFTHV5TkZWMEdaT0Z4R3pOZ0dvYlVtR2xDcndhZ3l0VlZNc05oeko2SUZGOXdRajlfUXJqelU0aEVnOG9ZM3ZPaHM5UHMtWXRBaS1xbWNmYVlnd1dMbVh2eGJ4S1h1QmlJZEZZbW5vS2F3STRZZTdQWTZDVTNXUnh4VDdaa1JvcS1JRWdiSDcwc25qRTlOWGRGOWktT2tON1BoOTNaUU1BajZTYUJFT296WU5SVjJRMUFMclI5cWUwc21sY3g4UGRPNHFac2xnWEV2dlpXNzkwZDNnYlB4dWc0NHI5WTZ5R245SFFVdUZRcnRJY0V3SzFzRFQyZkFsMnJmNDBKa2dSblV6M2xZdG9icGh5YWFuYmdSdUI0T3JYUlRsU3J3VEJNNTNXeHozdDJ6QzZEcE15Ukh3M2ZpRHZ6T04wSDhnYnE1V3o3MS1zVjZXQUc1dUhfNkxWd0lia2FoeEoxLVpUN0ZnUTYycnJQWVR3YWU0ZXpVQVFjWWZoSWxhYVU5bGZKSHUwcVFwSVh3aUxEQ0dTNVB4VlB6LXhMbGFiWnJMb09fSXY0YXp5N1ZPRXN4X1ZXazJEMXpjcVNMVGtHeFVlYjZyc0F0Rk1zaHE4QQ?oc=5",
+      "published_at": "2027-01-01T06:19:00+08:00",
+      "summary": "【 #陸上強風特報 】 東北風明顯偏強，1日晨至晚上屏東縣局部地區有平均風9級以上或陣風11級以上發生的機率(橙色燈號)，新北市、桃園市、新竹市、新竹縣、苗栗縣、臺中市、彰化縣、雲林縣、嘉義縣、臺南市、宜蘭縣、花蓮縣、臺東縣(含蘭嶼、綠島)、澎湖縣、連江縣局部地區有平均風6級以上或陣風8級以上發生的機率(黃色燈號)，請注意防範。 橙色燈號：警戒！應避免戶外活動，防範路樹、不堅固建築或定置物(如鐵皮屋、貨櫃及電線桿等)因強風毀損倒塌而造成危害。避免行車，若於行車中，請尋找安全地點停車避風；留意大眾運輸停駛(飛)及國道與高架道路降速封閉訊息。 黃色燈號：注意！在戶外請小心因強風造成路樹、不堅固建築或定置物(如鐵皮屋、貨櫃及電線桿等)脫落或掉落；戶外工作者請注意安全；加強牢固戶外物品；行車減速慢行，留意大眾運輸延誤訊息。 有效時間：2027/01/01 23:00:00 陸上強風區域 【橙色燈號",
+      "query": "澎湖",
+      "fetched_at": "2027-01-01T11:08:48+08:00",
+      "extra": {
+        "domain": "facebook.com"
+      },
+      "topics": [
+        "交通運輸",
+        "氣候季節"
+      ],
+      "topics_ver": "2026-12-04.v2",
+      "evergreen": false
+    }
+  ]
+}
