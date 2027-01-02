@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T11:12:03+08:00",
+  "generated_at": "2027-01-02T15:04:54+08:00",
   "last_run_window": {
     "start": "2027-01-01",
     "end": "2027-01-02",
@@ -9,19 +9,19 @@
     "first": "2026-11-21",
     "last": "2027-01-02"
   },
-  "total": 283,
-  "total_all": 1859,
+  "total": 289,
+  "total_all": 1865,
   "archived": 1576,
   "by_type": {
     "gov": 79,
     "video": 81,
     "blog": 3,
-    "news": 119,
+    "news": 125,
     "social": 1
   },
   "by_type_all": {
     "gov": 99,
-    "news": 1665,
+    "news": 1671,
     "video": 81,
     "social": 11,
     "blog": 3
@@ -375,18 +375,18 @@
       "coverage": "live"
     },
     "2027-01-01": {
-      "count": 44,
+      "count": 45,
       "counts": {
-        "news": 42,
+        "news": 43,
         "social": 1,
         "video": 1
       },
       "coverage": "live"
     },
     "2027-01-02": {
-      "count": 13,
+      "count": 18,
       "counts": {
-        "news": 13
+        "news": 18
       },
       "coverage": "live"
     }
